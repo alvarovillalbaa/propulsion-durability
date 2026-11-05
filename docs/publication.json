@@ -1,0 +1,28 @@
+{
+  "accepted_local_source": "08964ff2db4d524029bb4aec4cff041fde74e025",
+  "accepted_remote_head": "6471f61c232c0f81f46ae25ec529b6cfee4c7a32",
+  "accepted_tree": "8c39eca9c4e734102f4d5552917daed9f056505d",
+  "check_runs": 0,
+  "expected_head_guard": "PASS",
+  "hosted_CI": false,
+  "human_scientific_review": "deferred_by_user",
+  "local_source_to_remote_commits": {
+    "08964ff": "6471f61c232c0f81f46ae25ec529b6cfee4c7a32",
+    "8f78e38": "b6f7efa5e3702689b75cf3f440dfc4e8f988bec2",
+    "af0b9e4": "42a248246d137557eab3f752e62d48f7430aa1d8"
+  },
+  "merge_sha": "3d3a95a5282807a2485448a82fec9a4bee6b1fab",
+  "merged": true,
+  "merged_at": "2026-11-05T10:11:46Z",
+  "merged_tree": "8c39eca9c4e734102f4d5552917daed9f056505d",
+  "physical_validation": false,
+  "pr_url": "https://github.com/alvarovillalbaa/propulsion-durability/pull/1",
+  "publication_transport": "Authenticated GitHub connector; raw Git data imported only after exact object SHA checks, preserving local source commits",
+  "receipt_scope": "Post-merge documentation only; computational source and frozen evidence unchanged",
+  "repository": "alvarovillalbaa/propulsion-durability",
+  "ruleset_listing": "403 GitHub plan feature unavailable; no rule or access changes; merge API enforced repository gates",
+  "state": "closed",
+  "status_checks": 0,
+  "tree_identity": "PASS",
+  "visibility": "private"
+}

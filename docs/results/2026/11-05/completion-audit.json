@@ -1,0 +1,41 @@
+{
+  "evidence": {
+    "FND01_envelopes": 15,
+    "acceptance": "docs/references/acceptance.md",
+    "export": "docs/results/2026/11-05/source-export.json",
+    "independent_accounted_intervals": 100467,
+    "numerical": "docs/results/2026/11-05/numerical-verification.json",
+    "publication": "docs/publication.json",
+    "tamper_rejections": 3,
+    "thesis": "reports/thesis.md",
+    "unit_tests": 17,
+    "verification": "docs/results/2026/11-05/verification.json"
+  },
+  "required_remaining_development_actions": [],
+  "requirements": {
+    "R1": "PASS: unit identity, provenance, causal views, event/censoring validation and 17 unit tests",
+    "R2": "PASS: five matched estimators, identical whole-unit split/cutoff matrix",
+    "R3": "PASS: all 5040 forecast slots, 1440 estimates, 3600 reasoned abstentions; per-unit/regime/horizon metrics and label eligibility",
+    "R4": "PASS: domain-bounded valid/invalid/indeterminate envelopes with units, duration, margins and source",
+    "R5": "PASS as negative result: 90% target assessed with unit Wilson intervals; calibration not established",
+    "R6": "PASS: exact Python 3.12 frozen replay, gitless network-denied export, retained failed 3.11 check and versioned policy correction"
+  },
+  "scientific_disposition": "H1 failed; nominal interval coverage failed; corrected interval policy sacrifices work for lower proxy wear. No promotion recommended.",
+  "scope": "One bounded synthetic computational research release; no other spec implementation",
+  "spec": "AE-05",
+  "tasks": [
+    "T1 subsystem/data taxonomy and source audit",
+    "T2 baseline pilot/horizons",
+    "T3 hybrid and held-out interval procedure",
+    "T4 transfer, faults and corrected matched policy sensitivity",
+    "T5 envelopes, counterexamples, thesis and physical measurement proposal"
+  ],
+  "unperformed_boundaries": [
+    "physical calibration and validation",
+    "bench/flight/maintenance qualification",
+    "fresh dependency installation",
+    "hosted CI",
+    "independent human research review deferred by user",
+    "strict cross-interpreter replay failed, receipt retained"
+  ]
+}

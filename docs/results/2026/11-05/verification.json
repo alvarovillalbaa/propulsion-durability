@@ -21,6 +21,7 @@
     "human scientific review deferred by user"
   ],
   "numerical_receipt": "docs/results/2026/11-05/numerical-verification.json",
+  "publication": "Private PR #1 merged; merge tree equals accepted local source tree. See docs/publication.json",
   "source_export": {
     "gitless": true,
     "interpreter": "Python 3.12.14",
