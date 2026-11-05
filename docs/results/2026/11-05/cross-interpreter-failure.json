@@ -1,0 +1,9 @@
+{
+  "comparison": "all float fields normalized tolerance 2e-12; discrete exact",
+  "disposition": "Retain failed exploratory cross-interpreter check. Authoritative exact replay and gitless export pinned to 3.12.14. No cross-interpreter exact-replay claim.",
+  "first_difference": "/policies/164/trace/15/balance/stored_J",
+  "interpreter": "Python 3.11.16",
+  "normalized_difference": 8.140631444998334e-12,
+  "reference": "Python 3.12.14",
+  "status": "FAIL"
+}

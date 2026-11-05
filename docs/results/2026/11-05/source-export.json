@@ -1,0 +1,122 @@
+{
+  "commands": [
+    {
+      "command": [
+        "-m",
+        "unittest",
+        "discover",
+        "-s",
+        "tests/unit"
+      ],
+      "exit_code": 0,
+      "expected_exit_code": 0,
+      "stderr_tail": ".................\n----------------------------------------------------------------------\nRan 17 tests in 4.780s\n\nOK\n",
+      "stdout_tail": ""
+    },
+    {
+      "command": [
+        "-m",
+        "propulsion_durability",
+        "predict",
+        "examples/model.json",
+        "examples/observation.json"
+      ],
+      "exit_code": 0,
+      "expected_exit_code": 0,
+      "stderr_tail": "",
+      "stdout_tail": "{\n  \"schema\": \"ae05-health-v1\",\n  \"unit_id\": \"unit-1048\",\n  \"cutoff_s\": 1800,\n  \"arm\": \"hybrid\",\n  \"status\": \"predicted\",\n  \"reason\": null,\n  \"health_definition\": \"1 minus inferred synthetic proxy; not physical health\",\n  \"validity\": \"toy proxy_wear, load 0.3..1.2, temperature 270..400 K; constant future-duty assumption\",\n  \"uncertainty\": \"validation-unit maximum absolute residual radius; no catastrophic-risk probability\",\n  \"rul_s\": 11343.276032955326,\n  \"health_proxy\": 0.8432824404403415,\n  \"interval_s\": [\n    4172.171447130075,\n    18514.380618780575\n  ]\n}\n"
+    },
+    {
+      "command": [
+        "-m",
+        "propulsion_durability",
+        "envelope",
+        "examples/model.json",
+        "examples/observation.json"
+      ],
+      "exit_code": 0,
+      "expected_exit_code": 0,
+      "stderr_tail": "",
+      "stdout_tail": "{\n  \"schema\": \"ae05-envelope-v1\",\n  \"model_version\": \"0.1.0\",\n  \"source\": \"urn:ae05:toy-v1\",\n  \"duration_s\": 3600,\n  \"evidence\": \"synthetic_fixture\",\n  \"temperature_K\": 332.4117742950933,\n  \"degradation_state\": 0.8432824404403415,\n  \"requested_load\": 0.7493968294646847,\n  \"margin_assumptions\": \"toy heat 390 K, proxy wear 1; confidence is not physical margin\",\n  \"units\": {\n    \"max_power_W\": \"W\",\n    \"duration_s\": \"s\",\n    \"temperature_K\": \"K\"\n  },\n  \"region\": \"valid\",\n  \"max_power_W\": 16865.64880880683,\n  \"reason\": \"conditional toy cap; unknown catastrophic modes unbounded\"\n}\n"
+    },
+    {
+      "command": [
+        "scripts/cross_replay.py"
+      ],
+      "exit_code": 0,
+      "expected_exit_code": 0,
+      "stderr_tail": "",
+      "stdout_tail": "{\n  \"pilot\": {\n    \"floats\": 106592,\n    \"maximum_normalized_difference\": 0.0\n  },\n  \"main\": {\n    \"floats\": 638037,\n    \"maximum_normalized_difference\": 0.0\n  },\n  \"policy_v2\": {\n    \"floats\": 711504,\n    \"maximum_normalized_difference\": 0.0\n  }\n}\n"
+    },
+    {
+      "command": [
+        "scripts/analyze.py",
+        "pilot",
+        "--check"
+      ],
+      "exit_code": 0,
+      "expected_exit_code": 0,
+      "stderr_tail": "",
+      "stdout_tail": "analysis pilot reproduced\n"
+    },
+    {
+      "command": [
+        "scripts/analyze.py",
+        "main",
+        "--check"
+      ],
+      "exit_code": 0,
+      "expected_exit_code": 0,
+      "stderr_tail": "",
+      "stdout_tail": "analysis main reproduced\n"
+    },
+    {
+      "command": [
+        "scripts/analyze_v2.py",
+        "--check"
+      ],
+      "exit_code": 0,
+      "expected_exit_code": 0,
+      "stderr_tail": "",
+      "stdout_tail": "analysis-v2 reproduced\n"
+    },
+    {
+      "command": [
+        "scripts/export.py",
+        "--check"
+      ],
+      "exit_code": 0,
+      "expected_exit_code": 0,
+      "stderr_tail": "",
+      "stdout_tail": "FND-01 handoffs reproduced\n"
+    },
+    {
+      "command": [
+        "scripts/verify.py"
+      ],
+      "exit_code": 0,
+      "expected_exit_code": 0,
+      "stderr_tail": "",
+      "stdout_tail": "{\n  \"pilot\": {\n    \"units\": 36,\n    \"forecast_slots\": 840,\n    \"decimal_intervals\": 6393,\n    \"maximum_normalized_residual\": 4.291565952542002e-11,\n    \"status_counts\": {\n      \"predicted\": 240,\n      \"abstain\": 600\n    }\n  },\n  \"main\": {\n    \"units\": 96,\n    \"forecast_slots\": 5040,\n    \"decimal_intervals\": 16314,\n    \"maximum_normalized_residual\": 8.188474784456127e-11,\n    \"status_counts\": {\n      \"predicted\": 1440,\n      \"abstain\": 3600\n    }\n  },\n  \"policy_v2\": {\n    \"policy_slots\": 1296,\n    \"decimal_intervals\": 77760,\n    \"maximum_normalized_residual\": 5.855304233155527e-14,\n    \"maximum_absolute_residual_J\": 8.860665199196124e-10,\n    \"normalizer\": \"maximum gross heat flow per interval, minimum 1 J\",\n    \"cutoff_state_continuity\": \"PASS\"\n  },\n  \"pilot_main_disjoint\": true,\n  \"source_snapshots\": \"digest PASS\",\n  \"provider_calls\": 0,\n  \"spend_EUR\": 0,\n  \"physical_validation\": false\n}\n"
+    },
+    {
+      "command": [
+        "-c",
+        "import socket; socket.socket()"
+      ],
+      "exit_code": 1,
+      "expected_exit_code": 1,
+      "stderr_tail": "Traceback (most recent call last):\n  File \"<string>\", line 1, in <module>\n  File \"/var/folders/km/3jyzf1ld1qldxnwks1mv2skr0000gn/T/ae05-source-l6ksxca2/block/sitecustomize.py\", line 3, in __init__\n    def __init__(self,*a,**k): raise RuntimeError('AE05 network disabled')\n                               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nRuntimeError: AE05 network disabled\n",
+      "stdout_tail": ""
+    }
+  ],
+  "fresh_installation": false,
+  "gitless": true,
+  "hosted_CI": false,
+  "network": "socket subclass plus DNS denial; explicit rejected probe",
+  "physical_validation": false,
+  "python": "Python 3.12.14",
+  "source_revision": "8f78e38952afe0475011b29a52e9e7e212bd3508",
+  "status": "PASS",
+  "temporary_resources": "removed on context exit"
+}

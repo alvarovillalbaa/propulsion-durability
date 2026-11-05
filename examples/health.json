@@ -1,0 +1,17 @@
+{
+  "arm": "hybrid",
+  "cutoff_s": 1800,
+  "health_definition": "1 minus inferred synthetic proxy; not physical health",
+  "health_proxy": 0.8432824404403415,
+  "interval_s": [
+    4172.171447130075,
+    18514.380618780575
+  ],
+  "reason": null,
+  "rul_s": 11343.276032955326,
+  "schema": "ae05-health-v1",
+  "status": "predicted",
+  "uncertainty": "validation-unit maximum absolute residual radius; no catastrophic-risk probability",
+  "unit_id": "unit-1048",
+  "validity": "toy proxy_wear, load 0.3..1.2, temperature 270..400 K; constant future-duty assumption"
+}

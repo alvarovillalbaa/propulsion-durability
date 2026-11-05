@@ -1,0 +1,36 @@
+{
+  "FND01": {
+    "envelopes": 15,
+    "environment": "existing compatible environment, read-only, no installation",
+    "linked_bundle": "PASS",
+    "tamper_rejections": 3,
+    "validator_revision": "0060f9af3a4158136b546f2b8ca195c49182d498"
+  },
+  "analysis_and_exports": "PASS",
+  "diff_check": "PASS including CRLF CSV format attributes",
+  "exact_reference_replay": [
+    "pilot",
+    "main forecasts and superseded policies",
+    "corrected policy-v2"
+  ],
+  "limits": [
+    "synthetic only",
+    "no physical validation",
+    "no fresh dependency installation",
+    "no hosted CI",
+    "human scientific review deferred by user"
+  ],
+  "numerical_receipt": "docs/results/2026/11-05/numerical-verification.json",
+  "source_export": {
+    "gitless": true,
+    "interpreter": "Python 3.12.14",
+    "network": "socket and DNS denied, negative probe rejected",
+    "receipt": "docs/results/2026/11-05/source-export.json",
+    "receipt_sha256": "347172e9a92545c3308496a546d08bc431016b8c5a726ac52ff60eb41a39fc7a",
+    "source_revision": "8f78e38952afe0475011b29a52e9e7e212bd3508",
+    "status": "PASS"
+  },
+  "spec": "AE-05",
+  "strict_Python_3_11_replay": "FAIL, preserved in cross-interpreter-failure.json; no cross-interpreter claim",
+  "unit_tests": 17
+}

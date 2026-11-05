@@ -1,0 +1,13 @@
+{
+  "CPU_process_s": 4.591539,
+  "elapsed_s": 4.59116524993442,
+  "energy_measured": false,
+  "forecasts": 5040,
+  "interpreter": "3.12.14 (main, Aug 12 2026, 13:57:54) [Clang 21.0.0 (clang-2100.1.1.101)]",
+  "policies": 1296,
+  "provider_calls": 0,
+  "result_sha256": "cd8c4c193469acfc3e4ea2c41a82205bcde9d46a2e968c3b4cb960ec7cde4305",
+  "spend_EUR": 0,
+  "status": "complete",
+  "units": 96
+}

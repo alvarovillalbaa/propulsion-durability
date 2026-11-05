@@ -1,0 +1,75 @@
+{
+  "health": {
+    "artifact_id": "ae05-health",
+    "hash_scope": "payload",
+    "locator": "examples/health.json",
+    "sha256": "df6bb37e11a371b02779643794f72d16e3a2dca770e648189b95fa4a983668a1"
+  },
+  "limitations": [
+    "Authored synthetic proxy, not physical service life or approved limits",
+    "Intervals not established calibrated under regime shift; catastrophic modes unbounded",
+    "Policy-v2 correction is descriptive; no empirical or certification evidence"
+  ],
+  "observation_cutoff_s": 1800,
+  "regions": [
+    {
+      "degradation_state": 0.8432824404403415,
+      "duration_s": 3600,
+      "evidence": "synthetic_fixture",
+      "margin_assumptions": "toy heat 390 K, proxy wear 1; confidence is not physical margin",
+      "max_power_W": 16865.64880880683,
+      "model_version": "0.1.0",
+      "reason": "conditional toy cap; unknown catastrophic modes unbounded",
+      "region": "valid",
+      "requested_load": 0.8,
+      "schema": "ae05-envelope-v1",
+      "source": "urn:ae05:toy-v1",
+      "temperature_K": 330,
+      "units": {
+        "duration_s": "s",
+        "max_power_W": "W",
+        "temperature_K": "K"
+      }
+    },
+    {
+      "degradation_state": 0.8432824404403415,
+      "duration_s": 3600,
+      "evidence": "synthetic_fixture",
+      "margin_assumptions": "toy heat 390 K, proxy wear 1; confidence is not physical margin",
+      "max_power_W": 0.0,
+      "model_version": "0.1.0",
+      "reason": "modeled limit already exceeded",
+      "region": "invalid",
+      "requested_load": 0.8,
+      "schema": "ae05-envelope-v1",
+      "source": "urn:ae05:toy-v1",
+      "temperature_K": 395,
+      "units": {
+        "duration_s": "s",
+        "max_power_W": "W",
+        "temperature_K": "K"
+      }
+    },
+    {
+      "degradation_state": 0.8432824404403415,
+      "duration_s": 3600,
+      "evidence": "synthetic_fixture",
+      "margin_assumptions": "toy heat 390 K, proxy wear 1; confidence is not physical margin",
+      "max_power_W": null,
+      "model_version": "0.1.0",
+      "reason": "unsupported observation/load/duration",
+      "region": "indeterminate",
+      "requested_load": 1.7,
+      "schema": "ae05-envelope-v1",
+      "source": "urn:ae05:toy-v1",
+      "temperature_K": 330,
+      "units": {
+        "duration_s": "s",
+        "max_power_W": "W",
+        "temperature_K": "K"
+      }
+    }
+  ],
+  "schema": "ae05-envelopes-v1",
+  "unit_id": "unit-1048"
+}

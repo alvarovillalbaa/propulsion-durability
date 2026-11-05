@@ -1,0 +1,7 @@
+{
+  "runtime": "Python >=3.11",
+  "runtime_dependencies": [],
+  "optional_contract_validator": "FND-01 research-contracts 0.1.0, existing environment read-only",
+  "external_calls": 0,
+  "installation": "none"
+}

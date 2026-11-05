@@ -1,0 +1,12 @@
+{
+  "protocol_id": "ae05-policy-v2",
+  "status": "versioned correction frozen after forecast analysis, before corrected policy outcomes",
+  "reason": "V1 policies reset unit health independently of forecast history and used pooled rather than latent unit rate; those policies cannot support prognostic decision usefulness. Preserve v1 as superseded evidence.",
+  "correction": "Continue exact synthetic unit proxy and thermal state at observation cutoff 1800 s. The simulator alone knows latent state/rate. Policies see the same causal hybrid health output as before, current temperature, demand and elapsed mission time.",
+  "population": "Same 48 frozen evaluation units, not new independent evidence. Unchanged 1296 scheduled unit/policy/law/rate simulations, 60 intervals each. No policy parameter retuning.",
+  "outcomes": "Same paired work fraction, heat exceedances, proxy change, interventions, unmet energy and 95%-work completion; static/point/interval trade-offs. Forecast primary analysis remains authoritative v1.",
+  "sensitivity": "linear/cubic/hot future proxy laws; latent per-unit rate times 0.7/1/1.3; initial states and demand paired within unit and scenario",
+  "analysis": "2000 unit-bootstrap draws for baseline-law paired contrasts; full regime/law/scale tables. All policy conclusions descriptive after correction, no confirmatory H2/H3 superiority.",
+  "budget": "120 s, zero calls/spend, preserve failure receipt if execution fails",
+  "limitations": "Synthetic state known to evaluator only; no independent physical validation or catastrophic-risk bounds"
+}

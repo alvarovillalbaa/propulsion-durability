@@ -1,0 +1,19 @@
+{
+  "code_revision": "af0b9e4341dce919590d392319071a01757075be",
+  "frozen_at": "2026-11-05T09:49:09.776891+00:00",
+  "meaning": "exact source and unit artifacts frozen before stage execution",
+  "paths": {
+    "data/main/histories.json.gz": "68f7fbf15e54315ccb0f54bbc857102402dabc76ac6d2c913010961baf1e6d36",
+    "data_cards/toy-v1.json": "9a64053d57120a7ec42dffb85739d681127d618e575d3c621d1a957b5eda73e0",
+    "environment.json": "4758596d3af6ed5e97ae5621f8563083eaa974998825242cfa0984ecca5b924a",
+    "experiments/main-protocol.json": "5416d1f6343e5c4e457ded70fb57760571fe04d32a8b6f768111a54889ff8631",
+    "scripts/analyze.py": "594f46c68fffc917997a0e1ab560e1d97338e0530c4b54e8a3a0817844ccc640",
+    "scripts/study.py": "b33d16a7915332140dad0d5e87d0bf4e6e017cdc49643830a417d900468dad55",
+    "splits/main.json": "70110bccd9b778ad0ea86af9aaf12bb82e4bbb3f61017531e0da9aed35105753",
+    "src/propulsion_durability/__init__.py": "eb5eab28c454d6d3fcab9de17c677d3ef16855789a454cbf06c89e3fbac9af36",
+    "src/propulsion_durability/__main__.py": "f465073f7350c6e14dd6946ceaf83782eb329606e67570df48e04f6f6a9a6fca",
+    "src/propulsion_durability/data.py": "bb86952142f7eaee0aca3b0d221a3f1d5ec631b5ed525f2ccdde6b5cca48b662",
+    "src/propulsion_durability/models.py": "d57a8b3c9574369e6ea5282c8810ca01ad9288f7c7ea2c4b4f0f15427df2410f",
+    "src/propulsion_durability/policy.py": "a2d1729b54b03f82bb6c8b0aa76678be5b65c8142b42755dbd7be2e320afa5ed"
+  }
+}
