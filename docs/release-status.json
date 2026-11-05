@@ -1,19 +1,21 @@
 {
-  "spec": "AE-05",
-  "version": "0.1.0",
-  "development_delivery": "verified_local_publication_in_progress",
-  "repository": "alvarovillalbaa/propulsion-durability",
-  "visibility": "private",
+  "acceptance_map": "docs/references/acceptance.md",
+  "aircraft_or_maintenance_qualification": false,
   "authoritative_forecasts": "ae05-main-v1",
   "authoritative_policies": "ae05-policy-v2",
-  "acceptance_map": "docs/references/acceptance.md",
-  "verification": "docs/results/2026/11-05/verification.json",
-  "thesis": "reports/thesis.md",
-  "human_research_review": "deferred_by_user",
+  "cross_interpreter_strict_replay": false,
+  "development_delivery": "verified_local_publication_in_progress",
   "empirical_validation": false,
   "fresh_installation": false,
   "hosted_CI": false,
-  "cross_interpreter_strict_replay": false,
-  "aircraft_or_maintenance_qualification": false,
-  "required_remaining_development_actions": ["gitless source export", "publish and verify authorized PR integration"]
+  "human_research_review": "deferred_by_user",
+  "repository": "alvarovillalbaa/propulsion-durability",
+  "required_remaining_development_actions": [
+    "publish and verify authorized PR integration"
+  ],
+  "spec": "AE-05",
+  "thesis": "reports/thesis.md",
+  "verification": "docs/results/2026/11-05/verification.json",
+  "version": "0.1.0",
+  "visibility": "private"
 }
