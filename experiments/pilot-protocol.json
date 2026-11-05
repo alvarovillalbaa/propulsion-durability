@@ -1,0 +1,15 @@
+{
+  "protocol_id": "ae05-pilot-v1",
+  "stage": "exploratory synthetic pilot",
+  "first_unit": 0,
+  "unit_counts": {"train": 12, "calibration": 16, "evaluation": 8},
+  "cutoffs_s": [600, 1800, 3600],
+  "arms": ["threshold", "trend", "state_space", "sequence", "hybrid"],
+  "primary": "early transfer hybrid minus sequence absolute error, seconds; pilot exploratory",
+  "uncertainty": "validation-unit max residual at 90% rank; unit bootstrap 2000 draws and Wilson coverage intervals",
+  "missingness": "retain all slots including abstentions, censored and unknown labels; no artificial failure-time labels",
+  "budget": "120 s per study, zero provider calls/spend; at most 36 toy units, 840 forecasts, 216 policy simulations",
+  "independent_unit": "authored unit, not samples, horizons or sensitivity replicates",
+  "exclusions": "point RUL errors require uncensored known event; report censored compatibility and all denominators",
+  "review": "human scientific review deferred by user; software checks required"
+}

@@ -1,0 +1,18 @@
+{
+  "schema": "ae05-data-card-v1",
+  "evidence_class": "synthetic_fixture",
+  "source": "Authored deterministic software fixtures; no downloaded NASA or component observations",
+  "rights": "User-authorized private authored research; external dataset rights not inferred",
+  "subsystem": "toy electric motor-inverter-bearing-cooling boundary; battery is assumed sufficient external power",
+  "mechanism": "dimensionless cumulative proxy_wear threshold, not a fatigue coefficient or accelerated-aging equivalence",
+  "generator": "src/propulsion_durability/data.py",
+  "parameters": {"thermal_capacity_J_K": 12000, "cooling_W_K": 40, "loss_at_unit_load_W": 2400, "mechanical_power_at_unit_load_W": 20000, "rate_range_s_inv": [0.000075, 0.000125]},
+  "parameters_status": "Illustrative synthetic inputs selected for software stress testing; no empirical calibration evidence",
+  "sensor": "vibration RMS proxy 0.1 + 1.8*damage plus Gaussian 0.018 m/s^2 noise; temperature Gaussian 0.35 K; independent noise assumption",
+  "censoring": "Every fifth unit planned stop 7800s, others stop at proxy threshold or 18000s; test stop remains right-censored; selected evaluation labels deliberately unknown",
+  "maintenance": "None in baseline fixture; unknown and replacement faults require rebaseline",
+  "independence": "Independent authored pseudorandom per-unit rates; repeated times/cutoffs/faults are nested, not independent failures",
+  "uncertainty": {"aleatoric": "unit rate and initial proxy draws", "sensor": "specified synthetic noise and drift stress", "parameter": "finite training-unit fit; sensitivity scale 0.7/1/1.3", "model_form": "linear/cubic/hot toy stress laws", "unobserved_modes": "unbounded, not assigned a probability"},
+  "retention": "Versioned fixtures and permitted outputs in private repo; no personal or real equipment data",
+  "limitations": ["No service-life claim", "No certified envelope", "Constant future duty approximation", "No physical failure labels or bench measurements"]
+}
