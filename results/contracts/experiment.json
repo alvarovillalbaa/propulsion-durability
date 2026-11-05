@@ -1,0 +1,192 @@
+{
+  "analysis_plan": "Unit-resampled paired bootstrap 2000 fixed-seed draws; full per-unit and arm/regime/horizon/fault tables; warning eligibility, false alarms, missed events, warning lead times, censored lower-bound compatibility, missing sensors, abstentions, fit failures, intervals and widths. All units nested across cutoffs/faults/laws.",
+  "arms": [
+    {
+      "arm_id": "threshold",
+      "budget": {
+        "max_input_tokens": 0,
+        "max_model_calls": 0,
+        "max_output_tokens": 0,
+        "max_spend": {
+          "amount": 0,
+          "currency": "EUR"
+        },
+        "max_tool_calls": 0,
+        "max_wall_time_ms": 120000
+      },
+      "configuration_ref": "experiments/main-protocol.json",
+      "configuration_sha256": "5416d1f6343e5c4e457ded70fb57760571fe04d32a8b6f768111a54889ff8631",
+      "kind": "classical"
+    },
+    {
+      "arm_id": "trend",
+      "budget": {
+        "max_input_tokens": 0,
+        "max_model_calls": 0,
+        "max_output_tokens": 0,
+        "max_spend": {
+          "amount": 0,
+          "currency": "EUR"
+        },
+        "max_tool_calls": 0,
+        "max_wall_time_ms": 120000
+      },
+      "configuration_ref": "experiments/main-protocol.json",
+      "configuration_sha256": "5416d1f6343e5c4e457ded70fb57760571fe04d32a8b6f768111a54889ff8631",
+      "kind": "classical"
+    },
+    {
+      "arm_id": "state_space",
+      "budget": {
+        "max_input_tokens": 0,
+        "max_model_calls": 0,
+        "max_output_tokens": 0,
+        "max_spend": {
+          "amount": 0,
+          "currency": "EUR"
+        },
+        "max_tool_calls": 0,
+        "max_wall_time_ms": 120000
+      },
+      "configuration_ref": "experiments/main-protocol.json",
+      "configuration_sha256": "5416d1f6343e5c4e457ded70fb57760571fe04d32a8b6f768111a54889ff8631",
+      "kind": "classical"
+    },
+    {
+      "arm_id": "sequence",
+      "budget": {
+        "max_input_tokens": 0,
+        "max_model_calls": 0,
+        "max_output_tokens": 0,
+        "max_spend": {
+          "amount": 0,
+          "currency": "EUR"
+        },
+        "max_tool_calls": 0,
+        "max_wall_time_ms": 120000
+      },
+      "configuration_ref": "experiments/main-protocol.json",
+      "configuration_sha256": "5416d1f6343e5c4e457ded70fb57760571fe04d32a8b6f768111a54889ff8631",
+      "kind": "classical"
+    },
+    {
+      "arm_id": "hybrid",
+      "budget": {
+        "max_input_tokens": 0,
+        "max_model_calls": 0,
+        "max_output_tokens": 0,
+        "max_spend": {
+          "amount": 0,
+          "currency": "EUR"
+        },
+        "max_tool_calls": 0,
+        "max_wall_time_ms": 120000
+      },
+      "configuration_ref": "experiments/main-protocol.json",
+      "configuration_sha256": "5416d1f6343e5c4e457ded70fb57760571fe04d32a8b6f768111a54889ff8631",
+      "kind": "classical"
+    }
+  ],
+  "code_revision": "af0b9e4341dce919590d392319071a01757075be",
+  "dependency_lock_sha256": "4758596d3af6ed5e97ae5621f8563083eaa974998825242cfa0984ecca5b924a",
+  "experiment_id": "ae05-main-v1",
+  "failure_policy": "Every scheduled slot attempted. Failed fit aborts study with preserved failure receipt; a changed method requires a new version. Missing/unsupported observations abstain with reason. Incomplete runs do not publish a success report.",
+  "independent_unit": "synthetic component unit",
+  "input_artifacts": [
+    {
+      "artifact_id": "ae05-histories",
+      "hash_scope": "payload",
+      "locator": "data/main/histories.json.gz",
+      "sha256": "68f7fbf15e54315ccb0f54bbc857102402dabc76ac6d2c913010961baf1e6d36"
+    },
+    {
+      "artifact_id": "ae05-splits",
+      "hash_scope": "payload",
+      "locator": "splits/main.json",
+      "sha256": "70110bccd9b778ad0ea86af9aaf12bb82e4bbb3f61017531e0da9aed35105753"
+    }
+  ],
+  "input_manifests": [
+    {
+      "artifact_id": "ae05-dataset-manifest",
+      "hash_scope": "manifest",
+      "locator": "results/contracts/dataset.json",
+      "sha256": "b26728dd6b2c8b8051896485f82557b182b9b9979220eb80303963b794470599"
+    }
+  ],
+  "limitations": [
+    "Authored synthetic proxy, not physical service life or approved limits",
+    "Intervals not established calibrated under regime shift; catastrophic modes unbounded",
+    "Policy-v2 correction is descriptive; no empirical or certification evidence"
+  ],
+  "metrics": [
+    {
+      "aggregation": "mean",
+      "definition": "Early transfer-regime RUL absolute error, known uncensored unit pairs only; retain unscored labels in counts",
+      "denominator": "known uncensored transfer units at 600 s cutoff",
+      "direction": "minimize",
+      "metric_id": "transfer-rul-mae",
+      "unit": "s"
+    }
+  ],
+  "primary_metric_id": "transfer-rul-mae",
+  "project_id": "AE-05",
+  "protocol_id": "ae05-main-v1",
+  "protocol_sha256": "5416d1f6343e5c4e457ded70fb57760571fe04d32a8b6f768111a54889ff8631",
+  "repetitions_per_scenario": 1,
+  "scenario_ids": [
+    "unit-1048",
+    "unit-1049",
+    "unit-1050",
+    "unit-1051",
+    "unit-1052",
+    "unit-1053",
+    "unit-1054",
+    "unit-1055",
+    "unit-1056",
+    "unit-1057",
+    "unit-1058",
+    "unit-1059",
+    "unit-1060",
+    "unit-1061",
+    "unit-1062",
+    "unit-1063",
+    "unit-1064",
+    "unit-1065",
+    "unit-1066",
+    "unit-1067",
+    "unit-1068",
+    "unit-1069",
+    "unit-1070",
+    "unit-1071",
+    "unit-1072",
+    "unit-1073",
+    "unit-1074",
+    "unit-1075",
+    "unit-1076",
+    "unit-1077",
+    "unit-1078",
+    "unit-1079",
+    "unit-1080",
+    "unit-1081",
+    "unit-1082",
+    "unit-1083",
+    "unit-1084",
+    "unit-1085",
+    "unit-1086",
+    "unit-1087",
+    "unit-1088",
+    "unit-1089",
+    "unit-1090",
+    "unit-1091",
+    "unit-1092",
+    "unit-1093",
+    "unit-1094",
+    "unit-1095"
+  ],
+  "schema_version": "0.1.0",
+  "seed_policy": "710000 plus stable unit number",
+  "split_policy": "All pilot unit IDs 0..35; main IDs 1000..1095. Whole component units assigned before generation. Training/calibration nominal/hot regimes; transfer regime appears only in evaluation. No test tuning or thresholds fitted to evaluation.",
+  "stopping_rule": "Exactly 96 unit histories, 5040 forecast slots, 1296 policy simulations; at most 120 s, zero provider calls, zero purchased spend; no interim retuning",
+  "study_stage": "fixture"
+}

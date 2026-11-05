@@ -1,0 +1,11 @@
+{
+  "frozen_at": "2026-11-05T09:51:00.710780+00:00",
+  "paths": {
+    "data/main/histories.json.gz": "68f7fbf15e54315ccb0f54bbc857102402dabc76ac6d2c913010961baf1e6d36",
+    "experiments/main-freeze.json": "72fee610e4fa99b4e5e042a4194eb30c92d6a59acf1c0f1b40a299f5d126c79e",
+    "experiments/policy-v2-protocol.json": "9dec2c6ddb572200a8055ecf7e43a7b0e2d89e9c0677cc92acf485895ae27172",
+    "results/main/study.json.gz": "cd8c4c193469acfc3e4ea2c41a82205bcde9d46a2e968c3b4cb960ec7cde4305",
+    "scripts/analyze_v2.py": "d9ce5608d41a527d9c00dc16d6d25a850d57727c139b8aa52374a76255969a32",
+    "scripts/policy_v2.py": "3dc6664fa78006735ae17ee090879d961793d906bb68c6d96cc7b14d34766402"
+  }
+}

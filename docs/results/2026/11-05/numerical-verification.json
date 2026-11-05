@@ -1,0 +1,35 @@
+{
+  "main": {
+    "decimal_intervals": 16314,
+    "forecast_slots": 5040,
+    "maximum_normalized_residual": 8.188474784456127e-11,
+    "status_counts": {
+      "abstain": 3600,
+      "predicted": 1440
+    },
+    "units": 96
+  },
+  "physical_validation": false,
+  "pilot": {
+    "decimal_intervals": 6393,
+    "forecast_slots": 840,
+    "maximum_normalized_residual": 4.291565952542002e-11,
+    "status_counts": {
+      "abstain": 600,
+      "predicted": 240
+    },
+    "units": 36
+  },
+  "pilot_main_disjoint": true,
+  "policy_v2": {
+    "cutoff_state_continuity": "PASS",
+    "decimal_intervals": 77760,
+    "maximum_absolute_residual_J": 8.860665199196124e-10,
+    "maximum_normalized_residual": 5.855304233155527e-14,
+    "normalizer": "maximum gross heat flow per interval, minimum 1 J",
+    "policy_slots": 1296
+  },
+  "provider_calls": 0,
+  "source_snapshots": "digest PASS",
+  "spend_EUR": 0
+}

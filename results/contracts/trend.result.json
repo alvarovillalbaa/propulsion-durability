@@ -1,0 +1,39 @@
+{
+  "analysis_artifact": {
+    "artifact_id": "ae05-analysis",
+    "hash_scope": "payload",
+    "locator": "reports/main/analysis-v2.json",
+    "sha256": "f4d5358b74df2d634648f6000b9b957e6df8799e182b72c74f58d8db88e308ba"
+  },
+  "arm_id": "trend",
+  "attempted_count": 16,
+  "estimate": {
+    "method": "Per-unit early transfer MAE; primary paired contrast and bootstrap in analysis",
+    "status": "reported",
+    "unit": "s",
+    "value": 2040.0323594755168
+  },
+  "evidence_class": "synthetic_fixture",
+  "experiment_id": "ae05-main-v1",
+  "failed_count": 1,
+  "failures": [
+    {
+      "count": 1,
+      "type": "unknown_or_censored_label_unscored"
+    }
+  ],
+  "independent_unit_count": 15,
+  "limitations": [
+    "Authored synthetic proxy, not physical service life or approved limits",
+    "Intervals not established calibrated under regime shift; catastrophic modes unbounded",
+    "Policy-v2 correction is descriptive; no empirical or certification evidence"
+  ],
+  "metric_id": "transfer-rul-mae",
+  "project_id": "AE-05",
+  "result_id": "ae05-trend",
+  "scheduled_count": 16,
+  "schema_version": "0.1.0",
+  "unattempted_count": 0,
+  "unattempted_reasons": [],
+  "valid_count": 15
+}

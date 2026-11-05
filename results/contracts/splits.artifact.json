@@ -1,0 +1,32 @@
+{
+  "artifact_id": "ae05-splits",
+  "artifact_type": "prognostics-splits",
+  "evidence_class": "synthetic_fixture",
+  "limitations": [
+    "Authored synthetic proxy, not physical service life or approved limits",
+    "Intervals not established calibrated under regime shift; catastrophic modes unbounded",
+    "Policy-v2 correction is descriptive; no empirical or certification evidence"
+  ],
+  "payload_path": "splits/main.json",
+  "payload_schema": "urn:ae05:splits:v1",
+  "payload_sha256": "70110bccd9b778ad0ea86af9aaf12bb82e4bbb3f61017531e0da9aed35105753",
+  "producer_version": "0.1.0",
+  "project_id": "AE-05",
+  "provenance": {
+    "created_at": "2026-11-05T09:49:09.776891+00:00",
+    "parent_artifact_ids": [],
+    "producer_revision": "af0b9e4341dce919590d392319071a01757075be",
+    "source_refs": [
+      "docs/sources/AE-05-propulsion-durability.md",
+      "data_cards/toy-v1.json"
+    ]
+  },
+  "schema_version": "0.1.0",
+  "units": {
+    "energy_J": "J",
+    "power_W": "W",
+    "proxy": "1",
+    "temperature_K": "K",
+    "time_s": "s"
+  }
+}

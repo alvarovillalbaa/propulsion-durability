@@ -1,0 +1,11 @@
+{
+  "accessed_on": "2026-11-05",
+  "sources": [
+    {"id": "intent", "url": "https://app.notion.com/p/402a1ee8bd068049accae3dcf68095ae", "inspection": "ZIP snapshot and supplied AE-05 spec only; live Notion not read", "use": "research intent, not engine-family or priority scores"},
+    {"id": "AER-S09", "url": "https://www.nasa.gov/intelligent-systems-division/discovery-and-systems-health/pcoe/pcoe-data-set-repository/", "inspection": "official index read, bearing and simulated turbofan entries inspected", "use": "candidate dataset discovery only", "decision": "No dataset selected or downloaded: no package-level variable/label/unit/license audit performed; no redistribution permission inferred. Authored synthetic histories selected for this release."},
+    {"id": "AER-S10", "url": "https://www.easa.europa.eu/en/document-library/product-certification-consultations/endurance-and-durability-demonstration", "inspection": "official publication index read; individual PDFs not read", "use": "future applicability map only, not a compliance interpretation", "observed": "Index lists ratings, endurance demonstration and teardown inspection material for electric/hybrid systems; final publication and proposed downloads are distinct."}
+  ],
+  "source_package": "eng-research-specs-2026-10-28.zip",
+  "snapshots": "zip-digests.json",
+  "no_source_license_inference": true
+}

@@ -62,3 +62,18 @@ law/scale. Static cap is 0.75; point and interval caps use predicted RUL or its
 lower bound and current temperature. Delivered work fraction, 95%-work mission
 completion, unmet J, heat exceedances, proxy change and interventions expose
 trade-offs. Repeated control steps/law variants remain within unit clusters.
+
+The authoritative policy-v2 simulation continues the exact synthetic state at
+the 1800 s observation cutoff, with the true per-unit rate visible only to the
+simulator. V1 reset health independently and used a pooled simulator rate; it is
+preserved as superseded evidence and cannot establish decision usefulness.
+V2 was frozen after forecast analysis and before corrected policy outcomes;
+its contrasts are descriptive. See experiments/policy-v2-protocol.json.
+
+Independent Decimal checks use a 1e-10 energy residual gate. Near thermal
+equilibrium, policy residuals are normalized by maximum gross heating/cooling
+energy (minimum 1 J), with an additional 1e-8 J absolute gate. Net stored energy
+alone is a cancellation-sensitive normalizer; the initial failed audit and
+clarification are retained. Cross-interpreter stored-energy rounding failed
+the stricter all-field 2e-12 replay gate on Python 3.11; authoritative exact
+replay pins 3.12.14 without weakening that replay gate.

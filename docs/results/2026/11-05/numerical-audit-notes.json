@@ -1,0 +1,6 @@
+{
+  "initial_check": "Policy energy check failed when normalized by near-zero net stored energy at thermal equilibrium",
+  "evidence": "scripts/verify.py AssertionError at maximum < 1e-10; original simulation and protocols unchanged",
+  "refinement": "Retain 1e-10 normalized balance gate using maximum gross heating/cooling flow per interval, minimum 1 J, and add strict 1e-8 J absolute residual gate. Report both residuals. Net-energy cancellation is not a physical throughput scale.",
+  "scope": "Post-run numerical audit normalization clarification; not a changed model, policy, primary outcome or relaxed physical-accuracy claim"
+}

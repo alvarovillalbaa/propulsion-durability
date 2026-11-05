@@ -1,0 +1,27 @@
+{
+  "FND01": {
+    "envelopes": 15,
+    "environment": "existing compatible environment, read-only, no installation",
+    "linked_bundle": "PASS",
+    "tamper_rejections": 3,
+    "validator_revision": "0060f9af3a4158136b546f2b8ca195c49182d498"
+  },
+  "analysis_and_exports": "PASS",
+  "exact_reference_replay": [
+    "pilot",
+    "main forecasts and superseded policies",
+    "corrected policy-v2"
+  ],
+  "limits": [
+    "synthetic only",
+    "no physical validation",
+    "no fresh dependency installation",
+    "no hosted CI",
+    "human scientific review deferred by user"
+  ],
+  "numerical_receipt": "docs/results/2026/11-05/numerical-verification.json",
+  "source_export": "pending receipt",
+  "spec": "AE-05",
+  "strict_Python_3_11_replay": "FAIL, preserved in cross-interpreter-failure.json; no cross-interpreter claim",
+  "unit_tests": 17
+}
