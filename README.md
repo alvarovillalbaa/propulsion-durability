@@ -1,5 +1,9 @@
 # propulsion-durability
 
+<!-- project-family:start -->
+> **Project family:** [Engineering Research](https://github.com/alvarovillalbaa#engineering-research) · **Area:** Aerospace
+<!-- project-family:end -->
+
 Last updated: 2026-11-05
 
 AE-05 condition-monitoring and prognostics workbench for **synthetic research**.
