@@ -1,0 +1,156 @@
+{
+  "byte_identical_replay": true,
+  "denial_probes_per_process": 6,
+  "files_sha256": {
+    "docs/results/2026/12-03/gfrp-autonomous-front-bow-threshold-verification.json": "fd3f7758ee8faac082e12b46ed5dadd5078c2854a58fbc2be76198b614730eff",
+    "docs/results/2026/12-03/gfrp-front-shape-initial-verification.json": "1491da060cd755018ee73422912029f53d159eb611d21eea66a936f4d869e7a6",
+    "successors/benchmark-crack-front-v1/README.md": "7f5beed851f5ee05be89081576c35f489f2179fdf695de0cfdd3294cccfb861d",
+    "successors/benchmark-crack-front-v1/checks.py": "24d982558cf8ccaec6e1f2992cec9c996efc4b705c3c2a3e87ad0a68418f2a8b",
+    "successors/benchmark-crack-front-v1/freeze.json": "e19e410aa3163df333b3cfe05c2d859da1113412e87bb4d28617311884ee7b83",
+    "successors/benchmark-crack-front-v1/fronts.py": "044d1ebd7daaf0a1f8d2fcb7aab8898d4b943171138c6012c4a39166c18bb7e5",
+    "successors/benchmark-crack-front-v1/protocol.json": "337a0f05dc92ac723132dce07888e9936e99aa498898b589617e09084ff82930",
+    "successors/benchmark-crack-front-v1/results/study.json": "8fe423eca49ebf43fb95fcc463b88c257fe89bd2913d76d3956ff7b2c1883b3b",
+    "successors/benchmark-crack-front-v1/run.py": "b7eace8ed41e687bf6f9c4140ab14d1f1feea29fd59db9ad5c0914dddce70e84",
+    "successors/benchmark-crack-front-v1/source/DEM_02/CrackExtension_Cycle000163.txt": "b7b2e0cf20067cbf7e73ff3f809a9b36558651e20ce0ee4d8249216f5a362538",
+    "successors/benchmark-crack-front-v1/source/DEM_02/CrackExtension_Cycle000452.txt": "1493c2e0a09ce864b90f828f65062a5973ff96ed705252506286c4432d76c2f5",
+    "successors/benchmark-crack-front-v1/source/DEM_02/CrackExtension_Cycle000682.txt": "a7335d24c4e9df9ee4b72f2c6afa9824afe798453300deb344d8ae8cfb4e3d74",
+    "successors/benchmark-crack-front-v1/source/DEM_02/CrackExtension_Cycle000932.txt": "764b4ee2e9bc16916c8095b256a241b09e1fb0fe71abad57370a927073bd9c82",
+    "successors/benchmark-crack-front-v1/source/DEM_02/CrackExtension_Cycle005902.txt": "ff4e3ff2172ef3bef205aea9fb9634232c1077fa14cfd40d98182cd682c9e39d",
+    "successors/benchmark-crack-front-v1/source/DEM_02/CrackExtension_Cycle045002.txt": "1ddb0b9689e1833f5204e10fc74451f2eb99d0aeca44a9709d3f169b20b50f99",
+    "successors/benchmark-crack-front-v1/source/DEM_02/CrackExtension_Cycle061002.txt": "85389277009b7c123968bc5b0f607cb16027f5fa65160ecb276bf8a851a7c64e",
+    "successors/benchmark-crack-front-v1/source/DEM_02/CrackExtension_Cycle310002.txt": "bc0e74b9de5af2a0b622fcfc0a07ff1979a7a3270da96faadb48c52c7cf6adae",
+    "successors/benchmark-crack-front-v1/source/DEM_03/CrackExtension_Cycle0010010.txt": "5ab527e79531ed61468f10f0d71cdc972238f1a3dc66bbc8577ae6008daaa886",
+    "successors/benchmark-crack-front-v1/source/DEM_03/CrackExtension_Cycle0051010.txt": "7aeedde703e72f25cd9591b590544d9a7fa8d31588a2f12fb022b3307134cc8c",
+    "successors/benchmark-crack-front-v1/source/DEM_03/CrackExtension_Cycle0150010.txt": "e6b3530daa877259f7da58a25bcc57c628cda1e5be6c4592a44efc7e0eb4079f",
+    "successors/benchmark-crack-front-v1/source/DEM_03/CrackExtension_Cycle0475010.txt": "253638fc5cc9dda68940f7110ecea70a6eeaa8508cf2c4ff9e75485fd593bae3",
+    "successors/benchmark-crack-front-v1/source/DEM_03/CrackExtension_Cycle0490366.txt": "6b4afde3ff67922861f43a872d705ff16b646ecf3421fa6955aacc4f25550013",
+    "successors/benchmark-crack-front-v1/source/DEM_03/CrackExtension_Cycle0550366.txt": "031f470bd9961ed8630bcf29d33990eb018428c538ec40d5f83254ba098dfceb",
+    "successors/benchmark-crack-front-v1/source/DEM_03/CrackExtension_Cycle0600366.txt": "c13c9aceabb319ac699506bab93cf3b5b29d40496688d47c4c72c131a1c82321",
+    "successors/benchmark-crack-front-v1/source/DEM_03/CrackExtension_Cycle0670366.txt": "a7494383ecb605109e75eacf5f3205011aa6811e7223701e828d5ff7388efa5a",
+    "successors/benchmark-crack-front-v1/source/DEM_04/CrackExtension_Cycle0010005.txt": "9f00abee9f2800b8f4e189eda76da92ae5dff7ee7d7cade7aa0ee3c6736ff83f",
+    "successors/benchmark-crack-front-v1/source/DEM_04/CrackExtension_Cycle0050005.txt": "160f613fd1111f287c4180542f0ad906a933570048ac38e67ec58b26114ac2a4",
+    "successors/benchmark-crack-front-v1/source/DEM_04/CrackExtension_Cycle0150005.txt": "693d5b7009b2d89e1724cc758d4220f74d51ab1f44d1e179f56f7931870c370a",
+    "successors/benchmark-crack-front-v1/source/DEM_04/CrackExtension_Cycle0475005.txt": "3663612b5d737dfe7b34bb7a9e86d5a68576294e2d7dd628d8c20b19256206e9",
+    "successors/benchmark-crack-front-v1/source/DEM_04/CrackExtension_Cycle0490578.txt": "ba63a0d4b5bcf7cd1f1586a28559b69cc42622095501d1faee9010d8492ea168",
+    "successors/benchmark-crack-front-v1/source/DEM_04/CrackExtension_Cycle0550578.txt": "9a7bb0cf0f595ed949a9079286387eef755bcaf46068bcbcd8f86910fc292fb5",
+    "successors/benchmark-crack-front-v1/source/DEM_04/CrackExtension_Cycle0600578.txt": "34ee4b8e8645638a02b8ad781eeb11d1310337aac36f8d85e743e35810ecd359",
+    "successors/benchmark-crack-front-v1/source/DEM_04/CrackExtension_Cycle0670578.txt": "9d52a96f8b9aa37e955772206df9a9b9ca27daa7723cab499433d87266930536",
+    "successors/benchmark-crack-front-v1/source/acquisition.json": "903ad5b452416f24cde7fe3603e959f68ea7af9dad8aa826b1885221cacb4bcf",
+    "successors/benchmark-crack-front-v1/source/dem02.json": "42aa6109f46ec90da1dcf19e102f63de832616bb9d96817ab37061e85f76a15e",
+    "successors/benchmark-crack-front-v1/source/dem03.json": "a9d271be5637d057b7104ddb35ece4b90e69b9b53985e8e65297e80ea4f54fb4",
+    "successors/benchmark-crack-front-v1/source/dem04.json": "e383a0793c3b5ce3918b9b6638530771b1dc27cd033a4500b7ccba3af99c8511",
+    "successors/benchmark-crack-front-v1/source/folders.json": "be6dfe09e210dd396c8a1ee2202b5464e3a901e6d05807dd47fb5894c294c0aa",
+    "successors/benchmark-crack-front-v1/source/snapshot.json": "be92b535f5eb16eb7f6baf2364bef463951f77a03b72c633175d1fa8d1e50751",
+    "successors/benchmark-crack-front-v1/tests/test_fronts.py": "daf1006a32bc6da55a517a478b63386d3e6da6c52046b81e8181d1281be95595",
+    "successors/gfrp-autonomous-front-bow-threshold-v1/results/study.json": "6099c852ee42438cabb53b6315043a0dae7d45d5463b3a81b8a7c70527d9f571",
+    "successors/gfrp-front-affine-history-v1/README.md": "8c595c59897cc2ef928934cdc82f9cad34676652d1845fd87934988cd7c76604",
+    "successors/gfrp-front-affine-history-v1/audit_history.py": "752bb2f96adc3133088fd66801302fc968b14cf96478b6361fac4640b407c9a4",
+    "successors/gfrp-front-affine-history-v1/freeze.json": "5e8b446b0a8a594451404b523b2891f22ba389d38dcb9728c6528e8a64a9c3e1",
+    "successors/gfrp-front-affine-history-v1/protocol.json": "4549c422e1d6561b864221bc635edfd14311e22c4d66c5b53dd6f1c8b19c2fe5",
+    "successors/gfrp-front-affine-history-v1/results/first-attempt.json": "ed5966a73fc256bcf6f3d1f09cae47be71322b7363fb432b5b0a118cc0240857",
+    "successors/gfrp-front-affine-history-v1/results/study.json": "4349eb6bd0234d3d9c7a252eccd70d7c35df8195584215b72bf9acb6735790ce",
+    "successors/gfrp-front-affine-history-v1/run_history.py": "c2693a255316e7e8720a832ed2ddded99a3e16ba716e58a231ac341b5df65f7f",
+    "successors/gfrp-front-projection-v1/protocol.json": "edb38c7dcb7e2d7cda8a187683fe0918a6e3234ea40e71791b568004ab2e73b9",
+    "successors/gfrp-front-shape-v1/results/study.json": "032e0b651eadeae0f5c1e519dcd5dc97e4a4bb5ca9093ec35b77f3c227d6ce7e",
+    "tools/verify_common_scale_export.py": "9e925a5fc9c3b3efbac63c40dbf4f03d326d5863175a914b11940370e2d25b7f",
+    "tools/verify_gfrp_affine_history.py": "98adfdec4b0ceb4131e036a0d602538fd37614e0040b21daa1df67a6af1db8e9"
+  },
+  "freeze_sha256": "5e8b446b0a8a594451404b523b2891f22ba389d38dcb9728c6528e8a64a9c3e1",
+  "gitless": true,
+  "independent_audit": {
+    "continuous_profile_pair_knots": 50755,
+    "dual_support_lines": 104,
+    "knot_fit_checks": 86063,
+    "source_rows": 29048,
+    "status": "PASS",
+    "study_sha256": "4349eb6bd0234d3d9c7a252eccd70d7c35df8195584215b72bf9acb6735790ce",
+    "verified_fits": 52
+  },
+  "logical_source_bytes": 1790146,
+  "low_load_native_intake": {
+    "cycles": [
+      150010,
+      150005
+    ],
+    "published_catalogue_filenames": 4,
+    "raw_and_annotated_images_acquired": 0,
+    "result": "publisher DNS failed, public browser host unavailable"
+  },
+  "native_regression": {
+    "analyses_reproduced": [
+      "pilot",
+      "main",
+      "policy_v2"
+    ],
+    "cross_replay": {
+      "main": {
+        "floats": 638037,
+        "maximum_normalized_difference": 0.0
+      },
+      "pilot": {
+        "floats": 106592,
+        "maximum_normalized_difference": 0.0
+      },
+      "policy_v2": {
+        "floats": 711504,
+        "maximum_normalized_difference": 0.0
+      }
+    },
+    "fnd01": {
+      "envelopes": 15,
+      "fresh_installation": false,
+      "linked_bundle": "PASS",
+      "tamper_rejections": 3
+    },
+    "ledger": {
+      "main": {
+        "decimal_intervals": 16314,
+        "forecast_slots": 5040,
+        "maximum_normalized_residual": 8.188474784456127e-11,
+        "status_counts": {
+          "abstain": 3600,
+          "predicted": 1440
+        },
+        "units": 96
+      },
+      "physical_validation": false,
+      "pilot": {
+        "decimal_intervals": 6393,
+        "forecast_slots": 840,
+        "maximum_normalized_residual": 4.291565952542002e-11,
+        "status_counts": {
+          "abstain": 600,
+          "predicted": 240
+        },
+        "units": 36
+      },
+      "pilot_main_disjoint": true,
+      "policy_v2": {
+        "cutoff_state_continuity": "PASS",
+        "decimal_intervals": 77760,
+        "maximum_absolute_residual_J": 8.860665199196124e-10,
+        "maximum_normalized_residual": 5.855304233155527e-14,
+        "normalizer": "maximum gross heat flow per interval, minimum 1 J",
+        "policy_slots": 1296
+      },
+      "provider_calls": 0,
+      "source_snapshots": "digest PASS",
+      "spend_EUR": 0
+    },
+    "native_pilot_main_and_policy_replay": "PASS",
+    "unit_tests_passed": 17
+  },
+  "payload_bytes_copied": 0,
+  "runtimes": {
+    "audit": "Python 3.12.14",
+    "replay": "Python 3.11.16"
+  },
+  "source_files": 52,
+  "status": "PASS",
+  "study_sha256": "4349eb6bd0234d3d9c7a252eccd70d7c35df8195584215b72bf9acb6735790ce",
+  "temporary_export_removed": true,
+  "wrong_pin_controls": {
+    "audit": "study",
+    "replay": "freeze"
+  }
+}

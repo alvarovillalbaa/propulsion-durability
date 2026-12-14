@@ -1,0 +1,3 @@
+record,rows,first_N,last_N,observed_window_cycles,observed_blocks,internal_duration_roles,minimum_internal_duration_deviation_cycles,critical_after_block_i,critical_after_block_j,critical_difference_cycles,critical_distance,unknown_full_outer_durations,physical_delay_identified
+ExpDataT11B05DEM01.txt,9424,15710,110170,94460,26,24,11,9,10,11,1,2,False
+ExpDataT12B02DEM02.txt,7353,15010,88560,73550,20,18,11,18,19,11,1,2,False

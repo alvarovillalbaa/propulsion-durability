@@ -1,0 +1,34 @@
+{
+  "status": "PASS",
+  "version": "ae05/crack-front-placement/1.0.0",
+  "dataset_doi": "10.17632/vbs8kbv9wt.2",
+  "parent_result_sha256": "5586198ea2a7f858fe51af7eabcfad54b9950fc58cc751966e1ddb324ac90b91",
+  "freeze_sha256": "1a8f6a8e9b85a771d6572c69c5f560f08de9a676c9c68e97b33a9a6c47217274",
+  "first_attempt_sha256": "488c39b7b228438e0951e033bf6d8efb482b46ac1e3f8056cf6973bdc32f6a9c",
+  "study_sha256": "807bd4c62d54cead4f4d0f87a815e6040e799c745565d643cca9d81b2a61031d",
+  "scientific_checks": {
+    "publisher_coordinate_files": 24,
+    "source_rows_reread_independently_per_radius": 43640,
+    "independent_site_minima_rechecked": 2976,
+    "common_offset_minima_witnessed_and_certified": 288,
+    "allowance_radii_mm": [0, 1, 2.5, 5],
+    "layout_certificates": 8,
+    "eligible_layout_evaluations_rechecked_by_coverage": 3480,
+    "strictly_better_donor_layouts_at_reported_certificates": 0,
+    "zero_radius_reproduced_parent": true,
+    "primary_improvement_in_both_transfer_directions": false,
+    "focused_checks": ["interior crossover", "independent witnesses", "zero radius", "flat envelope", "strict feasibility"]
+  },
+  "successor_byte_identical_replays": ["Python 3.11", "Python 3.12 socket-and-DNS-denied gitless export"],
+  "source_export": {"status": "PASS", "files": 44, "bytes": 1752393, "denied_socket_and_DNS_probes": 2},
+  "native_checks": {
+    "unit_tests": 17,
+    "replayed_stages": ["pilot", "main", "policy v2"],
+    "analysis_reproduced": ["pilot", "main", "policy v2"],
+    "verified_decimal_intervals": 100467,
+    "gitless_source_export": "PASS",
+    "fnd01_existing_environment": {"envelopes": 15, "linked_bundle": "PASS", "tamper_rejections": 3},
+    "git_diff_check": "PASS"
+  },
+  "evidence_scope": "Previously analyzed optical checkpoints and explicitly modeled continuous site displacement and additive reading error. Physical tolerances and new-specimen transfer remain unverified."
+}

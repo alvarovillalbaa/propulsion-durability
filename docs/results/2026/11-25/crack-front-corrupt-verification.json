@@ -1,0 +1,55 @@
+{
+  "status": "PASS",
+  "version": "ae05/crack-front-corrupt/1.0.0",
+  "source": {
+    "doi": "10.17632/vbs8kbv9wt.2",
+    "license": "CC BY 4.0",
+    "known_erasure_receipt_sha256": "cc84b57f97f26100fe59f00807985b8301afd690ff9b2adf6e1323cce8d97330",
+    "reopened_source_rows": 43640,
+    "archived_specimens": 3,
+    "reserved_profile_roles": 16
+  },
+  "files_sha256": {
+    "successors/crack-front-corrupt-v1/freeze.json": "3c24f65dcb582f8f4e0fa1736800a6da47cd6d11f875d0253d2c44202a56024e",
+    "successors/crack-front-corrupt-v1/results/first-attempt.json": "409cb4e5ba72a3a23d085325802437ab6b00f2d4ca576b6500bea221182259d9",
+    "successors/crack-front-corrupt-v1/results/study.json": "50909a1945772d5d8072d4c69ea3bf9e2b6731c84380ca2f886485f0c44d5ab5",
+    "docs/results/2026/11-25/crack-front-corrupt-findings.md": "54ccfd49d1503fea4c899dd9440678c3708623d6c4feb93f589a7fdf2b2b095a"
+  },
+  "primary": {
+    "criterion_met": true,
+    "fold": "40_to_50_Nm",
+    "minimum_probe_spacing_mm": 5,
+    "honest_axial_error_mm": "1/4",
+    "minimum_installed_positions": 11,
+    "reference_and_11_position_sharp_width_mm_rounded": 7.848,
+    "original_7_position_unknown_fault_width_mm_rounded": 19.117,
+    "reoptimized_7_position_unknown_fault_width_mm_rounded": 10.863,
+    "injected_archival_cases_covered_at_11_positions": 704,
+    "injected_archival_cases_at_11_positions": 704,
+    "one_mm_fault_cases": 352,
+    "one_mm_fault_cases_where_all_trusted_excludes_peak": 51,
+    "ten_mm_fault_cases_with_unique_correct_location": 352
+  },
+  "checks": {
+    "independently_reconstructed_fault_and_control_roles": 3296,
+    "independently_verified_layout_groups": 9,
+    "attaining_two_front_witnesses_verified": 9,
+    "independent_minimum_count_exclusions": true,
+    "capture_python": "3.12.14",
+    "replay_python": "3.11.16",
+    "isolated_gitless_files": 89,
+    "isolated_gitless_bytes": 2539237,
+    "byte_identical_isolated_replay": true,
+    "socket_and_dns_probes_denied": 2,
+    "wrong_external_pin_duplicate_capture_and_changed_protocol_refused": true,
+    "successor_unit_tests_per_python": 5,
+    "owner_native_unit_tests": 17,
+    "owner_committed_source_export_checks_passed": 9,
+    "owner_committed_source_export_probe_denied": true,
+    "owner_fnd01_envelopes_validated": 15,
+    "owner_fnd01_tamper_rejections": 3,
+    "workspace_unit_tests": 18,
+    "owner_git_diff_check": "PASS"
+  },
+  "scope": "Exact peak ranges conditional on one arbitrarily faulty report and a frozen shape tube with bounded honest axial error. Injections reanalyze the same published fronts. Independent specimens, placement and error calibration and physical inspection authority remain open."
+}

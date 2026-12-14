@@ -1,0 +1,111 @@
+{
+  "checks": [
+    {
+      "command": "PYTHONPATH=src:successors/causal-observation-v2 python3.12 -m unittest discover -s successors/causal-observation-v2/tests",
+      "exit_code": 0,
+      "tests": 12
+    },
+    {
+      "command": "PYTHONPATH=src python3.12 -m unittest discover -s tests/unit",
+      "exit_code": 0,
+      "tests": 17
+    },
+    {
+      "command": "python3.12 scripts/study.py replay pilot",
+      "exit_code": 0,
+      "forecasts": 840,
+      "policies": 216
+    },
+    {
+      "command": "python3.12 scripts/study.py replay main",
+      "exit_code": 0,
+      "forecasts": 5040,
+      "policies": 1296
+    },
+    {
+      "command": "python3.12 scripts/policy_v2.py --check",
+      "exit_code": 0,
+      "policies": 1296
+    },
+    {
+      "command": "python3.12 scripts/verify.py",
+      "decimal_intervals": 100467,
+      "exit_code": 0,
+      "pilot_main_disjoint": true,
+      "source_snapshots": "digest PASS"
+    },
+    {
+      "command": "python3.12 scripts/analyze.py pilot --check",
+      "exit_code": 0
+    },
+    {
+      "command": "python3.12 scripts/analyze.py main --check",
+      "exit_code": 0
+    },
+    {
+      "command": "python3.12 scripts/analyze_v2.py --check",
+      "exit_code": 0
+    },
+    {
+      "command": "python3.12 scripts/export.py --check",
+      "exit_code": 0
+    },
+    {
+      "command": "EXISTING_PYTHON scripts/check_contracts.py --contracts-repo ../research-contracts",
+      "envelopes": 15,
+      "environment": "existing compatible environment reused read-only without installation",
+      "exit_code": 0,
+      "linked_bundle": "PASS",
+      "tamper_rejections": 3
+    },
+    {
+      "command": "python3.12 successors/causal-observation-v2/check_source_export.py",
+      "exit_code": 0,
+      "gitless": true,
+      "network": "socket subclass and DNS denied; negative probe rejected",
+      "source_bytes": 137498,
+      "temporary_resources_removed": true
+    },
+    {
+      "check": "new-file whitespace and git diff --check",
+      "result": "PASS"
+    }
+  ],
+  "counterexample_hybrid_rul_s": {
+    "complete": 11343.276032955326,
+    "decimated_but_legacy_predicted": 7539.918956784268
+  },
+  "diagnostic_slots": 40,
+  "independent_review": "12 tests and source/README reviewed independently; no remaining substantive bounded-scope finding",
+  "limits": [
+    "Fixed 60 s synthetic proxy observations at original calibrated horizons only",
+    "No resampling, new estimator equations, model refit or physical fatigue law",
+    "No new independent units, empirical uncertainty or maintenance authority",
+    "Malformed models/changed original source fail; unsupported observations abstain",
+    "Gitless export proves current successor code/tests/diagnostic, not dependency installation or hosted distribution",
+    "No original frozen source, protocols, model or outcomes overwritten"
+  ],
+  "model_version": "ae05-causal-observation/2.0.0",
+  "recorded_at_utc": "2026-11-16T19:28:20.193952+00:00",
+  "source_sha256": {
+    "successors/causal-observation-v2/README.md": "50ca0e6f11f8e9c3240da4be531dace9b34f3e23c6cfbbdd04b77ab55460baf0",
+    "successors/causal-observation-v2/causal_observation.py": "10e02f23eaeed8d9b394e76ed37e4b5dda7b3cfbb904b7250b8e1a78f497497f",
+    "successors/causal-observation-v2/check_source_export.py": "4db2616e562c4d5d38e7c6d9e2693b3783baf1b7ba52a583091f581f9691c0b6",
+    "successors/causal-observation-v2/diagnose.py": "c2069c3418f8dcfc42286c65cca20630d1d8e30e1c4876e6048350d11173b72c",
+    "successors/causal-observation-v2/protocol.json": "72b6d62c5d9349bca3b45b873e0cad9835c902a92cd6c0b1382b70ffa314bf5d",
+    "successors/causal-observation-v2/results/diagnostic.json": "5c04751431852920e307b50c9b7c26b20016822fc76c8df73725538af4991ee3",
+    "successors/causal-observation-v2/results/source-export.json": "0ff114a5df07042d1d6b723dff71731fa332b3239f6bcc550127a3d1b1a01cd5",
+    "successors/causal-observation-v2/tests/test_causal_observation.py": "5de1d43e178cc022f68752ab8994c5c783cae729e198bcded55f1f3c9986a7ce"
+  },
+  "stage": "post_outcome_exploratory_correction",
+  "status_counts": {
+    "legacy": {
+      "abstain": 5,
+      "predicted": 35
+    },
+    "successor": {
+      "abstain": 35,
+      "predicted": 5
+    }
+  }
+}

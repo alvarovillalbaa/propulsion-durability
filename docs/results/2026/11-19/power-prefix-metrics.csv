@@ -1,0 +1,4 @@
+arm,scheduled,scorable,remaining_within_10percent,remaining_outside_10percent,total_within_10percent,total_pass_remaining_fail,mean_remaining_error_percent_lower,mean_remaining_error_percent_upper,mean_total_error_percent_lower,mean_total_error_percent_upper
+last_interval_linear,86,78,3,75,44,41,215.431673,215.431674,21.426080,21.426081
+last_interval_log,86,78,31,47,74,43,32.796710,32.796711,2.884196,2.884197
+three_event_power,86,78,26,52,68,42,104.604991,104.604992,12.289296,12.289297

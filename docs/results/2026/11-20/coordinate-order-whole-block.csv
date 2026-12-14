@@ -1,0 +1,3 @@
+largest_block_minimum_allowance_mm,record_id,status,whole_critical_pair_crosses_block,whole_minimum_allowance_mm,whole_minus_largest_block_mm
+1011/20000,ExpDataT11B05DEM01.txt,LARGER_WHOLE_RECORD_MINIMUM,True,1261/20000,1/80
+603/10000,ExpDataT12B02DEM02.txt,SAME_MINIMUM_AS_WORST_BLOCK,False,603/10000,0

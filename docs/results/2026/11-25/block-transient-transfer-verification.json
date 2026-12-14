@@ -1,0 +1,41 @@
+{
+  "counts": {
+    "absent_blocks": 6,
+    "observed_blocks": 46,
+    "queries_beyond_training_span": 300,
+    "score_roles": 83655,
+    "scored_coordinates": 16731,
+    "source_rows": 16777
+  },
+  "files_sha256": {
+    "propulsion-durability/docs/results/2026/11-25/block-transient-transfer-development.json": "c2dc88d03806de4af331d8219f2dec881cc76a4a6aeceb7ff06e8cb97f818195",
+    "propulsion-durability/docs/results/2026/11-25/block-transient-transfer-findings.md": "e0bc47136811a61e8d3ca229380a4c8aebf4841ba9457c6fc0b365d58f7da29c",
+    "propulsion-durability/docs/results/2026/11-25/block-transient-transfer-first.json": "9527e87e56873727443ba9131614778fc58559f012c495918be1a83f5b087259",
+    "propulsion-durability/docs/results/2026/11-25/block-transient-transfer-native.json": "53774945edbc68cb906c26da60e21ce41db8d938ed008ae9ba090186296bfb52",
+    "propulsion-durability/docs/results/2026/11-25/block-transient-transfer-python311.json": "4c4694f695ac903483a36be01db04fd643f7f6a8ff2e6b82f4fd289b1afecd30",
+    "propulsion-durability/docs/results/2026/11-25/block-transient-transfer-python312.json": "9ada5d0203f064e0f54f82946bf4c7e40cc99bd61edc46782c45d467de67ba6f",
+    "propulsion-durability/docs/results/2026/11-25/block-transient-transfer-source-export.json": "589a75be50e2613d75971728e594ad102ba68d32add2ee7796e07a4b7f5d41e0",
+    "propulsion-durability/docs/results/2026/11-25/block-transient-transfer-study-export.json": "546c25ecce5c2bab7ef792f966cabebc46a3d067151205ccf547d14a77b5cdac",
+    "propulsion-durability/docs/results/2026/11-25/block-transient-transfer-workspace.json": "077feaf6f2d05f44e3934db31a5f6360aa15c73b8f55a951c6b1ae37fbe5f3c1",
+    "propulsion-durability/successors/block-transient-transfer-v1/README.md": "5181a1dbe807f522200a2e7dd94a6036abafb25a03fb0580ee79e052c56db5d1",
+    "propulsion-durability/successors/block-transient-transfer-v1/freeze.json": "d9748809b6f124109b185783170ba28b95a28c963d5fc3ee21d23d1f9e391249",
+    "propulsion-durability/successors/block-transient-transfer-v1/independent.py": "35305e6a89576b5b65a3e872d9f0f1f42e56f3c9f1e5f68cbf87e3ff2ebd6bc7",
+    "propulsion-durability/successors/block-transient-transfer-v1/protocol.json": "ebf7179397a5ca1e2416bdfb75deb5629bc56de9fa343196827f6bf58a2e5142",
+    "propulsion-durability/successors/block-transient-transfer-v1/results/audit.json": "6a8d3785cab0bf048f8e6c53d9387ffe51d4873083450e0e0c927d19412fae07",
+    "propulsion-durability/successors/block-transient-transfer-v1/results/first-attempt.json": "eb488ca842857b0501b2e474599a35f33d7d32c5e0ec96ebb4dd691d14bbcef4",
+    "propulsion-durability/successors/block-transient-transfer-v1/results/study.json": "04acc4864862a27e79473521b0a58daded7f29b6f0cd67f68c283840a2953b56",
+    "propulsion-durability/successors/block-transient-transfer-v1/run.py": "dff3e4945c41a4bb7a9cdf661d67908771576f0f1fe8f58c91a1d2de9cd1cecf",
+    "propulsion-durability/successors/block-transient-transfer-v1/tests/test_transfer.py": "b4fe7de2f3259e8578f8d196798e78c5ebb60fca299a7d8e6033316f94afa1f0"
+  },
+  "freeze_sha256": "d9748809b6f124109b185783170ba28b95a28c963d5fc3ee21d23d1f9e391249",
+  "fresh_installation": false,
+  "new_measurements": 0,
+  "operating_authority": "none",
+  "physical_validation": false,
+  "preexisting_owner_files_preserved_except_readme": 1972,
+  "scientific_sha256": {
+    "audit": "6a8d3785cab0bf048f8e6c53d9387ffe51d4873083450e0e0c927d19412fae07",
+    "study": "04acc4864862a27e79473521b0a58daded7f29b6f0cd67f68c283840a2953b56"
+  },
+  "status": "PASS"
+}

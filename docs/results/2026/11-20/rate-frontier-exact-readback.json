@@ -1,0 +1,42 @@
+{
+  "CSV_cells": 23736,
+  "CSV_rows": 2661,
+  "all_displayed_minimum_rate_bounds_outward": true,
+  "carried_coordinate_values_reopened": 203712,
+  "exact_rational_predicates": 890,
+  "full_carried_paths_reopened": 339,
+  "physical_uncertainty_enclosed": false,
+  "status": "PASS",
+  "whole_record_landmarks": {
+    "ExpDataT11B05DEM01.txt": {
+      "Vmax_mm_per_cycle": "389/10000",
+      "earliest_floor_plateau_rate_mm_per_cycle": "7743/250000",
+      "exact_frontier_closed": true,
+      "finite_intervals": 31,
+      "monotone_floor_mm": "1261/20000",
+      "oracle_calls": 61,
+      "record_id": "ExpDataT11B05DEM01.txt",
+      "reported_block": null,
+      "scope_id": "ExpDataT11B05DEM01.txt:whole",
+      "scope_kind": "WHOLE_RECORD",
+      "source_rows": 9424,
+      "unresolved_intervals": 0,
+      "zero_cap_minimum_mm": "770221/20000"
+    },
+    "ExpDataT12B02DEM02.txt": {
+      "Vmax_mm_per_cycle": "2329/100000",
+      "earliest_floor_plateau_rate_mm_per_cycle": "3181/200000",
+      "exact_frontier_closed": true,
+      "finite_intervals": 30,
+      "monotone_floor_mm": "603/10000",
+      "oracle_calls": 59,
+      "record_id": "ExpDataT12B02DEM02.txt",
+      "reported_block": null,
+      "scope_id": "ExpDataT12B02DEM02.txt:whole",
+      "scope_kind": "WHOLE_RECORD",
+      "source_rows": 7353,
+      "unresolved_intervals": 0,
+      "zero_cap_minimum_mm": "563511/20000"
+    }
+  }
+}

@@ -1,0 +1,121 @@
+{
+  "byte_identical_replay": true,
+  "denial_probes_per_process": 6,
+  "files_sha256": {
+    "docs/results/2026/12-03/gfrp-fiducial-transfer-verification.json": "e374f9bb2f4abe7286973de4b0e25f6a3b2c117ec8f6b1ae516b6f081c378612",
+    "successors/crack-front-raw-registration-v1/gray_png.py": "a4c4ff77ceeac6423509ab4017d84f3190e85ed68d046ff51dd1f3d7a6e2a1e6",
+    "successors/crack-front-raw-registration-v1/markers.py": "11c5102503b8a3a317dc78dfa8851cb4e2029b37ba21a78b9894e794b4de970a",
+    "successors/crack-front-raw-registration-v1/run_raw.py": "6f9ca16988351d373496b7a7ee7686beedebde48dcac65bc814f47d9d036d433",
+    "successors/gfrp-coupon-demonstrator-v1/source/carreras-et-al-2023.pdf": "faf75f1e4a8ca39c8dba9b3a7aa3c1f9bde886f28c4726a6125cf02e1592710f",
+    "successors/gfrp-fiducial-transfer-v1/protocol.json": "113fa2cf25ba923bbe2b2409cd57cbc9d0b0e58cefc747f5ffe974deee2c4b80",
+    "successors/gfrp-fiducial-transfer-v1/results/study.json": "6d8fcc0a7c57d3bd64e917057887c3155f91f3b4494eb425934fa87068b3014c",
+    "successors/gfrp-fiducial-transfer-v1/source/crop-verification.json": "c66bf91295cd502bdb7e8d2ce69148de3105551836f688238bfebf45fc78cf8b",
+    "successors/gfrp-width-scale-v1/README.md": "d770b1bfbcd8a406f0733c9728ed6f772e214d9e5321127fd62346d977b9a64d",
+    "successors/gfrp-width-scale-v1/audit_width.py": "178e872f9021f1bdcf9544430f8178bc2ea2b4436815945abe41c5b54a92da4f",
+    "successors/gfrp-width-scale-v1/extract_edges.py": "2e4e9837643d9d3eb155f58d4fba0f5e72fa27ae726aaf0cd6393f9001f5d003",
+    "successors/gfrp-width-scale-v1/freeze.json": "0ed9fe1a3883d44128feeb9e7286f0659ac9a966d948f8edc36b72964cd58214",
+    "successors/gfrp-width-scale-v1/protocol.json": "082865e1cde55522ecd75197feff32c474f6a5edab070b2d8c37c5acf8c3d582",
+    "successors/gfrp-width-scale-v1/results/first-attempt.json": "1efd528aac16b75744ac026d81d4b61b617285a54788206f790f6e9c8a4e3d07",
+    "successors/gfrp-width-scale-v1/results/study.json": "9923124fd5e256ee02e22557d51c9d20b9d9cb60507dc96c6193b7e03f8139ca",
+    "successors/gfrp-width-scale-v1/run_width.py": "aff19ed55932409ebe3d2936f410f44af5cf8360954815c73d59de1a07f2d07b",
+    "successors/gfrp-width-scale-v1/source/03-late-left.pgm.gz": "e4026c023e16eef622d945e72bc31953129efb158eadb1e3d4e10ec9f079d03f",
+    "successors/gfrp-width-scale-v1/source/03-late-right.pgm.gz": "816559e80d92cea4c4313f9b92a1774563d6050e0dfde7423b2d7e40f10e2ca4",
+    "successors/gfrp-width-scale-v1/source/03-ref-left.pgm.gz": "0494ccca489c4d2ad3e979eb65e7d3a29ae81012dfb12faf500f5783bedf2fc0",
+    "successors/gfrp-width-scale-v1/source/03-ref-right.pgm.gz": "13f170769fcdb420d87dcc4653864358e847645fa10d892631c9cc03ec503ed5",
+    "successors/gfrp-width-scale-v1/source/04-late-left.pgm.gz": "eb74d6e804b01f31689917b3971742fa46df7770302f881a5c7612df8e52106d",
+    "successors/gfrp-width-scale-v1/source/04-late-right.pgm.gz": "003510c79bcec64d93997a98faa15fa79a719185cb618e153dd88edd2e7baba2",
+    "successors/gfrp-width-scale-v1/source/04-ref-left.pgm.gz": "61dabd947e30945370d07fb8aa19135297ae5275ec1fa8e59f37ba5579adcb83",
+    "successors/gfrp-width-scale-v1/source/04-ref-right.pgm.gz": "227d2780b5ae5ad71341a8957dc1495dc55b1e5476d24e730997f1640d4e3880",
+    "successors/gfrp-width-scale-v1/source/edge-crop-verification.json": "c1431e54ba3379f2a624759bab71ac9972cb9ec7970ca5e57a5ad3d8a9242f1b",
+    "tools/verify_common_scale_export.py": "9e925a5fc9c3b3efbac63c40dbf4f03d326d5863175a914b11940370e2d25b7f",
+    "tools/verify_gfrp_width_scale.py": "49624bfa70bc96d7da735ebb4d6d8215bc3d0ef4981aaee8318ac327da857383"
+  },
+  "freeze_sha256": "0ed9fe1a3883d44128feeb9e7286f0659ac9a966d948f8edc36b72964cd58214",
+  "gitless": true,
+  "independent_audit": {
+    "independent_cross_sections": 432,
+    "independent_mapped_cases": 144,
+    "independent_raw_edge_positions": 96,
+    "status": "PASS",
+    "study_sha256": "9923124fd5e256ee02e22557d51c9d20b9d9cb60507dc96c6193b7e03f8139ca"
+  },
+  "initial_isolated_stage_attempt": {
+    "correction": "Stage pinned inherited helpers; frozen calculations unchanged.",
+    "error": "ModuleNotFoundError: No module named 'run_raw'",
+    "status": "missing_inherited_import"
+  },
+  "logical_source_bytes": 4438998,
+  "native_ae05": {
+    "analysis_pilot_main_policy_and_interchange_reproduced": true,
+    "direct_ledger_verification": {
+      "main": {
+        "decimal_intervals": 16314,
+        "forecast_slots": 5040,
+        "maximum_normalized_residual": 8.188474784456127e-11,
+        "status_counts": {
+          "abstain": 3600,
+          "predicted": 1440
+        },
+        "units": 96
+      },
+      "physical_validation": false,
+      "pilot": {
+        "decimal_intervals": 6393,
+        "forecast_slots": 840,
+        "maximum_normalized_residual": 4.291565952542002e-11,
+        "status_counts": {
+          "abstain": 600,
+          "predicted": 240
+        },
+        "units": 36
+      },
+      "pilot_main_disjoint": true,
+      "policy_v2": {
+        "cutoff_state_continuity": "PASS",
+        "decimal_intervals": 77760,
+        "maximum_absolute_residual_J": 8.860665199196124e-10,
+        "maximum_normalized_residual": 5.855304233155527e-14,
+        "normalizer": "maximum gross heat flow per interval, minimum 1 J",
+        "policy_slots": 1296
+      },
+      "provider_calls": 0,
+      "source_snapshots": "digest PASS",
+      "spend_EUR": 0
+    },
+    "direct_replay": {
+      "main": {
+        "floats": 638037,
+        "maximum_normalized_difference": 0.0
+      },
+      "pilot": {
+        "floats": 106592,
+        "maximum_normalized_difference": 0.0
+      },
+      "policy_v2": {
+        "floats": 711504,
+        "maximum_normalized_difference": 0.0
+      }
+    },
+    "status": "PASS",
+    "unit_tests": 17
+  },
+  "native_fnd01": {
+    "envelopes": 15,
+    "fresh_installation": false,
+    "linked_bundle": "PASS",
+    "tamper_rejections": 3
+  },
+  "payload_bytes_copied": 0,
+  "runtimes": {
+    "audit": "Python 3.12.14",
+    "replay": "Python 3.11.16"
+  },
+  "source_files": 27,
+  "status": "PASS",
+  "study_sha256": "9923124fd5e256ee02e22557d51c9d20b9d9cb60507dc96c6193b7e03f8139ca",
+  "temporary_export_removed": true,
+  "wrong_pin_controls": {
+    "audit": "study",
+    "replay": "freeze"
+  }
+}

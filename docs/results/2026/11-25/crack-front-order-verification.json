@@ -1,0 +1,57 @@
+{
+  "status": "PASS",
+  "version": "ae05/crack-front-order/1.0.0",
+  "dataset_doi": "10.17632/vbs8kbv9wt.2",
+  "source": {
+    "parent": "successors/benchmark-crack-front-v1",
+    "acquisition_sha256": "903ad5b452416f24cde7fe3603e959f68ea7af9dad8aa826b1885221cacb4bcf",
+    "freeze_sha256": "e19e410aa3163df333b3cfe05c2d859da1113412e87bb4d28617311884ee7b83",
+    "result_sha256": "8fe423eca49ebf43fb95fcc463b88c257fe89bd2913d76d3956ff7b2c1883b3b",
+    "publisher_byte_matches": 24,
+    "coordinate_rows_decoded_twice": 43640
+  },
+  "freeze": {
+    "path": "successors/crack-front-order-v1/freeze.json",
+    "sha256": "36a38942f1238eb4b90f0bdafc784cdb8eee24f8a9320396a832039e2826a10f"
+  },
+  "first_attempt": {
+    "path": "successors/crack-front-order-v1/results/first-attempt.json",
+    "sha256": "6f3c29b877176b387faf53c57e188b35c99ea69e72b46618bc86585e67cc62ed"
+  },
+  "result": {
+    "path": "successors/crack-front-order-v1/results/study.json",
+    "sha256": "7557fc00dc43969454a75ae983a7d43f4f99210ca95e33a58b139e8bc8f9ebcf",
+    "specimens": 3,
+    "within_specimen_pairs_checked": 84,
+    "strictly_ordered_pairs_throughout_span": 84,
+    "adjacent_pairs_with_retreat_width_checks": 21,
+    "pairwise_breakpoints_evaluated": 298326,
+    "local_witness_ordinates_verified": 340800,
+    "translation_chain_optima_verified": 3
+  },
+  "successor_checks": {
+    "focused_unit_tests_passed": 4,
+    "gitless_source_export": {
+      "status": "PASS",
+      "files": 43,
+      "bytes": 1656385,
+      "capture_python": "3.12.14",
+      "replay_python": "3.11.16",
+      "socket_and_dns_probes_denied": 2,
+      "byte_identical_result": true,
+      "wrong_external_pin_rejected": true
+    }
+  },
+  "native_checks": {
+    "owner_unit_tests_passed": 17,
+    "workspace_unit_tests_passed": 18,
+    "local_predict_and_envelope": "PASS",
+    "replayed_stages": ["pilot", "main", "policy v2"],
+    "analysis_reproduced": ["pilot", "main", "policy v2"],
+    "verified_decimal_intervals": 100467,
+    "gitless_head_source_export": "PASS",
+    "fnd01_existing_environment": {"envelopes": 15, "linked_bundle": "PASS", "tamper_rejections": 3},
+    "git_diff_check": "PASS"
+  },
+  "scope": "Pointwise order on processed measured fronts at fixed transverse positions and discrete cycle checkpoints. Exact allowance thresholds assume additive axial perturbations. Optical calibration and between-checkpoint evolution remain open."
+}

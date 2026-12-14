@@ -1,0 +1,221 @@
+{
+  "study": "gfrp-spatial-growth-v1",
+  "status": "PASS",
+  "freeze_sha256": "990c9c3a6962624babdb401f86583e6e0448b8290a0642ee19ebaa8060772b92",
+  "source": {
+    "article_doi": "10.1016/j.compositesb.2023.110529",
+    "dataset_doi": "10.17632/vbs8kbv9wt.2",
+    "license": "CC BY 4.0",
+    "parent_receipt": "docs/results/2026/11-27/gfrp-coupon-demonstrator-verification.json",
+    "parent_receipt_sha256": "802646fc5a7673ad91d4ee2c0809f16ce85ba6bbed009947611c2f521c0f8218",
+    "parent_study_sha256": "ce2bd98f128c9a68867acea5f6511d8f47a8a9792aac938670ff96a98bd92648"
+  },
+  "primary": {
+    "summary_by_specimen": {
+      "DEM_03": {
+        "common_span_mm": [
+          "0",
+          "73387554275787/500000000000"
+        ],
+        "minimum_common_rate_drops_mm_per_cycle": [
+          "70848727490888199375349501/414000949784895000000000000000",
+          "6130787428544241172838293327/262603184483747250000000000000000"
+        ],
+        "minimum_offsets_erasing_common_slowdown_mm": [
+          "70848727490888199375349501/28558823833400000000000000",
+          "6130787428544241172838293327/6921134434878560000000000000"
+        ],
+        "strip_minus_outer_mean_growth_mm": [
+          "-170115617075570565660483350726740461397567693410541580823/161044600952158240189353286653928322825000000000000000000",
+          "-7084183134565052158859057120801694945431972724928148306577189394841/1642587281397460386817108704223153687010678291912500000000000000000",
+          "-16827995147314835083450614627551304822929929274040981039113102933/10115688843946355282496373209919378798030174030000000000000000000"
+        ]
+      },
+      "DEM_04": {
+        "common_span_mm": [
+          "0",
+          "37450342483041/250000000000"
+        ],
+        "minimum_common_rate_drops_mm_per_cycle": [
+          "10166683124546390960338011/81858672094000000000000000000",
+          "129711881511823537557907121/2661343615489000000000000000000"
+        ],
+        "minimum_offsets_erasing_common_slowdown_mm": [
+          "10166683124546390960338011/5730107046580000000000000",
+          "129711881511823537557907121/69604371482020000000000000"
+        ],
+        "strip_minus_outer_mean_growth_mm": [
+          "-403241346377747149866197232888319/1247517124152050000000000000000000",
+          "-5048025481912534391512581670208950441045095507939105663591/1672681702481577161143693944876427473500000000000000000000",
+          "-351513418365558719049599525348916113448128597641190091439/104542606405098572571480871554776717093750000000000000000"
+        ]
+      }
+    },
+    "coupon_width_ticks_per_mm": 1000000000,
+    "parent_admitted_310_J_m2_intervals": [
+      {
+        "coupon_band_mm": [
+          "93193/10000",
+          "35629/2000"
+        ],
+        "coupon_width_ticks": {
+          "above": [
+            0,
+            0
+          ],
+          "below": [
+            0,
+            0
+          ],
+          "inside": [
+            50000000000,
+            50000000000
+          ]
+        },
+        "cycles": [
+          10010,
+          51010
+        ],
+        "specimen": "DEM_03",
+        "observed_strip_growth_mm": {
+          "maximum": "111773244735263/10000000000000",
+          "mean": "34996232293664124889333188413678448825990971/3328223617880693727252475000000000000000000",
+          "minimum": "98718944735263/10000000000000"
+        }
+      },
+      {
+        "coupon_band_mm": [
+          "2273/250",
+          "869/50"
+        ],
+        "coupon_width_ticks": {
+          "above": [
+            0,
+            0
+          ],
+          "below": [
+            24746072099,
+            24746072100
+          ],
+          "inside": [
+            25253927900,
+            25253927901
+          ]
+        },
+        "cycles": [
+          10005,
+          50005
+        ],
+        "specimen": "DEM_04",
+        "observed_strip_growth_mm": {
+          "maximum": "474830993785439/50000000000000",
+          "mean": "456427054672514227041/50000000000000000000",
+          "minimum": "433899993785439/50000000000000"
+        }
+      },
+      {
+        "coupon_band_mm": [
+          "2273/100",
+          "869/20"
+        ],
+        "coupon_width_ticks": {
+          "above": [
+            0,
+            0
+          ],
+          "below": [
+            50000000000,
+            50000000000
+          ],
+          "inside": [
+            0,
+            0
+          ]
+        },
+        "cycles": [
+          50005,
+          150005
+        ],
+        "specimen": "DEM_04",
+        "observed_strip_growth_mm": {
+          "maximum": "80270984852613/10000000000000",
+          "mean": "420460833522837854291704580030304788716011449/67040430551945963181633500000000000000000000",
+          "minimum": "58981984852613/10000000000000"
+        }
+      }
+    ]
+  },
+  "checks": {
+    "capture_python": "3.12.14",
+    "focused_tests_per_runtime": 4,
+    "focused_runtimes": [
+      "3.11.16",
+      "3.12.14"
+    ],
+    "independent_spatial_audit": {
+      "affine_pieces_checked": 87088,
+      "coupon_strips_checked": 3,
+      "offset_thresholds_checked": 16,
+      "profile_rows_checked": 14524,
+      "profiles_checked": 8,
+      "spatial_regions_checked": 40,
+      "status": "PASS",
+      "study_sha256": "7e6201c999ac056d7ee6f170e22c1d7252bd1331c0d59d4ee1382e11a9f5ba28"
+    },
+    "isolated_stage": {
+      "audit_runtime": "3.12.14",
+      "byte_identical_replay": true,
+      "denial_probes": [
+        "socket creation",
+        "DNS",
+        "original workspace read",
+        "write",
+        "directory creation"
+      ],
+      "duplicated_payload_bytes": 0,
+      "file_count": 91,
+      "gitless": true,
+      "independent_audit": true,
+      "logical_bytes": 9380671,
+      "method": "Same-volume hard links under a write-denying Python audit hook",
+      "replay_runtime": "3.11.16",
+      "source_and_staged_sha256_verified": true,
+      "status": "PASS",
+      "tamper_refusals": [
+        "wrong freeze pin",
+        "wrong study pin",
+        "false covered width",
+        "false axial tolerance"
+      ]
+    },
+    "first_stage_probe_failure": {
+      "status": "FAIL",
+      "stage": "semantic mutation probe",
+      "cause": "The wrapper reused its source-root name for a result dictionary, causing a TypeError in the read guard.",
+      "correction": "Use a distinct saved-outcome variable. The frozen method and captured results retain their pins."
+    },
+    "native_unit_tests": 17,
+    "native_HEAD_gitless_source_export": "PASS",
+    "native_checks": [
+      "pilot and main replay",
+      "pilot and main analysis",
+      "policy analysis",
+      "export check",
+      "Decimal verification",
+      "explicit network denial"
+    ],
+    "native_fnd01_envelopes": 15,
+    "native_fnd01_linked_bundle": "PASS",
+    "native_fnd01_tamper_rejections": 3,
+    "git_diff_check": "PASS"
+  },
+  "files_sha256": {
+    "successors/gfrp-spatial-growth-v1/freeze.json": "990c9c3a6962624babdb401f86583e6e0448b8290a0642ee19ebaa8060772b92",
+    "successors/gfrp-spatial-growth-v1/results/first-attempt.json": "c6a431c6758990b68abfcb370a055ddd300f256245a1fc00ad5b66cda6f10f9d",
+    "successors/gfrp-spatial-growth-v1/results/study.json": "7e6201c999ac056d7ee6f170e22c1d7252bd1331c0d59d4ee1382e11a9f5ba28",
+    "successors/gfrp-spatial-growth-v1/results/audit.json": "bb016c9bfcfbb700a4a73d5803158a0ddf7851abb6edf0d97c51bd7c157a2b60",
+    "successors/gfrp-spatial-growth-v1/results/export-manifest.json": "5040e3412d1cbd6f03d4b9315399509616f6b76b8c6a1ac8e004c7db2e8d314d",
+    "docs/results/2026/11-27/gfrp-spatial-growth-findings.md": "95a30520f0622603e274bf434763d684328ac4764147a9eb29d8fc929da09bc1"
+  },
+  "evidence_boundary": "Retrospective processed crack profiles with interpolation over common support and inherited endpoint geometry screen. Axial offset thresholds assume uniform additive errors per frame. Transverse shifts, nonuniform distortion, local drive and causal attribution are unresolved."
+}

@@ -1,0 +1,198 @@
+{
+  "status": "PASS",
+  "study": "ae05/gfrp-axial-scale/1.0.2",
+  "audit": "ae05/gfrp-axial-scale-audit/1.0.3",
+  "date": "2026-11-28",
+  "parent_receipt": {
+    "path": "docs/results/2026/11-28/gfrp-spatial-drive-span-verification.json",
+    "sha256": "00c76c3a5bf07832d12ba2c08e7742361535a3339d5e4c11363c8ead7aa8296f"
+  },
+  "source": {
+    "benchmark_doi": "10.1016/j.compositesb.2023.110529",
+    "dataset_release": "10.17632/vbs8kbv9wt.2",
+    "opening_reading_allowance_mm": "1/40",
+    "independent_transverse_shift_radius_mm": 5
+  },
+  "first_complete_numerical_outcome": {
+    "path": "successors/gfrp-axial-scale-v1.0.2/results/study.json",
+    "sha256": "945ed6a2b2547309a4b50531295cdf1d4b1da37d5fcf7af5bbe781a3a428a34e",
+    "freeze_sha256": "8041ed0b96eebd0e430a0b6234ad7c0b32f9047215112236b304561caf4e73ff"
+  },
+  "audit_correction": {
+    "path": "successors/gfrp-axial-scale-v1.0.3/results/audit.json",
+    "sha256": "6365b50f5802364c32c0b8fe97a6e10666d4a5bd6d91cb8aa67b978bd0d7c949",
+    "freeze_sha256": "7168b99796386a77682b8d730d5ae9b0b8f7c90e9715b4a95849bf7d71d2e4a2",
+    "independently_qualified_existing_outcome": true
+  },
+  "preserved_failed_attempts": [
+    {
+      "path": "successors/gfrp-axial-scale-v1/results/failure.json",
+      "sha256": "0112b795e20fd8e8bf81c4efb5e830034795cdf5d2f9a1f681927f75106bbb1e"
+    },
+    {
+      "path": "successors/gfrp-axial-scale-v1.0.1/results/failure.json",
+      "sha256": "674c44d0f5d846160cf6e3c6482efe05cffaea020761a6187462b9aee7593014"
+    },
+    {
+      "path": "successors/gfrp-axial-scale-v1.0.2/results/audit-failure.json",
+      "sha256": "0e193adbfd6d35bb516386cb9d8e7707698e3c0f1d3ae6e7bf772589790d4657"
+    }
+  ],
+  "primary": {
+    "joint": {
+      "cycles": [
+        163,
+        452,
+        682,
+        932,
+        5902
+      ],
+      "nominal": {
+        "common": {
+          "minimum_radius": "4579004839385236042502462707/6089916665148880491122462707",
+          "probe": "DEM_02|163/452/682/932/5902|0/0/0/0/0|common"
+        },
+        "independent": {
+          "minimum_radius": "644012809189751909796004373/896389813785760141870404373",
+          "probe": "DEM_02|163/452/682/932/5902|0/0/0/0/0|independent"
+        }
+      },
+      "specimen": "DEM_02",
+      "with_independent_shifts": {
+        "lower_radius": "46717034384059505541869643729172111211343792060252847682609054139168881933501611/195037086744416524199202692089192579469841755704045165395217870962652046066498389",
+        "upper_radius": "644012809189751909796004373/896389813785760141870404373"
+      }
+    },
+    "earliest_pair_shift_bounds": [
+      {
+        "cycles": [
+          163,
+          452
+        ],
+        "lower_radius": "46717034384059505541869643729172111211343792060252847682609054139168881933501611/195037086744416524199202692089192579469841755704045165395217870962652046066498389",
+        "upper_radius": "15107561272901937299122842724373739344921/21248963481427428423201372067193079344921",
+        "radius_bracket_target_met": false,
+        "attaining_shift_probe": "DEM_02|163/452|25/8/15/4|independent"
+      },
+      {
+        "cycles": [
+          452,
+          682
+        ],
+        "lower_radius": "2856202480592881668045091/1606219660254216518044045091",
+        "upper_radius": "22526519745404257360630332897/40186839689824624123310332897",
+        "radius_bracket_target_met": false,
+        "attaining_shift_probe": "DEM_02|452/682|5/8/-5/4|independent"
+      },
+      {
+        "cycles": [
+          682,
+          932
+        ],
+        "lower_radius": "58262166077531142863949605371336943173581105338091871775290994271590787157317511/308967200616133677350316267514445077069164088099258721026694069924018309888419895",
+        "upper_radius": "668822583440611604891616698627504896320421/983619141948003741060334407682145896320421",
+        "radius_bracket_target_met": false,
+        "attaining_shift_probe": "DEM_02|682/932|-5/-5|independent"
+      }
+    ],
+    "zero_nominal_scale_pairs": 4
+  },
+  "checks": {
+    "native_unit_tests": 17,
+    "focused_numerical_and_audit_tests": 7,
+    "pilot_and_main_replay_forecast_slots": [
+      840,
+      5040
+    ],
+    "pilot_and_main_replay_policy_slots": [
+      216,
+      1296
+    ],
+    "native_pilot_main_and_policy_v2_analysis_reproduced": true,
+    "policy_v2_replay_slots": 1296,
+    "native_decimal_check_intervals": 100467,
+    "native_fnd01": {
+      "envelopes": 15,
+      "linked_bundle": "PASS",
+      "tamper_rejections": 3,
+      "fresh_installation": false
+    },
+    "corrected_independent_audit": {
+      "audit": "ae05/gfrp-axial-scale-audit/1.0.3",
+      "dual_rows_checked": 664,
+      "exact_probes_checked": 141,
+      "exclusive_first_attempt": true,
+      "freeze_sha256": "7168b99796386a77682b8d730d5ae9b0b8f7c90e9715b4a95849bf7d71d2e4a2",
+      "primal_strip_knots_checked": 176825,
+      "shift_rectangles_checked": 63,
+      "status": "PASS",
+      "study_sha256": "945ed6a2b2547309a4b50531295cdf1d4b1da37d5fcf7af5bbe781a3a428a34e",
+      "weighted_source_events_checked": 15637
+    },
+    "staged_file_count": 238,
+    "isolated_source_checks": {
+      "audit_runtime": "3.12.14",
+      "byte_identical_replay": true,
+      "denial_probes": [
+        "socket creation",
+        "DNS",
+        "original workspace read",
+        "write",
+        "mkdir"
+      ],
+      "focused_tests_per_runtime": 7,
+      "fresh_installation": false,
+      "gitless": true,
+      "logical_bytes": 11229572,
+      "payload_bytes_copied": 0,
+      "replay_runtime": "3.11.16",
+      "source_and_stage_sha256_verified": true,
+      "status": "PASS",
+      "tamper_refusals": [
+        "wrong freeze pin",
+        "wrong study pin"
+      ],
+      "temporary_tree_removed": true
+    }
+  },
+  "evidence_boundary": "Published pre-edge static torsional GFRP measurements with authored reading, translation and scale model. Continuous-shift intervals are wider than planned. Camera calibration, corrected-edge clearance, local fracture energy and transfer to rotation remain unverified.",
+  "files_sha256": {
+    "docs/results/2026/11-28/gfrp-axial-scale-findings.md": "64aa8ea77e65a31367cd910be79b58d45bcc45e3a35374689d8e71f1ff01a8dd",
+    "successors/gfrp-axial-scale-v1/README.md": "d292032a37f6ba90e9139f249915e7e2e13ed7c5f4d810dbd779e50e17bab605",
+    "successors/gfrp-axial-scale-v1/audit_scale.py": "6f5635618ff11fabd347d9a2046a0d9f9b61664522ec07f0edde0bd94391ed6f",
+    "successors/gfrp-axial-scale-v1/freeze.json": "6c399d74703ccc01af622eefd168e7bdbda0868825634729f5b1625014848eb3",
+    "successors/gfrp-axial-scale-v1/protocol.json": "65528ee7ce9390c21f49f55e65bf7a854f0fb0e71c272b6bc9d8a270eaa51537",
+    "successors/gfrp-axial-scale-v1/results/failure.json": "0112b795e20fd8e8bf81c4efb5e830034795cdf5d2f9a1f681927f75106bbb1e",
+    "successors/gfrp-axial-scale-v1/results/first-attempt.json": "30184e1d329baf2d0f9c7ba9686a8bac947347b9ac52af6e98818eeb31a62375",
+    "successors/gfrp-axial-scale-v1/run_scale.py": "ea8da3bb025063b90cc6f788af80976fa8289509a57a528401b8095daf3a7e1b",
+    "successors/gfrp-axial-scale-v1/scale.py": "8915bb84200eeb88b8c464f96076862628327f14c5f42a43491c349ecaeb8158",
+    "successors/gfrp-axial-scale-v1/tests/test_scale.py": "888f26de33c370ccf1269cf3bb6fd2b39d7d9fed0017f5edc27af6d2539ad112",
+    "successors/gfrp-axial-scale-v1.0.1/README.md": "bb459167e5e370a5df0f314b5218fbbccf9bdb004c66f49957795a5f322f4f37",
+    "successors/gfrp-axial-scale-v1.0.1/audit_scale.py": "6f5635618ff11fabd347d9a2046a0d9f9b61664522ec07f0edde0bd94391ed6f",
+    "successors/gfrp-axial-scale-v1.0.1/freeze.json": "1a468eb92331e75b4a5d886a704e54eef222138ce2cae09dded2d7c0c0dbb7f6",
+    "successors/gfrp-axial-scale-v1.0.1/protocol.json": "3b35245a6057d09be9444757f8e7a7d3b4e5449913397eab2208e579aa0d2657",
+    "successors/gfrp-axial-scale-v1.0.1/results/failure.json": "674c44d0f5d846160cf6e3c6482efe05cffaea020761a6187462b9aee7593014",
+    "successors/gfrp-axial-scale-v1.0.1/results/first-attempt.json": "74af09b31f8f45816f5bf9b42ae6f7999c142b032807e37772757ad3f6b431b0",
+    "successors/gfrp-axial-scale-v1.0.1/run_scale.py": "b00e33279fea8c8d702f8af22899fa0d6fc4a4aec5e7831be7d48f47f7fede70",
+    "successors/gfrp-axial-scale-v1.0.1/scale.py": "8915bb84200eeb88b8c464f96076862628327f14c5f42a43491c349ecaeb8158",
+    "successors/gfrp-axial-scale-v1.0.1/tests/test_scale.py": "2508b3456ab503760e49109702795d33ac8bbad132020c98d00e8958c9b27149",
+    "successors/gfrp-axial-scale-v1.0.2/README.md": "b52c3c2ef4a8194eafcd9700c9d7a2ca192ad404f83907effa55bac0fdbb633a",
+    "successors/gfrp-axial-scale-v1.0.2/audit_scale.py": "6f5635618ff11fabd347d9a2046a0d9f9b61664522ec07f0edde0bd94391ed6f",
+    "successors/gfrp-axial-scale-v1.0.2/freeze.json": "8041ed0b96eebd0e430a0b6234ad7c0b32f9047215112236b304561caf4e73ff",
+    "successors/gfrp-axial-scale-v1.0.2/protocol.json": "2506ab21eb59a6bb54dee5abd00c02396b0e2054dad6d3b5ff14d6102a2c03a1",
+    "successors/gfrp-axial-scale-v1.0.2/results/audit-failure.json": "0e193adbfd6d35bb516386cb9d8e7707698e3c0f1d3ae6e7bf772589790d4657",
+    "successors/gfrp-axial-scale-v1.0.2/results/first-attempt.json": "12e676fd196357b7f7b968c18e8f6325d6fc60b6802a0b8ccfd21316381dfc23",
+    "successors/gfrp-axial-scale-v1.0.2/results/study.json": "945ed6a2b2547309a4b50531295cdf1d4b1da37d5fcf7af5bbe781a3a428a34e",
+    "successors/gfrp-axial-scale-v1.0.2/run_scale.py": "e50b365c758d36acd848f4515c7c77429b1f344f97022f7b6d8707efce9b2279",
+    "successors/gfrp-axial-scale-v1.0.2/scale.py": "8915bb84200eeb88b8c464f96076862628327f14c5f42a43491c349ecaeb8158",
+    "successors/gfrp-axial-scale-v1.0.2/tests/test_scale.py": "f4aed339f3d8ca3c63e8cee0b661d84caa289eab87e2a39f5c7d090725b2536b",
+    "successors/gfrp-axial-scale-v1.0.3/README.md": "e68a55cf6ff21942cf5ca706384beb66a67116dc2eca2d4443dd6eb71daf4ea9",
+    "successors/gfrp-axial-scale-v1.0.3/freeze.json": "7168b99796386a77682b8d730d5ae9b0b8f7c90e9715b4a95849bf7d71d2e4a2",
+    "successors/gfrp-axial-scale-v1.0.3/protocol.json": "cb58651efc6be006b1b66ef824e2332f2751504167a75a27173eb1408ea4e156",
+    "successors/gfrp-axial-scale-v1.0.3/results/audit.json": "6365b50f5802364c32c0b8fe97a6e10666d4a5bd6d91cb8aa67b978bd0d7c949",
+    "successors/gfrp-axial-scale-v1.0.3/results/export-manifest.json": "51ec500f4bde682164b2444a499e2e06f7bf53d70c29ddba1e9aff25b91535f6",
+    "successors/gfrp-axial-scale-v1.0.3/results/first-attempt.json": "5e18e269060a26069005a815823fabec8e7c24892804dc44f89369b56ba71a08",
+    "successors/gfrp-axial-scale-v1.0.3/run_audit.py": "d1d45ddb5094e859b36af2b5d8bff20a978f8faec33dfbaaa5a5fb8aafc51185",
+    "successors/gfrp-axial-scale-v1.0.3/tests/test_decoder.py": "17855ce709d7d748b642e9a9dade85163b5fd3317e1f80898160f4efed6ea415"
+  }
+}

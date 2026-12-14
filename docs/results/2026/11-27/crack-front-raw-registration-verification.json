@@ -1,0 +1,130 @@
+{
+  "study": "crack-front-raw-registration-v1",
+  "status": "PASS",
+  "freeze_sha256": "0ad78cf0c113be29a0599688e880d85bb2ec5d9583aebbb8fa48464fd2e918d7",
+  "source": {
+    "record": "https://data.mendeley.com/datasets/vbs8kbv9wt/2",
+    "doi": "10.17632/vbs8kbv9wt.2",
+    "article_doi": "10.1016/j.compositesb.2023.110529",
+    "license": "CC BY 4.0",
+    "specimen": "DEM_02",
+    "publisher_verified_images": 9,
+    "source_image_bytes": 19756012
+  },
+  "primary": {
+    "critical_pair_cycles": [
+      682,
+      932
+    ],
+    "critical_pair_horizontal_marker_range_px": [
+      "85505/448146",
+      "53416/113199"
+    ],
+    "median_horizontal_by_gray_threshold_px": {
+      "36": "19392108632/58125609135",
+      "40": "694165135757/2133780026448",
+      "44": "636741061/1949571572"
+    },
+    "affine_improved_holdout_comparisons": 34,
+    "registered_pair_threshold_comparisons": 45
+  },
+  "checks": {
+    "capture_python": "3.12.14",
+    "focused_tests_per_runtime": 3,
+    "focused_runtimes": [
+      "3.11.16",
+      "3.12.14"
+    ],
+    "literal_audit": {
+      "heldout_marker_comparisons": 405,
+      "literal_square_centroids": 729,
+      "status": "PASS",
+      "study_sha256": "ef2ee0a11a4e45005f628f7e72d2d409b43a8089c74b0309a2d08f183ccf2dcd",
+      "verified_original_frames": 9,
+      "verified_threshold_pair_fits": 45
+    },
+    "independent_system_decoder": {
+      "status": "PASS",
+      "independent_decoder": "macOS sips, converted to cropped 24-bit BMP",
+      "sips": "sips-316",
+      "macOS_build": "25F84",
+      "command": [
+        "/usr/bin/sips",
+        "-s",
+        "format",
+        "bmp",
+        "-c",
+        "422",
+        "271",
+        "--cropOffset",
+        "430",
+        "185",
+        "<original PNG>",
+        "--out",
+        "<temporary BMP>"
+      ],
+      "equality": "SHA-256 of top-to-bottom single-channel pixel bytes",
+      "crop_width_height": [
+        271,
+        422
+      ],
+      "matching_images": 9,
+      "grayscale_pixels_exactly_compared": 1029258
+    },
+    "isolated_stage": {
+      "audit_runtime": "3.12.14",
+      "byte_identical_replay": true,
+      "denial_probes": [
+        "socket creation",
+        "DNS",
+        "original workspace read",
+        "file write",
+        "directory creation"
+      ],
+      "duplicated_payload_bytes": 0,
+      "file_count": 23,
+      "gitless": true,
+      "independent_audit": true,
+      "logical_bytes": 19956617,
+      "method": "Same-volume hard links under a write-denying Python audit hook",
+      "replay_runtime": "3.11.16",
+      "source_and_staged_sha256_verified": true,
+      "status": "PASS",
+      "tamper_refusals": [
+        "wrong freeze pin",
+        "wrong study pin",
+        "invented centroid",
+        "false heldout error",
+        "invalid affine fit"
+      ]
+    },
+    "native_unit_tests": 17,
+    "native_head_gitless_source_export": "PASS",
+    "native_replay_analysis_and_decimal_verification": "PASS",
+    "native_fnd01_envelopes": 15,
+    "native_fnd01_tamper_rejections": 3,
+    "git_diff_check": "PASS"
+  },
+  "files_sha256": {
+    "successors/crack-front-raw-registration-v1/freeze.json": "0ad78cf0c113be29a0599688e880d85bb2ec5d9583aebbb8fa48464fd2e918d7",
+    "successors/crack-front-raw-registration-v1/acquisition-plan.json": "18ee281c0df8edaa5ca3ae27ca5e14cff3d8de52e2276a024664d483dd4c3323",
+    "successors/crack-front-raw-registration-v1/acquisition.json": "dbd0e515c6cec99ecc2d85469bf1cfae7b7bc8a917046af3a04aaa2b0a1cd4f4",
+    "successors/crack-front-raw-registration-v1/source/listing.json": "ed91d54b795fc797985b0b2c45eacc5c0c930f1573de04bed905e7a1d8de6a84",
+    "successors/crack-front-raw-registration-v1/source/0000000_REF.png": "82986e4c4843a350c184be54be76c7523934c2dd793f1117ca4ae683b9d22d68",
+    "successors/crack-front-raw-registration-v1/source/0000163.png": "ff6166a48667f6be47778a8b33109a4017a06ce06ce0a3a171add268e0739c5b",
+    "successors/crack-front-raw-registration-v1/source/0000452.png": "8d9d3e82308c1a569f9c9fc82412e427d1a7086d99d0696b7b0453a3297fbc45",
+    "successors/crack-front-raw-registration-v1/source/0000682.png": "e1a47ea20645e62c06fb17f1235aa02d4e9daf5a0af674e20bbb1fe73124e399",
+    "successors/crack-front-raw-registration-v1/source/0000932.png": "25f7a068ee2538520cfe5a0a110affc846ab022ca947d70e82ccb4a2c6863a37",
+    "successors/crack-front-raw-registration-v1/source/0005902.png": "8d77d12bd80736e33eab65fcb73dfffaad0fb8ff878c4a996e8171062ce23fd8",
+    "successors/crack-front-raw-registration-v1/source/0045002.png": "f3434ffba15f8be9f4fe7a3a3f0a0d5670eda19b3cc588d14b484f6638c3ae2e",
+    "successors/crack-front-raw-registration-v1/source/0061002.png": "bff70c2abab8add347f7a1f3f0757a645e16c877a6f0be0ff29db3bd93c79a8a",
+    "successors/crack-front-raw-registration-v1/source/0310002.png": "7e101a10cf01ccb543d02ba2454b654662e8464c440cb7548e7b8e7cdfcafbde",
+    "successors/crack-front-raw-registration-v1/results/first-attempt.json": "9d94709010f96ae104441c7e3e70f1417aa739b2c0936042a67d2df653da2d2a",
+    "successors/crack-front-raw-registration-v1/results/study.json": "ef2ee0a11a4e45005f628f7e72d2d409b43a8089c74b0309a2d08f183ccf2dcd",
+    "successors/crack-front-raw-registration-v1/results/audit.json": "c6394b58af000425ca6f4a3698edd36670179ff6bc4b6f0e596d34a45b047f71",
+    "successors/crack-front-raw-registration-v1/results/export-manifest.json": "2c7dea0242bcd6f28a6772a58719f2ce9836e34011d81f65631ebd7b3e9e30d0",
+    "successors/crack-front-raw-registration-v1/results/system-decoder.json": "de8746ee13cee7ab3be929d100d0eebd3d88a6caccff06121c186af3cb20495f",
+    "docs/results/2026/11-27/crack-front-raw-registration-findings.md": "78cd7a2ba4d10ea2016e281226ff13c1f03a5db2adb06a206a4ea2f5e1f33591"
+  },
+  "evidence_boundary": "Pixel measurements local to the specimen pattern on raw photographs. The published coordinate correction, specimen-plane scale away from the pattern and its residual registration uncertainty need separate evidence."
+}

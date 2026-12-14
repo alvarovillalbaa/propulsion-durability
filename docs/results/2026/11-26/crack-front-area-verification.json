@@ -1,0 +1,61 @@
+{
+  "status": "PASS",
+  "study": "ae05/crack-front-area/1.0.0",
+  "scope": "Exact conditional bounds on the integral of a one-dimensional optical delamination front over the measured 145 mm span and retrospective coverage. No three-dimensional area or new specimen qualification.",
+  "source": {
+    "doi": "10.17632/vbs8kbv9wt.2",
+    "license": "CC BY 4.0",
+    "directional_receipt_sha256": "98fce8ec23a96c59869bfe1a996cad4f98c61dfd09210b02d7c5fef29916816f",
+    "benchmark_receipt_sha256": "18d39de27fe6f825e3be83b4613ef47a3800f3f9e8ae8df4b0f713a81e555c63",
+    "specimens": 3,
+    "archived_profiles": 24,
+    "source_rows": 43640,
+    "reserved_profile_roles": 16
+  },
+  "primary": {
+    "fold": "40_to_50_Nm",
+    "axial_error_mm": 0.25,
+    "readings": 3,
+    "area_fit_positions_mm_rounded": [24.1667, 72.5, 120.8333],
+    "peak_fit_original_sites_sharp_area_width_mm2_rounded": 1429.36,
+    "peak_fit_center_sites_sharp_area_width_mm2_rounded": 1424.78,
+    "area_fit_center_sites_sharp_area_width_mm2_rounded": 1339.72,
+    "area_fit_reserved_roles_with_all_perturbations_covered": 8,
+    "first_to_last_archived_area_increase_mm2_rounded": 4900.62,
+    "first_to_last_area_increase_interval_mm2_rounded": [3674.35, 6109.91],
+    "criterion_met": true
+  },
+  "checks": {
+    "capture_python": "3.12.14",
+    "frozen_files": 6,
+    "independent_donor_frontier_candidates": 556,
+    "independent_nominal_intervals": 96,
+    "independent_error_corners": 432,
+    "independent_sharp_width_witnesses": 18,
+    "gitless_replay": {
+      "python": "3.11.16",
+      "files": 50,
+      "bytes": 2017433,
+      "socket_and_dns_probes_denied": 2,
+      "byte_identical": true,
+      "independent_audit_replayed": true,
+      "refused_wrong_pin_duplicate_freeze_duplicate_capture_and_changed_publisher_bytes": 4
+    },
+    "successor_unit_tests_per_interpreter": 3,
+    "owner_unit_tests": 17,
+    "native_pilot_and_main_forecast_slots_replayed": [840, 5040],
+    "native_decimal_intervals": 100467,
+    "native_gitless_commands_passed": 9,
+    "native_gitless_socket_refused": true,
+    "fnd01_envelopes": 15,
+    "fnd01_linked_bundle": "PASS",
+    "fnd01_negative_controls_refused": 3,
+    "owner_git_diff_check": "PASS"
+  },
+  "files_sha256": {
+    "successors/crack-front-area-v1/freeze.json": "2bdef62c52e7dccfdb1e71d7a7923c7951f9d4097b9debda91c120c1ceb8908d",
+    "successors/crack-front-area-v1/results/first-attempt.json": "d2720ee1c2286d11841e7793951a4b6b00bf9339fac02dc08cc6592676b94968",
+    "successors/crack-front-area-v1/results/study.json": "e46eb24930e82919598e5f0142428ab8ad62ca7fb0d190b5453a7da10e45c5ee",
+    "docs/results/2026/11-26/crack-front-area-findings.md": "439bf3f8139be768091d4214a95a9e2a57d3bd195d3440acb54d8f186e670b40"
+  }
+}

@@ -1,0 +1,126 @@
+{
+  "study": "crack-front-processed-registration-v1.0.3",
+  "status": "PASS",
+  "freeze_sha256": "ee33d411ef8c33e71e07b63fb726f8d260186d67b2929d5f9e6ca186e313e26d",
+  "source": {
+    "record": "https://data.mendeley.com/datasets/vbs8kbv9wt/2",
+    "doi": "10.17632/vbs8kbv9wt.2",
+    "article_doi": "10.1016/j.compositesb.2023.110529",
+    "license": "CC BY 4.0",
+    "specimen": "DEM_02",
+    "publisher_verified_images": 8,
+    "source_image_bytes": 10390473
+  },
+  "primary": {
+    "critical_pair_cycles": [
+      682,
+      932
+    ],
+    "orientation": "reverse_negative",
+    "largest_arithmetic_residual_mm": "61408565237/11393750000000000",
+    "texture_searches": 80,
+    "supported_searches": 37,
+    "unresolved_searches": 43,
+    "largest_supported_abs_transverse_mm": "75605212417031/227875000000000"
+  },
+  "checks": {
+    "capture_python": "3.12.14",
+    "focused_tests_per_runtime": 8,
+    "focused_runtimes": [
+      "3.11.16",
+      "3.12.14"
+    ],
+    "scale_audit": {
+      "image_count": 8,
+      "integer_scores_compared": 98000,
+      "nonempty_texture_cases": 37,
+      "red_rows": 14592,
+      "status": "PASS",
+      "study_sha256": "f601b6b65d2aaeb0adc8a821f3039dbc0754d06df6f983b800deafb0a66f0fa8",
+      "texture_cases": 80
+    },
+    "axis_audit": {
+      "common_orientation": [
+        "reverse_negative"
+      ],
+      "literal_coordinate_rows": 14592,
+      "orientation_comparisons": 32,
+      "status": "PASS",
+      "study_sha256": "c5c315693e7b7f7ea34d1f7064b80798161c9815f6ce1fb5249cb548124255c8",
+      "texture_support_ranges_checked": 80
+    },
+    "independent_system_decoder": {
+      "status": "PASS",
+      "independent_decoder": "macOS sips to uncompressed 24-bit BMP",
+      "sips": "sips-316",
+      "macOS_build": "25F84",
+      "command": [
+        "/usr/bin/sips",
+        "-s",
+        "format",
+        "bmp",
+        "<publisher PNG>",
+        "--out",
+        "<temporary BMP>"
+      ],
+      "equality": "SHA-256 of RGB bytes in top-to-bottom row order",
+      "matching_images": 8,
+      "rgb_pixels_exactly_compared": 16649472
+    },
+    "isolated_final_stage": {
+      "audit_runtime": "3.12.14",
+      "byte_identical_replay": true,
+      "denial_probes": [
+        "socket creation",
+        "DNS",
+        "original workspace read",
+        "file write",
+        "directory creation"
+      ],
+      "duplicated_payload_bytes": 0,
+      "file_count": 65,
+      "gitless": true,
+      "independent_audit": true,
+      "logical_bytes": 11196683,
+      "method": "Same-volume hard links under a write-denying Python audit hook",
+      "replay_runtime": "3.11.16",
+      "source_and_staged_sha256_verified": true,
+      "status": "PASS",
+      "tamper_refusals": [
+        "wrong freeze pin",
+        "wrong study pin",
+        "false axis residual",
+        "false table-coordinate range"
+      ]
+    },
+    "native_unit_tests": 17,
+    "native_head_gitless_source_export": "PASS",
+    "native_replay_analysis_and_decimal_verification": "PASS",
+    "native_fnd01_envelopes": 15,
+    "native_fnd01_tamper_rejections": 3,
+    "git_diff_check": "PASS"
+  },
+  "files_sha256": {
+    "successors/crack-front-processed-registration-v1/acquisition-plan.json": "da29ab1bd37540c735234bfcc67f57ff560b2172c4d681a3661aec2e85b78442",
+    "successors/crack-front-processed-registration-v1/acquisition.json": "92e2046a314c16f5dabec8743470fa00f5f3e7742b8c4607809df075d4740aff",
+    "successors/crack-front-processed-registration-v1/source/listing.json": "9955dda014d473a15a71e121cdf0c559c541d055c69a6de6336cfe6cf9bd5b79",
+    "successors/crack-front-processed-registration-v1/freeze.json": "82ea1f8cb11f598bcb1a3d8dc31ed2e122244db131bb585afd31cdf2be6a3e29",
+    "successors/crack-front-processed-registration-v1/results/first-attempt.json": "1aab844b1781d6a97a65551d843a13d6f37a0a880e4e1fce5e764f4529ed28ee",
+    "successors/crack-front-processed-registration-v1.0.1/first-failure.json": "5067acb70ab261ec77d34ee197f6d792b8a0db10c8404348758866e8c43de756",
+    "successors/crack-front-processed-registration-v1.0.1/freeze.json": "91a057993d0eff5801e35a6f581c6975f963a63f332c05467ec2ebf68e0f4d3f",
+    "successors/crack-front-processed-registration-v1.0.1/results/study.json": "f601b6b65d2aaeb0adc8a821f3039dbc0754d06df6f983b800deafb0a66f0fa8",
+    "successors/crack-front-processed-registration-v1.0.1/results/audit.json": "79cb35dfdbb93e32acd2bca5654a82d61a976417a37d71c5c6855c96f52ba91e",
+    "successors/crack-front-processed-registration-v1.0.1/results/export-manifest.json": "6e9b94ad03f7a0d0541a72786063949592c9f0edc18eb9884e7810cf1065eff6",
+    "successors/crack-front-processed-registration-v1.0.2/freeze.json": "3046decf15f64bb7a2307640cd534530c2691aaac4cb6512fd5e54da98e10de2",
+    "successors/crack-front-processed-registration-v1.0.2/results/first-attempt.json": "98ad57acaa21ddaa1b1304cae1e7e755264dce52d4bc9d160ddfdcc0a3bb35f3",
+    "successors/crack-front-processed-registration-v1.0.3/protocol.json": "62773ceff6539edc2946a0c43bf0482fa3502218a5d6ce49531daa214a41c728",
+    "successors/crack-front-processed-registration-v1.0.3/freeze.json": "ee33d411ef8c33e71e07b63fb726f8d260186d67b2929d5f9e6ca186e313e26d",
+    "successors/crack-front-processed-registration-v1.0.3/results/first-attempt.json": "57784699b346bc061e85c39b6b455df2e6bd5a7c4f9a0a5c5712f7f208654bc2",
+    "successors/crack-front-processed-registration-v1.0.3/results/study.json": "c5c315693e7b7f7ea34d1f7064b80798161c9815f6ce1fb5249cb548124255c8",
+    "successors/crack-front-processed-registration-v1.0.3/results/audit.json": "7041c9e433a51befd45158e8f64a9fe48ca33b724867e7ab13bd0313ec723b1b",
+    "successors/crack-front-processed-registration-v1.0.3/results/export-manifest.json": "66fda7bcf915f92700ee9a51dbf53ff31912f4a1f45b0ad4752e13fee19b9183",
+    "successors/crack-front-processed-registration-v1.0.3/results/system-decoder.json": "034575648a09cdc13223dcafd80947fcc7ac340e57de918e1b891f453ee9c5d8",
+    "docs/results/2026/11-27/crack-front-processed-registration-findings.md": "b3047c7a5f8fd5af779ef3d4d96bcaefb0d16e9572b3521a9c8c48e05e0ad554"
+  },
+  "evidence_boundary": "Exact arithmetic correspondence between digital exports, not a physical accuracy claim. Local texture support on one critical pair across two sampling lattices and both directions. Unresolved windows, deformation and the full-front detection error require additional evidence."
+}

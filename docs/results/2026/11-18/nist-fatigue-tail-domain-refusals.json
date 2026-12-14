@@ -1,0 +1,56 @@
+{
+  "status": "PASS",
+  "in_memory_only": true,
+  "checks": [
+    {
+      "case": "omitted_source_entry",
+      "rejected": true,
+      "reason": "source denominator changed"
+    },
+    {
+      "case": "invented_physical_unit",
+      "rejected": true,
+      "reason": "physical unit identity fabricated"
+    },
+    {
+      "case": "wrong_cycles_conversion",
+      "rejected": true,
+      "reason": "life unit conversion changed"
+    },
+    {
+      "case": "duplicate_source_locator",
+      "rejected": true,
+      "reason": "source locator duplicated"
+    },
+    {
+      "case": "promoted_physical_validation",
+      "rejected": true,
+      "reason": "unsupported claim promoted:physical_model_validation"
+    },
+    {
+      "case": "admitted_causal_forecast",
+      "rejected": true,
+      "reason": "source use gate weakened"
+    },
+    {
+      "case": "invented_extreme_tail_rank",
+      "rejected": true,
+      "reason": "rank is not maximal supported index"
+    },
+    {
+      "case": "insufficient_sample_design",
+      "rejected": true,
+      "reason": "sample-size minimality changed"
+    },
+    {
+      "case": "omitted_model_tail",
+      "rejected": true,
+      "reason": "model tail matrix changed"
+    },
+    {
+      "case": "promoted_empirical_confidence",
+      "rejected": true,
+      "reason": "hypothetical confidence promoted to empirical"
+    }
+  ]
+}

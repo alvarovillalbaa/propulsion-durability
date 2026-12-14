@@ -1,0 +1,75 @@
+{
+  "status": "PASS",
+  "studies": ["ae05/crack-front-bow-drift/1.0.0", "ae05/crack-front-bow-drift-continuous/1.0.0"],
+  "source": {
+    "dataset": "https://data.mendeley.com/datasets/vbs8kbv9wt/2",
+    "doi": "10.17632/vbs8kbv9wt.2",
+    "licence": "CC BY 4.0",
+    "profiles": 24,
+    "specimens": 3,
+    "parent_strength_receipt_sha256": "4b3c94b561cbf38ceec2b350d53d44d198efe7af73923a812e47aaef4c34e978"
+  },
+  "primary": {
+    "absolute_equivalent_axial_bow_cap_mm": 4,
+    "independent_transverse_shift_radius_mm": 5,
+    "cycle_scale": 100000,
+    "continuous_lipschitz_slope_mm2_per_mm_bow": 33.75,
+    "rounded_common_bow_rates_mm2_per_cycle_scale": {"DEM_02": 0, "DEM_03": 231.57875679, "DEM_04": 151.51854919},
+    "rounded_independent_bow_rates_mm2_per_cycle_scale": {"DEM_02": 0, "DEM_03": 24.24562391, "DEM_04": 20.91158860},
+    "rounded_crossover_drift_mm_per_cycle_scale": {"DEM_02": 0, "DEM_03": 6.14320394, "DEM_04": 3.86983587},
+    "rounded_minimum_drift_admitting_rate_at_most_30": {"DEM_03": 5.97270390, "DEM_04": 3.60054961},
+    "rate_at_most_20_feasible_with_any_drift": {"DEM_03": false, "DEM_04": false},
+    "exact_whole_domain_envelopes": 6
+  },
+  "checks": {
+    "focused_tests_per_runtime": 4,
+    "focused_test_runtimes": ["3.11.16", "3.12.14"],
+    "independent_primary_audit": {
+      "cases": 72,
+      "pivots": 576,
+      "feasible_histories": 466,
+      "cycle_certificates": 543,
+      "exact_parent_controls": 6
+    },
+    "independent_continuous_audit": {
+      "matched_pivot_envelopes": 6,
+      "crossover_pivots": 48,
+      "parent_point_and_inverse_parities": 66
+    },
+    "isolated_study_export": {
+      "files": 88,
+      "logical_bytes": 2584730,
+      "byte_identical_replays": 2,
+      "independent_audits": 2,
+      "replay_runtime": "3.11.16",
+      "audit_runtime": "3.12.14",
+      "denial_probes": 5,
+      "tamper_refusals": 4
+    },
+    "native_unit_tests": 17,
+    "native_pilot_replay": {"forecasts": 840, "policy_slots": 216},
+    "native_main_replay": {"forecasts": 5040, "policy_slots": 1296},
+    "native_policy_v2_replay": 1296,
+    "native_analyses_and_contract_export": "PASS",
+    "native_independent_decimal_intervals": 100467,
+    "native_fnd01_envelopes": 15,
+    "native_fnd01_linked_bundle": "PASS",
+    "native_fnd01_tamper_refusals": 3,
+    "native_gitless_archive_commands_passed": 9,
+    "native_gitless_archive_socket_probe_refused": true,
+    "git_diff_check": "PASS"
+  },
+  "files_sha256": {
+    "successors/crack-front-bow-drift-v1/freeze.json": "138041ff08dd42b4ab55b1c9fcf6c8ea0594fc34739c8d19b259a416e10a0779",
+    "successors/crack-front-bow-drift-v1/results/first-attempt.json": "f52a52baaf39b2994f0cba6c47c071b8717e20ddb9be6ae9d98cbd268cbadbac",
+    "successors/crack-front-bow-drift-v1/results/study.json": "cd61ad5ae577da52b3bb74dc02519e32a8693399cdb461438640b85aa4de23b3",
+    "successors/crack-front-bow-drift-v1/results/audit.json": "a964e9f6de8efaa3972e01ccf7e642ce5f28c7883ecee7f8736f62eadc76f3d5",
+    "successors/crack-front-bow-drift-v1/continuous-v1/freeze.json": "19cd49d566c03bdd67dd2293da1bd02fead66e0818f1ceba2795a6be3619c1ff",
+    "successors/crack-front-bow-drift-v1/continuous-v1/results/first-attempt.json": "e851615063bbc07f2adb65611a6d53312eb849c2e3004d39761f0ce4973da62e",
+    "successors/crack-front-bow-drift-v1/continuous-v1/results/study.json": "b94d0001b18ba543f279f445933a1b3270ffd226315d34c12c11f532a1588265",
+    "successors/crack-front-bow-drift-v1/continuous-v1/results/audit.json": "8971a4416c61dcc9ae1efca5faab2ba84d16cbb61ccb3dee07f032fa531bebbb",
+    "successors/crack-front-bow-drift-v1/continuous-v1/results/export-manifest.json": "f51f80f61d2c523ee240dfff3e5aa2abc2821400a80901909a9db7ff5f3ee5a9",
+    "docs/results/2026/11-27/crack-front-bow-drift-findings.md": "2550de069f5b380fde277e5554131aa0e080447d6e6ebf5fcff824e2b6e7926d"
+  },
+  "scope": "Exact retrospective projected contrast in the archived GFRP fronts with authored axial and transverse error support. Actual temporal camera drift, crack kinetics between images, fracture-law calibration and transfer to propulsion hardware remain unresolved."
+}

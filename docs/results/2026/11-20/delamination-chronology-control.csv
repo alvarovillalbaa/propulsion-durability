@@ -1,0 +1,2 @@
+scope,cutoff_coordinate_mm,horizon_cycles,future_rate_1_mm_cycle,future_rate_2_mm_cycle,target_1_mm,target_2_mm,worst_case_point_error_lower_mm,actual_material_error_bound
+AUTHORED_CONTINUATIONS_ONLY,1/50,2000,1/10000,1/1000,11/50,101/50,9/10,False

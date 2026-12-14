@@ -1,0 +1,53 @@
+{
+  "0_1percent_quantile_lognormal_over_weibull": 1.9506803101585763,
+  "CSV_field_readbacks": 746,
+  "conditional_tail_coordinates": [
+    {
+      "empirical_tail_validation": false,
+      "failure_probability_exact": "1/1000",
+      "lognormal_cycles": "523887.044376431220654922568343211030864737965945178526565035",
+      "normal_quantile_binary64": "-3.090232306167813",
+      "weibull_cycles": "268566.326141797664781861810391955725936471406753244635011673"
+    },
+    {
+      "empirical_tail_validation": false,
+      "failure_probability_exact": "1/100",
+      "lognormal_cycles": "661059.423109849714772700302572926913107565587839478672155326",
+      "normal_quantile_binary64": "-2.3263478740408408",
+      "weibull_cycles": "481891.587503814759263300466122084363036380239894186786035952"
+    },
+    {
+      "empirical_tail_validation": false,
+      "failure_probability_exact": "1/20",
+      "lognormal_cycles": "813484.891688910410715365771166894173015792425464330938310826",
+      "normal_quantile_binary64": "-1.6448536269514722",
+      "weibull_cycles": "728326.877487473087222781295181162188096012994396756853298552"
+    },
+    {
+      "empirical_tail_validation": false,
+      "failure_probability_exact": "1/10",
+      "lognormal_cycles": "908628.304410777304558161854138681699520254646774988516782296",
+      "normal_quantile_binary64": "-1.2815515655446006",
+      "weibull_cycles": "874064.830128874576639752846380267263701425059936019445885309"
+    }
+  ],
+  "descriptive_AIC_weibull_minus_lognormal": -9.073196522335518,
+  "distinct_printed_values": 95,
+  "exact_rational_grouped_readback_predicates": 385,
+  "hypothetical_n_for_95percent_0_1percent_tail": 2995,
+  "hypothetical_rank_outcomes": {
+    "HYPOTHETICAL_RANK_SUPPORTED": 6,
+    "NO_POSITIVE_RANK_SUPPORT": 6
+  },
+  "hypothetical_sample_minimum_coverage_at_0_1percent": 0.09611264503340466,
+  "new_physical_tests": 0,
+  "new_untouched_holdout": false,
+  "physical_model_validation": false,
+  "qualified_material_or_component_life": false,
+  "raw_file_byte_authenticity_verified": false,
+  "reported_maximum_stress_MPa": 144.7899031565356,
+  "source_entries": 101,
+  "source_maximum_cycles": 2440000,
+  "source_minimum_cycles": 370000,
+  "status": "PASS"
+}

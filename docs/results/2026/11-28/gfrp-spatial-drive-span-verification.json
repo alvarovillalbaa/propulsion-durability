@@ -1,0 +1,61 @@
+{
+  "files_sha256": {
+    "docs/results/2026/11-28/gfrp-affine-registration-verification.json": "d11fa74f42088048bd09b92c9680d1994c1357d82abda063193076510ae9c20a",
+    "successors/gfrp-spatial-drive-span-v1/README.md": "bf6a9b5d93935a357bbbfa396ab828a7ef09247819990a09db5d4feb20056b28",
+    "successors/gfrp-spatial-drive-span-v1/audit_span.py": "29300115c604f6fd36909fa7d52c2a47ac69473af89f8db3d143fa4681ddc313",
+    "successors/gfrp-spatial-drive-span-v1/freeze.json": "fbf874061e39bd3a06a3c20d6e5a59bb737aea32ea65cc8db8459ea22b6afc9c",
+    "successors/gfrp-spatial-drive-span-v1/protocol.json": "5ded7029625d4cfcef89a5317baf9e7f6d09b16b1f2a123d74578b8d65ddd198",
+    "successors/gfrp-spatial-drive-span-v1/results/audit.json": "383eca02d451bf375d43d05fa84cbd64cc71f5882f942c454a3ab585932624b9",
+    "successors/gfrp-spatial-drive-span-v1/results/export-manifest.json": "8884e81fab46f3cd1e428fa88f4c363a03970c85b61d189d0d189211d02284ac",
+    "successors/gfrp-spatial-drive-span-v1/results/first-attempt.json": "53d5f4b23ae7d1aafa701214050e6ccd8b055a84e5a3781dd712e79b5f294733",
+    "successors/gfrp-spatial-drive-span-v1/results/study.json": "6ac1ef41f44a08eed5b67bf331dbfc27e0421c28e7cee43182e0dfd85b85f5e4",
+    "successors/gfrp-spatial-drive-span-v1/run_span.py": "661b7605693641bfa184053fd55ec6e7d912a737b2fb5ca0ae5c839e0ad0ff66"
+  },
+  "independent_audit": {
+    "contrast_event_values": 4081,
+    "independent_shift_intervals": 3,
+    "nominal_intervals": 7,
+    "primitive_rate_projections": 52,
+    "profile_ordinates_checked": 8588,
+    "shift_rectangles": 10,
+    "status": "PASS",
+    "strict_exclusions_at_registered_reading_allowance": 3,
+    "study_sha256": "6ac1ef41f44a08eed5b67bf331dbfc27e0421c28e7cee43182e0dfd85b85f5e4"
+  },
+  "isolated_replay": {
+    "copied_payload_bytes": 0,
+    "exact_audit": true,
+    "exact_replay": true,
+    "files": 197,
+    "logical_bytes": 10737115,
+    "probes_per_process": 5,
+    "python": "Python 3.11.16",
+    "status": "PASS"
+  },
+  "native_FND01_validation": {
+    "dependency_lock_matched": false,
+    "envelopes": 15,
+    "linked_bundle": "PASS",
+    "runtime": "Framework Python 3.11.8",
+    "status": "PASS",
+    "tamper_rejections": 3,
+    "versions": {
+      "jsonschema": "4.24.0",
+      "referencing": "0.30.2",
+      "jsonschema-specifications": "2023.7.1",
+      "attrs": "23.1.0",
+      "rpds-py": "0.10.4"
+    }
+  },
+  "native_python": "Python 3.12.14",
+  "native_verification": {
+    "head_gitless_export": "PASS",
+    "pilot_and_main_replay": "PASS",
+    "policy_analysis_export_checks": "PASS",
+    "scientific_verifier": "PASS",
+    "unit_tests": 17
+  },
+  "scope": "Preserved archive rate support and pre-edge front geometry with arbitrary spatial coupon coordinates, an affine reading model and authored shift and ordinate sensitivities.",
+  "status": "PASS",
+  "study": "ae05/gfrp-spatial-drive-span/1.0.0"
+}

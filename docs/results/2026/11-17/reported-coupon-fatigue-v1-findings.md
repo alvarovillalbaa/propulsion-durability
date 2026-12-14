@@ -1,0 +1,25 @@
+# Published coupon coordinates: orientation and regression direction
+
+The [new exploratory study](../../../../successors/reported-coupon-fatigue-v1/README.md) retains all 18 published 6061 stress/cycle rows from [NASA/TP-20260001601](https://ntrs.nasa.gov/citations/20260001601): ten axial and eight circumferential. Table 1 lists twenty specimens; the other two identities, outcomes and reasons remain unknown. The [audit](../../../../successors/reported-coupon-fatigue-v1/source-audit.md) records one visual transcription and an independent matching text transcription. These are published rounded coordinates, with unresolved mechanical stress semantics and no new laboratory measurements.
+
+The registered response is log reported stress, with x=ln(N/100000), equal weight per published row. Arithmetic uses Decimal60; the table below rounds derived values to six decimals for navigation, not measurement precision.
+
+| Descriptive fit | Axial exponent m | Circumferential exponent m | Log-stress SSE | Log-stress RMSE | Log-stress R2 |
+|---|---:|---:|---:|---:|---:|
+| Pooled | 0.137206 | 0.137206 | 0.120816 | 0.081927 | 0.842978 |
+| Common slope, orientation offset | 0.133352 | 0.133352 | 0.079465 | 0.066443 | 0.896721 |
+| Separate slopes | 0.119498 | 0.158195 | 0.067752 | 0.061351 | 0.911944 |
+
+RMSE is sqrt(SSE/18), without a degrees-of-freedom correction. Each R2 uses the same pooled total log-stress SST. Added parameters reduce training error by construction; this comparison establishes neither a physical winner nor a population orientation effect. Independent manufacturing replication is unestablished, and unknown reporting selection can change these relationships. No p-value, confidence interval, equivalence or allowable is supplied.
+
+Within the shared observed cycle range, 19,000–770,000 cycles, the common-slope circumferential/axial fitted reported-stress ratio is 0.907509. With separate slopes it is 0.969084 at 19,000 cycles, 0.908765 at 100,000 and 0.839744 at 770,000. These are ratios of fitted geometric central coordinates, not strength or life factors. Their model dependence remains visible; no extrapolation beyond the overlap is used for these comparisons.
+
+Regression direction also matters. Algebraic inversion of pooled stress-response OLS has slope -7.288290, while direct OLS of normalized log cycles on log reported stress has slope -6.143871. The pooled stress-response slope multiplied by the direct reverse-response slope is 0.842978, equal to pooled R2 rather than one. Neither is a validated life predictor.
+
+Three conditional common stress scalings (0.45, 0.55 and 1/0.55) preserve slopes, residuals, R2 and orientation ratios, while shifting the intercept. The largest recorded core invariant difference is 1.5e-57. This is arithmetic conditional on one shared multiplicative convention at fixed R. It does not resolve maximum/mean/amplitude identity or implement Goodman correction.
+
+The [first result](../../../../successors/reported-coupon-fatigue-v1/results/study.json) was captured once after the eight-file [freeze](../../../../successors/reported-coupon-fatigue-v1/freeze.json); no main attempt failed or was overwritten. Exact bytes replayed on Python 3.12 and 3.11. The [independent check](../../../../successors/reported-coupon-fatigue-v1/results/independent.json) imports no implementation and solves design-matrix normal equations at Decimal80. All 328 numerical comparisons passed absolute tolerance 1e-45; the largest difference was approximately 1.5e-57. Orthogonality, nested SSE, independent group SSE closure, response-direction identity, row identity and common scaling were checked. These tolerances describe numerical arithmetic, not empirical uncertainty.
+
+Fifteen authored unit tests passed on each interpreter; the checker passed 74 authored self-checks and 615 comparisons over four authored fixtures before the freeze. One initial strict-equality fixture failure is retained in [development events](reported-fatigue-development-events.json). The [native baseline](reported-fatigue-native-baseline.json) retains seventeen original tests, pilot/main and analysis replay, 100,467 accounting intervals, fifteen original FND envelopes and three original tamper refusals. The new artifact adds one FND envelope and three tamper refusals. Original hybrid/coverage failures and the original Python 3.11 replay failure retain their prior meanings.
+
+Qualified fatigue curve, physical Miner damage and remaining life remain null. Absolute transfer needs resolved stress semantics, the two missing outcomes and matched material/process/temperature/R/finish/local-stress/spectrum evidence. The existing blade adapter's 288.15 K reference differs from this campaign's nominal 70 F (294.261111... K). Neither shared alloy name nor this arithmetic closes those gates. Gitless source export remains pending: Storage Guard found 6.4 GiB free against a 30 GiB reserve. No install, new environment, hardware action, commit or publication occurred.

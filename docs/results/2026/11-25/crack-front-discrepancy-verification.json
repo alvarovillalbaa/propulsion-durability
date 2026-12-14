@@ -1,0 +1,62 @@
+{
+  "schema_version": "ae05/crack-front-discrepancy-verification/v1",
+  "study": "ae05/crack-front-discrepancy/1.0.0",
+  "status": "PASS",
+  "source": {
+    "doi": "10.17632/vbs8kbv9wt.2",
+    "license": "CC BY 4.0",
+    "parent_receipt_sha256": "5248b39abad6ef312c138d7ad2274418edb9fd63a2aa2c0a27a8fbf7a4f388a7",
+    "preserved_fold_roles": 16
+  },
+  "capture": {
+    "python": "3.12.14",
+    "freeze_sha256": "289d628e360e24c8ec50622e1f8b1242ed8db66961a43e868e2e22e4b91fb3af",
+    "frozen_files": 6
+  },
+  "counts": {
+    "source_bodies": 24,
+    "source_rows": 43640,
+    "cropped_segments": 42618,
+    "heldout_roles": 16,
+    "independent_error_corners": 248,
+    "tube_score_roles": 32
+  },
+  "independent_audit": {
+    "status": "PASS",
+    "source_rows": 43640,
+    "exact_optima_with_opposing_supporting_lines": 3,
+    "donor_profiles_audited": 16,
+    "heldout_minimum_radii_audited": 16
+  },
+  "isolated_replay": {
+    "python": "3.11.16",
+    "gitless_files": 56,
+    "gitless_bytes": 1883675,
+    "denied_socket_and_dns_probes": 2,
+    "byte_identical_study_and_first_attempt": true,
+    "focused_tests_per_interpreter": 4
+  },
+  "native": {
+    "unit_tests": 17,
+    "pilot_forecasts": 840,
+    "pilot_policies": 216,
+    "main_forecasts": 5040,
+    "main_policies": 1296,
+    "gitless_verification_commands": 9,
+    "expected_socket_refusal": 1,
+    "fnd_envelopes": 15,
+    "linked_bundle": "PASS",
+    "contract_tamper_rejections": 3
+  },
+  "integrity": {
+    "negative_controls": 2,
+    "git_diff_check": "PASS"
+  },
+  "scope": "Exact worst-case width for a modeled front class and fixed probe sites. Transfer tested on processed archival optical fronts in three GFRP demonstrators. Sensor, specimen and propulsion-hardware validation remain open.",
+  "sha256": {
+    "successors/crack-front-discrepancy-v1/freeze.json": "289d628e360e24c8ec50622e1f8b1242ed8db66961a43e868e2e22e4b91fb3af",
+    "successors/crack-front-discrepancy-v1/results/first-attempt.json": "befed8fdacc604bb93b5a2165f6cd04744314ef24cd2aa8e54136848c813db25",
+    "successors/crack-front-discrepancy-v1/results/study.json": "f98554841f2db1b681e3f28e1601ec4d103ee8979512756ccb5d56282d77328e",
+    "docs/results/2026/11-25/crack-front-discrepancy-findings.md": "36203739624f3d91d91cc2cf5deb8e0f6a710471091f5ad400f9fcc2e172aad0"
+  }
+}

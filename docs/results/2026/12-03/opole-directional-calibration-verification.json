@@ -1,0 +1,52 @@
+{
+  "byte_identical_replay": true,
+  "denial_probes_per_process": 6,
+  "files_sha256": {
+    "docs/results/2026/12-03/opole-programme-calibration-verification.json": "784401147706c6d890af2f2127767c45e80facfb93892a675353c3ccc48b4b17",
+    "successors/opole-directional-calibration-v1.0.1/README.md": "c4fd633217640b82f762cf3cf8430fd12db47a98867658477749f0800bf9d37b",
+    "successors/opole-directional-calibration-v1.0.1/deviation.json": "beeafbc9f8441e3a438407d123e46297b8b0313052c0aaed8bfe6ebfdd12d404",
+    "successors/opole-directional-calibration-v1.0.1/freeze.json": "c07776df296fbaa024fa72ef39eeb0e74af536d11b2c56e19f9df5c7ca648765",
+    "successors/opole-directional-calibration-v1.0.1/results/first-attempt.json": "ed34f6fef911f384ee6cfec6e94955b61a494b697be8a6a144016cf33da431e4",
+    "successors/opole-directional-calibration-v1.0.1/results/study.json": "7bc214bbea13212fe5f32ab371e2000664d538467d8a74acf193bcda8ddc0e50",
+    "successors/opole-directional-calibration-v1.0.1/run_normalized.py": "0b1e3adbef45ee414704646ca7c30e4dbe150e0ef9754c497c31eaeac2defa61",
+    "successors/opole-directional-calibration-v1/README.md": "243b101fabfdb84f3982ef8da5a6a43152a52a2fff129999f0ca1fc46209d8f5",
+    "successors/opole-directional-calibration-v1/audit_directional.py": "9d176fb2741556c69d592965400f20a68d8350d93f6efb0f33eacd2ee810c0df",
+    "successors/opole-directional-calibration-v1/freeze.json": "9d0ceb6c44a1679501b7c5adb466948e77838be2ffd6ed36ff0a82da564ba561",
+    "successors/opole-directional-calibration-v1/protocol.json": "425315ad793844c766f11e264b8c2297e648a1cc49bc428ca9706fbdc9689a19",
+    "successors/opole-directional-calibration-v1/results/capture-failure.json": "8462fa143a0bbebd619d3b42d308d39533179eeea7bd4dc630f3ca9d1aefd3c3",
+    "successors/opole-directional-calibration-v1/results/first-attempt.json": "8b3331dd522d4d6df0c56b0aab132bf96f5556b9bb9e479f1cd3ff53f365fb64",
+    "successors/opole-directional-calibration-v1/run_directional.py": "b148b9fd208df24d5519b63ee9fa34ccbb772455b14cb1a41bbe301bb6626f21",
+    "successors/opole-programme-calibration-v1/freeze.json": "ea2e2d352a39d281e390c7c5aedf29a4a4e38f304b1ef7646e9ec7225a529e71",
+    "successors/opole-programme-calibration-v1/results/study.json": "ffec4c95c7de7109cf2c40f4904150464c1a85355781c0891425cdcfc982df14",
+    "tools/verify_common_scale_export.py": "9e925a5fc9c3b3efbac63c40dbf4f03d326d5863175a914b11940370e2d25b7f",
+    "tools/verify_opole_directional_export.py": "146012739fbe637181e136e031225eec0f128b5065fc61752cb6b517cb930aaf"
+  },
+  "freeze_sha256": "c07776df296fbaa024fa72ef39eeb0e74af536d11b2c56e19f9df5c7ca648765",
+  "gitless": true,
+  "independent_audit": {
+    "counts": {
+      "calibration_row_assignments": 600,
+      "endpoint_calibration_certificates": 184,
+      "held_out_rows": 300,
+      "prediction_records": 600,
+      "programme_folds": 23,
+      "runouts": 14
+    },
+    "status": "PASS",
+    "study_sha256": "7bc214bbea13212fe5f32ab371e2000664d538467d8a74acf193bcda8ddc0e50"
+  },
+  "logical_source_bytes": 264792,
+  "payload_bytes_copied": 0,
+  "runtimes": {
+    "audit": "Python 3.12.14",
+    "replay": "Python 3.11.16"
+  },
+  "source_files": 18,
+  "status": "PASS",
+  "study_sha256": "7bc214bbea13212fe5f32ab371e2000664d538467d8a74acf193bcda8ddc0e50",
+  "temporary_export_removed": true,
+  "wrong_pin_controls": {
+    "audit": "study",
+    "replay": "freeze"
+  }
+}

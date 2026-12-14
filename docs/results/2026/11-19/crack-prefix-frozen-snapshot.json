@@ -1,0 +1,55 @@
+{
+  "files": {
+    "README.md": {
+      "bytes": 1295,
+      "mtime_ns": "1795076163761039916",
+      "sha256": "1501644ae30bdfdc88bc1b1f5c75529c095d351e7a53befe319b8ffc36ab4c68"
+    },
+    "audit.py": {
+      "bytes": 10199,
+      "mtime_ns": "1795076263658027103",
+      "sha256": "927b8f3affe00a4fbd2128c36feeb6a645b7f89e4917362e2d26b8966e59b6c4"
+    },
+    "freeze.json": {
+      "bytes": 1035,
+      "mtime_ns": "1795076264396714299",
+      "sha256": "bee824bc63fdb1cde2c248485e058d28016092150ff8703f3924f6bae045b870"
+    },
+    "model.py": {
+      "bytes": 4890,
+      "mtime_ns": "1795076029085981083",
+      "sha256": "2daf7e7c831259c184c2f8b2e68e04e8fc65c33c554f45f55bdb61b5a7a4a465"
+    },
+    "protocol.json": {
+      "bytes": 3930,
+      "mtime_ns": "1795076263603854754",
+      "sha256": "05e9268a608ec09fb5bead7ae03182081c93f5a55937bd5f444431ef79130323"
+    },
+    "record.py": {
+      "bytes": 1612,
+      "mtime_ns": "1795076029065116893",
+      "sha256": "ccd71965d9c94e635234f02f1f477c377befcc6e609e9785c4c8b13958e71e00"
+    },
+    "reference.md": {
+      "bytes": 3123,
+      "mtime_ns": "1795076163742264107",
+      "sha256": "baf6f33069d047adc71d6d6a85c92857045af7ca3b88261794f2f1ce428b1dd1"
+    },
+    "source-binding.json": {
+      "bytes": 1780,
+      "mtime_ns": "1795076264395207743",
+      "sha256": "ea413c5325adaa198cbfaeed17e275938506a9a23df18fa1a226833a19a96ae7"
+    },
+    "study.py": {
+      "bytes": 7103,
+      "mtime_ns": "1795076263636262082",
+      "sha256": "05328cf4a6085e39b11cc3a3c954c840214b675eacc78b7ef5b3879c6c0e0809"
+    },
+    "tests/test_prefix.py": {
+      "bytes": 4795,
+      "mtime_ns": "1795076263738484098",
+      "sha256": "cd9950fa5eaf5f874bf812719b44129cd0fdc9ae6d06574ece53468df43e9f66"
+    }
+  },
+  "freeze_sha256": "bee824bc63fdb1cde2c248485e058d28016092150ff8703f3924f6bae045b870"
+}
