@@ -1,0 +1,804 @@
+[
+  {
+    "source": "docs/results/2026/11-18/coupon-criterion-authored-controls-first.json",
+    "original_sha256": "19279bdd9be93db38c509f57b481de10a8ffb99fb242244c56d19b003b3ea19e",
+    "content": {
+      "status": "PASS",
+      "recorded_at": "2026-11-18T10:08:42.065302+00:00",
+      "commands": [
+        {
+          "argv": [
+            "{python312}",
+            "-B",
+            "-m",
+            "unittest",
+            "discover",
+            "-s",
+            "tests"
+          ],
+          "returncode": 0,
+          "stdout": "",
+          "stderr": "............\n----------------------------------------------------------------------\nRan 12 tests in 0.014s\n\nOK\n"
+        },
+        {
+          "argv": [
+            "{bin}/python3.11",
+            "-B",
+            "-m",
+            "unittest",
+            "discover",
+            "-s",
+            "tests"
+          ],
+          "returncode": 0,
+          "stdout": "",
+          "stderr": "............\n----------------------------------------------------------------------\nRan 12 tests in 0.013s\n\nOK\n"
+        }
+      ],
+      "main_capture_not_run": true
+    }
+  },
+  {
+    "source": "docs/results/2026/11-18/coupon-criterion-first-capture.json",
+    "original_sha256": "b30a298d0b6bd7a53caeadf3b55be776165ce6819039bf19b45d8fe76ee7674c",
+    "content": {
+      "argv": [
+        "{python312}",
+        "-B",
+        "audit.py",
+        "--capture",
+        "--freeze-sha256",
+        "6c5ded8c1a0dc44c47ab00448ec8af2c3f41972d70f0d069259a8655dd09c1f7"
+      ],
+      "freeze_sha256": "6c5ded8c1a0dc44c47ab00448ec8af2c3f41972d70f0d069259a8655dd09c1f7",
+      "prior_capture_existed": false,
+      "returncode": 0,
+      "schema_version": "coupon-criterion-first-capture/1.0.0",
+      "stderr": "",
+      "stdout": "{\"status\": \"complete\", \"evaluations\": 114, \"sha256\": \"79fe43abe8db9e66483707e712dbcbc643bed7dbbc77f0ce636cc8147926a462\"}\n"
+    }
+  },
+  {
+    "source": "docs/results/2026/11-18/coupon-criterion-native-checks.json",
+    "original_sha256": "6a3764b40ba3c68a212cee671177ea5ce3210897f05883bb2c962414d48e4378",
+    "content": {
+      "schema_version": "ae05-criterion-native-baseline/1.0.0",
+      "recorded_at": "2026-11-18T10:09:52.391915+00:00",
+      "status": "PASS",
+      "commands": [
+        {
+          "argv": [
+            "{python312}",
+            "-B",
+            "-m",
+            "unittest",
+            "discover",
+            "-s",
+            "tests/unit"
+          ],
+          "returncode": 0,
+          "stdout": "",
+          "stderr": ".................\n----------------------------------------------------------------------\nRan 17 tests in 0.321s\n\nOK\n"
+        },
+        {
+          "argv": [
+            "{python312}",
+            "-B",
+            "scripts/study.py",
+            "replay",
+            "pilot"
+          ],
+          "returncode": 0,
+          "stdout": "replay pilot 840 216\n",
+          "stderr": ""
+        },
+        {
+          "argv": [
+            "{python312}",
+            "-B",
+            "scripts/study.py",
+            "replay",
+            "main"
+          ],
+          "returncode": 0,
+          "stdout": "replay main 5040 1296\n",
+          "stderr": ""
+        },
+        {
+          "argv": [
+            "{python312}",
+            "-B",
+            "scripts/policy_v2.py",
+            "--check"
+          ],
+          "returncode": 0,
+          "stdout": "policy-v2 1296 reproduced\n",
+          "stderr": ""
+        },
+        {
+          "argv": [
+            "{python312}",
+            "-B",
+            "scripts/analyze.py",
+            "pilot",
+            "--check"
+          ],
+          "returncode": 0,
+          "stdout": "analysis pilot reproduced\n",
+          "stderr": ""
+        },
+        {
+          "argv": [
+            "{python312}",
+            "-B",
+            "scripts/analyze.py",
+            "main",
+            "--check"
+          ],
+          "returncode": 0,
+          "stdout": "analysis main reproduced\n",
+          "stderr": ""
+        },
+        {
+          "argv": [
+            "{python312}",
+            "-B",
+            "scripts/analyze_v2.py",
+            "--check"
+          ],
+          "returncode": 0,
+          "stdout": "analysis-v2 reproduced\n",
+          "stderr": ""
+        },
+        {
+          "argv": [
+            "{python312}",
+            "-B",
+            "scripts/verify.py"
+          ],
+          "returncode": 0,
+          "stdout": "{\n  \"pilot\": {\n    \"units\": 36,\n    \"forecast_slots\": 840,\n    \"decimal_intervals\": 6393,\n    \"maximum_normalized_residual\": 4.291565952542002e-11,\n    \"status_counts\": {\n      \"predicted\": 240,\n      \"abstain\": 600\n    }\n  },\n  \"main\": {\n    \"units\": 96,\n    \"forecast_slots\": 5040,\n    \"decimal_intervals\": 16314,\n    \"maximum_normalized_residual\": 8.188474784456127e-11,\n    \"status_counts\": {\n      \"predicted\": 1440,\n      \"abstain\": 3600\n    }\n  },\n  \"policy_v2\": {\n    \"policy_slots\": 1296,\n    \"decimal_intervals\": 77760,\n    \"maximum_normalized_residual\": 5.855304233155527e-14,\n    \"maximum_absolute_residual_J\": 8.860665199196124e-10,\n    \"normalizer\": \"maximum gross heat flow per interval, minimum 1 J\",\n    \"cutoff_state_continuity\": \"PASS\"\n  },\n  \"pilot_main_disjoint\": true,\n  \"source_snapshots\": \"digest PASS\",\n  \"provider_calls\": 0,\n  \"spend_EUR\": 0,\n  \"physical_validation\": false\n}\n",
+          "stderr": ""
+        },
+        {
+          "argv": [
+            "{python312}",
+            "-B",
+            "scripts/check_contracts.py",
+            "--contracts-repo",
+            "../research-contracts"
+          ],
+          "returncode": 0,
+          "stdout": "{\n  \"envelopes\": 15,\n  \"linked_bundle\": \"PASS\",\n  \"tamper_rejections\": 3,\n  \"fresh_installation\": false\n}\n",
+          "stderr": ""
+        }
+      ],
+      "gitless_source_export": "NOT_EXECUTED_storage_guard_failed_14.3_GiB_free_34_required",
+      "fresh_installation": false,
+      "physical_validation": false,
+      "native_negative_results_unchanged": true
+    }
+  },
+  {
+    "source": "docs/results/2026/11-18/coupon-criterion-replays.json",
+    "original_sha256": "19072b7462f1fe5104ab1c05c6a60f3919bc6f71ffb096a99ecf1660e965a19a",
+    "content": {
+      "status": "PASS",
+      "commands": [
+        {
+          "argv": [
+            "{python312}",
+            "-B",
+            "independent_check.py"
+          ],
+          "returncode": 0,
+          "stdout": "{\n  \"absolute_tolerance\": \"1e-45\",\n  \"analysis_code_imported\": false,\n  \"maximum_absolute_difference\": \"5.508044855367181861919E-53\",\n  \"numeric_comparisons\": 684,\n  \"physical_validation\": false,\n  \"precision\": 80,\n  \"status\": \"PASS\",\n  \"support_comparisons\": 342,\n  \"threshold_comparisons\": 114\n}\n",
+          "stderr": ""
+        },
+        {
+          "argv": [
+            "{python312}",
+            "-B",
+            "audit.py",
+            "--check",
+            "--freeze-sha256",
+            "6c5ded8c1a0dc44c47ab00448ec8af2c3f41972d70f0d069259a8655dd09c1f7"
+          ],
+          "returncode": 0,
+          "stdout": "{\"status\": \"complete\", \"evaluations\": 114, \"sha256\": \"79fe43abe8db9e66483707e712dbcbc643bed7dbbc77f0ce636cc8147926a462\"}\n",
+          "stderr": ""
+        },
+        {
+          "argv": [
+            "{python312}",
+            "-B",
+            "independent_check.py",
+            "--check"
+          ],
+          "returncode": 0,
+          "stdout": "{\n  \"absolute_tolerance\": \"1e-45\",\n  \"analysis_code_imported\": false,\n  \"maximum_absolute_difference\": \"5.508044855367181861919E-53\",\n  \"numeric_comparisons\": 684,\n  \"physical_validation\": false,\n  \"precision\": 80,\n  \"status\": \"PASS\",\n  \"support_comparisons\": 342,\n  \"threshold_comparisons\": 114\n}\n",
+          "stderr": ""
+        },
+        {
+          "argv": [
+            "{bin}/python3.11",
+            "-B",
+            "audit.py",
+            "--check",
+            "--freeze-sha256",
+            "6c5ded8c1a0dc44c47ab00448ec8af2c3f41972d70f0d069259a8655dd09c1f7"
+          ],
+          "returncode": 0,
+          "stdout": "{\"status\": \"complete\", \"evaluations\": 114, \"sha256\": \"79fe43abe8db9e66483707e712dbcbc643bed7dbbc77f0ce636cc8147926a462\"}\n",
+          "stderr": ""
+        },
+        {
+          "argv": [
+            "{bin}/python3.11",
+            "-B",
+            "independent_check.py",
+            "--check"
+          ],
+          "returncode": 0,
+          "stdout": "{\n  \"absolute_tolerance\": \"1e-45\",\n  \"analysis_code_imported\": false,\n  \"maximum_absolute_difference\": \"5.508044855367181861919E-53\",\n  \"numeric_comparisons\": 684,\n  \"physical_validation\": false,\n  \"precision\": 80,\n  \"status\": \"PASS\",\n  \"support_comparisons\": 342,\n  \"threshold_comparisons\": 114\n}\n",
+          "stderr": ""
+        }
+      ],
+      "freeze_sha256": "6c5ded8c1a0dc44c47ab00448ec8af2c3f41972d70f0d069259a8655dd09c1f7",
+      "exact_byte_replays": 4,
+      "result_sha256": "79fe43abe8db9e66483707e712dbcbc643bed7dbbc77f0ce636cc8147926a462"
+    }
+  },
+  {
+    "source": "docs/results/2026/11-18/coupon-stress-semantics-contract-checks.json",
+    "original_sha256": "a49427e14325475e76defdcfc7a677227b81c32b10f65908db0594b63e19a6c8",
+    "content": {
+      "status": "PASS",
+      "FND01_envelopes": 2,
+      "integrity_refusals": [
+        {
+          "probe": "wrong_hash",
+          "errors": [
+            {
+              "code": "payload.digest",
+              "path": "/payload_path",
+              "message": "SHA-256 differs from the referenced raw bytes"
+            }
+          ]
+        },
+        {
+          "probe": "escape",
+          "errors": [
+            {
+              "code": "path.unauthorized",
+              "path": "/payload_path",
+              "message": "Only plain relative paths without traversal or URI syntax are allowed"
+            }
+          ]
+        },
+        {
+          "probe": "missing_payload",
+          "errors": [
+            {
+              "code": "path.unauthorized",
+              "path": "/payload_path",
+              "message": "[Errno 2] No such file or directory: '{workspace}/propulsion-durability/successors/stress-load-identifiability-v1/results/missing.json'"
+            }
+          ]
+        }
+      ],
+      "existing_validator_and_runtime_only": true
+    }
+  },
+  {
+    "source": "docs/results/2026/11-18/coupon-stress-semantics-development-checks.json",
+    "original_sha256": "8b79ffe1f5c2a678ae589d33fb999e58c47c52aab8780d8c9e4148d69c265771",
+    "content": {
+      "status": "PASS",
+      "stage": "pre-freeze",
+      "checks": [
+        {
+          "command": [
+            "{python312}",
+            "-B",
+            "-m",
+            "unittest",
+            "discover",
+            "-s",
+            "successors/stress-load-identifiability-v1/tests/unit",
+            "-v"
+          ],
+          "exit_code": 0,
+          "stdout": "",
+          "stderr": "test_ambiguity_witness_admitted_by_both (test_mechanics.MechanicsControls.test_ambiguity_witness_admitted_by_both) ... ok\ntest_common_stress_scale_preserves_critical_relative_error (test_mechanics.MechanicsControls.test_common_stress_scale_preserves_critical_relative_error) ... ok\ntest_force_mean_range_and_ratio_identities (test_mechanics.MechanicsControls.test_force_mean_range_and_ratio_identities) ... ok\ntest_grip_area_doubles_forces (test_mechanics.MechanicsControls.test_grip_area_doubles_forces) ... ok\ntest_initial_overlap_has_no_zero_error_guarantee (test_mechanics.MechanicsControls.test_initial_overlap_has_no_zero_error_guarantee) ... ok\ntest_invalid_domains_refused (test_mechanics.MechanicsControls.test_invalid_domains_refused) ... ok\ntest_known_gauge_separation_tenth (test_mechanics.MechanicsControls.test_known_gauge_separation_tenth) ... ok\ntest_lbf_conversion_exact (test_mechanics.MechanicsControls.test_lbf_conversion_exact) ... ok\ntest_mean_and_amplitude_to_peak (test_mechanics.MechanicsControls.test_mean_and_amplitude_to_peak) ... ok\ntest_nominal_geometry_and_peak_force (test_mechanics.MechanicsControls.test_nominal_geometry_and_peak_force) ... ok\ntest_rounding_and_area_error_widen_and_reduce_separation (test_mechanics.MechanicsControls.test_rounding_and_area_error_widen_and_reduce_separation) ... ok\ntest_two_sections_separation_twenty_first (test_mechanics.MechanicsControls.test_two_sections_separation_twenty_first) ... ok\n\n----------------------------------------------------------------------\nRan 12 tests in 0.005s\n\nOK\n"
+        },
+        {
+          "command": [
+            "{bin}/python3.11",
+            "-B",
+            "-m",
+            "unittest",
+            "discover",
+            "-s",
+            "successors/stress-load-identifiability-v1/tests/unit",
+            "-v"
+          ],
+          "exit_code": 0,
+          "stdout": "",
+          "stderr": "test_ambiguity_witness_admitted_by_both (test_mechanics.MechanicsControls.test_ambiguity_witness_admitted_by_both) ... ok\ntest_common_stress_scale_preserves_critical_relative_error (test_mechanics.MechanicsControls.test_common_stress_scale_preserves_critical_relative_error) ... ok\ntest_force_mean_range_and_ratio_identities (test_mechanics.MechanicsControls.test_force_mean_range_and_ratio_identities) ... ok\ntest_grip_area_doubles_forces (test_mechanics.MechanicsControls.test_grip_area_doubles_forces) ... ok\ntest_initial_overlap_has_no_zero_error_guarantee (test_mechanics.MechanicsControls.test_initial_overlap_has_no_zero_error_guarantee) ... ok\ntest_invalid_domains_refused (test_mechanics.MechanicsControls.test_invalid_domains_refused) ... ok\ntest_known_gauge_separation_tenth (test_mechanics.MechanicsControls.test_known_gauge_separation_tenth) ... ok\ntest_lbf_conversion_exact (test_mechanics.MechanicsControls.test_lbf_conversion_exact) ... ok\ntest_mean_and_amplitude_to_peak (test_mechanics.MechanicsControls.test_mean_and_amplitude_to_peak) ... ok\ntest_nominal_geometry_and_peak_force (test_mechanics.MechanicsControls.test_nominal_geometry_and_peak_force) ... ok\ntest_rounding_and_area_error_widen_and_reduce_separation (test_mechanics.MechanicsControls.test_rounding_and_area_error_widen_and_reduce_separation) ... ok\ntest_two_sections_separation_twenty_first (test_mechanics.MechanicsControls.test_two_sections_separation_twenty_first) ... ok\n\n----------------------------------------------------------------------\nRan 12 tests in 0.005s\n\nOK\n"
+        }
+      ],
+      "authored_units_per_runtime": 12,
+      "new_source_matrix_computed": false
+    }
+  },
+  {
+    "source": "docs/results/2026/11-18/coupon-stress-semantics-first-audit-command.json",
+    "original_sha256": "220b8697db9931d8709943e307db9c6e75197bedd6417988f58bd0d7c3dbf762",
+    "content": {
+      "command": [
+        "{python312}",
+        "-B",
+        "successors/stress-load-identifiability-v1/study.py",
+        "audit",
+        "--freeze-sha256",
+        "19b3e39df9d152a328411e4ff75662e46287564d097e9299f964b6a23d9aee16",
+        "--study-sha256",
+        "ba1c70b5b369319ff2c57f20cd51abb3cc84ec3608dc2200dc71beca8dc13d75"
+      ],
+      "exit_code": 0,
+      "elapsed_s": 0.1196546249993844,
+      "stdout": "{\"status\": \"PASS\", \"file\": \"independent.json\", \"sha256\": \"19ad08bfd759bdeac5e26dda627a06e6cf79062c5111f74abc7dfa49183e273e\"}\n",
+      "stderr": ""
+    }
+  },
+  {
+    "source": "docs/results/2026/11-18/coupon-stress-semantics-first-capture-command.json",
+    "original_sha256": "eec756cc7ee90722e739f4e03d8bb47ea50f5ba3df7f7a7cb843f7962c655020",
+    "content": {
+      "command": [
+        "{python312}",
+        "-B",
+        "successors/stress-load-identifiability-v1/study.py",
+        "capture",
+        "--freeze-sha256",
+        "19b3e39df9d152a328411e4ff75662e46287564d097e9299f964b6a23d9aee16"
+      ],
+      "exit_code": 0,
+      "elapsed_s": 0.1633867500058841,
+      "stdout": "{\"status\": \"PASS\", \"file\": \"study.json\", \"sha256\": \"ba1c70b5b369319ff2c57f20cd51abb3cc84ec3608dc2200dc71beca8dc13d75\"}\n",
+      "stderr": ""
+    }
+  },
+  {
+    "source": "docs/results/2026/11-18/coupon-stress-semantics-native-checks.json",
+    "original_sha256": "d0e0023ba92cbe3e7408a4faf610ea7496a0f16480414e2a88bbdbae9530d517",
+    "content": {
+      "status": "PASS",
+      "checks": [
+        {
+          "command": [
+            "{python312}",
+            "-B",
+            "-m",
+            "unittest",
+            "discover",
+            "-s",
+            "tests/unit"
+          ],
+          "exit_code": 0,
+          "elapsed_s": 0.47192737499426585,
+          "stdout": "",
+          "stderr": ".................\n----------------------------------------------------------------------\nRan 17 tests in 0.281s\n\nOK\n"
+        },
+        {
+          "command": [
+            "{python312}",
+            "-B",
+            "scripts/study.py",
+            "replay",
+            "pilot"
+          ],
+          "exit_code": 0,
+          "elapsed_s": 0.5726999159960542,
+          "stdout": "replay pilot 840 216\n",
+          "stderr": ""
+        },
+        {
+          "command": [
+            "{python312}",
+            "-B",
+            "scripts/study.py",
+            "replay",
+            "main"
+          ],
+          "exit_code": 0,
+          "elapsed_s": 3.55127879200154,
+          "stdout": "replay main 5040 1296\n",
+          "stderr": ""
+        },
+        {
+          "command": [
+            "{python312}",
+            "-B",
+            "scripts/policy_v2.py",
+            "--check"
+          ],
+          "exit_code": 0,
+          "elapsed_s": 4.173933708996628,
+          "stdout": "policy-v2 1296 reproduced\n",
+          "stderr": ""
+        },
+        {
+          "command": [
+            "{python312}",
+            "-B",
+            "scripts/analyze.py",
+            "pilot",
+            "--check"
+          ],
+          "exit_code": 0,
+          "elapsed_s": 0.33826854098879267,
+          "stdout": "analysis pilot reproduced\n",
+          "stderr": ""
+        },
+        {
+          "command": [
+            "{python312}",
+            "-B",
+            "scripts/analyze.py",
+            "main",
+            "--check"
+          ],
+          "exit_code": 0,
+          "elapsed_s": 0.9032992080028635,
+          "stdout": "analysis main reproduced\n",
+          "stderr": ""
+        },
+        {
+          "command": [
+            "{python312}",
+            "-B",
+            "scripts/analyze_v2.py",
+            "--check"
+          ],
+          "exit_code": 0,
+          "elapsed_s": 0.8564942910015816,
+          "stdout": "analysis-v2 reproduced\n",
+          "stderr": ""
+        },
+        {
+          "command": [
+            "{python312}",
+            "-B",
+            "scripts/export.py",
+            "--check"
+          ],
+          "exit_code": 0,
+          "elapsed_s": 0.8012232080072863,
+          "stdout": "FND-01 handoffs reproduced\n",
+          "stderr": ""
+        },
+        {
+          "command": [
+            "{python312}",
+            "-B",
+            "scripts/verify.py"
+          ],
+          "exit_code": 0,
+          "elapsed_s": 2.803346999993664,
+          "stdout": "{\n  \"pilot\": {\n    \"units\": 36,\n    \"forecast_slots\": 840,\n    \"decimal_intervals\": 6393,\n    \"maximum_normalized_residual\": 4.291565952542002e-11,\n    \"status_counts\": {\n      \"predicted\": 240,\n      \"abstain\": 600\n    }\n  },\n  \"main\": {\n    \"units\": 96,\n    \"forecast_slots\": 5040,\n    \"decimal_intervals\": 16314,\n    \"maximum_normalized_residual\": 8.188474784456127e-11,\n    \"status_counts\": {\n      \"predicted\": 1440,\n      \"abstain\": 3600\n    }\n  },\n  \"policy_v2\": {\n    \"policy_slots\": 1296,\n    \"decimal_intervals\": 77760,\n    \"maximum_normalized_residual\": 5.855304233155527e-14,\n    \"maximum_absolute_residual_J\": 8.860665199196124e-10,\n    \"normalizer\": \"maximum gross heat flow per interval, minimum 1 J\",\n    \"cutoff_state_continuity\": \"PASS\"\n  },\n  \"pilot_main_disjoint\": true,\n  \"source_snapshots\": \"digest PASS\",\n  \"provider_calls\": 0,\n  \"spend_EUR\": 0,\n  \"physical_validation\": false\n}\n",
+          "stderr": ""
+        },
+        {
+          "command": [
+            "{python312}",
+            "-B",
+            "scripts/check_contracts.py",
+            "--contracts-repo",
+            "../research-contracts"
+          ],
+          "exit_code": 0,
+          "elapsed_s": 0.3966222909948556,
+          "stdout": "{\n  \"envelopes\": 15,\n  \"linked_bundle\": \"PASS\",\n  \"tamper_rejections\": 3,\n  \"fresh_installation\": false\n}\n",
+          "stderr": ""
+        }
+      ],
+      "source_export_or_fresh_install": "NOT_EXECUTED_storage_guard_failed",
+      "original_native_python311_failure_not_waived": true
+    }
+  },
+  {
+    "source": "docs/results/2026/11-18/coupon-stress-semantics-replay-python312.json",
+    "original_sha256": "96206f5272bf54e7648a994a74770ba75af492b7b8442949f0030119c027f655",
+    "content": {
+      "status": "PASS",
+      "checks": [
+        {
+          "command": [
+            "{python312}",
+            "-B",
+            "successors/stress-load-identifiability-v1/study.py",
+            "replay",
+            "--freeze-sha256",
+            "19b3e39df9d152a328411e4ff75662e46287564d097e9299f964b6a23d9aee16",
+            "--study-sha256",
+            "ba1c70b5b369319ff2c57f20cd51abb3cc84ec3608dc2200dc71beca8dc13d75",
+            "--audit-sha256",
+            "19ad08bfd759bdeac5e26dda627a06e6cf79062c5111f74abc7dfa49183e273e"
+          ],
+          "exit_code": 0,
+          "stdout": "{\"status\": \"PASS\", \"file\": \"study.json\", \"sha256\": \"ba1c70b5b369319ff2c57f20cd51abb3cc84ec3608dc2200dc71beca8dc13d75\"}\n",
+          "stderr": ""
+        },
+        {
+          "command": [
+            "{python312}",
+            "-B",
+            "successors/stress-load-identifiability-v1/study.py",
+            "audit-replay",
+            "--freeze-sha256",
+            "19b3e39df9d152a328411e4ff75662e46287564d097e9299f964b6a23d9aee16",
+            "--study-sha256",
+            "ba1c70b5b369319ff2c57f20cd51abb3cc84ec3608dc2200dc71beca8dc13d75",
+            "--audit-sha256",
+            "19ad08bfd759bdeac5e26dda627a06e6cf79062c5111f74abc7dfa49183e273e"
+          ],
+          "exit_code": 0,
+          "stdout": "{\"status\": \"PASS\", \"file\": \"independent.json\", \"sha256\": \"19ad08bfd759bdeac5e26dda627a06e6cf79062c5111f74abc7dfa49183e273e\"}\n",
+          "stderr": ""
+        }
+      ]
+    }
+  },
+  {
+    "source": "docs/results/2026/11-18/nist-fatigue-tail-closure-checks.json",
+    "original_sha256": "fcbf240533113052cfd268d9dc2894b105202457604ad964ae107e419b934bbb",
+    "content": {
+      "status": "PASS",
+      "checks": [
+        {
+          "command": [
+            "{python312}",
+            "-B",
+            "successors/nist-fatigue-tail-v1/analysis.py",
+            "--check"
+          ],
+          "returncode": 0,
+          "stdout": "{\"status\": \"PASS\", \"source_entries\": 101, \"distinct_printed_values\": 95, \"reported_maximum_stress_MPa\": 144.7899031565356, \"source_minimum_cycles\": 370000, \"source_maximum_cycles\": 2440000, \"descriptive_AIC_weibull_minus_lognormal\": -9.073196522335518, \"0_1percent_quantile_lognormal_over_weibull\": 1.9506803101585763, \"hypothetical_sample_minimum_coverage_at_0_1percent\": 0.09611264503340466, \"hypothetical_n_for_95percent_0_1percent_tail\": 2995, \"hypothetical_rank_outcomes\": {\"NO_POSITIVE_RANK_SUPPORT\": 6, \"HYPOTHETICAL_RANK_SUPPORTED\": 6}, \"exact_rational_grouped_readback_predicates\": 385, \"new_physical_tests\": 0, \"new_untouched_holdout\": false, \"raw_file_byte_authenticity_verified\": false, \"physical_model_validation\": false, \"qualified_material_or_component_life\": false, \"CSV_field_readbacks\": 746}\n",
+          "stderr": ""
+        },
+        {
+          "command": [
+            "{bin}/python3.11",
+            "-B",
+            "successors/nist-fatigue-tail-v1/analysis.py",
+            "--check"
+          ],
+          "returncode": 0,
+          "stdout": "{\"status\": \"PASS\", \"source_entries\": 101, \"distinct_printed_values\": 95, \"reported_maximum_stress_MPa\": 144.7899031565356, \"source_minimum_cycles\": 370000, \"source_maximum_cycles\": 2440000, \"descriptive_AIC_weibull_minus_lognormal\": -9.073196522335518, \"0_1percent_quantile_lognormal_over_weibull\": 1.9506803101585763, \"hypothetical_sample_minimum_coverage_at_0_1percent\": 0.09611264503340466, \"hypothetical_n_for_95percent_0_1percent_tail\": 2995, \"hypothetical_rank_outcomes\": {\"NO_POSITIVE_RANK_SUPPORT\": 6, \"HYPOTHETICAL_RANK_SUPPORTED\": 6}, \"exact_rational_grouped_readback_predicates\": 385, \"new_physical_tests\": 0, \"new_untouched_holdout\": false, \"raw_file_byte_authenticity_verified\": false, \"physical_model_validation\": false, \"qualified_material_or_component_life\": false, \"CSV_field_readbacks\": 746}\n",
+          "stderr": ""
+        },
+        {
+          "command": [
+            "git",
+            "diff",
+            "--check"
+          ],
+          "returncode": 0,
+          "stdout": "",
+          "stderr": ""
+        }
+      ],
+      "prior_owner_non_navigation_sha256_bytes_mtime_preserved": 181,
+      "frozen_new_source_and_owner_contract_reopened": true,
+      "new_text_files_without_trailing_whitespace": 39
+    }
+  },
+  {
+    "source": "docs/results/2026/11-18/nist-fatigue-tail-development-checks.json",
+    "original_sha256": "679022fa80dd6e94d55fe23f138e9b9c239e5e138ca9e5f8676a00827c42ce9b",
+    "content": {
+      "status": "PASS",
+      "checks": [
+        {
+          "command": [
+            "{python312}",
+            "-B",
+            "-m",
+            "unittest",
+            "discover",
+            "-s",
+            "successors/nist-fatigue-tail-v1/tests/unit",
+            "-v"
+          ],
+          "returncode": 0,
+          "stdout": "",
+          "stderr": "test_ambient_context_cannot_change_fit (test_tails.T2TailControls.test_ambient_context_cannot_change_fit) ... ok\ntest_degenerate_or_nonfinite_data (test_tails.T2TailControls.test_degenerate_or_nonfinite_data) ... ok\ntest_exact_binomial (test_tails.T2TailControls.test_exact_binomial) ... ok\ntest_forecast_and_transfer_use_blocked (test_tails.T2TailControls.test_forecast_and_transfer_use_blocked) ... ok\ntest_independent_binomial_dp (test_tails.T2TailControls.test_independent_binomial_dp) ... ok\ntest_independent_fits (test_tails.T2TailControls.test_independent_fits) ... ok\ntest_independent_quantiles (test_tails.T2TailControls.test_independent_quantiles) ... ok\ntest_lognormal_geometric_control (test_tails.T2TailControls.test_lognormal_geometric_control) ... ok\ntest_malformed_table_refused (test_tails.T2TailControls.test_malformed_table_refused) ... ok\ntest_only_descriptive_purpose_admitted (test_tails.T2TailControls.test_only_descriptive_purpose_admitted) ... ok\ntest_parsed_ties_remain_records (test_tails.T2TailControls.test_parsed_ties_remain_records) ... ok\ntest_pi_analytic_control (test_tails.T2TailControls.test_pi_analytic_control) ... ok\ntest_sample_size_minimality (test_tails.T2TailControls.test_sample_size_minimality) ... ok\ntest_score_root (test_tails.T2TailControls.test_score_root) ... ok\ntest_small_n_cannot_support_extreme_tail (test_tails.T2TailControls.test_small_n_cannot_support_extreme_tail) ... ok\ntest_tail_quantile_order (test_tails.T2TailControls.test_tail_quantile_order) ... ok\ntest_tier (test_tails.T2TailControls.test_tier) ... ok\ntest_time_unit_covariance (test_tails.T2TailControls.test_time_unit_covariance) ... ok\n\n----------------------------------------------------------------------\nRan 18 tests in 0.268s\n\nOK\n"
+        },
+        {
+          "command": [
+            "{bin}/python3.11",
+            "-B",
+            "-m",
+            "unittest",
+            "discover",
+            "-s",
+            "successors/nist-fatigue-tail-v1/tests/unit",
+            "-v"
+          ],
+          "returncode": 0,
+          "stdout": "",
+          "stderr": "test_ambient_context_cannot_change_fit (test_tails.T2TailControls.test_ambient_context_cannot_change_fit) ... ok\ntest_degenerate_or_nonfinite_data (test_tails.T2TailControls.test_degenerate_or_nonfinite_data) ... ok\ntest_exact_binomial (test_tails.T2TailControls.test_exact_binomial) ... ok\ntest_forecast_and_transfer_use_blocked (test_tails.T2TailControls.test_forecast_and_transfer_use_blocked) ... ok\ntest_independent_binomial_dp (test_tails.T2TailControls.test_independent_binomial_dp) ... ok\ntest_independent_fits (test_tails.T2TailControls.test_independent_fits) ... ok\ntest_independent_quantiles (test_tails.T2TailControls.test_independent_quantiles) ... ok\ntest_lognormal_geometric_control (test_tails.T2TailControls.test_lognormal_geometric_control) ... ok\ntest_malformed_table_refused (test_tails.T2TailControls.test_malformed_table_refused) ... ok\ntest_only_descriptive_purpose_admitted (test_tails.T2TailControls.test_only_descriptive_purpose_admitted) ... ok\ntest_parsed_ties_remain_records (test_tails.T2TailControls.test_parsed_ties_remain_records) ... ok\ntest_pi_analytic_control (test_tails.T2TailControls.test_pi_analytic_control) ... ok\ntest_sample_size_minimality (test_tails.T2TailControls.test_sample_size_minimality) ... ok\ntest_score_root (test_tails.T2TailControls.test_score_root) ... ok\ntest_small_n_cannot_support_extreme_tail (test_tails.T2TailControls.test_small_n_cannot_support_extreme_tail) ... ok\ntest_tail_quantile_order (test_tails.T2TailControls.test_tail_quantile_order) ... ok\ntest_tier (test_tails.T2TailControls.test_tier) ... ok\ntest_time_unit_covariance (test_tails.T2TailControls.test_time_unit_covariance) ... ok\n\n----------------------------------------------------------------------\nRan 18 tests in 0.267s\n\nOK\n"
+        }
+      ]
+    }
+  },
+  {
+    "source": "docs/results/2026/11-18/nist-fatigue-tail-first-audit-command.json",
+    "original_sha256": "9216a764f106e15c405f98edc9a7f76544d84e9831604c2bbc38865d1cd778d2",
+    "content": {
+      "command": [
+        "{python312}",
+        "-B",
+        "successors/nist-fatigue-tail-v1/study.py",
+        "audit",
+        "--freeze-sha256",
+        "05ce8b858ac511b5fa4909a119ccd140270aa8302638c469fc383819bfdc0693",
+        "--study-sha256",
+        "6b6c95672c5ab6f771467f79a569a9576bb6acbad07511993d5db9d4e947289e"
+      ],
+      "started_at": "2026-11-18T16:11:55.222817+00:00",
+      "finished_at": "2026-11-18T16:11:56.617698+00:00",
+      "returncode": 0,
+      "stdout": "{\"status\": \"PASS\", \"file\": \"independent.json\", \"sha256\": \"82f34855cb111da8fcd1b133b043b728aa235f3a434f5341004248a4249ffb3a\"}\n",
+      "stderr": ""
+    }
+  },
+  {
+    "source": "docs/results/2026/11-18/nist-fatigue-tail-first-capture-command.json",
+    "original_sha256": "2017b3eb6a31f15fbcb0f6f828c03aaecb9ab504a84f2a8776416853b52b910d",
+    "content": {
+      "command": [
+        "{python312}",
+        "-B",
+        "successors/nist-fatigue-tail-v1/study.py",
+        "capture",
+        "--freeze-sha256",
+        "05ce8b858ac511b5fa4909a119ccd140270aa8302638c469fc383819bfdc0693"
+      ],
+      "started_at": "2026-11-18T16:11:54.249459+00:00",
+      "finished_at": "2026-11-18T16:11:55.222453+00:00",
+      "returncode": 0,
+      "stdout": "{\"status\": \"PASS\", \"file\": \"study.json\", \"sha256\": \"6b6c95672c5ab6f771467f79a569a9576bb6acbad07511993d5db9d4e947289e\"}\n",
+      "stderr": ""
+    }
+  },
+  {
+    "source": "docs/results/2026/11-18/nist-fatigue-tail-native-checks.json",
+    "original_sha256": "2cdb182d02a16572a2ed6d43c90e486f6253c08ce23e68ba2c9ed3c68564e5a1",
+    "content": {
+      "status": "PASS",
+      "checks": [
+        {
+          "command": [
+            "{python312}",
+            "-B",
+            "-m",
+            "unittest",
+            "discover",
+            "-s",
+            "tests/unit"
+          ],
+          "returncode": 0,
+          "stdout": "",
+          "stderr": ".................\n----------------------------------------------------------------------\nRan 17 tests in 0.569s\n\nOK\n"
+        },
+        {
+          "command": [
+            "{python312}",
+            "-B",
+            "scripts/study.py",
+            "replay",
+            "pilot"
+          ],
+          "returncode": 0,
+          "stdout": "replay pilot 840 216\n",
+          "stderr": ""
+        },
+        {
+          "command": [
+            "{python312}",
+            "-B",
+            "scripts/study.py",
+            "replay",
+            "main"
+          ],
+          "returncode": 0,
+          "stdout": "replay main 5040 1296\n",
+          "stderr": ""
+        },
+        {
+          "command": [
+            "{python312}",
+            "-B",
+            "scripts/policy_v2.py",
+            "--check"
+          ],
+          "returncode": 0,
+          "stdout": "policy-v2 1296 reproduced\n",
+          "stderr": ""
+        },
+        {
+          "command": [
+            "{python312}",
+            "-B",
+            "scripts/analyze.py",
+            "pilot",
+            "--check"
+          ],
+          "returncode": 0,
+          "stdout": "analysis pilot reproduced\n",
+          "stderr": ""
+        },
+        {
+          "command": [
+            "{python312}",
+            "-B",
+            "scripts/analyze.py",
+            "main",
+            "--check"
+          ],
+          "returncode": 0,
+          "stdout": "analysis main reproduced\n",
+          "stderr": ""
+        },
+        {
+          "command": [
+            "{python312}",
+            "-B",
+            "scripts/analyze_v2.py",
+            "--check"
+          ],
+          "returncode": 0,
+          "stdout": "analysis-v2 reproduced\n",
+          "stderr": ""
+        },
+        {
+          "command": [
+            "{python312}",
+            "-B",
+            "scripts/export.py",
+            "--check"
+          ],
+          "returncode": 0,
+          "stdout": "FND-01 handoffs reproduced\n",
+          "stderr": ""
+        },
+        {
+          "command": [
+            "{python312}",
+            "-B",
+            "scripts/verify.py"
+          ],
+          "returncode": 0,
+          "stdout": "{\n  \"pilot\": {\n    \"units\": 36,\n    \"forecast_slots\": 840,\n    \"decimal_intervals\": 6393,\n    \"maximum_normalized_residual\": 4.291565952542002e-11,\n    \"status_counts\": {\n      \"predicted\": 240,\n      \"abstain\": 600\n    }\n  },\n  \"main\": {\n    \"units\": 96,\n    \"forecast_slots\": 5040,\n    \"decimal_intervals\": 16314,\n    \"maximum_normalized_residual\": 8.188474784456127e-11,\n    \"status_counts\": {\n      \"predicted\": 1440,\n      \"abstain\": 3600\n    }\n  },\n  \"policy_v2\": {\n    \"policy_slots\": 1296,\n    \"decimal_intervals\": 77760,\n    \"maximum_normalized_residual\": 5.855304233155527e-14,\n    \"maximum_absolute_residual_J\": 8.860665199196124e-10,\n    \"normalizer\": \"maximum gross heat flow per interval, minimum 1 J\",\n    \"cutoff_state_continuity\": \"PASS\"\n  },\n  \"pilot_main_disjoint\": true,\n  \"source_snapshots\": \"digest PASS\",\n  \"provider_calls\": 0,\n  \"spend_EUR\": 0,\n  \"physical_validation\": false\n}\n",
+          "stderr": ""
+        },
+        {
+          "command": [
+            "{python312}",
+            "-B",
+            "scripts/check_contracts.py",
+            "--contracts-repo",
+            "../research-contracts"
+          ],
+          "returncode": 0,
+          "stdout": "{\n  \"envelopes\": 15,\n  \"linked_bundle\": \"PASS\",\n  \"tamper_rejections\": 3,\n  \"fresh_installation\": false\n}\n",
+          "stderr": ""
+        }
+      ],
+      "source_export_or_fresh_installation": "NOT_EXECUTED_storage_guard_failed"
+    }
+  }
+]
