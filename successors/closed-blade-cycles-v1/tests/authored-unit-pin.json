@@ -1,0 +1,16 @@
+{
+  "component_id": "authored-blade-A",
+  "configuration_sha256": "2e7b9344b94a2f80d6c30437450e1a000a78b3b078b8ca4b4ac41460d36d5a1d",
+  "history_id": "authored-unit-simple",
+  "material_point_sha256": "dd5e267cc305cb72bd1af35084cc8f5ff72696c4ce7873e2ff9cb2de3fa34a8f",
+  "payload_bytes": 13524,
+  "payload_sha256": "98fc53f0d7ee0492edfc90680e707e778c442da29aad87681e3bf6f280048a9c",
+  "producer_version": "nominal-blade-stress-history/1.0.0",
+  "source_sha256": {
+    "successors/blade-stress-history-v1/src/blade_stress_history.py": "328a4a06aecc0146d8f251e43c6c2c3a43ca1dfd07089ea03045064739c05675",
+    "successors/nasa6061-reference-v1/parameters.json": "0e523cabe19f9cbf2a11ab87769b0e610bf633a41410127f5fc1f9ac05f699ef",
+    "successors/nasa6061-reference-v1/src/nasa6061_reference.py": "6a80927a7b519aaa6f7127ea5210cc160b451ffc23b4740e651f357742192d51",
+    "successors/propeller-material-v1/src/propeller_materials.py": "3f0134d78908d0456b065743def6ec03094d85979dc7ff99769a6a593cc37de9",
+    "successors/spanwise-blade-v1/src/spanwise_blade.py": "e2e80f65eff60f1245895fb49c6ebb19618f0592e2c1696732ade6288f2ed7fb"
+  }
+}

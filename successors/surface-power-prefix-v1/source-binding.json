@@ -1,0 +1,30 @@
+{
+  "owner_files": {
+    "AGENTS.md": "95f7434c4c47103025b20e996f1793f3c29403fc81130c71643ea130a1c66603",
+    "docs/references/model.md": "997e2dfcdba787747ffc1b53985f9762d8b9ed6a7a390ebb7439fc158b55a91a",
+    "docs/results/2026/11-19/reported-crack-findings.md": "832ec346935afd741682d02403ac63a62f4d228f4ae37aa407159ee468d8d1ec",
+    "docs/results/2026/11-19/reported-crack-verification.json": "bc97c504c1a7a411842e9febee5ebc853d58fef71b98aa9d9d042638c31078d1",
+    "successors/crack-prefix-v1/README.md": "1501644ae30bdfdc88bc1b1f5c75529c095d351e7a53befe319b8ffc36ab4c68",
+    "successors/crack-prefix-v1/audit.py": "927b8f3affe00a4fbd2128c36feeb6a645b7f89e4917362e2d26b8966e59b6c4",
+    "successors/crack-prefix-v1/freeze.json": "bee824bc63fdb1cde2c248485e058d28016092150ff8703f3924f6bae045b870",
+    "successors/crack-prefix-v1/model.py": "2daf7e7c831259c184c2f8b2e68e04e8fc65c33c554f45f55bdb61b5a7a4a465",
+    "successors/crack-prefix-v1/protocol.json": "05e9268a608ec09fb5bead7ae03182081c93f5a55937bd5f444431ef79130323",
+    "successors/crack-prefix-v1/record.py": "ccd71965d9c94e635234f02f1f477c377befcc6e609e9785c4c8b13958e71e00",
+    "successors/crack-prefix-v1/reference.md": "baf6f33069d047adc71d6d6a85c92857045af7ca3b88261794f2f1ce428b1dd1",
+    "successors/crack-prefix-v1/results/audit.json": "0ae7534081d3816797dede99054f78bcfb57b3fc196a07ecaa567cc89eb17686",
+    "successors/crack-prefix-v1/results/study.json": "24f1bf118c508d97f38c5a2a3f18379e814026a8052ee00290dfff02fd9c5f88",
+    "successors/crack-prefix-v1/source-binding.json": "ea413c5325adaa198cbfaeed17e275938506a9a23df18fa1a226833a19a96ae7",
+    "successors/crack-prefix-v1/study.py": "05328cf4a6085e39b11cc3a3c954c840214b675eacc78b7ef5b3879c6c0e0809",
+    "successors/crack-prefix-v1/tests/test_prefix.py": "cd9950fa5eaf5f874bf812719b44129cd0fdc9ae6d06574ece53468df43e9f66",
+    "successors/reported-crack-growth-v1/freeze.json": "3952a784e3a7931477f52c422f09d44c5837ed1462a6bdecee4fcef61826b330",
+    "successors/reported-crack-growth-v1/protocol.json": "8dcc70f36febc348d7797f72c418db68fcda01fba2983c6216efb368be3b941f",
+    "successors/reported-crack-growth-v1/results/audit.json": "8fb8465e8a3f645a62a41fdbc77edb3eaa07bb3e47bf5c0011e85b396e98143f",
+    "successors/reported-crack-growth-v1/results/study.json": "97744ac9ac3c49aee3f45b4b94bf7f82dbfdf7802fc3224b7e2b8652f55a2894",
+    "successors/reported-crack-growth-v1/source-binding.json": "5f6b5c9ab4299c9eac4a1958a213e2d083c4f42cacb2dd788084aafbf3b32f59",
+    "successors/reported-crack-growth-v1/source-review.json": "34a7b392552941e55843c235abd5d083aa9f37f306691ea9a8bf7ba48af84736",
+    "successors/reported-crack-growth-v1/source/NASA-TN-D-8224.pdf": "853f74c49f638639acf663774e0cb933308c535d4a153e3e27538895edbd75ee",
+    "successors/reported-crack-growth-v1/source/cycle-check.tsv": "80c79a8000f260bea33b658eba6f3a1e7c38774f974b5a1faba6b421eaa733f5",
+    "successors/reported-crack-growth-v1/table-I.csv": "2cba94bcaa05ee84cf70b9869630950b840d41aa1104bdc55aa717e09526f0b1"
+  },
+  "scope": "All43exposed NASA TableIrows;new matched0.5mmcutoff comparison only. Prior numerical/source proofs accepted and pinned;no independent source review or native predictor admission."
+}

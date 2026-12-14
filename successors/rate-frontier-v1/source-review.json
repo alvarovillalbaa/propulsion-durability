@@ -1,0 +1,11 @@
+{
+  "review_date": "2026-11-20",
+  "source": "Same publisher-matched two numeric files and README from delamination-block-v1,DOI10.17632/gj69dy4pcp.1,Jensen,Carreras,Bak,Lindgaard2023,CCBY4.0. All16777rows/100662numeric cells/46blocks retained. Parent source adapters and separately written lexical parser reused in place.",
+  "parent_evidence": "Coordinate-order-v1 supplies exact monotone minima and scope identities. New bounded-rate optima and attaining paths are recomputed;old outcomes remain immutable.",
+  "mathematical_context": "Stout2018,Weighted L-infinity isotonic regression,JCSS91:69-81,author-hosted PDF section2 on violating-pair lower bounds and regression mappings inspected. New bounded-rate formula,convex parameter cover and inverse certificates derived locally;no novelty or physical law claim.",
+  "access_limits": "The isotonic-Lipschitz paper search abstract was visible,but PMC body open returned a recaptcha page. No bypass,retry,full-body review or imported LPAV implementation. The material dataset full paper and raw images remain unread.",
+  "intake_correction": "A guessed docs/references/method.md did not exist;the owner AGENTS names model.md,which was read before calculations. No source or outcome changed.",
+  "physical_validation": false,
+  "new_measurements": 0,
+  "new_source_bodies": 0
+}

@@ -1,0 +1,25 @@
+{
+  "before_first_full_intake_derivation": true,
+  "external_preregistration": false,
+  "files_sha256": {
+    "README.md": "b4277df03c5aa07013104405fdcd6ea804fffc1bde28b1c1850c7b2e9c586f11",
+    "acquisition-plan.json": "4720690110a764aca769cfd5545b005fabe2d6bb105f85a64eae6665f06375a1",
+    "audit.py": "e93c6823f543e64628957809a8873c2817ef2e363eab05d311f63f28df725f13",
+    "model.py": "e2fdf061107a424ff31227520c0bba4d90ba8cc631ec0b4d44199f83fd0f2f6a",
+    "protocol.json": "8dcc70f36febc348d7797f72c418db68fcda01fba2983c6216efb368be3b941f",
+    "record.py": "d6362b0dd05e9cceb46503b5566dde0f69f3e85e8f04b5fe256aecf3fcd6a763",
+    "reference.md": "5a687fc31af48b2ba7af7daf4e641be675143e5d11d6dd2dc2ef82c8725a120e",
+    "source-binding.json": "5f6b5c9ab4299c9eac4a1958a213e2d083c4f42cacb2dd788084aafbf3b32f59",
+    "source-review.json": "34a7b392552941e55843c235abd5d083aa9f37f306691ea9a8bf7ba48af84736",
+    "source/NASA-TN-D-8224.pdf": "853f74c49f638639acf663774e0cb933308c535d4a153e3e27538895edbd75ee",
+    "source/acquisition.json": "04e9f9cb88ddb8dd41375fdd51182aa90521a611760fddd51a2d75866ece0eec",
+    "source/cycle-check.tsv": "80c79a8000f260bea33b658eba6f3a1e7c38774f974b5a1faba6b421eaa733f5",
+    "source/table-I-extracted.txt": "0f55604be24e8edc6ad83ad9d92773d1545979fd29cfa9c4ab4941bf720e23e5",
+    "study.py": "432498a58f325e13cb24279128fb0f840495f4ef927ea3306ed0bf6c4e21c36b",
+    "table-I.csv": "2cba94bcaa05ee84cf70b9869630950b840d41aa1104bdc55aa717e09526f0b1",
+    "tests/test_intake.py": "22dedbd24c3ea50d20b34cc7e35d8d4ebfe1fbadea5f597200e2de82ad12b910"
+  },
+  "recorded_at": "2026-11-19T08:00:50.582691+00:00",
+  "source_and_transcriptions_already_exposed": true,
+  "version": "ae05/reported-crack-growth/1.0.0"
+}

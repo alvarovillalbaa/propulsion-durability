@@ -1,0 +1,16 @@
+{
+  "version": "ae05/crack-front-raw-registration-intake/1.0.0",
+  "dataset_doi": "10.17632/vbs8kbv9wt.2",
+  "dataset": "https://data.mendeley.com/datasets/vbs8kbv9wt/2",
+  "article": "https://doi.org/10.1016/j.compositesb.2023.110529",
+  "license": "CC BY 4.0",
+  "publisher_folder": "Appendix B / Raw pictures / DEM_02",
+  "listing_url": "https://data.mendeley.com/public-api/datasets/vbs8kbv9wt/files?folder_id=c1e63228-d01d-43d9-90b1-8597cb4ec752&version=2",
+  "expected_filenames": [
+    "0000000_REF.png", "0000163.png", "0000452.png", "0000682.png", "0000932.png",
+    "0005902.png", "0045002.png", "0061002.png", "0310002.png"
+  ],
+  "maximum_listing_bytes": 262144,
+  "maximum_total_image_bytes": 22000000,
+  "verification": "Require an exact immutable filename roster, PNG type, publisher byte length and SHA-256 for every body. Retain the public file listing and original bytes. No other pictures are acquired."
+}

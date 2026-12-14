@@ -1,0 +1,12 @@
+{
+  "study": "gfrp-coupon-transfer-v1.0.1",
+  "prior_freeze_sha256": "e47a9391e84fe85f0675a708c7665ffa3d902f841ade6b911c8347f96854d8ed",
+  "source_presentation_correction": "Remove the single space after the last semicolon on each data line while reading. Preserve all numeric fields and source file bytes.",
+  "prior_attempt": {
+    "runtime": "Python 3.12.14",
+    "exit_code": 1,
+    "site": "coupon.py:34",
+    "error": "ValueError: literal four fields and terminal separator",
+    "observed_terminal_field": "one ASCII space on each data row of all five files"
+  }
+}

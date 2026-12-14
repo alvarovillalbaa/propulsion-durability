@@ -1,0 +1,21 @@
+{
+  "all_prior_results_exposed": true,
+  "before_first_complete_reconciliation": true,
+  "external_preregistration": false,
+  "files_sha256": {
+    "README.md": "19ad650cc65e91ef53b6739f4de3109f014786a78cfe1cabfc5fc5f906d17d86",
+    "audit.py": "ae56d284270611adbe97f483250942b5ce1cef26f6049465cccb24da3120461b",
+    "kernel.py": "c261eb40a1ea654ee09070b90bd2bd659cc0d9468ec77d234d634af9b9a7cd76",
+    "methods.json": "7b007f95927146328e46832043001ac7106982a007574f8ee73417c92ad2643f",
+    "protocol.json": "4d3e023017ee427b75695975b97a0c014a8daa13106f24bd79a363dcef37ab2b",
+    "record.py": "e9d33dd7f3ab764a348f573447957bbdfdb095ea4fb9059fed23841f08759742",
+    "reference.md": "2f3214c1adcb22b9675071827a54bd0f0f4225cdc4153c57c72087d6ef6b125a",
+    "schedule-second.tsv": "07dffafd52bd322943624ca588e472cfa7c1b02bdb67b0e62319a9a0b460d65f",
+    "schedule.json": "bf966de4397867362e5a8abc6f4a021c066d92a3d2b8e80c76221c025d697eb4",
+    "source-binding.json": "31e6cce66b1252b36e1ac752da82840af23a055dee3fa52107c55356511ebd99",
+    "study.py": "95c9594203e93f6b9d1f7b11414218e4f8cdafca47c5fc9d284cc9da80b8d3ee",
+    "tests/unit/test_methods.py": "0b1aeb8445b6152ddd8dc587d3f9f15d482060450e78fd4e0cb36d0783af57a9"
+  },
+  "recorded_at": "2026-11-20T20:45:18.012575+00:00",
+  "version": "ae05/delamination-methods/1.0.0"
+}

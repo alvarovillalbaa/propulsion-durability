@@ -1,0 +1,9 @@
+{
+  "study": "ae05/opole-cross-material-weight/1.0.0",
+  "parent_receipt_sha256": "69ae6579725f4f4243357b75d233f2521b9f8bb947fd021d81221bdfb8beb880",
+  "primary": "On the same recipient programme holdouts as the verified mean-weight study, compare two-sided support, observed-life coverage and paired interval width when the mean-stress coefficient is estimated in the other material.",
+  "donor": "For each recipient programme, exclude the identically labelled programme in the other material when present. Fit the shared axial and shear mean-stress coefficient on the remaining donor rows over [0,1] with the inherited exact minimax objective and widest-optimum midpoint rule. Retain all training runouts as lower bounds.",
+  "recipient": "For each coefficient, compute the smallest training discrepancy factor and all held-out life envelopes using only the other programmes of the recipient material. Compare the transferred coefficient to the verified recipient-trained midpoint and the inherited amplitude-only baseline. Report the count of donor programmes present and fully removed, the cost in recipient training factor, and runout compatibility.",
+  "controls": "Verify the donor optimum and its coefficient ranges with an independent interval sweep. Check both recipient factors, every directional life bound, event/stop verdict and paired width using independently parsed worksheet data.",
+  "scope": "Retrospective transfer of a dimensionless coordinate weight across two materials in one archive. Cycles, strength and fitted life anchors belong to the recipient material. This study covers the tested in-phase bending and torsion conditions and the archive's 20-percent stiffness-loss endpoint."
+}

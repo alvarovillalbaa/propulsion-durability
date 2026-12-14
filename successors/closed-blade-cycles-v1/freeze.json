@@ -1,0 +1,16 @@
+{
+  "copied_source_bytes": 0,
+  "evidence_class": "authored_software_fixtures",
+  "files": {
+    "README.md": "6ffba358c8b9930329afc8bad5ca0aaf3f4ace9c1a200a84c3893591ef6834c1",
+    "closed_blade_cycles.py": "872c15bcd01bcbe7bbc3b9c007a8063fbadee6bd649a6af0a5c6e6b9cbf06eef",
+    "protocol.json": "186c229186afce5ba631bd23b091af9f09de9d072a588e8dbab7d71eef20a5ce",
+    "study.py": "75c3d264d674aa9f34e7d6abd25a7811fab52034ed8b9a36db0c1654d41d719e",
+    "tests/authored-material-unit-history.json": "0ef3f5e2ea0543c83e51651696eb989a41b5e6437e99a911825b11f0653fe518",
+    "tests/authored-material-unit-pin.json": "2dcdc312b53dcfc0905b70f4d82ebd6a94c1ffb0580d9acbcfd1e09a79d77fd3",
+    "tests/authored-unit-history.json": "98fc53f0d7ee0492edfc90680e707e778c442da29aad87681e3bf6f280048a9c",
+    "tests/authored-unit-pin.json": "dce684aaa9a5bb87771999a46b74f9492363911970b48e95533bdae53867ae17",
+    "tests/test_cycles.py": "a3b7176dbb899ed04d9c16cc7b547da5c036ee876f28088f6671e3df2d2a703d"
+  },
+  "schema_version": "closed-cycle-source-freeze/1.0.0"
+}

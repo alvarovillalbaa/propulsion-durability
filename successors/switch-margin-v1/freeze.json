@@ -1,0 +1,18 @@
+{
+  "before_first_complete_matrix": true,
+  "external_preregistration": false,
+  "files_sha256": {
+    "audit.py": "0a1419c4ce0f463c6e7dcbac8fdacffa2cff4e3ea5806dbe053f1475c1dc788c",
+    "bounds.py": "0ecaa8b19e2dd84776bdcf9ad7e38dece884474cefb9e8da70bb68e1c5f936d6",
+    "protocol.json": "ec024a8b61090e315953ee9748c26d7f4d689c855cfdc5cd4b5f3b11745c8ab7",
+    "record.py": "381b321c9e2e3cbe2c1aba7a2810486d20b5e280ae5a97b32d6397eeec0dac09",
+    "reference.md": "10e8bb0d5d00ccb43d26172f7891aadcaee914d44c943efa4a8d03e8f3efc9e3",
+    "run.py": "0b13d9339efad38450a1146742a30cf998fc37937c97f31bf8522139fc594dde",
+    "source-binding.json": "6b7278497eeca2efc41a4db39bca061e86b1884980d6a629e432088408f05135",
+    "study.py": "0771ed4633da6e99db190efe2ff3cd5992c7d8854ad69adfebd57bf37711c103",
+    "tests/unit/test_margin.py": "f59c03781f5ba92694d2625902133b3404214c99fe2b78b2ba26cf7051cdf816"
+  },
+  "recorded_at": "2026-11-24T17:32:43.515919+00:00",
+  "source_outcomes_already_exposed": true,
+  "version": "ae05/switch-margin/1.0.0"
+}

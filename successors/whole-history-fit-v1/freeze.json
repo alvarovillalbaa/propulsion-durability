@@ -1,0 +1,20 @@
+{
+  "before_first_complete_matrix": true,
+  "external_preregistration": false,
+  "files_sha256": {
+    "README.md": "da78abce56cd82aaec330a76242bcac05bf24c6413d17242ed8acf470315af20",
+    "audit.py": "96c9215ed41de4d499e1d112f39d1bb6ab585a27a6d925688a981411e35aafb6",
+    "history_audit.py": "3c25acd56c75da5ab9e6b142358433fec27431091f0ab0cf35a50ba4f30b9939",
+    "history_check_math.py": "c7c4880025b637018d84a57d138df2faf1bbb4ad7f84a94a97b7588e5cd5598e",
+    "history_model.py": "22c164f82432824434d20261cf0a1b621c2c49cc6cbc576ab9e5cf5e973a29b3",
+    "history_records.py": "8627610736f5a4dba166c8d22a5bab2c3dbacaacb89da45a1c556fa7a42a1fb7",
+    "history_shape.py": "aa28792c580dc8a46bbd81bcbdb0fbf5638889f3cd97e8ce144cc3d5a8f70c39",
+    "protocol.json": "df9fbf927d3721db2ecdd30853aad14f0c2124fe9cd99a78f5975ab1ab8cb9b5",
+    "reference.md": "51eea2a4fc9dfedff3c2a390ae7fbb9b69ed69b0e214ebb5602252471c527d3e",
+    "source-binding.json": "cdbb022752357242e3168201691f1ca372aa97d261565dd67c618c148d4887a6",
+    "study.py": "c6d535d01a4b37ddf3fc698e814be13e7618d4d03687a876fef099f5b6ffc09a",
+    "tests/unit/test_history.py": "cfd182dba3143c6fe6d00d9e78bfa9c3552955aa01e1102463d27f71f0a584ff"
+  },
+  "recorded_at": "2026-11-20T00:17:02.170517+00:00",
+  "version": "ae05/whole-history-fit/1.0.0"
+}

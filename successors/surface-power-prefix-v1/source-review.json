@@ -1,0 +1,8 @@
+{
+  "reviewed_on": "2026-11-19",
+  "numerical_source": {"url":"https://docs.python.org/3.11/library/decimal.html","inspected":"Decimal.exp/ln correctly rounded nearest-even semantics,next_minus/next_plus,and noninteger Context.power C-implementation caveat","use":"Primary endpoint padding and separate directed basic operations. Both implementations share Decimal transcendental primitives;no independent library proof claim."},
+  "mechanics_context": {"url":"https://extapps.ksc.nasa.gov/reliability/Documents/Preferred_Practices/2304.pdf","inspected":"NASA guidelineGD-AP-2304,first two pages and explicit geometryY(a)/far-field stressSdefinitions","use":"Context distinguishing stress-intensity/geometry fatigue formulations from a fitted surface-coordinate exponent. No coefficients,life limits or physical authority transferred."},
+  "empirical_source": "The43already exposed NASA TN D-8224TableIrows and existing pinned PDF/CSV remain in reported-crack-growth-v1. No new source body,transcription assessor,physical chronology or metrology review. Prior exact source/intake/comparison proofs are pinned and accepted,not a new validation sample.",
+  "untouched_holdout": false,
+  "material_growth_law_identified": false
+}

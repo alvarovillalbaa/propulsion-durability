@@ -1,0 +1,21 @@
+{
+  "version": "ae05/crack-front-moment-clock/1.0.0",
+  "question": "Does a published fatigue-exponent clock improve transfer of sparse crack-front forecasts from the lower-load demonstrators to DEM_02?",
+  "registration": "Existing optical fronts and earlier descriptive outcomes were exposed. Freeze the clock, anchors, support and contrasts before scoring this transfer.",
+  "dataset_doi": "10.17632/vbs8kbv9wt.2",
+  "paper_doi": "10.1016/j.compositesb.2023.110529",
+  "cadence_receipt_sha256": "c58c0dc2ea46782ee4de43fb9b49416a7624dccd685518147ca08441849df64b",
+  "donors": {
+    "DEM_03": {"moment_Nm": 40, "last_low_load_cycle": 475356},
+    "DEM_04": {"moment_Nm": 40, "last_low_load_cycle": 475585}
+  },
+  "target": {"specimen": "DEM_02", "moment_Nm": 50, "last_cycle": 329464},
+  "material_exponent": "3753/1000",
+  "clock_factor_scale": 1000000000,
+  "test_context": "Carreras et al., Table 5 and Eq. 7. Specimens were run at R=0.1 and 2 Hz, by prescribed maximum cyclic moment. The exponent is a coupon fit. Doubling the exponent gives an authored equivalent-cycle candidate using G proportional to moment squared at equal compliance; the reinforced geometry does not guarantee that relation along the front.",
+  "admission": "Test all earlier-to-later pairs of the eight target checkpoints. Only the target issue center and two other inherited probe readings, and the requested number of cycles, enter prediction. Locate the donor issue by inversely interpolating the donor center extension. Use only donor optical checkpoints at the reported 40 N m load. Exclude the pair for comparative scoring if the issue anchor, raw-cycle query or full moment-scaled query bracket is outside observed donor support. Retain refusal reasons and all cycle identities. The primary pooled comparison uses only pairs supported by both donors.",
+  "arms": "Construct a common initial front from donor interpolation and the same clamped three-probe correction previously used for the replicate study. Use persistence, or add the donor's interpolated advance during the target elapsed cycles on either the raw-cycle clock or a moment-scaled clock. On each clock compare spatial advance to uniform advance of exactly the same width mean. Use affine interpolation in donor cycle count and no extrapolation.",
+  "primary": "Compare moment-scaled versus raw-cycle spatial width-MAE, pooled across paired donor/target windows on common support and separately by donor. Report signs and retained sample counts. Preserve clock-factor rounding uncertainty using monotone donor profile interpolation and a width-mean L1 enclosure.",
+  "secondary": "Report each arm's continuous width-MAE, maximum absolute and signed leading-edge error, equal-mean spatial-versus-uniform contrasts, elapsed cycle counts, and all donor-specific admitted windows. Keep fixed known target query cycles and no target query readings before scoring.",
+  "limits": "Single retrospective between-program target from the same three-demonstrator campaign. Constitutive transfer, clock extrapolation across the reinforcement, measurement precision, service life and sensing cadence remain unvalidated. The exponent bracket addresses numerical rounding only."
+}

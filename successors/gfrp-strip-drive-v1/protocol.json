@@ -1,0 +1,10 @@
+{
+  "study": "ae05/gfrp-strip-drive/1.0.0",
+  "spatial_receipt_sha256": "e39bd8fb33a5222e92b22a483133173e43ce28856c1e6149bb845f0b08769968",
+  "bridge_receipt_sha256": "802646fc5a7673ad91d4ee2c0809f16ce85ba6bbed009947611c2f521c0f8218",
+  "geometry": "Retain the three parent-admitted 40 N m intervals whose observed endpoints both precede the reinforcement edge over the nominal 50 to 100 mm strip. Keep the other inherited intervals visible as outside the comparison.",
+  "coupon_model": "Use the measured positive shared bin medians of the five coupons. Interpolate each median curve linearly only between adjacent admitted 5 J/m2 centers, with no extrapolation. The minimum and maximum over the five curves give a rate envelope, not a confidence interval.",
+  "primary": "Find exact equivalent-drive intervals where the strip's recorded rate range overlaps the coupon envelope or lies entirely inside it. Require one energy coordinate for all positions. For DEM_04, also require one coordinate to cover both pre-edge intervals.",
+  "offset_sensitivity": "If allowed, add one uniform axial rate correction to all compared positions, shared across both intervals in pooled DEM_04. Find the exact smallest absolute correction and an attaining coupon coordinate, or report lack of any sufficiently wide coupon envelope. Interpret the correction only as a linear-in-cycle registration sensitivity.",
+  "scope": "Retrospective compatible rate envelopes on the frozen measured bins and fronts. The inferred coordinate is not the local driving force or a calibrated registration error, and the outcome supplies no fatigue life or causal reinforcement estimate."
+}

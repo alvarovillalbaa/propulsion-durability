@@ -1,0 +1,9 @@
+{
+  "study": "ae05/gfrp-shared-drive/1.0.0",
+  "parent_receipt_sha256": "4d6d83537882c6e02ea491d0799ab6f3dda2d2f9d8998eeb45d91fd0239621b5",
+  "scope": "Keep every pre-edge whole-strip interval from both archived 40 N·m GFRP demonstrators: DEM_03 at 10010–51010 and DEM_04 at 10005–50005–150005. Use the fixed transverse 50–100 mm strip, the inherited axial edge and the original 27 bin centers. Interpolate only between adjacent supported centers.",
+  "primary": "Find the exact infimum of one absolute axial offset bound across all five frames when one coupon energy coordinate must cover all three interval rate ranges. Keep each front strictly before the nominal reinforcement edge. Compare with each specimen allowed its own coordinate under the same bound. Offset signs are independent between specimens; the middle DEM_04 offset participates in both intervals.",
+  "donor_sensitivity": "Repeat the shared- and separate-coordinate comparison with each of the five coupons omitted in turn. Retain all omitted-coupon arms and the same energy support without expanding the grid. Record infeasibility if no energy allows the full spatial rate spread.",
+  "verification": "Reconstruct exact observed rate extrema and clearances from the five tabulated fronts and exact coupon medians from the five tapes. Independently enumerate coupon-pair cells and check concurrent difference-graph cycle feasibility for the reported bound, its strict edge attainment, and exclusion of every smaller radius. Reconcile the unabridged DEM_04 comparison with its predecessor.",
+  "limits": "Descriptive compatibility of the archived specimens under uniform axial image offsets. The torque is shared experimentally and the energy coordinate is a model constraint. Physical local energy release, actual image registration, transfer to different laminates and life in service remain unresolved."
+}

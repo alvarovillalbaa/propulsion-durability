@@ -1,0 +1,10 @@
+{
+  "study": "ae05/crack-front-affine-lateral/1.0.0",
+  "parent_receipt_sha256": "4e064c301356dd9db9c3902e1aafca5afa0e16ad430a27b06ff6601fb566b4d4",
+  "specimen": "DEM_02",
+  "directions": ["increasing", "decreasing"],
+  "total_lateral_travel_caps_mm": ["2", "10"],
+  "target_axial_drift_width_mm_per_100000_cycles": "1/20",
+  "maximum_rectangle_splits_per_arm": 512,
+  "scope": "Descriptive reanalysis of the same eight archived GFRP fronts. Use their original cycles, balanced outer-minus-center contrast, absolute shift bound and equivalent axial-bow cap. The full 10 mm travel admits every affine lateral shift between the retained absolute limits. Compare its two directions with a 2 mm total travel cap and the parent shared-shift bound."
+}

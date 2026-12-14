@@ -1,0 +1,331 @@
+{
+  "assumptions": {
+    "dynamics_validation": "not_established",
+    "frame": "fixed_blade_material_point",
+    "history_kind": "authored_closed_periodic_load_block",
+    "interpolation": "piecewise_linear_load_scale",
+    "quasi_static": true
+  },
+  "base_beam": {
+    "blade_count": 2,
+    "case_id": "authored-uniform-split-beam",
+    "criteria": {
+      "max_deflection_span_fraction": 0.03,
+      "max_normal_strain": 0.005,
+      "max_slope_rad": 0.05,
+      "min_slenderness": 10.0
+    },
+    "equivalent_transverse_acceleration_m_s2": 0.0,
+    "material_temperature_K": 288.15,
+    "materials": [
+      {
+        "kind": "nasa6061_partial_reference",
+        "material_id": "nasa6061-partial"
+      }
+    ],
+    "provenance": {
+      "evidence_class": "authored_sensitivity",
+      "geometry": "Authored uniform rectangular blade split at midspan; not an identified propeller.",
+      "loading": "Authored uniform positive flap loading of 50 N per blade at unit scale.",
+      "rights": "Original sensitivity fixture; no measured load data."
+    },
+    "rpm": 1500.0,
+    "schema_version": "spanwise-blade-mechanics/1.0.0",
+    "segments": [
+      {
+        "aerodynamic_load_inner_N_m": 111.11111111111111,
+        "aerodynamic_load_outer_N_m": 111.11111111111111,
+        "chord_m": 0.04,
+        "material_id": "nasa6061-partial",
+        "r_inner_m": 0.05,
+        "r_outer_m": 0.275,
+        "thickness_m": 0.006
+      },
+      {
+        "aerodynamic_load_inner_N_m": 111.11111111111111,
+        "aerodynamic_load_outer_N_m": 111.11111111111111,
+        "chord_m": 0.04,
+        "material_id": "nasa6061-partial",
+        "r_inner_m": 0.275,
+        "r_outer_m": 0.5,
+        "thickness_m": 0.006
+      }
+    ],
+    "units": {
+      "acceleration": "m/s2",
+      "angle": "rad",
+      "density": "kg/m3",
+      "distributed_load": "N/m",
+      "force": "N",
+      "length": "m",
+      "mass": "kg",
+      "moment": "N*m",
+      "rotation": "rpm",
+      "stress": "Pa",
+      "temperature": "K"
+    }
+  },
+  "calculation_sha256": "a0f66299922e5826b75af47ed39e9ccecb31d17df53550af800640f4037e77ef",
+  "component_id": "authored-blade-A",
+  "configuration_sha256": "2e7b9344b94a2f80d6c30437450e1a000a78b3b078b8ca4b4ac41460d36d5a1d",
+  "eligible_for_cycle_counting": true,
+  "evaluated_knots": 3,
+  "failed_domain_knots": [],
+  "fixed_configuration": {
+    "blade_count": 2,
+    "criteria": {
+      "max_deflection_span_fraction": 0.03,
+      "max_normal_strain": 0.005,
+      "max_slope_rad": 0.05,
+      "min_slenderness": 10.0
+    },
+    "equivalent_transverse_acceleration_m_s2": 0.0,
+    "material_temperature_K": 288.15,
+    "materials": [
+      {
+        "kind": "nasa6061_partial_reference",
+        "material_id": "nasa6061-partial"
+      }
+    ],
+    "rpm": 1500.0,
+    "schema_version": "spanwise-blade-mechanics/1.0.0",
+    "segments": [
+      {
+        "chord_m": 0.04,
+        "material_id": "nasa6061-partial",
+        "r_inner_m": 0.05,
+        "r_outer_m": 0.275,
+        "thickness_m": 0.006
+      },
+      {
+        "chord_m": 0.04,
+        "material_id": "nasa6061-partial",
+        "r_inner_m": 0.275,
+        "r_outer_m": 0.5,
+        "thickness_m": 0.006
+      }
+    ],
+    "units": {
+      "acceleration": "m/s2",
+      "angle": "rad",
+      "density": "kg/m3",
+      "distributed_load": "N/m",
+      "force": "N",
+      "length": "m",
+      "mass": "kg",
+      "moment": "N*m",
+      "rotation": "rpm",
+      "stress": "Pa",
+      "temperature": "K"
+    }
+  },
+  "history_id": "authored-unit-simple",
+  "input_sha256": "449f1be39aa194d3695a8d03d655700bde3027641beeb53c66f13c38064980f7",
+  "limits": [
+    "Authored quasi-static duty block; timing does not validate neglected dynamics or measured reversal completeness.",
+    "A fixed signed material surface is tracked. Spatial maxima and unsigned von Mises envelopes are not stress histories.",
+    "Steady RPM and steady load do not imply a stress cycle; RPM is not converted to cycle count.",
+    "Nominal beam stress is not a local notch/retention history; no vibration, torsion, aeroelasticity, fatigue curve or life is qualified."
+  ],
+  "maintenance_authority": "none",
+  "material_point": {
+    "chord_m": 0.04,
+    "interface_index": 1,
+    "material_id": "nasa6061-partial",
+    "point_id": "midspan-fixed-surface",
+    "radius_m": 0.275,
+    "side": "outboard_section_limit",
+    "surface_normalized_y": -1,
+    "thickness_m": 0.006
+  },
+  "material_point_sha256": "dd5e267cc305cb72bd1af35084cc8f5ff72696c4ce7873e2ff9cb2de3fa34a8f",
+  "material_reference": {
+    "density_kg_m3": 2696.299517820886,
+    "evidence_class": "sourced_report_parameterization",
+    "material_id": "nasa6061-partial",
+    "qualified_allowable_stress_Pa": null,
+    "qualified_fatigue_curve": null,
+    "resolved_reference_sha256": "142b2f65edf866960dba1bc40e93f0c18d3f62faa044e722c483bce7e8683973",
+    "youngs_modulus_Pa": 69212331611.74127
+  },
+  "new_measurements": 0,
+  "period_s": 40.0,
+  "physical_Miner_damage": null,
+  "physical_validation": false,
+  "provenance": {
+    "evidence_class": "authored_sensitivity",
+    "identity": "One authored blade, one fixed side and material surface; no measured aircraft or rotor identity.",
+    "loading": "Authored piecewise-linear nonnegative flap scale; snapshots assumed quasi-static, dynamics unvalidated.",
+    "rights": "Original authored fixture; NASA source supplies partial rho/E only."
+  },
+  "qualified_fatigue_curve": null,
+  "remaining_life": null,
+  "resolved_materials": [
+    {
+      "consumer_decimal_context": {
+        "Emax": 999999,
+        "Emin": -999999,
+        "clamp": 0,
+        "precision": 50,
+        "rounding": "ROUND_HALF_EVEN",
+        "traps": [
+          "InvalidOperation",
+          "DivisionByZero",
+          "Overflow"
+        ]
+      },
+      "density_kg_m3": 2696.299517820886,
+      "evidence_class": "sourced_report_parameterization",
+      "material_id": "nasa6061-partial",
+      "qualified_allowable_stress_Pa": null,
+      "reference": {
+        "calculation_sha256": "f52eeaf7b553998d21e533a0cfd1e8e4083fa844c0eb954b866ce2e8bd324f78",
+        "complete_propeller_material_card": null,
+        "evidence_class": "sourced_report_parameterization",
+        "flight_authority": "none",
+        "identity": {
+          "alloy": "6061",
+          "lot_or_heat": "not_specified",
+          "material_direction": "not_specified",
+          "product_form": "not_specified_for_property_table",
+          "temper": "T6"
+        },
+        "implementation_sha256": "6a80927a7b519aaa6f7127ea5210cc160b451ffc23b4740e651f357742192d51",
+        "input_sha256": "192dfc354dd0d730ece2df8ec9f125b5064de4ac073c2735f0b048da63427d20",
+        "interpolation": {
+          "domain_F": [
+            0,
+            100
+          ],
+          "extrapolation": "reject",
+          "method": "authored_linear_between_two_reported_English_unit_knots",
+          "provenance": "Interpolation is a new modeling choice; the report supplies the knots, not this interpolant."
+        },
+        "interpolation_prediction_uncertainty": null,
+        "isotropic_model_status": "consumer modeling assumption; not a validation of the source material",
+        "limitations": [
+          "Report Section 2.5 states that material properties were taken from existing data, with no elevated-temperature property measurements performed by that study.",
+          "The report context includes 0.25-inch-thick cylindrical-shell experiments, but this does not qualify a stock form, direction, lot or property-test basis for the table.",
+          "Only the English-unit values are transcribed. Inconsistent parenthetical SI labels and values in the scanned table are not used.",
+          "Reported yield is an unqualified reference input; it is not a rotor design allowable or a bound on a new specimen.",
+          "No error band, fit residual or specimen-to-specimen uncertainty is established by this extraction.",
+          "No fatigue, fracture, corrosion, manufacturing, anisotropy or blade thermal qualification is provided."
+        ],
+        "measurement_uncertainty": null,
+        "new_measurements": 0,
+        "parameter_file_sha256": "0e523cabe19f9cbf2a11ab87769b0e610bf633a41410127f5fc1f9ac05f699ef",
+        "parameterization_id": "nasa-cr144074-6061-t6-partial-reference/1.0.0",
+        "partial_material_card": {
+          "density_kg_m3": 2696.299517820886,
+          "id": "nasa-cr144074-6061-t6-partial-reference/1.0.0",
+          "model": "linear_elastic_isotropic",
+          "temperature_max_K": 310.9277777777778,
+          "temperature_min_K": 255.37222222222223,
+          "yield_strength_Pa": null,
+          "youngs_modulus_Pa": 69212331611.74127
+        },
+        "physical_feasibility": "not_established",
+        "qualified_allowable_stress_Pa": null,
+        "ready_for_full_propeller_screen": false,
+        "reference_yield_status": "unqualified report input; excluded from the partial card",
+        "reported_reference_yield_Pa": 276390135.6112401,
+        "schema_version": "nasa6061-partial-reference/1.0.0",
+        "source": {
+          "authors": [
+            "T. Muraki",
+            "F. M. Pattee",
+            "K. Masubuchi"
+          ],
+          "context_locator": "Section 2.5 printed page 12 and Section 3.2 printed page 15",
+          "document_id": "19760006409",
+          "metadata_checked_date": "2026-11-16",
+          "metadata_reuse_notice": "Work of the US Gov. Public Use Permitted.",
+          "metadata_url": "https://ntrs.nasa.gov/citations/19760006409",
+          "pdf_bytes": 1834490,
+          "pdf_sha256": "d2902fdc3da952453e0eeb2822095a2df3011578f8234f38f89784f87ec8e318",
+          "pdf_url": "https://ntrs.nasa.gov/api/citations/19760006409/downloads/19760006409.pdf",
+          "property_locator": "Table 1; printed page 14; PDF page 19 (one-based)",
+          "report": "NASA-CR-144074; MIT Report 74-12",
+          "report_date": "1974-06-30",
+          "title": "Analysis of thermal stresses and metal movement during welding"
+        },
+        "strength_assessment": "not_available",
+        "temperature_F": 59.0,
+        "temperature_K": 288.15
+      },
+      "strength_assessment": "not_available",
+      "youngs_modulus_Pa": 69212331611.74127
+    }
+  ],
+  "samples": [
+    {
+      "area_m2": 0.00024,
+      "axial_force_N": 1392.1093640586557,
+      "bending_moment_N_m": 0.0,
+      "centrifugal_normal_stress_Pa": 5800455.683577732,
+      "flap_load_scale": 0.0,
+      "normal_stress_Pa": 5800455.683577732,
+      "second_moment_m4": 7.2e-10,
+      "source_calculation_sha256": "72d51ac2aa7926a9d08d067c24988437d3bed0b06b92084b4627d341f16067be",
+      "source_domain_reasons": [],
+      "source_domain_status": "computed_within_declared_1D_domain",
+      "source_input_sha256": "eb2724a792d4ac0f2c98ef4ab4638400160b10bb3c913acf5de6e2ee9aa6b32d",
+      "surface_bending_stress_Pa": 0.0,
+      "surface_transverse_shear_stress_Pa": 0.0,
+      "time_s": 0.0
+    },
+    {
+      "area_m2": 0.00024,
+      "axial_force_N": 1392.1093640586557,
+      "bending_moment_N_m": 2.8125,
+      "centrifugal_normal_stress_Pa": 5800455.683577732,
+      "flap_load_scale": 1.0,
+      "normal_stress_Pa": -5918294.316422268,
+      "second_moment_m4": 7.2e-10,
+      "source_calculation_sha256": "542ef75b4b859fb7b08f1bc89952a2e2da01ee1bbcc4da613df3c595ad87f26d",
+      "source_domain_reasons": [],
+      "source_domain_status": "computed_within_declared_1D_domain",
+      "source_input_sha256": "dace485e05d5c696e695b15c3cf6233dd94a050f333c249d4ea267aaa5df13cc",
+      "surface_bending_stress_Pa": 11718750.0,
+      "surface_transverse_shear_stress_Pa": 0.0,
+      "time_s": 20.0
+    },
+    {
+      "area_m2": 0.00024,
+      "axial_force_N": 1392.1093640586557,
+      "bending_moment_N_m": 0.0,
+      "centrifugal_normal_stress_Pa": 5800455.683577732,
+      "flap_load_scale": 0.0,
+      "normal_stress_Pa": 5800455.683577732,
+      "second_moment_m4": 7.2e-10,
+      "source_calculation_sha256": "85f77f28cb3d73ff59494375bcd6189c076134227514c19ea12ca9cd399415dd",
+      "source_domain_reasons": [],
+      "source_domain_status": "computed_within_declared_1D_domain",
+      "source_input_sha256": "46fabb9a6734205e16c310b5a229d3e2736b242c038182934cfd90ce86590a4d",
+      "surface_bending_stress_Pa": 0.0,
+      "surface_transverse_shear_stress_Pa": 0.0,
+      "time_s": 40.0
+    }
+  ],
+  "scheduled_knots": 3,
+  "schema_version": "nominal-blade-stress-history/1.0.0",
+  "source_sha256": {
+    "successors/blade-stress-history-v1/src/blade_stress_history.py": "328a4a06aecc0146d8f251e43c6c2c3a43ca1dfd07089ea03045064739c05675",
+    "successors/nasa6061-reference-v1/parameters.json": "0e523cabe19f9cbf2a11ab87769b0e610bf633a41410127f5fc1f9ac05f699ef",
+    "successors/nasa6061-reference-v1/src/nasa6061_reference.py": "6a80927a7b519aaa6f7127ea5210cc160b451ffc23b4740e651f357742192d51",
+    "successors/propeller-material-v1/src/propeller_materials.py": "3f0134d78908d0456b065743def6ec03094d85979dc7ff99769a6a593cc37de9",
+    "successors/spanwise-blade-v1/src/spanwise_blade.py": "e2e80f65eff60f1245895fb49c6ebb19618f0592e2c1696732ade6288f2ed7fb"
+  },
+  "status": "produced",
+  "stress_channel": "signed_nominal_uniaxial_surface_normal_stress",
+  "stress_equation": "sigma=N/A+surface_normalized_y*M*thickness/(2I); surface shear=0 in source model",
+  "units": {
+    "area_m2": "m2",
+    "force_N": "N",
+    "length_m": "m",
+    "moment_N_m": "N*m",
+    "normal_stress_Pa": "Pa",
+    "second_moment_m4": "m4",
+    "time_s": "s"
+  }
+}

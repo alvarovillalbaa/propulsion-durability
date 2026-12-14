@@ -1,0 +1,10 @@
+{
+  "schema_version":"ae05-nist-fatigue-tail-development/1.0.0",
+  "data_tier":"T2",
+  "authored_controls":18,
+  "first_authored_control_attempt":"PASS",
+  "source_fit_or_tail_outcomes_computed_before_freeze":false,
+  "source_values_exposed_before_registration":true,
+  "scope_adjustments_before_source_fit":["Do not claim independence from the earlier NASA coupon campaign merely from a distinct publication.","Unknown printed rounding and physical identities keep all empirical confidence claims inadmissible.","No causal forecast split or leave-one-out validation claim from unidentified source entries."],
+  "outcome_selected_model_or_threshold_changes":false
+}

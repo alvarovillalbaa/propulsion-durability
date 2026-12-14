@@ -1,0 +1,23 @@
+{
+  "version": "ae05/crack-front-peak-bounds/1.0.0",
+  "question": "Can three readings enclose the leading extension of a withheld GFRP crack front using donor-trained bounds on transverse slope?",
+  "registration": "Prior archive and geometry outcomes are known. Freeze slope models, placements, measurement allowance and held-out tests before calculating their envelope widths or transfer scores.",
+  "dataset_doi": "10.17632/vbs8kbv9wt.2",
+  "benchmark_receipt_sha256": "18d39de27fe6f825e3be83b4613ef47a3800f3f9e8ae8df4b0f713a81e555c63",
+  "transverse_mm": [0, 145],
+  "low_moment_last_cycle": {"DEM_03": 475356, "DEM_04": 475585},
+  "folds": [
+    {"id": "40_to_50_Nm", "donors": ["DEM_03", "DEM_04"], "target": "DEM_02", "target_last_cycle": 329464},
+    {"id": "DEM_03_to_DEM_04_40_Nm", "donors": ["DEM_03"], "target": "DEM_04", "target_last_cycle": 475585},
+    {"id": "DEM_04_to_DEM_03_40_Nm", "donors": ["DEM_04"], "target": "DEM_03", "target_last_cycle": 475356}
+  ],
+  "zones_mm": [0, 29, 58, 87, 116, 145],
+  "positive_slope_floor": "1/1000",
+  "axial_error_radii_mm": ["0", "1/4"],
+  "primary_radius_mm": "1/4",
+  "design": "Fit the maximum absolute derivative on the original piecewise-affine donor fronts over the full span and over five fixed equal transverse zones. Include every segment with nonzero overlap. Maintain the positive slope floor. Compare fixed quarter/center/three-quarter positions with that global cap, uniform minimax positions with the global cap, the same uniform positions with local caps, and metric minimax positions with local caps. The minimax positions in each coordinate are the centers of three equal intervals in accumulated slope-cap distance.",
+  "scoring": "With three point readings, calculate the exact feasible interval for maximum axial extension using Lipschitz envelopes and common symmetric axial error. Keep infeasible sparse readings as contradictions. Compute the sharp worst possible interval width and the actual width at archived readings. Independently score whether the complete withheld front satisfies the caps, and how much the leading extension could exceed the upper bound at any allowed reading perturbation. Conditional sharp bounds concern the assumed function class only.",
+  "primary": "At 0.25 mm axial allowance on the 40 to 50 N m fold, compare global uniform minimax and zonal metric minimax designs. Test whether the worst possible ambiguity falls, and check both complete-front compatibility and leading-value inclusion at all 8 archived checkpoints. Report nominal, all admissible reading perturbations and sparse contradictions separately.",
+  "secondary": "Retain all 16 specimen/checkpoint roles, both radii, all four designs and reverse repeat transfers at 40 N m. Count violations even where the peak is covered. Record each upper extremizer in transformed and physical coordinates.",
+  "limits": "Processed GFRP wind-energy demonstrator fronts over 145 mm. A donor-observed slope cap is an assumption on transfer, with an explicit failure check. No calibrated metrology, probability of detection, inspection acceptance threshold, future growth, or operational action."
+}

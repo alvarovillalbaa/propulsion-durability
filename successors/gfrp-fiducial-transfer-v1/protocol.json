@@ -1,0 +1,26 @@
+{
+  "study": "ae05/gfrp-fiducial-transfer/1.0.0",
+  "dataset_doi": "10.17632/vbs8kbv9wt.2",
+  "dataset_license": "CC BY 4.0",
+  "exported_grid_receipt_sha256": "dbca2c80def8c47c9ecb87afbf9f70607be31c427a502484ed05cee65ad2057e",
+  "raw_registration_receipt_sha256": "0ff8a2a6d8c40d3257e14d83e553becd117aaf83a4bab66850868fed52e125f1",
+  "image_width_height": [2448, 2048],
+  "frames": {
+    "03-ref": {"specimen": "DEM_03", "name": "0000000_REF.png", "crop_xyxy": [210, 328, 477, 700]},
+    "03-late": {"specimen": "DEM_03", "name": "0600366.png", "crop_xyxy": [210, 410, 477, 791]},
+    "04-ref": {"specimen": "DEM_04", "name": "0000465_REF.png", "crop_xyxy": [83, 226, 329, 590]},
+    "04-late": {"specimen": "DEM_04", "name": "0670578.png", "crop_xyxy": [83, 372, 342, 747]}
+  },
+  "publisher_folder_ids": {
+    "DEM_03": "b8e8609b-8cca-4b9a-b0f9-d6cae10e0f17",
+    "DEM_04": "284a3708-1134-463c-873c-12cb0de7c424"
+  },
+  "checker_columns_rows": [6, 9],
+  "square_component_area_px2": [850, 1650],
+  "approximate_pitch_bounds_px": [31, 43],
+  "gray_thresholds": [32, 34, 38],
+  "heldout_rows": {"interleaved": [2, 5, 8], "last_three": [6, 7, 8]},
+  "centroid_units_per_raw_pixel": 10000,
+  "input_normalization_px": 128,
+  "maximum_publisher_bytes": 9200000
+}

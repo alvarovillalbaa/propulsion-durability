@@ -1,0 +1,16 @@
+{
+  "version": "ae05/reported-crack-growth/1.0.0",
+  "question": "Which reported crack-coordinate histories and life fractions are available in NASA TN D-8224 Table I after preserving fracture-before-reach, lost measurements, life lower bounds and source mechanism annotations?",
+  "classification": "Source-exposed descriptive intake of all43published rows; no new specimens, untouched holdout, fatigue-law fit or dimensional life prediction.",
+  "inputs": {"report": "source/NASA-TN-D-8224.pdf", "PDF_pages_one_based": [20, 21], "printed_pages": [18, 19], "table": "table-I.csv", "secondary_visual_cycle_entry": "source/cycle-check.tsv", "source_sha256": "853f74c49f638639acf663774e0cb933308c535d4a153e3e27538895edbd75ee"},
+  "source_normalization": "Remove numeric thousands separators,normalize decimal leading zero and scientific notation,repeat spanning R/stress cells per row,preserve a/c annotation flags,b/d markers,greater-than and unavailable fields. Normalized tokens are not original PDF glyphs or precision claims. Source row locators are not authenticated physical IDs.",
+  "scope": "All43table rows,14normalized columns;215surface-length reach slots at0.1/0.2/0.5/1/2.5mm and172adjacent intervals. No interpolation of a lost reach or continuation after reported fracture.",
+  "missingness": {"b": "Reported specimen failure before crack reached the listed length; not a reach at Nf,not generic missingness or right censoring of an observed crack history.", "d": "Reported equipment-related data loss; no invented reach or failure label.", "---": "Not reported,not zero.", ">Nf": "Reported life lower bound; not an observed fracture or an authenticated exact censoring stop."},
+  "mechanisms": "Retain C/corner,S/surface and a/surface-interaction flags. c annotates source entries altered by notch-surface crack. These posthoc annotations are not prospectively known features; no source mechanism is admitted to a causal predictor.",
+  "derivation": "For exact printed reaches and reported Nf,derive Nc/Nf and Nf-Nc descriptively. Interpret0.1mm as the report's initiation convention only in corner rows. Adjacent positive reach differences define average surface-coordinate secants Delta c/Delta N,not instantaneous depth rate,DeltaK or a material Paris coefficient.",
+  "arithmetic": "Exact fractions of normalized printed inputs; arithmetic exactness is not physical precision or uncertainty coverage.",
+  "audit": "Separate source parser and integer/rational accounting;602source column cells rebuilt;258cycle/life tokens checked against secondary visual entry by the same assessor. Independent arithmetic does not provide independent source assessment or new measurements.",
+  "freeze": "Freeze source,transcriptions,code and exposed controls before first full intake derivation; source is already exposed. Preserve first outputs; scientific changes require a successor plus deviation.",
+  "forbidden_promotions": ["No 2024-T3 to6061 or propeller material transfer", "No native predictor corpus admission", "No qualified fatigue/inspection life", "No empirical population confidence", "No hardware or operating authority"],
+  "resource_scope": "Existing offline stdlib runtimes and installed Poppler,bounded single1.4MBsource download;no installations,source-tree copies or fresh-install proof while Storage Guard fails."
+}

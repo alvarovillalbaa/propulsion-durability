@@ -1,0 +1,14 @@
+{
+  "study": "ae05/gfrp-quadratic-registration/1.0.0",
+  "previous_receipt_sha256": "5d12095a2c17e3688fe3a8ff800c8e01339a1e03f0a1839f7aefb6de7e6cd8e8",
+  "fixed_strip_segments": 16,
+  "fixed_strip_width_tolerance_mm": "1/10000",
+  "maximum_relative_shift_splits": 96,
+  "witness_search_bow_coefficient_bound_per_mm": "1/100",
+  "witness_search_steps": 24,
+  "primary": "Bound the minimum departure from a common unit axial scale for the first DEM_02 interval when each frame can have an arbitrary quadratic axial correction, independent continuous transverse shifts and the inherited reading allowance.",
+  "lower_certificate": "Use all signed four-point divided differences on 17 equally spaced positions of the fixed common substrip to choose active contrast supports. Cover the entire relative translation interval using the nominal strongest support and the strongest midpoint support per leaf. Both contrasts cancel every quadratic.",
+  "upper_certificate": "Test the archived pair shifts, zero shifts and a centered realization of the best projected midpoint. At each pair of shifts search the bounded quadratic coefficient for a feasible witness. Check each segment of the full 50–100 mm strip at both endpoints and any interior polynomial extremum. Retain the archived affine witness as a comparison.",
+  "secondary": "Apply the pair lower bound to the five-frame fit and retain its archived affine upper witness. The finite support grid bounds the full-strip model from below, and a fitted witness bounds it from above.",
+  "scope": "Reused published DEM_02 images, the inherited coupon rate band and uncertainty assumptions. Quadratics are a calibration sensitivity. The search bound applies to proposing feasible witnesses; the lower certificate admits unrestricted quadratic coefficients."
+}

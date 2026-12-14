@@ -1,0 +1,8 @@
+{
+  "study": "ae05/gfrp-front-transverse-scale/1.0.0",
+  "shift_receipt_sha256": "b601d52d2182ca70f5b4de0eda74bf904f6f016cca8c05d5fa7699f9cb0d1a8d",
+  "shift_halfwidth_mm": "5",
+  "scale_anchor_mm": "75",
+  "independent_scale_error_halfwidths": ["0", "0.01", "0.025", "0.05"],
+  "scope": "Extend the verified +/-5 mm transverse origin cover to independent, time-stationary transverse scale perturbations about 75 mm. Retain the same strips, endpoint clocks, fixed axial nuisance and freely varying affine terms."
+}

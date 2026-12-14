@@ -1,0 +1,18 @@
+{
+  "all_prior_results_exposed": true,
+  "before_first_complete_reconciliation": true,
+  "external_preregistration": false,
+  "files_sha256": {
+    "README.md": "4a73f4e5248c4d9abd6fa29c0de9b92a82319507de4f616b55a802943f27c846",
+    "audit.py": "39c8dc166896bff1d2ab5b303ea4aef5a00aeea7d70a61fe2df5ffa9e3fecd4b",
+    "kernel.py": "f77c2c414a756e4b197865a5c03b9e3ad6878027767d4379da7b0362e846f1a7",
+    "protocol.json": "a6168bbbb1d9dad5509495bcb28956d6672baf9aca68b5e884a45fb649fd1113",
+    "record.py": "b1b96a3872a0ef73e4299cbdd4c521afb77b32538af18514a02b5652a84b1026",
+    "reference.md": "a7e49df2915890bb9133691aa364e0641b41131bb91d1f2aa0898dcfc306a228",
+    "source-binding.json": "b83828fbf32ab6373e3ce956a6cf9d1bdb31f2e350edf7498a4c5aaf29ef5f82",
+    "study.py": "dbb52ba0474f408988d4f4949e61615416643a5c1b05d688dda1c8827ff12826",
+    "tests/unit/test_timing.py": "ae26bcef70f090be2b5cd9050baefdc62ea81dc3c212b771818b6c2f42faa2e3"
+  },
+  "recorded_at": "2026-11-20T21:00:48.265721+00:00",
+  "version": "ae05/block-timing/1.0.0"
+}

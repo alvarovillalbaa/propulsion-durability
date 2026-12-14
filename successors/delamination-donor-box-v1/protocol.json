@@ -1,0 +1,24 @@
+{
+  "version": "ae05/delamination-donor-box/1.0.0",
+  "question": "Does the high-cycle transfer clock retain a lower increment MAE from CM-200 to CM-100 [a] for every coherent donor and target reading in the published Figure 14a boxes?",
+  "registration": "The finite corner result and its witnesses are prior evidence. A design check on the existing donor corners identified positive unconstrained coefficients for horizons through 800 cycles and a possible intercept constraint at 1200. Freeze the continuous donor certificate, score threshold and search budget before calculating the continuous cover.",
+  "donor": "CM-200",
+  "target": "CM-100-a",
+  "input_sha256": {
+    "successors/delamination-history-clock-v1/protocol.json": "9bdd26f6777050f67d91b5209a7807e718bd12a395bde5dab9c50df2e9996387",
+    "successors/delamination-history-clock-v1/results/readings.json": "8cf03fdcf37daee17a3ad4143c939d047b7a01a81f21beee21c62e73f14a2349",
+    "successors/delamination-history-clock-joint-v1/joint.py": "5c918a9fcb2174a1559db3c58b89e4201994c2162fed5dd5ef7df471206a3a2d",
+    "successors/delamination-donor-corners-v1/screen.py": "002987d9924220448820f3875b77b0b24e36a42b7a850e3ad3c2ce586f842a15",
+    "successors/delamination-donor-corners-v1.0.1/results/study.json": "a6be0329986c5d097bbc1cf5480a379d12100bbf4e04ce4e5705e26bcb66bdbf",
+    "docs/results/2026/11-25/delamination-donor-corners-verification.json": "9e5977d1038bd57e0b85d701e317338972dc0ac859ff5d8e2c31d73619825357"
+  },
+  "outward_donor_scale_per_mm": 1000000000,
+  "score_inverse_norm_scale": 1000000000000,
+  "certification_threshold_mm": "-1/10000",
+  "max_donor_splits": 16383,
+  "max_depth": 56,
+  "method": "Keep the original five nonnegative increment fits and shorter-horizon tie rule. Enclose the donor ordinate box outward to the registered rational grid and prove positivity for the four shorter unconstrained fits. Prove the longest candidate uses the same unconstrained span as its predecessor and can never win under the tie rule. On each donor subbox, use rational envelopes of pairwise normalized centered regression scores to discard only horizons definitely outscored. Use linear prediction envelopes to bound the paired target score with one coherent target trajectory. Split open cells at their integer midpoint in the coordinate with the largest registered weighted width for the worst remaining arm.",
+  "outcomes": "A finite cover with uniformly negative upper bound certifies preference. An attaining nonnegative interior or corner witness refutes strictly uniform preference. Preserve the cover and its residual upper bound if the registered budget leaves cells open. Preserve the earlier maximum across the finite donor corners as an attained lower bound on the continuous maximum.",
+  "audit": "Compare all original donor corners with the frozen nonnegative solver. Recompute the cover as exact overlapping endpoint splits, verify score dominance at retained cells, and check the worst finite corner witness. Audit target envelopes on the terminal boxes with independently enumerated target nodes and backwards dynamic programming.",
+  "limits": "One comparison on two laboratory specimens digitized from one article. The continuous boxes describe figure reading uncertainty with original cycles and horizon family fixed. Neither modulus uncertainty, additional experimental noise, specimen populations, mechanism, structural life, nor in-service transfer is addressed."
+}

@@ -1,0 +1,12 @@
+{
+  "study": "ae05/opole-directional-calibration/1.0.0",
+  "symmetric_receipt_sha256": "784401147706c6d890af2f2127767c45e80facfb93892a675353c3ccc48b4b17",
+  "parent_study": "ae05/opole-programme-calibration/1.0.0",
+  "question": "Can separate lower and upper expansion preserve the held-out fatigue-life containment of symmetric widening at lower multiplicative width? How much does using one-sided calibration failures change the result?",
+  "frozen_roles": "Use the same 23 whole-programme splits, fitted coefficients, training anchors and discrepancy factors from the audited symmetric study. Each evaluation row appears only under its previously designated fold. Runouts never contribute a calibration failure life.",
+  "matched": "Use exactly the two-sided calibration failures from the symmetric comparison. In each calibration programme compute the smallest lower and upper expansion factors covering the observed failures. For each endpoint take the larger factor across the two calibration programmes. Both endpoints abstain if either programme lacks a two-sided failure.",
+  "endpoint_inclusive": "For each endpoint admit every recorded calibration failure with the corresponding training anchor. For that endpoint require at least one such failure in each calibration programme. A missing calibration endpoint remains unavailable, independently of the other endpoint.",
+  "comparison": "Report containment on the original symmetric finite failures for all three calibrated arms, paired multiplicative width ratios, upper-only runout compatibility, and support and containment on all finite endpoint-inclusive failures. Express width as upper life over lower life. Retain all other cases and reasons. A comparison on added failures with new support is descriptive.",
+  "audit": "Verify sufficiency and exact minimality of each endpoint by direct inequalities and active calibration witnesses. Check all withheld interval endpoints, censoring, the parent's symmetric classifications and all summaries.",
+  "limits": "Retrospective successor motivated by previously observed differences. A single Opole campaign at 20 percent stiffness loss, with overlapping programmes across folds. No calibrated population probability, independent lot or installed component prediction."
+}

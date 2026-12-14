@@ -1,0 +1,20 @@
+{
+  "version": "ae05/crack-front-area-placement/1.0.0",
+  "question": "Does sharing the transverse probe translation between images reduce the area-change uncertainty, and what remains even with perfectly shared translation?",
+  "dataset_doi": "10.17632/vbs8kbv9wt.2",
+  "paired_area_receipt_sha256": "0364c92d5bbc3f40b1042494886dee2c1cf2cbbb490e6d55a4c93c8e229154ec",
+  "registration": "The archive, three probe locations, shape tubes and paired axial registration comparison are exposed. Freeze the new transverse uncertainty geometry, arm admissions and archived injection design before any displaced results.",
+  "span_mm": "145",
+  "axial_error_mm": "1/4",
+  "radii_mm": ["0", "5/2", "5", "10"],
+  "primary_radius_mm": "5",
+  "shifts_per_radius": ["-1", "-1/2", "0", "1/2", "1"],
+  "drift_cap_per_radius": "1/2",
+  "arms": ["as_commanded", "known_positions", "independent", "bounded_drift", "shared"],
+  "cohort": "Three frozen area-optimized sites and donor directional tube from each reserved fold. All thirteen consecutive pairs and three separate first-to-last pairs. Keep the observed support fixed. Any translation moves all three sites within a frame by the same signed distance.",
+  "injection": "Cross and deduplicate the registered shift multipliers times each radius for the earlier and later frames. Sample the archived front at the displaced sites. Use zero axial error and a second pattern of alternating signs at the full axial radius, with opposite sign between frames. Keep the same true projected areas for all cases.",
+  "admission": "The known-position oracle uses the injected translations. As-commanded always uses zero. Independent includes the whole square of shifts. Bounded drift limits absolute frame-to-frame shift change to a half radius and is evaluated only on its admitted injections. Shared requires equal values and is evaluated only on equal-shift injections. Both shared and drift compare against the independent arm on exactly their own admitted pairs.",
+  "certificate": "Fixed-displacement cone integration yields a quadratic in shift for each area endpoint. Translation leaves pairwise shape feasibility invariant. Both upper area and negative lower area are convex in shift, so the paired hull extrema occur at vertices of the registered square, strip intersection, diagonal or available singleton. Record the residual width from shared translation at identical recorded reports relative to treating their coordinates as exact, and verify its quadratic floor.",
+  "primary": "At the 5 mm radius on the seven adjacent 50 N m pairs, require both coupled arms to retain every admitted archived change and reduce mean width relative to independent translation on their respective matched cohorts. Preserve all misses, contradictions, nonadmissions, and low-moment shape incompatibilities.",
+  "limits": "Common transverse shifts of installed readings on a fixed span. Axial reading error is independently bounded; the previous affine axial sensitivity remains separate. Local transverse placement differences, a shifted integration span, calibration metrology and physical component use remain unverified."
+}

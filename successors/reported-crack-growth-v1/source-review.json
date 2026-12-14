@@ -1,0 +1,10 @@
+{
+  "source_url": "https://ntrs.nasa.gov/api/citations/19760023517/downloads/19760023517.pdf",
+  "source_sha256": "853f74c49f638639acf663774e0cb933308c535d4a153e3e27538895edbd75ee",
+  "report": "NASA TN D-8224,August1976,Sova/Crews/Exton",
+  "review": {"PDF_pages_one_based_visually_inspected_in_full": [20,21], "text_sections_read": "Symbols,apparatus,crack-initiation/growth results and equation2 discussion on PDF pages4-10", "table": "Table I;printed pages18-19;all43rows and footnotes a-d", "assessors": 1, "secondary_entry": "Separate normalized cycle/type entry from the rendered table by the same assessor;not independent human review", "OCR": "Retained text layer is incomplete on both pages;not used as complete automatic source truth."},
+  "established_context": {"material": "2024-T3 aluminum sheet", "nominal_thickness_mm": "2.28", "hole_diameter_mm": "5.0", "stress_coordinate": "Maximum nominal net-section stress,MPa", "R": "minimum/maximum stress", "surface_c": "Distance on sheet surface from edge of hole;mm", "loading": "constant-amplitude axial loading;reported test frequencies5-20Hz,without per-row frequency assignment", "mechanism_annotation": "Notch-corner versus notch-surface first crack;source uses post-test SEM and later observations. Surface-first0.1mm cannot be treated as observed initiation."},
+  "not_authenticated": ["Physical specimen identifiers and source-to-serial mapping", "Per-specimen dimensional metrology,frequency,temperature/environment,raw images and clock/calibration records", "Population sampling and observation/rounding uncertainty", "Material lot/orientation equivalence to any prior6061source or propeller", "Exact censoring stop of the >10000000cycle row"],
+  "use": "Descriptive source-coordinate intake only;all native forecasts and earlier fatigue/threshold/sequence results stay unchanged.",
+  "rights": "Public NASA access and report distribution statement observed;redistribution licensing not independently resolved. No publication performed."
+}

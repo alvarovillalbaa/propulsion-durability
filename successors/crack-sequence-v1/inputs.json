@@ -1,0 +1,19 @@
+{
+  "initial_crack_ratios_exact": ["1/16", "1/4", "1/2", "3/4", "1", "2", "4"],
+  "threshold_over_toughness_exact": ["0", "1/8", "1/4"],
+  "stress_ratios_R_exact": ["0", "1/2"],
+  "blocks": [
+    {"id": "L", "max_intensity_at_reference_crack_over_toughness_exact": "1/4"},
+    {"id": "M", "max_intensity_at_reference_crack_over_toughness_exact": "1/2"},
+    {"id": "H", "max_intensity_at_reference_crack_over_toughness_exact": "3/4"}
+  ],
+  "exposure_cards": [
+    {"id": "equal", "normalized_duration_exact": {"L": "1", "M": "1", "H": "1"}},
+    {"id": "matched_dose", "normalized_duration_exact": {"L": "4", "M": "1", "H": "4/9"}}
+  ],
+  "evidence_class": "authored_dimensionless_mechanism_benchmark",
+  "physical_C_Kc_a_ref_geometry_and_cycles_per_tau": null,
+  "material_coefficients_imported_or_fitted": false,
+  "parent_cycle_reduction_order_used_as_load_chronology": false,
+  "interpretation": "All six permutations share the same planned load/duration histogram within each group. Actual attained exposure stops at the first model-fracture event. Untruncated continuation is a separately labeled mathematical composition diagnostic,never attained post-fracture growth."
+}

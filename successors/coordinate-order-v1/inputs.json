@@ -1,0 +1,8 @@
+{
+ "allowance_sensitivities_mm":["0","1/20000","1/100","1/10","1"],
+ "allowance_labels":["EXACT_COORDINATES","HALF_REPORTED_DIGIT_SENSITIVITY","AUTHORED_0P01MM","AUTHORED_0P1MM","AUTHORED_1MM"],
+ "future_horizon_cycles":2000,
+ "source_coordinate_denominator_per_mm":10000,
+ "latent_bound_denominator_per_mm":20000,
+ "scopes":["WHOLE_RECORD","REPORTED_BLOCK"]
+}

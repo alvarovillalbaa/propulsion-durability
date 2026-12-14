@@ -1,0 +1,8 @@
+{
+  "sources": [
+    {"id": "data", "url": "https://itl.nist.gov/div898/handbook/datasets/BIRNSAUN.DAT", "allowed_effective_urls": ["https://itl.nist.gov/div898/handbook/datasets/BIRNSAUN.DAT", "https://www.itl.nist.gov/div898/handbook/datasets/BIRNSAUN.DAT"]},
+    {"id": "background", "url": "https://itl.nist.gov/div898/handbook/eda/section4/eda4291.htm", "allowed_effective_urls": ["https://itl.nist.gov/div898/handbook/eda/section4/eda4291.htm", "https://www.itl.nist.gov/div898/handbook/eda/section4/eda4291.htm"]}
+  ],
+  "scope": "Two logical source requests to the exact official URLs from the old source card. At most two normal HTTPSredirects each,only listed final URLs admitted. No alternative dataset or filename correction.",
+  "source_values_already_exposed": true
+}

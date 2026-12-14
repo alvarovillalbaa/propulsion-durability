@@ -1,0 +1,16 @@
+{
+  "study": "ae05/gfrp-load-transfer/1.0.0",
+  "parent_receipt_sha256": "5ce40a25ac7db4758d0a8f5caaa362c049990f7c7fe4429a1d1ed2211cb62453",
+  "front_receipt_sha256": "18d39de27fe6f825e3be83b4613ef47a3800f3f9e8ae8df4b0f713a81e555c63",
+  "source_paper": "10.1016/j.compositesb.2023.110529",
+  "target_specimen": "DEM_02",
+  "target_cycles": [163, 452, 682, 932, 5902, 45002, 61002, 310002],
+  "target_pre_edge_cycles": [163, 452, 682, 932, 5902],
+  "target_moment_N_m": 50,
+  "reference_moment_N_m": 40,
+  "geometry": [[0, "common_within_specimen"], [5, "common_within_specimen"], [5, "independent_by_frame"]],
+  "axial_radii_mm": [0, 1, 2, 5, 10],
+  "transfer": "Hold the archived 40 N m fits and article reference as support-only controls under the unreinforced squared moment proxy. Minimize exact symmetric coupon rate enlargement for the 50 N m pre-edge chain, each interval on its own, and the joint 40 and 50 N m chains with a squared moment energy ratio.",
+  "donors": "All five coupons and each leave-one-out subset on the inherited support. Interpolate adjacent supported centers only.",
+  "audit": "Rebuild literal front extrema and donor partitions. Verify every witness, check strict-edge attainment and exclude every smaller symmetric allowance with independent difference-graph cycles."
+}

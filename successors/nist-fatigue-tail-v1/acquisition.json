@@ -1,0 +1,18 @@
+{
+  "NASA_19810020903_webtool_refused_bytes": 14324898,
+  "first_source_exposure": "Official NIST web table and text values were visible during selection,before acquisition/model registration. No untouched validation claim.",
+  "per_file_byte_cap": 65536,
+  "recorded_at": "2026-11-18T16:02:15.860195+00:00",
+  "records": [
+    {
+      "reason": "URLError:<urlopen error [Errno 8] nodename nor servname provided, or not known>",
+      "status": "FAILED",
+      "url": "https://itl.nist.gov/div898/handbook/datasets/BIRNSAUN.DAT"
+    },
+    {
+      "reason": "URLError:<urlopen error [Errno 8] nodename nor servname provided, or not known>",
+      "status": "FAILED",
+      "url": "https://itl.nist.gov/div898/handbook/eda/section4/eda4291.htm"
+    }
+  ]
+}

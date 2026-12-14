@@ -1,0 +1,13 @@
+{
+  "dataset": "10.17632/gj69dy4pcp.1",
+  "source_listing": "source/files-v1",
+  "selection": "All three official version1files,including README and both reported repetitions. No numerical-outcome selection and no publisher model reproduction claim.",
+  "maximum_total_file_bytes": 1076775,
+  "policy": "One public GET per listed download URL,TLS verified,HTTPS initial/redirect protocols only,at most3redirects,30smaximum per file,no retries/authentication. Capture all response headers and final URL. Admit onlyHTTP200,listed byte count and exact publisher SHA256. A mismatch is retained/refused,never silently normalized.",
+  "files": [
+    {"local":"README.txt","file_id":"b0a91420-737e-4076-92a3-8a6a704b16c7","url":"https://data.mendeley.com/public-files/datasets/gj69dy4pcp/files/b0a91420-737e-4076-92a3-8a6a704b16c7/file_downloaded","bytes":2631,"sha256":"0875001220a7e068fd5150f2a73c37f527a16aad262434c2127c61796e6eff6d"},
+    {"local":"ExpDataT11B05DEM01.txt","file_id":"67d2e48f-44df-4b2d-a741-a55293dd4cb2","url":"https://data.mendeley.com/public-files/datasets/gj69dy4pcp/files/67d2e48f-44df-4b2d-a741-a55293dd4cb2/file_downloaded","bytes":603344,"sha256":"595eec2656309361bd31dbb4adf0ad4250bcd11db3961e66cde63cb074572426"},
+    {"local":"ExpDataT12B02DEM02.txt","file_id":"97a4103b-a7c4-46f9-ad9a-ecb5d99bf55f","url":"https://data.mendeley.com/public-files/datasets/gj69dy4pcp/files/97a4103b-a7c4-46f9-ad9a-ecb5d99bf55f/file_downloaded","bytes":470800,"sha256":"b24cac23521de8b69010e8e8a827f5f8f7d051aa119ccc0f71f03e1f327ef994"}
+  ],
+  "scientific_exposure": "Raw outcomes will be inspected before numerical protocol freeze and declared exposed. No untouched validation set,additional specimen or inferred failure life. CCBY4.0attribution required. No source cleanup or modification."
+}

@@ -1,0 +1,13 @@
+{
+  "before_first_extraction": true,
+  "files_sha256": {
+    "README.md": "09e81a6e7a597642a8e7bc11c274246b2b5b9f4caf27d5a94d6b920d4a519179",
+    "figure.py": "a599b7c72ad02a4b56fd6008c6622d7cf6237845b8580ae85635acec69e70296",
+    "independent.py": "25b0ae9d0b062b79ddc645a138830ba0eb9e7e9f0f0ea225cd6c13e5f5e36bc0",
+    "protocol.json": "9bdd26f6777050f67d91b5209a7807e718bd12a395bde5dab9c50df2e9996387",
+    "study.py": "a2436d6ded01653071725b209829e705c35c2c4c63e74cf86d70fcebddb8dfa9",
+    "tests/test_transfer.py": "ff31f8a512485a988a78037f2c088b046e89f03bfa01a170c7f81f9a6c3979ea"
+  },
+  "recorded_at": "2026-11-25T07:02:25.740843+00:00",
+  "version": "ae05/delamination-history-clock/1.0.0"
+}

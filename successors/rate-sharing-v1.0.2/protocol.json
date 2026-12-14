@@ -1,0 +1,8 @@
+{
+  "version": "ae05/rate-sharing/1.0.2",
+  "scientific_freeze_sha256": "ffcb855d04d6f49a0df22efcb5962403c44e07207c59b86fb31f4594e6ad335e",
+  "canonical_bytes_limit": 33554432,
+  "gzip_bytes_limit": 8388608,
+  "new_basis_discovery": false,
+  "physical_validation": false
+}

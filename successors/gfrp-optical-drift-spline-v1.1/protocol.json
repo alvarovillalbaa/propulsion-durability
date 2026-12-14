@@ -1,0 +1,9 @@
+{
+  "study": "ae05/gfrp-optical-drift-spline/1.1.0",
+  "parent_receipt_sha256": "e7bcbefb85ec02d6ceeb724f85e926ce01fde25a0b7eb182dc87a78eed21605d",
+  "spline_step_mm": "1/2",
+  "sampling_step_mm": "1/2",
+  "maximum_rounds": 6,
+  "local_coefficient_quantum": "1/1000000000000",
+  "deviation": "Preserve the two failed accumulated-basis proposals. Seek certificates with a local polynomial on each finer interval and explicit value, slope and curvature continuity. Keep the two alignments and physical residual bands."
+}

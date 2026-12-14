@@ -1,0 +1,22 @@
+{
+  "version": "ae05/crack-front-area-fault/1.0.0",
+  "question": "How many optical readings retain the intact three-reading projected-area width under one unidentified bad report?",
+  "registration": "Archive cases and earlier peak and area results are exposed. Geometry-only development established candidate counts and a rational quadratic lower certificate. Freeze the search grid, fit, archived comparisons and error injection before scoring any faulted area observations.",
+  "dataset_doi": "10.17632/vbs8kbv9wt.2",
+  "area_receipt_sha256": "d1075da4e605aad9cb0886ed190bf3c7c67e8f689e3cfab01dc034f412609c99",
+  "fault_kernel_sha256": "7a805f53347cf317379c90461f148f3e1d205d06f91512efd8b132abd3fd8c76",
+  "span_mm": 145,
+  "minimum_spacing_mm": 5,
+  "axial_error_mm": "1/4",
+  "layouts": ["one_known_loss_grid_5", "one_unknown_fault_grid_7", "equal_bin_centers_7"],
+  "six_site_certificate": {
+    "omitted_position_pairs_zero_indexed": [[0, 1], [4, 5], [2, 3]],
+    "weights": ["2/5", "2/5", "1/5"],
+    "unconstrained_stationary_coordinates_per_span": ["11/120", "11/40", "13/40", "27/40", "29/40", "109/120"],
+    "geometric_lower_bound_per_span_squared": "37/200"
+  },
+  "geometry": "Keep the donor area-optimized directional tube in each original fold. After tilt subtraction, the area interval width for fixed honest positions has sharp value 2(d+e)W + k times the sum of squared end gaps and half-squared interior gaps. Take the maximum after one omission for known loss and after two omissions for one unknown corrupt report. Strictly exclude six positions for unknown faults with the supplied convex lower certificate. Exclude five and fewer by the exact intact-center minimum for any remaining three probes and distinct installed positions. For a known omission use the same intact-center argument to exclude four and fewer. Search a reflection-symmetric one-mm grid for the optimum at five positions for known loss and seven for unidentified faults, with exact half-span fixed as a center for odd counts. Require 5 mm spacing and break ties lexicographically. Also calculate equal-bin layout widths for seven and eight sites. Report the attained count, conditional widths, and distinct exact-limit witnesses. The count proof applies to continuous designs, while the returned layout minimizer is asserted only on the frozen grid.",
+  "archive_replay": "Score the same sixteen archived reserved profile roles and fixed tube fits on all three comparison layouts. For each site apply the offsets -10, -1, +1, +10 mm to the reported axial coordinate under both zero and alternating +/-0.25 mm honest errors. Retain no-fault controls for both patterns. Compare trusting every report, dropping the known fault, and taking the union of all feasible single omissions. Include contradictions, exact hull widths and distinct connected components. Never treat nominal archive coverage as an independent metrology result.",
+  "primary": "At 50 N m, establish the smallest continuous installed count for the unidentified fault given minimum spacing. Require the grid witness to retain or improve the intact three-site worst-case area width and cover the eight high-moment profiles for every registered injected case. Retain any low-moment model incompatibility and audit the count and reading geometry independently.",
+  "limits": "Projected area of observed optical fronts on a fixed transverse support. The conditional sharp width is a supremum over continuous fronts in the frozen tube. Injection offsets and spacing are modeled. Placement calibration, correlated or multiple corrupt reports, additional specimens and component-level use remain open."
+}

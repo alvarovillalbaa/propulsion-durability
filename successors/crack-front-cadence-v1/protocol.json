@@ -1,0 +1,14 @@
+{
+  "version": "ae05/crack-front-cadence/1.0.0",
+  "question": "What happens to sparse-front forecasts when zero, one or two intervening observed target checkpoints are withheld?",
+  "sparse_freeze_sha256": "9e9e103787d7e977af54715cd5b8ea8424ffe90c280927439072ed8dacd60465",
+  "sparse_result_sha256": "15acd2a674a37332cfa2e869c6793f7a9d911d00c7fc2452b5a0c1329d3dbc4f",
+  "dataset_doi": "10.17632/vbs8kbv9wt.2",
+  "ordinal_horizons": [1, 2, 3],
+  "age_comparison": [1, 3],
+  "admission": "Keep the nominal repeat GFRP demonstrators, optical sources, ordered profiles, exact cycle and archive matches, and the 145 mm span. Compare all available origins at one, two and three ordinal steps from the target. Keep actual elapsed cycles and the inherited load-phase boundary separately from ordinal age.",
+  "forecast": "At the issue checkpoint, correct the archived donor's then-current front with target readings at the previous study's three fixed transverse positions. Interpolate the differences piecewise linearly and clamp at the two outer sites. Keep that correction fixed through the query, transferring either the donor local advance or the same cumulative width-mean advance uniformly. Supply neither intervening nor query target observations as inputs.",
+  "scores": "Report width-MAE using continuous piecewise-affine profiles, maximum absolute profile error, and signed leading-extension error. Keep all cases and the common query set with all three issue ages. The primary comparison uses the common query set and reports h=3 minus h=1 width-MAE for the spatial arm, separately by direction and pooled. Keep results on all horizons and full cases without pooling over age for the primary result.",
+  "sensitivity": "With modeled axial reading error up to the prior 0.25 mm radius, bound spatial-minus-uniform width-MAE using the common-error pointwise envelope. To compare two issue ages, apply the separate Lipschitz radius to each width-MAE and add the radii in the contrast. Count strict signs only. Check every one-step result against the prior sparse correction and independently rebuild absolute area and robust segments.",
+  "scope": "Retrospective queries on two archived material-test specimens with unequal elapsed cycle intervals. Comparison conditions on each query's archived index and the complete donor. It does not prescribe measurement spacing or fatigue limits. Empirical probe calibration, prospective query matching and independent-specimen transfer remain open."
+}

@@ -1,0 +1,21 @@
+{
+  "before_first_complete_matrix": true,
+  "external_preregistration": false,
+  "files_sha256": {
+    "README.md": "dcc3d6607e67dcc5a4b360a61a3b4069b2276b0ab7d6bbae3d6a500c2aa90559",
+    "audit.py": "4845f9e418ff3bdc87552c5b342ee0517e3767f17e86da51aae2d45d4e3c9692",
+    "deviation.md": "8968263ed64920ccbed8f4d2068b735915be00c593d7a929420fbcc461231821",
+    "inherited.py": "9cb2e7142ba6ad8067031737e400d8b422e16def804ba5a9e4a6cf8b09e5db12",
+    "protocol.json": "1addc576744e94231ab2a089331c64284714f0ae4bbf2f4b38a5ade46cf0ba21",
+    "record.py": "689ae398ec3ad3f63255e2f5bc314e0ff24d1f3feb35d8aff017ebd70d454800",
+    "reference.md": "7faeacff672bc9235c1250cfa9607e4a59e869cbfad960c1661e9ac44c69ac7c",
+    "scoring.py": "e4ffb212f4073574b6c792b0ca78f5125454c3368d0490ba182691bd94e82327",
+    "source-binding.json": "4041a19fda42b15a6e7449cb342bdd1ee1bb74fee84830dc2f0309aaf223fa55",
+    "stream.py": "426fdbc4b0a8b4773ed37140198bfb51434a69608f312f0595cedfa368b4dbc0",
+    "study.py": "259743613c5d20f9361763dbc11eb5cb7f4922c58b873d552884db21fb20ab24",
+    "tests/unit/test_chronology.py": "6341eaa0baf928bafca0a9a83ad90b9a16e6c40fc170fa4d460e9e8fdbddecb6"
+  },
+  "recorded_at": "2026-11-20T13:05:12.412902+00:00",
+  "source_outcomes_already_exposed": true,
+  "version": "ae05/delamination-chronology/1.0.0"
+}

@@ -1,0 +1,15 @@
+{
+  "version": "ae05/block-load-memory/1.0.0",
+  "dataset": "10.17632/gj69dy4pcp.1",
+  "question": "Does an early crack-growth contribution proportional to the preceding downward nominal-load change transfer between the two glass/epoxy specimens?",
+  "registration": "Exploratory analysis of already exposed source histories. Freeze the prediction model, split, transients, weighting and comparisons before fitting or computing its scores.",
+  "bound_parent_receipt_sha256": "7f83bc68012b6cb0b8da0f3057a37a344ad5fce9fd0f237b6efebbb142a871b1",
+  "primary_decay_cycles": 1000,
+  "sensitivity_decay_cycles": [200, 5000],
+  "modes": ["age", "downstep", "upstep"],
+  "admission": "Keep all 46 observed and six absent slots and the recorded interruption. A known predecessor requires the previous observed block number to be exactly one below the current number. Keep missing predecessors unscored in every arm, including the constant comparator. Anchor on the first observed coordinate/current load/clock; do not use the previous coordinate, future coordinates, or reported derivative in the predictor.",
+  "model": "Predict the increment r[G] t + gamma a hphi(t), where r[G] and gamma are nonnegative, t is cycles since the first observed row, and hphi is the integral of max(0,1-t/H). For age a=1. For downstep a=max(0,G_previous-G_current); for upstep a=max(0,G_current-G_previous). G is the registered nominal Gmax/Gc label. Constant is gamma=0. The early rate contribution declines to zero by H observed cycles. These are finite-support approximations motivated by load-history transients, not the source article's exponential model.",
+  "fit": "Swap the whole specimens. Fit a separate nonnegative steady rate for every shared current load and at most one common nonnegative interaction coefficient per arm. Use exact squared increment error with each source block contributing its mean squared error. If the profiled objective is flat, choose the smallest minimizing gamma. The same matches and block weights apply to every arm. No target reanchoring after the first recorded coordinate.",
+  "comparison": "Primary contrasts at H=1000 are downstep versus constant and versus age, separately in both directions. A transfer advantage requires lower equal-block MAE in both directions. Report upstep and both other H values, row-weighted and worst errors, rise/fall strata, exact transition pair previously seen/unseen in the training specimen, and target queries longer than the training span at the same current load.",
+  "limits": "The two specimens repeat one schedule with different observed endpoints. The comparison conditions on nominal loads, block labels and archived query cycles. First observed age is not the exact physical switch age. A result is limited to empirical forecast error on these crack coordinates and does not establish independent sequence transfer, fracture-mechanism identification, component life, or maintenance authority."
+}

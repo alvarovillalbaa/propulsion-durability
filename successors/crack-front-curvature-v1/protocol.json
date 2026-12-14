@@ -1,0 +1,18 @@
+{
+  "study": "ae05/crack-front-curvature/1.0.0",
+  "question": "What independent axial curvature would permit the projected front history to avoid a strictly outer-dominant interval followed by a strictly center-dominant interval?",
+  "parent_receipt": "docs/results/2026/11-26/crack-front-band-growth-verification.json",
+  "parent_receipt_sha256": "1b4d4bcb949afe95296fe0fb2fd4782dab26b6ef2d3ed7d8ba1902441f7a7c1a",
+  "parent_result": "successors/crack-front-band-growth-v1/results/study.json",
+  "parent_freeze": "successors/crack-front-band-growth-v1/freeze.json",
+  "benchmark_freeze": "successors/benchmark-crack-front-v1/freeze.json",
+  "band_edges_mm": ["5", "155/4", "425/4", "140"],
+  "shift_radii_mm": {"nominal": "0", "independent": "5"},
+  "illustrative_bow_budgets_mm": ["0", "1/4", "1/2", "1", "2", "4"],
+  "history_models": ["no_center_dominance", "no_outer_dominance", "no_outer_then_center"],
+  "witness_selection": "Smallest feasible bow with the earliest cycle as a tie break among eligible pivots. At that bow choose the smallest feasible contrast at each image. Project onto its uncorrected contrast interval for the curvature witness.",
+  "specimens": ["DEM_02", "DEM_03", "DEM_04"],
+  "expected_checkpoints_each": 8,
+  "expected_coordinate_rows": 43640,
+  "applicability": "Retrospective detected GFRP fronts under independent transverse translations and independent arbitrary axial offsets/tilts plus a bounded second derivative on the aligned camera span. Bow denotes the equivalent quadratic end-to-center value. No image calibration, fracture-energy distribution, physical edge behavior, component life or operating limit."
+}

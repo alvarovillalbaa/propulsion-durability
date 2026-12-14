@@ -1,0 +1,9 @@
+{
+  "version": "ae05/delamination-source-transport/1.0.1",
+  "reason": "Both original urllib GETs failed with DNS resolution errors before an HTTP response. Preserve those receipts. Try the existing curl transport once for public metadata;no authentication or permission bypass.",
+  "url": "https://data.mendeley.com/public-api/datasets/gj69dy4pcp/versions/1",
+  "body_path": "source/metadata-curl",
+  "headers_path": "source/metadata-curl.headers",
+  "request": "GET,TLS verified,HTTPS only,no redirects,no retries,30smaximum,1MiBmaximum",
+  "admission": "Require HTTP200and parse complete official metadata before any numerical-data request. A failure remains a failure;no publisher-body hash can be inferred from a normalized browser/web view."
+}
