@@ -1,0 +1,31 @@
+{
+  "status": "PASS",
+  "refusals": [
+    {
+      "probe": "omitted_force_box",
+      "refused": true,
+      "reason": "force matrix identity incomplete"
+    },
+    {
+      "probe": "forged_force",
+      "refused": true,
+      "reason": "exact certificate predicate failed"
+    },
+    {
+      "probe": "forged_critical_error",
+      "refused": true,
+      "reason": "independent Decimal reconstruction differs"
+    },
+    {
+      "probe": "invalid_ambiguity_witness",
+      "refused": true,
+      "reason": "exact certificate predicate failed"
+    },
+    {
+      "probe": "physical_promotion",
+      "refused": true,
+      "reason": "unaccepted or falsely promoted study"
+    }
+  ],
+  "frozen_bytes_modified": false
+}

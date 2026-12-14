@@ -1,0 +1,26 @@
+{
+  "version": "ae05/repeated-upstep/1.0.0",
+  "question": "Can even an optimally chosen crack-extension prediction depending only on the two adjacent loads and block age match repeated, nominally identical upsteps in a different published loading sequence?",
+  "parent_owner_receipt_sha256": "56a2a1e68bc14b309bc5a688c59c3bd1db98d3252d99ad67411259c3ecfc7cc8",
+  "source": {
+    "doi": "10.1016/j.compositesb.2021.109296",
+    "url": "https://vbn.aau.dk/ws/portalfiles/portal/466210476/1_s2.0_S1359836821006703_main.pdf",
+    "file": "docs/references/sources/Jensen-2021-109296.pdf",
+    "original_bytes": 6511768,
+    "sha256": "659a9c12c2da8cf179df0f5962b4a843c58c7bcf05d7ff9dbc1e28b0aa5bed68",
+    "attribution": "S. M. Jensen, B. L. V. Bak, J. J. Bender, L. Carreras and E. Lindgaard (2021), Composites Part B 225, 109296. Article CC BY 4.0. Extracted vector coordinates and derived comparisons are local modifications."
+  },
+  "registration": "The article and both panels were inspected for source and coordinate geometry. This is a retrospective model-structure test with a frozen extraction rule before the numeric contrasts, using plotted published measurements rather than original time series.",
+  "panels": [
+    {"figure": "12a", "pdf_page": 10, "axis_origin_matrix": "matrix(0.998785, 0, 0, -0.998785, 99.180373, 139.691251)", "x_zero": "-0.000686111", "x_end": "183.652096", "x_end_cycles": 200, "y_zero_local": "-0.000155357", "y_ref_translate": "87.723456", "y_ref_local": "0.00080116", "y_ref_mm": 2, "series": [{"group": "CM-200", "stroke": "rgb(100%, 0%, 0%)", "count": 6, "query_cycles": [75, 175], "last_nominal_sample_cycles": 190}]},
+    {"figure": "16a", "pdf_page": 12, "axis_origin_matrix": "matrix(0.998785, 0, 0, -0.998785, 99.223321, 137.437992)", "x_zero": "-0.0006651", "x_end": "180.926149", "x_end_cycles": 200, "y_zero_local": "0.000492186", "y_ref_translate": "70.916897", "y_ref_local": "-0.00107279", "y_ref_mm": 2, "series": [{"group": "CM-200-replot", "stroke": "rgb(100%, 0%, 0%)", "count": 6, "query_cycles": [75, 175], "last_nominal_sample_cycles": 190}, {"group": "CM-100-b", "stroke": "rgb(0%, 100%, 0%)", "count": 8, "query_cycles": [75], "last_nominal_sample_cycles": 90}]}
+  ],
+  "selection": "Use every upward-transition crack-extension polyline of the indicated color and axis transform. Reject legend and non-trace paths using the minimum vertex count and axis range tests. Use plotted order only to preserve stable identities. The top curve explicitly numbered 1 in both panels is the first selected path of its color; require it to be highest at every registered query. Report the full set and the later blocks after removing this first transition. The red CM-200 traces in Figure 16a are a replot for checking extraction and must never be pooled as a second specimen.",
+  "minimum_vertices": 6,
+  "x_encoding_tolerance_cycles": "0.02",
+  "y_reading_allowance_mm": "0.02",
+  "cycle_reading_allowances": [0, 5, 10],
+  "maximum_replot_disagreement_mm": "0.01",
+  "comparison": "Interpolate along the published polylines at 75 cycles and, for CM-200, 175 cycles. Add a conservatively authored plus or minus 0.02 mm reading allowance and repeat over the full plus or minus five and ten cycle neighborhoods. For any common prediction c, minimize the maximum distance to a value from each resulting interval. Evaluate the exact half-gap between largest lower edge and smallest upper edge if it is positive. The earlier block-memory model, any other fixed function of just previous/current nominal load and equal-time query, and any refit at these loads obey this invariance.",
+  "limits": "Figure centre lines and their affine calibration are the observation. The allowances are a numerical sensitivity, not calibrated sensor or physical switch-clock uncertainty. The article uses maximum bending moments 10 and 15 Nm and distinguishes CM-100 [b] and CM-200. The earlier fitted rates have no validated load map for these new tests. Bounds constrain one common extension per query for the plotted trials and do not identify a damage mechanism or a fleet error rate."
+}

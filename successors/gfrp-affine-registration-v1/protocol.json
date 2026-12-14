@@ -1,0 +1,16 @@
+{
+  "study": "ae05/gfrp-affine-registration/1.0.0",
+  "parent_receipt_sha256": "da2b1379d4b14b1642bc1523fce4318444f5ea529e6cb95d8e7d104120bd3274",
+  "strip_mm": [50, 100],
+  "checkpoints": {
+    "DEM_02": [163, 452, 682, 932, 5902],
+    "DEM_03": [10010, 51010],
+    "DEM_04": [10005, 50005, 150005]
+  },
+  "target": "DEM_02",
+  "independent_transverse_radius_mm": 5,
+  "maximum_rectangle_depth": 8,
+  "primary": "Find the sharp remaining width of each pre-edge interval's difference of fronts when nominal transverse registration is retained and arbitrary affine axial correction is allowed. Compare with the maximum five-coupon rate width anywhere in the registered supported coupon median grid.",
+  "robustness": "For all four target intervals certify a valid lower bound on remaining width for all independent transverse shifts in the declared box and arbitrary affine axial corrections. Try the nominal sharp triangle and the sharp triangle at the center of the current box. Subdivide alternating axes when neither excludes the coupon width. Retain every box and its exact support range, including unresolved leaves at the depth cap.",
+  "boundary": "Offsets and tilts are relaxed independently for each adjacent pair and need not share a frame or retain edge clearance after correction. Exclusion under this enlarged model is a necessary-condition result. A narrow residual does not establish a single attainable coupon energy, a measured calibration, or an operating limit."
+}

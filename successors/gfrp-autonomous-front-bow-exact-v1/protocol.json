@@ -1,0 +1,7 @@
+{
+  "study": "ae05/gfrp-autonomous-front-bow-exact/1.0.0",
+  "parent_receipt_sha256": "2a435a4eacc99941fd312744a7e3bb750e52bdd9da4bb6ae68b607ca5002d32a",
+  "translation_interval_endpoints_mm": ["1/40", "1/20"],
+  "edge_bow_bound_mm": "4",
+  "zero_translation_screen": "Against the two mandatory oriented pairs, test both directions of every within-phase cross-specimen pair. Combine all directions forced by individual exclusions and test their joint necessary knot constraints."
+}

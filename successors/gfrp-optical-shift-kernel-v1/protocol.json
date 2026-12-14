@@ -1,0 +1,11 @@
+{
+  "study": "ae05/gfrp-optical-shift-kernel/1.0.0",
+  "shared_optics_receipt_sha256": "fa55eaf8195f88742fbc39843444413d8d0c8158a5a38a9ade7d6c41feceffbc",
+  "uniform_support_grid_mm": "1/2",
+  "shift_selection_intervals": 20,
+  "tangent_steps_per_knot": 8,
+  "cap_ceiling_per_mm2": "1/20",
+  "cap_bisections": 12,
+  "span_bisections": 16,
+  "maximum_shift_graph_nodes": 4096
+}

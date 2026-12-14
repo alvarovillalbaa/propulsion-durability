@@ -1,0 +1,10 @@
+{
+  "version": "ae05/delamination-source-transport/1.0.2",
+  "reason": "Existing curl transport reaches the public host;the earlier guessed /versions/1 route returned404with180retained bytes. Preserve that refusal. Inspect the canonical version1landing HTML and the version-specific /snapshot/1metadata route;neither uses authentication.",
+  "requests": [
+    {"id":"landing-curl","url":"https://data.mendeley.com/datasets/gj69dy4pcp/1","maximum_bytes":1048576},
+    {"id":"snapshot-v1","url":"https://data.mendeley.com/public-api/datasets/gj69dy4pcp/snapshot/1","maximum_bytes":1048576}
+  ],
+  "policy": "One curl GET each,TLS verified,HTTPS only,no redirects,no retries,30smaximum. Retain exact headers/bodies and all failures. Require200and explicit version/license/file identities before raw numerical acquisition.",
+  "no_scientific_matrix_started": true
+}

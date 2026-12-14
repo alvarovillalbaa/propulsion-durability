@@ -1,0 +1,11 @@
+{
+  "before_first_forecast_comparison": true,
+  "files_sha256": {
+    "README.md": "ebde4302d4cda92957940eac49118284fa429c64359ee41f2f97126fb2a35be8",
+    "predict.py": "315cf887c88c2530de8a4dbb4b6c3c70d49b6a1d508080c83226954bbd8b79d3",
+    "protocol.json": "7cde66ca00464877e91371050050d19e19a23aabca564edd8a1ae06f91dd02a9",
+    "run.py": "6ecc27ae7368c5a9038b65591c2ac1c15e1ebc91c9d888b3012a18e0687319b1",
+    "tests/test_predict.py": "289c55027a58eb02f432fcb0022d97488435468d5125bc5e17f22ee431680011"
+  },
+  "version": "ae05/crack-front-forecast/1.0.0"
+}

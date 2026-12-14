@@ -1,0 +1,20 @@
+{
+  "external_preregistration": false,
+  "files_sha256": {
+    "README.md": "4d23a0bec0c75224498cf1c2bfd2974da27f626a8b4f34dc4ebf69414947f186",
+    "audit.py": "685a53dec8184bf933e8524dc0e0bca3d36e68793b2c93ab8c7ce7cb734b809b",
+    "bounds.py": "fcc96a205ce8a2e43ccf95f11b235533661c9a87345f8caaa1ac939895720208",
+    "inputs.json": "a8ca9782bc7b9ce32e29ab855df7ef873538e409bbf83abe78c2a5941a14d5ec",
+    "kernel.py": "3a0b0293042f0b027fc140ac1af1edf3fd172b27e68449d9249fe8ab65e25f88",
+    "protocol.json": "2d275e5ee3b394e8ea182cfbc2d93c54f4c38d623e39d361b75d9662f59edc69",
+    "records.py": "cf071c438c861ce0c946536962dcb001383abd0bef1d0ad65d526e08cc9c7012",
+    "reference.md": "fb6367e2483c17a8ed4eec85cbd674a17fac77f0444ab78e60f81955c1efe7ce",
+    "source-binding.json": "076f67bbfe25135156403eb8334e508d2b667bc21987e9f892175aa3a4551815",
+    "source-review.json": "18c751f716a8d0989c23f53abd09fbd1de3985184429229b40fef0e31ea66d93",
+    "study.py": "8f31b44aa81c688cd49781c314ac69c81181c1d9bcaeb3aefb44fb0f980ebe02",
+    "tests/test_crack.py": "8622eb8b079a7e5c970a7459eb6295d51ea5bb5848328487ae7d7f4a50156a5c"
+  },
+  "local_freeze_before_first_new_matrix": true,
+  "recorded_at": "2026-11-19T02:37:22.951037+00:00",
+  "version": "ae05/crack-sequence/1.0.0"
+}

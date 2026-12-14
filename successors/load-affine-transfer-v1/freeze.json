@@ -1,0 +1,14 @@
+{
+  "before_first_calculation": true,
+  "files_sha256": {
+    "README.md": "ef0417345aed8fa457989b4139386466dec46afc12ad31d261cd861b634e5701",
+    "affine_audit.py": "8e772dbc1af3dd333734f2976d2174b935981eb08af439430afb3369d82696d1",
+    "affine_fit.py": "f2366088f8f32f6fc82ca63fe0db3d891e8f0bfe915a1d914bbd59433f44df4b",
+    "affine_source.py": "45ecddd6684dfd15519380ca3244bda1533ef163c7de57fd289b38aa4aa3f6ee",
+    "protocol.json": "4b2ad355b86795e353e611c835de5b57b60e96c4ceefeb85819f2d37fb68dda5",
+    "run.py": "8f759b2d147fafdca08112857b0185df2256b3f761ae00aaee415af7f3cbe784",
+    "tests/test_affine_model.py": "cb963d05a6375cb1cd5532f9c52c615cd0a2299076d29ddc50a633554a2d2b68"
+  },
+  "recorded_at": "2026-11-25T02:53:05.437359+00:00",
+  "version": "ae05/load-affine-transfer/1.0.0"
+}

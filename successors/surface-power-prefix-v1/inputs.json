@@ -1,0 +1,16 @@
+{
+  "prefix_surface_c_mm": ["1/10","1/5","1/2"],
+  "prefix_fields": ["N_at_0.1mm","N_at_0.2mm","N_at_0.5mm"],
+  "targets_surface_c_mm": ["1","5/2"],
+  "target_fields": ["N_at_1.0mm","N_at_2.5mm"],
+  "arms": ["last_interval_linear","last_interval_log","three_event_power"],
+  "decimal_precision": 100,
+  "root_bisection_steps": 120,
+  "maximum_root_width": "1/1237940039285380274899124224",
+  "maximum_prediction_width_cycles": "1/1000000000000000000",
+  "maximum_root_doublings": 20,
+  "diagnostic_relative_error": "1/10",
+  "source_rows": 43,
+  "scheduled_prediction_slots": 258,
+  "future_mutations": ["life","future_reaches","future_status","mechanism","source_fit","loading_context","identity","future_label"]
+}

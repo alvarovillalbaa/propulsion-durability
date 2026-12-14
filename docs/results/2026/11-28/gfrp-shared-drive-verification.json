@@ -1,0 +1,120 @@
+{
+  "status": "PASS",
+  "study": "ae05/gfrp-shared-drive/1.0.0",
+  "date": "2026-11-28",
+  "checkout_head": "0d177538b7027904483652828a24673a4a2aed21",
+  "source": {
+    "dataset": "https://doi.org/10.17632/vbs8kbv9wt.2",
+    "article": "https://doi.org/10.1016/j.compositesb.2023.110529",
+    "license": "CC BY 4.0"
+  },
+  "evidence_scope": "Archived 40 N·m GFRP demonstrator plates and their pre-edge intervals. Fixed transverse registration, piecewise-linear observed growth and coupon envelope, and optional common energy coordinate.",
+  "nominal_strip_mm": [
+    50,
+    100
+  ],
+  "cycles": {
+    "DEM_03": [
+      10010,
+      51010
+    ],
+    "DEM_04": [
+      10005,
+      50005,
+      150005
+    ]
+  },
+  "donor_sensitivity": {
+    "E 01": {
+      "shared_energy_J_m2": "455/2",
+      "shared_radius_mm": "32356244735263/20000000000000",
+      "shared_radius_attained": true,
+      "separate_radius_mm": "87430993785439/100000000000000",
+      "separate_radius_attained": true
+    },
+    "E 04": {
+      "shared_energy_J_m2": "455/2",
+      "shared_radius_mm": "32356244735263/20000000000000",
+      "shared_radius_attained": true,
+      "separate_radius_mm": "87430993785439/100000000000000",
+      "separate_radius_attained": true
+    },
+    "F 11": {
+      "shared_energy_J_m2": "455/2",
+      "shared_radius_mm": "32356244735263/20000000000000",
+      "shared_radius_attained": true,
+      "separate_radius_mm": "402961183125983547582297/327512883538000000000000",
+      "separate_radius_attained": false
+    },
+    "F 16": {
+      "shared_energy_J_m2": "455/2",
+      "shared_radius_mm": "32356244735263/20000000000000",
+      "shared_radius_attained": true,
+      "separate_radius_mm": "87430993785439/100000000000000",
+      "separate_radius_attained": true
+    },
+    "F 17": {
+      "shared_energy_J_m2": "204352097022075756554577277/857183094439830500000000",
+      "shared_radius_mm": "275371188424116490423682081/118232150957218000000000000",
+      "shared_radius_attained": false,
+      "separate_radius_mm": "53806154393939331716637373/31216071712215625000000000",
+      "separate_radius_attained": false
+    },
+    "all": {
+      "shared_energy_J_m2": "455/2",
+      "shared_radius_mm": "32356244735263/20000000000000",
+      "shared_radius_attained": true,
+      "separate_radius_mm": "87430993785439/100000000000000",
+      "separate_radius_attained": true
+    }
+  },
+  "checks": {
+    "focused_tests": {
+      "3.11.16": 4,
+      "3.12.14": 4
+    },
+    "owner_unit_tests": 17,
+    "workspace_unit_tests": 23,
+    "native_verifier": {
+      "decimal_intervals": 100467,
+      "cross_replay_normalized_differences": [
+        0,
+        0,
+        0
+      ],
+      "analysis_and_contract_export_reproduced": true,
+      "gitless_native_source_export": true
+    },
+    "FND-01": {
+      "envelopes": 15,
+      "linked_bundle": "PASS",
+      "tamper_rejections": 3,
+      "existing_python": "3.11.8"
+    },
+    "independent_audit": {
+      "coupon_medians_checked": 135,
+      "coupon_pair_cells_across_donor_arms": 5460,
+      "coupon_rows_checked": 70519,
+      "frames_checked": 5,
+      "front_rows_checked": 9093,
+      "merged_strip_knots_checked": 3676,
+      "minimum_radius_models_checked": 18,
+      "separate_energy_checks": 6,
+      "status": "PASS",
+      "study_sha256": "7016d590c01ddf1e65b6dd7bb8ad0f2ca0af64cc01037e08e4c37afe106e48b6"
+    },
+    "gitless_stage_files": 133,
+    "git_diff_check": "PASS"
+  },
+  "files_sha256": {
+    "docs/results/2026/11-28/gfrp-axial-frame-drive-verification.json": "4d6d83537882c6e02ea491d0799ab6f3dda2d2f9d8998eeb45d91fd0239621b5",
+    "successors/gfrp-shared-drive-v1/README.md": "4dbae000dacfb9c8528ae30fb506a6ae2450840b762e16dff4c47f94e762cf4b",
+    "successors/gfrp-shared-drive-v1/protocol.json": "073f6677d9b8ea713e1ddc3a9636b13c81f74ab5a345f28c0e1b506bd0b15db0",
+    "successors/gfrp-shared-drive-v1/freeze.json": "9bd59516f06ad80f9d2bc1fff956c0993ac6d9bd7b24fbe36161a7cead55671c",
+    "successors/gfrp-shared-drive-v1/results/first-attempt.json": "2abf17dbc15cbf5630cc3fe34df6acf61bdfbc7e96a3b1ba340a2ded56d5bda7",
+    "successors/gfrp-shared-drive-v1/results/study.json": "7016d590c01ddf1e65b6dd7bb8ad0f2ca0af64cc01037e08e4c37afe106e48b6",
+    "successors/gfrp-shared-drive-v1/results/audit.json": "cb58d162a6a9fc3f8f282acee33de2711997108618dff983e15550f04e121244",
+    "successors/gfrp-shared-drive-v1/results/export-manifest.json": "2307180dcff18a0a480f4feb9e0cb6cbb7dcf087f158456e9e6d4563627375c9",
+    "docs/results/2026/11-28/gfrp-shared-drive-findings.md": "af323756a9f5cc15b600162509bc93a874e100ec36f22ca1ae42053e2a5dd0cb"
+  }
+}

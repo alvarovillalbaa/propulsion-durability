@@ -1,0 +1,315 @@
+{
+  "attempted_slots": 6,
+  "checks": [
+    {
+      "command": "PYTHONDONTWRITEBYTECODE=1 PYTHONPATH=successors/closed-blade-cycles-v1 python3.12 -m unittest discover -s successors/closed-blade-cycles-v1/tests",
+      "exit_code": 0,
+      "python_version": "3.12.14",
+      "tests": 16
+    },
+    {
+      "command": "PYTHONDONTWRITEBYTECODE=1 python3.12 successors/closed-blade-cycles-v1/study.py check",
+      "exact_first_JSON_bytes": true,
+      "exit_code": 0,
+      "slots": 6
+    },
+    {
+      "command": "PYTHONDONTWRITEBYTECODE=1 PYTHONPATH=successors/closed-blade-cycles-v1 python3.11 -m unittest discover -s successors/closed-blade-cycles-v1/tests",
+      "exit_code": 0,
+      "python_version": "3.11.16",
+      "tests": 16
+    },
+    {
+      "command": "PYTHONDONTWRITEBYTECODE=1 python3.11 successors/closed-blade-cycles-v1/study.py check",
+      "exact_first_JSON_bytes": true,
+      "exit_code": 0,
+      "slots": 6
+    },
+    {
+      "command": "PYTHONDONTWRITEBYTECODE=1 python3.12 successors/closed-blade-cycles-v1/study.py freeze",
+      "exclusive_hash_inventory_before_first_capture": true,
+      "exit_code": 0,
+      "source_bytes_copied": 0
+    },
+    {
+      "attempted_slots": 6,
+      "command": "PYTHONDONTWRITEBYTECODE=1 python3.12 successors/closed-blade-cycles-v1/study.py record --handoff ../propulsion-architectures/successors/blade-stress-history-v1/results/handoff/manifest.json --handoff-sha256 67ec4b9c4d5c6ff07221118db2ef584fa22598c5fbbfdd4e26c4ab72ed9c6dcf",
+      "exclusive_first_outcome": true,
+      "exit_code": 0,
+      "scheduled_slots": 6
+    },
+    {
+      "command": "PYTHONDONTWRITEBYTECODE=1 python3.12 successors/closed-blade-cycles-v1/study.py --help",
+      "exit_code": 0
+    },
+    {
+      "FND01_envelopes": 2,
+      "actual_validator_import_origin_checked": true,
+      "command": "PYTHONDONTWRITEBYTECODE=1 PYTHONPATH=../research-contracts/src EXISTING_PYTHON -B docs/results/2026/11-16/check_blade_cycle_exchange_v1.py",
+      "dependencies": {
+        "jsonschema": "4.24.0",
+        "referencing": "0.30.2"
+      },
+      "existing_environment": "Existing compatible Python3.12.14 used read-only; no installation or mutation",
+      "exit_code": 0,
+      "explicit_project_version_parent_payload_identity": true,
+      "linked_history_payloads": 6,
+      "tamper_rejections": 4,
+      "validator_sha256": "d4ea2e97d3104d800ae55299f56425086a97dd0418731ed63eeb6645edb7c8be",
+      "working_owner": "propulsion-durability"
+    },
+    {
+      "command": "git diff --check",
+      "exit_code": 0
+    },
+    {
+      "check": "New successor-file whitespace and closest README/finding-note relative links",
+      "relative_links": 12,
+      "status": "PASS",
+      "successor_files": 27
+    },
+    {
+      "NASA_ASTM_example_reproduced": false,
+      "command": "PYTHONDONTWRITEBYTECODE=1 python3.12 docs/results/2026/11-16/check_closed_blade_cycles_v1.py --expected-consumer-sha256 872c15bcd01bcbe7bbc3b9c007a8063fbadee6bd649a6af0a5c6e6b9cbf06eef",
+      "distinct_exhaustive_rings": 3279,
+      "exhaustive_and_symmetry_evaluations": 19674,
+      "exit_code": 0,
+      "explicit_underflow_refusals": 2,
+      "independently_authored_oracles": 6
+    },
+    {
+      "AE03_modules_imported": false,
+      "command": "python3.12 -I -B RESEARCH/propulsion-durability/docs/results/2026/11-16/check_blade_exchange_isolated.py",
+      "copied_gitless_export": false,
+      "executed_by": "independent parent reviewer, exact portable harness persisted/reexecuted",
+      "exit_code": 0,
+      "in_place_only": true,
+      "kernel_sandbox_claim": false,
+      "new_environments": 0,
+      "registered_invariants": 12,
+      "slots": 6,
+      "socket_and_DNS_API_denial": true,
+      "source_copies": 0,
+      "working_directory": "/private/tmp",
+      "writes": 0
+    }
+  ],
+  "consumer_material_support": {
+    "NASA": "Only288.15K; independent rational .09741lbm/in3 and10.0384millionpsi conversion plus exact reference/context/source pins",
+    "authored": "Exact declaration/rho/E/reference/evidence/temp consistency required",
+    "other_NASA_temperatures": "explicit refusal"
+  },
+  "failed_or_unattempted_slots": 0,
+  "first_outcome": "successors/closed-blade-cycles-v1/results/diagnostic.json",
+  "first_outcome_sha256": "40c63a5732281d1308837cd66d8419037b994402f9d9679d1e57bc7a76cae50f",
+  "fixture_invariants": {
+    "bottom_surface_crosses_zero": true,
+    "constant_has_zero_variation": true,
+    "expected_full_cycle_counts": true,
+    "nested_added_half_range": true,
+    "phase_histogram_invariant": true,
+    "plateau_histogram_invariant": true,
+    "repeated_duration_doubles": true,
+    "repeated_histogram_doubles": true,
+    "same_fixed_configuration_and_point": true,
+    "simple_nested_equal_duration": true,
+    "simple_nested_equal_scale_integral": true,
+    "simple_nested_equal_stress_extrema": true
+  },
+  "full_cycle_counts": {
+    "constant": 0,
+    "nested": 2,
+    "phase": 1,
+    "plateau": 2,
+    "repeated": 2,
+    "simple": 1
+  },
+  "independent_review": {
+    "parent": "Equilibrium, signed fixed point, explicit block closure, material resolution, protocol/harness and public forged-density regression reviewed before source freeze and first main capture.",
+    "portfolio": "Independent stepped-interface N/M checks match both section-side signed stresses; coherent authored density forgery now refuses through public consume_file; no remaining blocking physical/admission defect.",
+    "storage": "Separate circular minimum-pair algorithm agrees on six authored oracles and19674exact exhaustive/symmetry evaluations; two tiny half-range/mean probes refuse. No algorithm blocker."
+  },
+  "local_git": {
+    "publication_or_new_commit": false,
+    "unchanged_HEAD": "0d177538b7027904483652828a24673a4a2aed21"
+  },
+  "model_version": "closed-blade-cycle-exposure/1.0.0",
+  "new_measurements": 0,
+  "numerical_question_result": {
+    "fatigue_interpretation": "Different nominal range/mean exposure; no material damage/life inference.",
+    "nested_added_range_MPa": 5.859374999999998,
+    "simple_nested_same_extrema_duration_and_scale_integral": true,
+    "simple_range_MPa": 11.71875
+  },
+  "physical_Miner_damage": null,
+  "physical_validation": false,
+  "pre_first_capture_freeze_and_review": true,
+  "preserved_failures": [
+    {
+      "actual_source_sha256_at_refusal": null,
+      "checker_sha256": "8edc95848932cb57458074b83a25275e4c449c47a5eb7533c99061d577f7eb68",
+      "command": "PYTHONDONTWRITEBYTECODE=1 python3.12 RESEARCH/propulsion-durability/docs/results/2026/11-16/check_closed_blade_cycles_v1.py --expected-consumer-sha256 c7d9d9f686a05728853682a2ea5e9bd3d89d64e99c0b5b4901de64f69d0a8a91",
+      "error": "AssertionError: reviewed consumer source bytes changed",
+      "exit_code": 1,
+      "expected_source_sha256": "c7d9d9f686a05728853682a2ea5e9bd3d89d64e99c0b5b4901de64f69d0a8a91",
+      "phase": "pre-freeze independent checker source-pin refusal, before executing/importing consumer or running algorithm checks",
+      "provenance": "Exact invocation and exception supplied by independent reviewer; actual changed source hash was not printed/retained.",
+      "resolution": "Retained refusal; final reviewed872c15bc source later passed19674checks. No algorithm PASS inferred from refused run.",
+      "working_directory": "/private/tmp"
+    },
+    {
+      "check": "Retained Storage Guard refusal",
+      "effect": "No copied source export or archive extraction; no override/cleanup.",
+      "exit_code": 2
+    }
+  ],
+  "primary_sources": [
+    {
+      "locator": "AppendixB printedB-6/B-7, PDFpages71-72",
+      "metadata_url": "https://ntrs.nasa.gov/citations/19900006978",
+      "new_measurement_claim": false,
+      "pdf_url": "https://ntrs.nasa.gov/api/citations/19900006978/downloads/19900006978.pdf",
+      "title": "NASA-CR-181941, Fatigue life estimates for helicopter loading spectra",
+      "use": "Closed-block adjacent-range method and signed range/mean; independently authored fixtures only, no ASTM-attributed table/example copied."
+    },
+    {
+      "owner_source": "../propulsion-architectures/successors/spanwise-blade-v1",
+      "use": "Exact frozen nominal section equilibrium; prior source/audit/limitations retained."
+    },
+    {
+      "owner_source": "../propulsion-architectures/successors/nasa6061-reference-v1",
+      "use": "Partial sourced report rho/E only; no yield/allowable/fatigue promotion."
+    }
+  ],
+  "proof_limits": [
+    "Six independently authored quasi-static load blocks are exploratory software mechanisms, not measured blade loads, physical validation, population evidence or a fatigue-life experiment.",
+    "A fixed signed surface point is followed with constant geometry, material, temperature, RPM and static equivalent acceleration; only nonnegative flap scale varies.",
+    "Time interpolation is an authored assumption; timing alone does not validate neglected vibration, aeroelasticity, centrifugal stiffening, torsion, notch/retention stress or observed reversal completeness.",
+    "Closed full-cycle nominal scalar exposure only. No forced closure, noise threshold, bins, RPM-derived cycles, hypothetical fatigue curve, Goodman correction, physical Miner damage, remaining life or maintenance authority.",
+    "Partial NASA6061 report rho/E and authored interpolation do not supply a qualified allowable/fatigue curve or measurement/interpolation uncertainty. Consumer independently supports NASA288.15K only; other NASA temperatures refuse.",
+    "Caller raw/source pins bind calculations but do not authenticate provenance declarations or establish measured origins. Binary64 precision is not physical resolution.",
+    "Copied gitless/network-denied source export remains unverified behind the retained storage gate; in-place Python API-denied execution is a distinct, narrower check.",
+    "No dependencies/environments installed, hardware actuated, archives extracted, source copies made, commits/branches created or publication performed."
+  ],
+  "qualified_fatigue_curve": null,
+  "recorded_date": "2026-11-16",
+  "remaining_life": null,
+  "reused_original_checks": {
+    "freeze_or_protocols_checked": 3,
+    "old_checks_in_prior_receipt": [
+      "PYTHONPATH=src:successors/causal-observation-v2 python3.12 -m unittest discover -s successors/causal-observation-v2/tests",
+      "PYTHONPATH=src python3.12 -m unittest discover -s tests/unit",
+      "python3.12 scripts/study.py replay pilot",
+      "python3.12 scripts/study.py replay main",
+      "python3.12 scripts/policy_v2.py --check",
+      "python3.12 scripts/verify.py",
+      "python3.12 scripts/analyze.py pilot --check",
+      "python3.12 scripts/analyze.py main --check",
+      "python3.12 scripts/analyze_v2.py --check",
+      "python3.12 scripts/export.py --check",
+      "EXISTING_PYTHON scripts/check_contracts.py --contracts-repo ../research-contracts",
+      "python3.12 successors/causal-observation-v2/check_source_export.py"
+    ],
+    "old_test_count": 17,
+    "preserved_old_negative_results": "Original hybrid improvement criterion and nominal interval calibration not established; proxy damage is not a fatigue law.",
+    "prior_current_turn_receipt": "docs/results/2026/11-16/causal-observation-v2-verification.json",
+    "prior_receipt_sha256": "f6ed6e528fc1d3dadf8abccad9a03aca88ee46324be41f53d564b0d6826b1ef8",
+    "reason": "Root explicitly requested reuse of current-turn passing originals where source/outcomes remain byte-identical. Original source/outcome hash checks were repeated for this bridge.",
+    "reran_broad_original_numerics": false,
+    "source_snapshot_digests_checked": 4,
+    "unchanged_original_frozen_source_paths": 20,
+    "unchanged_receipt_bound_files": 8
+  },
+  "scheduled_slots": 6,
+  "schema_version": "ae05-closed-blade-cycles-v1-verification/1.0.0",
+  "scope": "Data-only explicitly closed signed nominal stress cycle exposure",
+  "source_and_artifact_sha256": {
+    "docs/results/2026/11-16/blade-cycle-exposure-v1.md": {
+      "bytes": 2993,
+      "sha256": "32400c9e97cc66d9a3ee0f260ecff2abd77a49a491114cc962f72ea99681383d"
+    },
+    "docs/results/2026/11-16/check_blade_cycle_exchange_v1.py": {
+      "bytes": 3539,
+      "sha256": "65ba3058ea68b4fad11e0c69f41df4847b5b730fc8e5db2d6b318fb5945acae4"
+    },
+    "docs/results/2026/11-16/check_blade_exchange_isolated.py": {
+      "bytes": 2946,
+      "sha256": "28e434a38c04487c79c8216bce8b6da86edc4872bbee7263f812383d3d05618b"
+    },
+    "docs/results/2026/11-16/check_closed_blade_cycles_v1.py": {
+      "bytes": 9707,
+      "sha256": "8edc95848932cb57458074b83a25275e4c449c47a5eb7533c99061d577f7eb68"
+    },
+    "docs/results/2026/11-16/closed-blade-cycles-v1.artifact.json": {
+      "bytes": 1591,
+      "sha256": "bdcc5ac2edd8ad9c488ac10a461744ed41aa98b1d8661d2aa86ea183a7fb4ad2"
+    },
+    "successors/closed-blade-cycles-v1/README.md": {
+      "bytes": 5086,
+      "sha256": "6ffba358c8b9930329afc8bad5ca0aaf3f4ace9c1a200a84c3893591ef6834c1"
+    },
+    "successors/closed-blade-cycles-v1/closed_blade_cycles.py": {
+      "bytes": 24223,
+      "sha256": "872c15bcd01bcbe7bbc3b9c007a8063fbadee6bd649a6af0a5c6e6b9cbf06eef"
+    },
+    "successors/closed-blade-cycles-v1/freeze.json": {
+      "bytes": 1048,
+      "sha256": "0635bf1015e7079cdc32b47f5a102424f82699a420845ab54febd39b10f5dcd8"
+    },
+    "successors/closed-blade-cycles-v1/protocol.json": {
+      "bytes": 1501,
+      "sha256": "186c229186afce5ba631bd23b091af9f09de9d072a588e8dbab7d71eef20a5ce"
+    },
+    "successors/closed-blade-cycles-v1/results/diagnostic.json": {
+      "bytes": 25267,
+      "sha256": "40c63a5732281d1308837cd66d8419037b994402f9d9679d1e57bc7a76cae50f"
+    },
+    "successors/closed-blade-cycles-v1/study.py": {
+      "bytes": 8302,
+      "sha256": "75c3d264d674aa9f34e7d6abd25a7811fab52034ed8b9a36db0c1654d41d719e"
+    },
+    "successors/closed-blade-cycles-v1/tests/authored-material-unit-history.json": {
+      "bytes": 9855,
+      "sha256": "0ef3f5e2ea0543c83e51651696eb989a41b5e6437e99a911825b11f0653fe518"
+    },
+    "successors/closed-blade-cycles-v1/tests/authored-material-unit-pin.json": {
+      "bytes": 1134,
+      "sha256": "2dcdc312b53dcfc0905b70f4d82ebd6a94c1ffb0580d9acbcfd1e09a79d77fd3"
+    },
+    "successors/closed-blade-cycles-v1/tests/authored-unit-history.json": {
+      "bytes": 13524,
+      "sha256": "98fc53f0d7ee0492edfc90680e707e778c442da29aad87681e3bf6f280048a9c"
+    },
+    "successors/closed-blade-cycles-v1/tests/authored-unit-pin.json": {
+      "bytes": 1126,
+      "sha256": "dce684aaa9a5bb87771999a46b74f9492363911970b48e95533bdae53867ae17"
+    },
+    "successors/closed-blade-cycles-v1/tests/test_cycles.py": {
+      "bytes": 12668,
+      "sha256": "a3b7176dbb899ed04d9c16cc7b547da5c036ee876f28088f6671e3df2d2a703d"
+    }
+  },
+  "source_export_gate": {
+    "archive_extractions": 0,
+    "files_copied": 0,
+    "fresh_gitless_execution": false,
+    "next_verification": "When reserve passes, export only the exact explicit frozen runtime/CLI/test/data closure and run its network-denied checks. This receipt does not claim that boundary.",
+    "retained_display": "3.6GiB free vs30.0GiB required; historical retained preflight display, not a fresh free-space measurement",
+    "retained_failure_locator": "../propulsion-architectures/successors/spanwise-blade-v1/results/storage-gate.json",
+    "retained_failure_sha256": "2196edaf0ce8ddd344fdebfd12a3201f997d7366276550507b4bf6828bf69295",
+    "status": "NOT_RUN_STORAGE_GATE"
+  },
+  "source_freeze": "successors/closed-blade-cycles-v1/freeze.json",
+  "source_freeze_sha256": "0635bf1015e7079cdc32b47f5a102424f82699a420845ab54febd39b10f5dcd8",
+  "source_inventory_unchanged_after_capture": true,
+  "stage": "locally_registered_authored_exploratory_mechanics_bridge",
+  "status": "NUMERICAL_CHECKS_PASS_SOURCE_EXPORT_PENDING_STORAGE",
+  "temporary_resources": {
+    "archive_extractions": 0,
+    "downloaded_or_retained_PDFs": 0,
+    "live_process_handles": 0,
+    "new_environments": 0,
+    "source_copies": 0,
+    "test_temporary_directories": "TemporaryDirectory scopes removed after tests"
+  }
+}

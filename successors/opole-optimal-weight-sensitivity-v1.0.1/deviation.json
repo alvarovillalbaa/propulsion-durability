@@ -1,0 +1,8 @@
+{
+  "study": "ae05/opole-optimal-weight-sensitivity/1.0.1",
+  "parent_freeze_sha256": "e2667bb53196e1b7bebfde090ed739857d43cc699d83803219daf284b97f6402",
+  "failed_first_attempt_sha256": "32cc6d0821a7c2d1d856c62005e1fcfcff2b64a5949d8bea878eb582ed468dc6",
+  "failed_study_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "failure": "The original capture completed the calculation and failed when the strict JSON encoder encountered a Fraction. It left the first-attempt marker and an empty study.json. No complete result was emitted.",
+  "change": "Evaluate and audit with the same frozen files, material roles, factor, coefficient cells and metrics. In the successor entry point, encode rational fields as exact fraction strings before writing the first new study. Treat the outcome as a versioned correction."
+}

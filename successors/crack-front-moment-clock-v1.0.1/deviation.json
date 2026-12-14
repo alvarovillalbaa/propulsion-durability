@@ -1,0 +1,9 @@
+{
+  "version": "ae05/crack-front-moment-clock/1.0.1",
+  "parent_freeze_sha256": "dbef8d166f6b75dfefc9993baea7fe6b1624f173e40498b65cd0e953e981e9f5",
+  "parent_first_attempt_sha256": "8c7838ace230dcbbd2093eb612aa926a30089875b611b3379d1ae0eeb9ca540f",
+  "first_attempt_exit_code": 143,
+  "first_attempt_status": "Terminated explicitly after confirming the repeated curve-hash cost. No scientific result file was written.",
+  "observed_performance": "In a synthetic kernel probe with one two-array curve of 1700 fractions each and a 3500-knot grid, the original combiner took 7.785 s and the once-per-profile lookup took 0.012 s with identical exact outputs.",
+  "correction": "Resolve each profile's sampled ordinate array once before averaging. Preserve the original arithmetic and order of weighted summation and all frozen scientific inputs, admission, comparisons and scoring."
+}

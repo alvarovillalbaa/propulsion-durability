@@ -1,0 +1,13 @@
+{
+  "version": "ae05/crack-front-area-order/1.0.0",
+  "dataset_doi": "10.17632/vbs8kbv9wt.2",
+  "placement_receipt_sha256": "2d58cf13349ca986fe0643d940d8711bb0ba7b01682563369218f08cbdc847ad",
+  "order_receipt_sha256": "3bd363f4e892aa24e54af4543232037ed0af6839efe6825a65c8c2596036482f",
+  "question": "How much does requiring pointwise temporal order tighten the sharp projected area-change interval versus constraining the total change alone?",
+  "cohort": "Same sixteen adjacent and first-to-last roles, donor tubes, three probe sites, 145 mm observed span, axial error of 0.25 mm, radii and injections as the transverse placement study. Reopen and verify the pointwise source ordering for each matched pair.",
+  "arms": ["known_positions", "shared"],
+  "geometry": "Known-position arms use both injected translations. Shared uncertainty admits equal-shift injections and includes the full continuous permitted common shift interval. Hold the integration span fixed. Use the common directional tube and retain contradictions in individual and coupled constraints.",
+  "certificate": "Remove the common tilt. Model the tube as pair distances k*abs(x-y)+diameter at distinct coordinates and zero at coincidences. Exact feasibility requires all within-frame pairs and all earlier lower to later upper cross pairs. The least local change is max(0,L_later-U_earlier) with simultaneously realizable envelopes in the continuous limit. The upper bound remains U_later-L_earlier. Under shared translation the ordered lower integral is concave, and the upper integral is convex, so both outer extrema use the two translation endpoints.",
+  "primary": "At 5 mm transverse radius in the seven adjacent 50 N m roles, compare matched order-constrained and total-nonnegative bounds. Require coverage in both arms and a strictly higher mean lower bound in the shared arm. Report positive lower counts, unchanged cases, incompatible controls and the order-versus-total lower gain at every radius.",
+  "limits": "Processed optical profiles and continuously approximated shape envelopes. Pointwise order is conditional on these measured checkpoint pairs and the modeled metrology. Independent unknown shifts, sustained between-image motion, inspection decisions, component life and hardware remain outside the calculation."
+}

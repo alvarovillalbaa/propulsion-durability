@@ -1,0 +1,112 @@
+{
+  "study": "ae05/gfrp-strip-drive/1.0.1",
+  "status": "PASS",
+  "freeze_sha256": "e6a7895975e642e8af299c0037791b300f8622025100b0dcd92ff315b51633fd",
+  "source": {
+    "article_doi": "10.1016/j.compositesb.2023.110529",
+    "dataset_doi": "10.17632/vbs8kbv9wt.2",
+    "license": "CC BY 4.0",
+    "spatial_receipt": {
+      "path": "docs/results/2026/11-27/gfrp-spatial-growth-verification.json",
+      "sha256": "e39bd8fb33a5222e92b22a483133173e43ce28856c1e6149bb845f0b08769968"
+    }
+  },
+  "initial_capture_and_audit_correction": {
+    "first_result_sha256": "3feebdeadfad34367a356dd0d123c7d8e5c1cbe8a46064216d50e064e02a1989",
+    "first_audit_failure_sha256": "ef982cd856459760c047c66776f895576661c9f00e5fb94993d3d09ceee156c9",
+    "failure": "One exported ASCII separator space rejected by the direct coupon audit reader.",
+    "correction": "Reuse the prior read-only publisher adapter with all values unchanged.",
+    "all_first_scientific_values_preserved": true
+  },
+  "primary": {
+    "nominal_strip_mm": [
+      50,
+      100
+    ],
+    "admitted_intervals": 3,
+    "excluded_geometry_intervals": 3,
+    "DEM_04_early_drive_J_m2": [
+      [
+        "4754680993785439/18900000000000",
+        "1701399993785439/5960000000000"
+      ]
+    ],
+    "DEM_04_later_drive_J_m2": [
+      [
+        "726520984852613/3700000000000",
+        "861306984852613/3730000000000"
+      ]
+    ],
+    "DEM_04_gap_between_nearest_compatible_drives_J_m2": "145625809310530177/7049700000000000",
+    "DEM_04_joint_uncorrected_drive_J_m2": [],
+    "DEM_04_joint_best_rate_correction": {
+      "absolute_mm_per_cycle": "176118015147387/1000000000000000000",
+      "energy_J_m2": "615/2",
+      "signed_mm_per_cycle": "176118015147387/1000000000000000000"
+    }
+  },
+  "checks": {
+    "native_unit_tests": 17,
+    "isolated_initial_and_correction_fixtures_per_runtime": 4,
+    "native_baseline_replay": "pilot, main and policy v2 at zero normalized floating difference on Python 3.12.14",
+    "native_analysis": "pilot, main, policy v2 and export reproduced",
+    "native_independent_decimal_intervals": 100467,
+    "native_fnd01_envelopes": 15,
+    "native_linked_bundle": "PASS",
+    "native_fnd01_tamper_refusals": 3,
+    "independent_audit": {
+      "coupon_pair_cells_checked": 9100,
+      "coupon_shared_medians_checked": 135,
+      "drive_comparisons_checked": 4,
+      "first_outcome_scientific_values_preserved": true,
+      "first_study_sha256": "3feebdeadfad34367a356dd0d123c7d8e5c1cbe8a46064216d50e064e02a1989",
+      "literal_coupon_rows_checked": 70519,
+      "literal_front_rows_checked": 14524,
+      "merged_front_knots_checked": 7356,
+      "profiles_checked": 8,
+      "spatial_intervals_checked": 6,
+      "status": "PASS",
+      "study_sha256": "3943e03037be94ab988c133893dcbcb2bcf07c6fad1c331c6b1ab2be7ce37d07"
+    },
+    "isolated_stage": {
+      "audit_runtime": "3.12.14",
+      "byte_identical_replay": true,
+      "denial_probes": [
+        "socket creation",
+        "DNS",
+        "original workspace read",
+        "write",
+        "directory creation"
+      ],
+      "duplicated_payload_bytes": 0,
+      "file_count": 112,
+      "gitless": true,
+      "independent_audit": true,
+      "logical_bytes": 9443999,
+      "method": "Same-volume hard links under a write-denying Python audit hook",
+      "replay_runtime": "3.11.16",
+      "source_and_staged_sha256_verified": true,
+      "status": "PASS",
+      "tamper_refusals": [
+        "wrong freeze pin",
+        "wrong study pin",
+        "changed first attempt",
+        "changed benchmark front",
+        "altered joint correction"
+      ]
+    }
+  },
+  "evidence_boundary": "Retrospective rate compatibility on the measured GFRP coupon grid and two archived demonstrators. Local driving force, time-varying front shape, actual registration uncertainty, fatigue life and causal reinforcement remain unverified.",
+  "files_sha256": {
+    "successors/gfrp-strip-drive-v1.0.1/freeze.json": "e6a7895975e642e8af299c0037791b300f8622025100b0dcd92ff315b51633fd",
+    "successors/gfrp-strip-drive-v1.0.1/results/first-attempt.json": "f7b41bd38e4062076e18d3d9b5289c01af42d65219b8930bcd4e6f5bf28c4259",
+    "successors/gfrp-strip-drive-v1.0.1/results/study.json": "3943e03037be94ab988c133893dcbcb2bcf07c6fad1c331c6b1ab2be7ce37d07",
+    "successors/gfrp-strip-drive-v1.0.1/results/audit.json": "4ef63950ce10369df55b5b9bd28e14341dc1669cae03e821b3e9f896e22b729d",
+    "successors/gfrp-strip-drive-v1.0.1/results/export-manifest.json": "53ea6747acd49ab6236b7d166b4eb0872a8fb009c01efd4ef8b738724af299a8",
+    "docs/results/2026/11-27/gfrp-strip-drive-findings.md": "52c5ebe900c71e7b1a73d81d567acc2acee278ef48a2a9977460ce28531237ad",
+    "successors/gfrp-strip-drive-v1/freeze.json": "2b171dbdc2384251f408d120014c3597e4bd399ea9b418c36c5592240f013356",
+    "successors/gfrp-strip-drive-v1/results/first-attempt.json": "727882a617c9b7ca10cd1c8901117272456ea5098f037fcf13464eb2947da100",
+    "successors/gfrp-strip-drive-v1/results/study.json": "3feebdeadfad34367a356dd0d123c7d8e5c1cbe8a46064216d50e064e02a1989",
+    "successors/gfrp-strip-drive-v1/results/audit-failure.json": "ef982cd856459760c047c66776f895576661c9f00e5fb94993d3d09ceee156c9"
+  }
+}

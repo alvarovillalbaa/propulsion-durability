@@ -1,0 +1,11 @@
+{
+  "version": "ae05/crack-front-pair-bounds/1.0.0",
+  "dataset_doi": "10.17632/vbs8kbv9wt.2",
+  "retreat_receipt_sha256": "4d89e3b1e705687deb5550cf308ad25e9db4bc949e510016600d45710b8118d9",
+  "cohort": "All 28 ordered pairs of the eight nominal DEM_02 50 N m checkpoints. Retain the fitted shape tube, sites, span, archival read error and camera radius.",
+  "retreat_per_transition_mm": ["0", "1/20", "1/10", "1/4", "1/2", "1", "2"],
+  "geometry": "Shared camera translation is constant across the sequence. Independent translations are in the common box. Bounded drift limits translation change per consecutive checkpoint to 2.5 mm. A pair separated by n transitions therefore uses min(10, 2.5*n) mm as its relative cap.",
+  "retreat_model": "A per-transition uniform local retreat of r mm permits n*r mm on a pair separated by n transitions. Use the exact lifted-front transformation. Each pair is optimized over its necessary two-frame constraints.",
+  "interchange": "Export exact rational projected area-change bounds in mm2 over one 145 mm span, with specimen, cycle clocks, model limits and source hash identity. Archive reference areas are used only for the producer audit and are absent from the exchanged payload.",
+  "limits": "Nominal archived optical reports only. Pairwise restrictions are necessary for a common sequence, without a claim of joint geometric sharpness, calibration or operational authority."
+}

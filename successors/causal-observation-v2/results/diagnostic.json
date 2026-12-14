@@ -1,0 +1,1805 @@
+{
+  "attempted_count": 40,
+  "legacy_status_counts": {
+    "abstain": 5,
+    "predicted": 35
+  },
+  "maintenance_authority": "none",
+  "model_refitted": false,
+  "new_independent_units": 0,
+  "physical_validation": false,
+  "protocol_id": "ae05-causal-observation-v2",
+  "rows": [
+    {
+      "arm": "threshold",
+      "case": "complete",
+      "legacy_result": {
+        "arm": "threshold",
+        "cutoff_s": 1800,
+        "health_definition": "1 minus inferred synthetic proxy; not physical health",
+        "health_proxy": 0.8432824404403415,
+        "interval_s": [
+          0.0,
+          14700
+        ],
+        "reason": null,
+        "rul_s": 6900,
+        "schema": "ae05-health-v1",
+        "status": "predicted",
+        "uncertainty": "validation-unit maximum absolute residual radius; no catastrophic-risk probability",
+        "unit_id": "unit-1048",
+        "validity": "toy proxy_wear, load 0.3..1.2, temperature 270..400 K; constant future-duty assumption"
+      },
+      "sample_count": 31,
+      "successor_result": {
+        "arm": "threshold",
+        "cutoff_s": 1800,
+        "health_definition": "1 minus inferred synthetic proxy; not physical health",
+        "health_proxy": 0.8432824404403415,
+        "input_binding": {
+          "model_sha256": "990d806e4755c56dbecde20530d034ed771c1134a4c5308c214948be5d9c84fd",
+          "observation_sha256": "ffd51e093207c3c4fa5417650c5ec1466c282916118d67e7a54e66bb9a9583ba",
+          "sampling_contract_sha256": "e20a3446cff724841d068ca7916db51194a8511b80638207bbebc72afd9e5d16",
+          "source_sha256": {
+            "causal_observation.py": "10e02f23eaeed8d9b394e76ed37e4b5dda7b3cfbb904b7250b8e1a78f497497f",
+            "data.py": "bb86952142f7eaee0aca3b0d221a3f1d5ec631b5ed525f2ccdde6b5cca48b662",
+            "models.py": "d57a8b3c9574369e6ea5282c8810ca01ad9288f7c7ea2c4b4f0f15427df2410f"
+          }
+        },
+        "interval_s": [
+          0.0,
+          14700
+        ],
+        "maintenance_authority": "none",
+        "model_version": "ae05-causal-observation/2.0.0",
+        "physical_validation": false,
+        "reason": null,
+        "rul_s": 6900,
+        "schema": "ae05-causal-health-v2",
+        "scope": "fixed 60 s authored proxy samples at 600, 1800 or 3600 s only",
+        "status": "predicted",
+        "uncertainty": "validation-unit maximum absolute residual radius; no catastrophic-risk probability",
+        "unit_id": "unit-1048",
+        "validity": "toy proxy_wear, load 0.3..1.2, temperature 270..400 K; constant future-duty assumption"
+      }
+    },
+    {
+      "arm": "trend",
+      "case": "complete",
+      "legacy_result": {
+        "arm": "trend",
+        "cutoff_s": 1800,
+        "health_definition": "1 minus inferred synthetic proxy; not physical health",
+        "health_proxy": 0.8432824404403415,
+        "interval_s": [
+          0.0,
+          31646.64484581227
+        ],
+        "reason": null,
+        "rul_s": 10166.644845812267,
+        "schema": "ae05-health-v1",
+        "status": "predicted",
+        "uncertainty": "validation-unit maximum absolute residual radius; no catastrophic-risk probability",
+        "unit_id": "unit-1048",
+        "validity": "toy proxy_wear, load 0.3..1.2, temperature 270..400 K; constant future-duty assumption"
+      },
+      "sample_count": 31,
+      "successor_result": {
+        "arm": "trend",
+        "cutoff_s": 1800,
+        "health_definition": "1 minus inferred synthetic proxy; not physical health",
+        "health_proxy": 0.8432824404403415,
+        "input_binding": {
+          "model_sha256": "990d806e4755c56dbecde20530d034ed771c1134a4c5308c214948be5d9c84fd",
+          "observation_sha256": "ffd51e093207c3c4fa5417650c5ec1466c282916118d67e7a54e66bb9a9583ba",
+          "sampling_contract_sha256": "e20a3446cff724841d068ca7916db51194a8511b80638207bbebc72afd9e5d16",
+          "source_sha256": {
+            "causal_observation.py": "10e02f23eaeed8d9b394e76ed37e4b5dda7b3cfbb904b7250b8e1a78f497497f",
+            "data.py": "bb86952142f7eaee0aca3b0d221a3f1d5ec631b5ed525f2ccdde6b5cca48b662",
+            "models.py": "d57a8b3c9574369e6ea5282c8810ca01ad9288f7c7ea2c4b4f0f15427df2410f"
+          }
+        },
+        "interval_s": [
+          0.0,
+          31646.64484581227
+        ],
+        "maintenance_authority": "none",
+        "model_version": "ae05-causal-observation/2.0.0",
+        "physical_validation": false,
+        "reason": null,
+        "rul_s": 10166.644845812267,
+        "schema": "ae05-causal-health-v2",
+        "scope": "fixed 60 s authored proxy samples at 600, 1800 or 3600 s only",
+        "status": "predicted",
+        "uncertainty": "validation-unit maximum absolute residual radius; no catastrophic-risk probability",
+        "unit_id": "unit-1048",
+        "validity": "toy proxy_wear, load 0.3..1.2, temperature 270..400 K; constant future-duty assumption"
+      }
+    },
+    {
+      "arm": "state_space",
+      "case": "complete",
+      "legacy_result": {
+        "arm": "state_space",
+        "cutoff_s": 1800,
+        "health_definition": "1 minus inferred synthetic proxy; not physical health",
+        "health_proxy": 0.8432824404403415,
+        "interval_s": [
+          4622.667791131935,
+          15178.034037278125
+        ],
+        "reason": null,
+        "rul_s": 9900.35091420503,
+        "schema": "ae05-health-v1",
+        "status": "predicted",
+        "uncertainty": "validation-unit maximum absolute residual radius; no catastrophic-risk probability",
+        "unit_id": "unit-1048",
+        "validity": "toy proxy_wear, load 0.3..1.2, temperature 270..400 K; constant future-duty assumption"
+      },
+      "sample_count": 31,
+      "successor_result": {
+        "arm": "state_space",
+        "cutoff_s": 1800,
+        "health_definition": "1 minus inferred synthetic proxy; not physical health",
+        "health_proxy": 0.8432824404403415,
+        "input_binding": {
+          "model_sha256": "990d806e4755c56dbecde20530d034ed771c1134a4c5308c214948be5d9c84fd",
+          "observation_sha256": "ffd51e093207c3c4fa5417650c5ec1466c282916118d67e7a54e66bb9a9583ba",
+          "sampling_contract_sha256": "e20a3446cff724841d068ca7916db51194a8511b80638207bbebc72afd9e5d16",
+          "source_sha256": {
+            "causal_observation.py": "10e02f23eaeed8d9b394e76ed37e4b5dda7b3cfbb904b7250b8e1a78f497497f",
+            "data.py": "bb86952142f7eaee0aca3b0d221a3f1d5ec631b5ed525f2ccdde6b5cca48b662",
+            "models.py": "d57a8b3c9574369e6ea5282c8810ca01ad9288f7c7ea2c4b4f0f15427df2410f"
+          }
+        },
+        "interval_s": [
+          4622.667791131935,
+          15178.034037278125
+        ],
+        "maintenance_authority": "none",
+        "model_version": "ae05-causal-observation/2.0.0",
+        "physical_validation": false,
+        "reason": null,
+        "rul_s": 9900.35091420503,
+        "schema": "ae05-causal-health-v2",
+        "scope": "fixed 60 s authored proxy samples at 600, 1800 or 3600 s only",
+        "status": "predicted",
+        "uncertainty": "validation-unit maximum absolute residual radius; no catastrophic-risk probability",
+        "unit_id": "unit-1048",
+        "validity": "toy proxy_wear, load 0.3..1.2, temperature 270..400 K; constant future-duty assumption"
+      }
+    },
+    {
+      "arm": "sequence",
+      "case": "complete",
+      "legacy_result": {
+        "arm": "sequence",
+        "cutoff_s": 1800,
+        "health_definition": "1 minus inferred synthetic proxy; not physical health",
+        "health_proxy": 0.8432824404403415,
+        "interval_s": [
+          9060,
+          17292
+        ],
+        "reason": null,
+        "rul_s": 13176,
+        "schema": "ae05-health-v1",
+        "status": "predicted",
+        "uncertainty": "validation-unit maximum absolute residual radius; no catastrophic-risk probability",
+        "unit_id": "unit-1048",
+        "validity": "toy proxy_wear, load 0.3..1.2, temperature 270..400 K; constant future-duty assumption"
+      },
+      "sample_count": 31,
+      "successor_result": {
+        "arm": "sequence",
+        "cutoff_s": 1800,
+        "health_definition": "1 minus inferred synthetic proxy; not physical health",
+        "health_proxy": 0.8432824404403415,
+        "input_binding": {
+          "model_sha256": "990d806e4755c56dbecde20530d034ed771c1134a4c5308c214948be5d9c84fd",
+          "observation_sha256": "ffd51e093207c3c4fa5417650c5ec1466c282916118d67e7a54e66bb9a9583ba",
+          "sampling_contract_sha256": "e20a3446cff724841d068ca7916db51194a8511b80638207bbebc72afd9e5d16",
+          "source_sha256": {
+            "causal_observation.py": "10e02f23eaeed8d9b394e76ed37e4b5dda7b3cfbb904b7250b8e1a78f497497f",
+            "data.py": "bb86952142f7eaee0aca3b0d221a3f1d5ec631b5ed525f2ccdde6b5cca48b662",
+            "models.py": "d57a8b3c9574369e6ea5282c8810ca01ad9288f7c7ea2c4b4f0f15427df2410f"
+          }
+        },
+        "interval_s": [
+          9060,
+          17292
+        ],
+        "maintenance_authority": "none",
+        "model_version": "ae05-causal-observation/2.0.0",
+        "physical_validation": false,
+        "reason": null,
+        "rul_s": 13176,
+        "schema": "ae05-causal-health-v2",
+        "scope": "fixed 60 s authored proxy samples at 600, 1800 or 3600 s only",
+        "status": "predicted",
+        "uncertainty": "validation-unit maximum absolute residual radius; no catastrophic-risk probability",
+        "unit_id": "unit-1048",
+        "validity": "toy proxy_wear, load 0.3..1.2, temperature 270..400 K; constant future-duty assumption"
+      }
+    },
+    {
+      "arm": "hybrid",
+      "case": "complete",
+      "legacy_result": {
+        "arm": "hybrid",
+        "cutoff_s": 1800,
+        "health_definition": "1 minus inferred synthetic proxy; not physical health",
+        "health_proxy": 0.8432824404403415,
+        "interval_s": [
+          4172.171447130075,
+          18514.380618780575
+        ],
+        "reason": null,
+        "rul_s": 11343.276032955326,
+        "schema": "ae05-health-v1",
+        "status": "predicted",
+        "uncertainty": "validation-unit maximum absolute residual radius; no catastrophic-risk probability",
+        "unit_id": "unit-1048",
+        "validity": "toy proxy_wear, load 0.3..1.2, temperature 270..400 K; constant future-duty assumption"
+      },
+      "sample_count": 31,
+      "successor_result": {
+        "arm": "hybrid",
+        "cutoff_s": 1800,
+        "health_definition": "1 minus inferred synthetic proxy; not physical health",
+        "health_proxy": 0.8432824404403415,
+        "input_binding": {
+          "model_sha256": "990d806e4755c56dbecde20530d034ed771c1134a4c5308c214948be5d9c84fd",
+          "observation_sha256": "ffd51e093207c3c4fa5417650c5ec1466c282916118d67e7a54e66bb9a9583ba",
+          "sampling_contract_sha256": "e20a3446cff724841d068ca7916db51194a8511b80638207bbebc72afd9e5d16",
+          "source_sha256": {
+            "causal_observation.py": "10e02f23eaeed8d9b394e76ed37e4b5dda7b3cfbb904b7250b8e1a78f497497f",
+            "data.py": "bb86952142f7eaee0aca3b0d221a3f1d5ec631b5ed525f2ccdde6b5cca48b662",
+            "models.py": "d57a8b3c9574369e6ea5282c8810ca01ad9288f7c7ea2c4b4f0f15427df2410f"
+          }
+        },
+        "interval_s": [
+          4172.171447130075,
+          18514.380618780575
+        ],
+        "maintenance_authority": "none",
+        "model_version": "ae05-causal-observation/2.0.0",
+        "physical_validation": false,
+        "reason": null,
+        "rul_s": 11343.276032955326,
+        "schema": "ae05-causal-health-v2",
+        "scope": "fixed 60 s authored proxy samples at 600, 1800 or 3600 s only",
+        "status": "predicted",
+        "uncertainty": "validation-unit maximum absolute residual radius; no catastrophic-risk probability",
+        "unit_id": "unit-1048",
+        "validity": "toy proxy_wear, load 0.3..1.2, temperature 270..400 K; constant future-duty assumption"
+      }
+    },
+    {
+      "arm": "threshold",
+      "case": "decimated",
+      "legacy_result": {
+        "arm": "threshold",
+        "cutoff_s": 1800,
+        "health_definition": "1 minus inferred synthetic proxy; not physical health",
+        "health_proxy": 0.8432824404403415,
+        "interval_s": [
+          0.0,
+          14700
+        ],
+        "reason": null,
+        "rul_s": 6900,
+        "schema": "ae05-health-v1",
+        "status": "predicted",
+        "uncertainty": "validation-unit maximum absolute residual radius; no catastrophic-risk probability",
+        "unit_id": "unit-1048",
+        "validity": "toy proxy_wear, load 0.3..1.2, temperature 270..400 K; constant future-duty assumption"
+      },
+      "sample_count": 16,
+      "successor_result": {
+        "arm": "threshold",
+        "cutoff_s": 1800,
+        "input_binding": {
+          "model_sha256": "990d806e4755c56dbecde20530d034ed771c1134a4c5308c214948be5d9c84fd",
+          "observation_sha256": "835a82582f8926ad40fb9e49ea40e3df1f4b0f45066e90d3e5d00e32f44a6e1d",
+          "sampling_contract_sha256": "e20a3446cff724841d068ca7916db51194a8511b80638207bbebc72afd9e5d16",
+          "source_sha256": {
+            "causal_observation.py": "10e02f23eaeed8d9b394e76ed37e4b5dda7b3cfbb904b7250b8e1a78f497497f",
+            "data.py": "bb86952142f7eaee0aca3b0d221a3f1d5ec631b5ed525f2ccdde6b5cca48b662",
+            "models.py": "d57a8b3c9574369e6ea5282c8810ca01ad9288f7c7ea2c4b4f0f15427df2410f"
+          }
+        },
+        "maintenance_authority": "none",
+        "model_version": "ae05-causal-observation/2.0.0",
+        "physical_validation": false,
+        "reason": "missing_cadence_samples",
+        "schema": "ae05-causal-health-v2",
+        "scope": "fixed 60 s authored proxy samples at 600, 1800 or 3600 s only",
+        "status": "abstain",
+        "unit_id": "unit-1048"
+      }
+    },
+    {
+      "arm": "trend",
+      "case": "decimated",
+      "legacy_result": {
+        "arm": "trend",
+        "cutoff_s": 1800,
+        "health_definition": "1 minus inferred synthetic proxy; not physical health",
+        "health_proxy": 0.8432824404403415,
+        "interval_s": [
+          0.0,
+          32363.045730240337
+        ],
+        "reason": null,
+        "rul_s": 10883.04573024034,
+        "schema": "ae05-health-v1",
+        "status": "predicted",
+        "uncertainty": "validation-unit maximum absolute residual radius; no catastrophic-risk probability",
+        "unit_id": "unit-1048",
+        "validity": "toy proxy_wear, load 0.3..1.2, temperature 270..400 K; constant future-duty assumption"
+      },
+      "sample_count": 16,
+      "successor_result": {
+        "arm": "trend",
+        "cutoff_s": 1800,
+        "input_binding": {
+          "model_sha256": "990d806e4755c56dbecde20530d034ed771c1134a4c5308c214948be5d9c84fd",
+          "observation_sha256": "835a82582f8926ad40fb9e49ea40e3df1f4b0f45066e90d3e5d00e32f44a6e1d",
+          "sampling_contract_sha256": "e20a3446cff724841d068ca7916db51194a8511b80638207bbebc72afd9e5d16",
+          "source_sha256": {
+            "causal_observation.py": "10e02f23eaeed8d9b394e76ed37e4b5dda7b3cfbb904b7250b8e1a78f497497f",
+            "data.py": "bb86952142f7eaee0aca3b0d221a3f1d5ec631b5ed525f2ccdde6b5cca48b662",
+            "models.py": "d57a8b3c9574369e6ea5282c8810ca01ad9288f7c7ea2c4b4f0f15427df2410f"
+          }
+        },
+        "maintenance_authority": "none",
+        "model_version": "ae05-causal-observation/2.0.0",
+        "physical_validation": false,
+        "reason": "missing_cadence_samples",
+        "schema": "ae05-causal-health-v2",
+        "scope": "fixed 60 s authored proxy samples at 600, 1800 or 3600 s only",
+        "status": "abstain",
+        "unit_id": "unit-1048"
+      }
+    },
+    {
+      "arm": "state_space",
+      "case": "decimated",
+      "legacy_result": {
+        "arm": "state_space",
+        "cutoff_s": 1800,
+        "health_definition": "1 minus inferred synthetic proxy; not physical health",
+        "health_proxy": 0.8432824404403415,
+        "interval_s": [
+          4680.977536762512,
+          15236.343782908702
+        ],
+        "reason": null,
+        "rul_s": 9958.660659835607,
+        "schema": "ae05-health-v1",
+        "status": "predicted",
+        "uncertainty": "validation-unit maximum absolute residual radius; no catastrophic-risk probability",
+        "unit_id": "unit-1048",
+        "validity": "toy proxy_wear, load 0.3..1.2, temperature 270..400 K; constant future-duty assumption"
+      },
+      "sample_count": 16,
+      "successor_result": {
+        "arm": "state_space",
+        "cutoff_s": 1800,
+        "input_binding": {
+          "model_sha256": "990d806e4755c56dbecde20530d034ed771c1134a4c5308c214948be5d9c84fd",
+          "observation_sha256": "835a82582f8926ad40fb9e49ea40e3df1f4b0f45066e90d3e5d00e32f44a6e1d",
+          "sampling_contract_sha256": "e20a3446cff724841d068ca7916db51194a8511b80638207bbebc72afd9e5d16",
+          "source_sha256": {
+            "causal_observation.py": "10e02f23eaeed8d9b394e76ed37e4b5dda7b3cfbb904b7250b8e1a78f497497f",
+            "data.py": "bb86952142f7eaee0aca3b0d221a3f1d5ec631b5ed525f2ccdde6b5cca48b662",
+            "models.py": "d57a8b3c9574369e6ea5282c8810ca01ad9288f7c7ea2c4b4f0f15427df2410f"
+          }
+        },
+        "maintenance_authority": "none",
+        "model_version": "ae05-causal-observation/2.0.0",
+        "physical_validation": false,
+        "reason": "missing_cadence_samples",
+        "schema": "ae05-causal-health-v2",
+        "scope": "fixed 60 s authored proxy samples at 600, 1800 or 3600 s only",
+        "status": "abstain",
+        "unit_id": "unit-1048"
+      }
+    },
+    {
+      "arm": "sequence",
+      "case": "decimated",
+      "legacy_result": {
+        "arm": "sequence",
+        "cutoff_s": 1800,
+        "health_definition": "1 minus inferred synthetic proxy; not physical health",
+        "health_proxy": 0.8432824404403415,
+        "interval_s": [
+          9060,
+          17292
+        ],
+        "reason": null,
+        "rul_s": 13176,
+        "schema": "ae05-health-v1",
+        "status": "predicted",
+        "uncertainty": "validation-unit maximum absolute residual radius; no catastrophic-risk probability",
+        "unit_id": "unit-1048",
+        "validity": "toy proxy_wear, load 0.3..1.2, temperature 270..400 K; constant future-duty assumption"
+      },
+      "sample_count": 16,
+      "successor_result": {
+        "arm": "sequence",
+        "cutoff_s": 1800,
+        "input_binding": {
+          "model_sha256": "990d806e4755c56dbecde20530d034ed771c1134a4c5308c214948be5d9c84fd",
+          "observation_sha256": "835a82582f8926ad40fb9e49ea40e3df1f4b0f45066e90d3e5d00e32f44a6e1d",
+          "sampling_contract_sha256": "e20a3446cff724841d068ca7916db51194a8511b80638207bbebc72afd9e5d16",
+          "source_sha256": {
+            "causal_observation.py": "10e02f23eaeed8d9b394e76ed37e4b5dda7b3cfbb904b7250b8e1a78f497497f",
+            "data.py": "bb86952142f7eaee0aca3b0d221a3f1d5ec631b5ed525f2ccdde6b5cca48b662",
+            "models.py": "d57a8b3c9574369e6ea5282c8810ca01ad9288f7c7ea2c4b4f0f15427df2410f"
+          }
+        },
+        "maintenance_authority": "none",
+        "model_version": "ae05-causal-observation/2.0.0",
+        "physical_validation": false,
+        "reason": "missing_cadence_samples",
+        "schema": "ae05-causal-health-v2",
+        "scope": "fixed 60 s authored proxy samples at 600, 1800 or 3600 s only",
+        "status": "abstain",
+        "unit_id": "unit-1048"
+      }
+    },
+    {
+      "arm": "hybrid",
+      "case": "decimated",
+      "legacy_result": {
+        "arm": "hybrid",
+        "cutoff_s": 1800,
+        "health_definition": "1 minus inferred synthetic proxy; not physical health",
+        "health_proxy": 0.8432824404403415,
+        "interval_s": [
+          368.81437095901674,
+          14711.023542609519
+        ],
+        "reason": null,
+        "rul_s": 7539.918956784268,
+        "schema": "ae05-health-v1",
+        "status": "predicted",
+        "uncertainty": "validation-unit maximum absolute residual radius; no catastrophic-risk probability",
+        "unit_id": "unit-1048",
+        "validity": "toy proxy_wear, load 0.3..1.2, temperature 270..400 K; constant future-duty assumption"
+      },
+      "sample_count": 16,
+      "successor_result": {
+        "arm": "hybrid",
+        "cutoff_s": 1800,
+        "input_binding": {
+          "model_sha256": "990d806e4755c56dbecde20530d034ed771c1134a4c5308c214948be5d9c84fd",
+          "observation_sha256": "835a82582f8926ad40fb9e49ea40e3df1f4b0f45066e90d3e5d00e32f44a6e1d",
+          "sampling_contract_sha256": "e20a3446cff724841d068ca7916db51194a8511b80638207bbebc72afd9e5d16",
+          "source_sha256": {
+            "causal_observation.py": "10e02f23eaeed8d9b394e76ed37e4b5dda7b3cfbb904b7250b8e1a78f497497f",
+            "data.py": "bb86952142f7eaee0aca3b0d221a3f1d5ec631b5ed525f2ccdde6b5cca48b662",
+            "models.py": "d57a8b3c9574369e6ea5282c8810ca01ad9288f7c7ea2c4b4f0f15427df2410f"
+          }
+        },
+        "maintenance_authority": "none",
+        "model_version": "ae05-causal-observation/2.0.0",
+        "physical_validation": false,
+        "reason": "missing_cadence_samples",
+        "schema": "ae05-causal-health-v2",
+        "scope": "fixed 60 s authored proxy samples at 600, 1800 or 3600 s only",
+        "status": "abstain",
+        "unit_id": "unit-1048"
+      }
+    },
+    {
+      "arm": "threshold",
+      "case": "irregular_clock",
+      "legacy_result": {
+        "arm": "threshold",
+        "cutoff_s": 1800,
+        "health_definition": "1 minus inferred synthetic proxy; not physical health",
+        "health_proxy": 0.8432824404403415,
+        "interval_s": [
+          0.0,
+          14700
+        ],
+        "reason": null,
+        "rul_s": 6900,
+        "schema": "ae05-health-v1",
+        "status": "predicted",
+        "uncertainty": "validation-unit maximum absolute residual radius; no catastrophic-risk probability",
+        "unit_id": "unit-1048",
+        "validity": "toy proxy_wear, load 0.3..1.2, temperature 270..400 K; constant future-duty assumption"
+      },
+      "sample_count": 31,
+      "successor_result": {
+        "arm": "threshold",
+        "cutoff_s": 1800,
+        "input_binding": {
+          "model_sha256": "990d806e4755c56dbecde20530d034ed771c1134a4c5308c214948be5d9c84fd",
+          "observation_sha256": "1125e0cda4c1e8cf793f14432aa4b0e7cfb19caefbf2b20a3d668549b937dca6",
+          "sampling_contract_sha256": "e20a3446cff724841d068ca7916db51194a8511b80638207bbebc72afd9e5d16",
+          "source_sha256": {
+            "causal_observation.py": "10e02f23eaeed8d9b394e76ed37e4b5dda7b3cfbb904b7250b8e1a78f497497f",
+            "data.py": "bb86952142f7eaee0aca3b0d221a3f1d5ec631b5ed525f2ccdde6b5cca48b662",
+            "models.py": "d57a8b3c9574369e6ea5282c8810ca01ad9288f7c7ea2c4b4f0f15427df2410f"
+          }
+        },
+        "maintenance_authority": "none",
+        "model_version": "ae05-causal-observation/2.0.0",
+        "physical_validation": false,
+        "reason": "invalid_cadence_clock",
+        "schema": "ae05-causal-health-v2",
+        "scope": "fixed 60 s authored proxy samples at 600, 1800 or 3600 s only",
+        "status": "abstain",
+        "unit_id": "unit-1048"
+      }
+    },
+    {
+      "arm": "trend",
+      "case": "irregular_clock",
+      "legacy_result": {
+        "arm": "trend",
+        "cutoff_s": 1800,
+        "health_definition": "1 minus inferred synthetic proxy; not physical health",
+        "health_proxy": 0.8432824404403415,
+        "interval_s": [
+          0.0,
+          31646.64484581227
+        ],
+        "reason": null,
+        "rul_s": 10166.644845812267,
+        "schema": "ae05-health-v1",
+        "status": "predicted",
+        "uncertainty": "validation-unit maximum absolute residual radius; no catastrophic-risk probability",
+        "unit_id": "unit-1048",
+        "validity": "toy proxy_wear, load 0.3..1.2, temperature 270..400 K; constant future-duty assumption"
+      },
+      "sample_count": 31,
+      "successor_result": {
+        "arm": "trend",
+        "cutoff_s": 1800,
+        "input_binding": {
+          "model_sha256": "990d806e4755c56dbecde20530d034ed771c1134a4c5308c214948be5d9c84fd",
+          "observation_sha256": "1125e0cda4c1e8cf793f14432aa4b0e7cfb19caefbf2b20a3d668549b937dca6",
+          "sampling_contract_sha256": "e20a3446cff724841d068ca7916db51194a8511b80638207bbebc72afd9e5d16",
+          "source_sha256": {
+            "causal_observation.py": "10e02f23eaeed8d9b394e76ed37e4b5dda7b3cfbb904b7250b8e1a78f497497f",
+            "data.py": "bb86952142f7eaee0aca3b0d221a3f1d5ec631b5ed525f2ccdde6b5cca48b662",
+            "models.py": "d57a8b3c9574369e6ea5282c8810ca01ad9288f7c7ea2c4b4f0f15427df2410f"
+          }
+        },
+        "maintenance_authority": "none",
+        "model_version": "ae05-causal-observation/2.0.0",
+        "physical_validation": false,
+        "reason": "invalid_cadence_clock",
+        "schema": "ae05-causal-health-v2",
+        "scope": "fixed 60 s authored proxy samples at 600, 1800 or 3600 s only",
+        "status": "abstain",
+        "unit_id": "unit-1048"
+      }
+    },
+    {
+      "arm": "state_space",
+      "case": "irregular_clock",
+      "legacy_result": {
+        "arm": "state_space",
+        "cutoff_s": 1800,
+        "health_definition": "1 minus inferred synthetic proxy; not physical health",
+        "health_proxy": 0.8432824404403415,
+        "interval_s": [
+          4622.667791131935,
+          15178.034037278125
+        ],
+        "reason": null,
+        "rul_s": 9900.35091420503,
+        "schema": "ae05-health-v1",
+        "status": "predicted",
+        "uncertainty": "validation-unit maximum absolute residual radius; no catastrophic-risk probability",
+        "unit_id": "unit-1048",
+        "validity": "toy proxy_wear, load 0.3..1.2, temperature 270..400 K; constant future-duty assumption"
+      },
+      "sample_count": 31,
+      "successor_result": {
+        "arm": "state_space",
+        "cutoff_s": 1800,
+        "input_binding": {
+          "model_sha256": "990d806e4755c56dbecde20530d034ed771c1134a4c5308c214948be5d9c84fd",
+          "observation_sha256": "1125e0cda4c1e8cf793f14432aa4b0e7cfb19caefbf2b20a3d668549b937dca6",
+          "sampling_contract_sha256": "e20a3446cff724841d068ca7916db51194a8511b80638207bbebc72afd9e5d16",
+          "source_sha256": {
+            "causal_observation.py": "10e02f23eaeed8d9b394e76ed37e4b5dda7b3cfbb904b7250b8e1a78f497497f",
+            "data.py": "bb86952142f7eaee0aca3b0d221a3f1d5ec631b5ed525f2ccdde6b5cca48b662",
+            "models.py": "d57a8b3c9574369e6ea5282c8810ca01ad9288f7c7ea2c4b4f0f15427df2410f"
+          }
+        },
+        "maintenance_authority": "none",
+        "model_version": "ae05-causal-observation/2.0.0",
+        "physical_validation": false,
+        "reason": "invalid_cadence_clock",
+        "schema": "ae05-causal-health-v2",
+        "scope": "fixed 60 s authored proxy samples at 600, 1800 or 3600 s only",
+        "status": "abstain",
+        "unit_id": "unit-1048"
+      }
+    },
+    {
+      "arm": "sequence",
+      "case": "irregular_clock",
+      "legacy_result": {
+        "arm": "sequence",
+        "cutoff_s": 1800,
+        "health_definition": "1 minus inferred synthetic proxy; not physical health",
+        "health_proxy": 0.8432824404403415,
+        "interval_s": [
+          9060,
+          17292
+        ],
+        "reason": null,
+        "rul_s": 13176,
+        "schema": "ae05-health-v1",
+        "status": "predicted",
+        "uncertainty": "validation-unit maximum absolute residual radius; no catastrophic-risk probability",
+        "unit_id": "unit-1048",
+        "validity": "toy proxy_wear, load 0.3..1.2, temperature 270..400 K; constant future-duty assumption"
+      },
+      "sample_count": 31,
+      "successor_result": {
+        "arm": "sequence",
+        "cutoff_s": 1800,
+        "input_binding": {
+          "model_sha256": "990d806e4755c56dbecde20530d034ed771c1134a4c5308c214948be5d9c84fd",
+          "observation_sha256": "1125e0cda4c1e8cf793f14432aa4b0e7cfb19caefbf2b20a3d668549b937dca6",
+          "sampling_contract_sha256": "e20a3446cff724841d068ca7916db51194a8511b80638207bbebc72afd9e5d16",
+          "source_sha256": {
+            "causal_observation.py": "10e02f23eaeed8d9b394e76ed37e4b5dda7b3cfbb904b7250b8e1a78f497497f",
+            "data.py": "bb86952142f7eaee0aca3b0d221a3f1d5ec631b5ed525f2ccdde6b5cca48b662",
+            "models.py": "d57a8b3c9574369e6ea5282c8810ca01ad9288f7c7ea2c4b4f0f15427df2410f"
+          }
+        },
+        "maintenance_authority": "none",
+        "model_version": "ae05-causal-observation/2.0.0",
+        "physical_validation": false,
+        "reason": "invalid_cadence_clock",
+        "schema": "ae05-causal-health-v2",
+        "scope": "fixed 60 s authored proxy samples at 600, 1800 or 3600 s only",
+        "status": "abstain",
+        "unit_id": "unit-1048"
+      }
+    },
+    {
+      "arm": "hybrid",
+      "case": "irregular_clock",
+      "legacy_result": {
+        "arm": "hybrid",
+        "cutoff_s": 1800,
+        "health_definition": "1 minus inferred synthetic proxy; not physical health",
+        "health_proxy": 0.8432824404403415,
+        "interval_s": [
+          4172.171447130075,
+          18514.380618780575
+        ],
+        "reason": null,
+        "rul_s": 11343.276032955326,
+        "schema": "ae05-health-v1",
+        "status": "predicted",
+        "uncertainty": "validation-unit maximum absolute residual radius; no catastrophic-risk probability",
+        "unit_id": "unit-1048",
+        "validity": "toy proxy_wear, load 0.3..1.2, temperature 270..400 K; constant future-duty assumption"
+      },
+      "sample_count": 31,
+      "successor_result": {
+        "arm": "hybrid",
+        "cutoff_s": 1800,
+        "input_binding": {
+          "model_sha256": "990d806e4755c56dbecde20530d034ed771c1134a4c5308c214948be5d9c84fd",
+          "observation_sha256": "1125e0cda4c1e8cf793f14432aa4b0e7cfb19caefbf2b20a3d668549b937dca6",
+          "sampling_contract_sha256": "e20a3446cff724841d068ca7916db51194a8511b80638207bbebc72afd9e5d16",
+          "source_sha256": {
+            "causal_observation.py": "10e02f23eaeed8d9b394e76ed37e4b5dda7b3cfbb904b7250b8e1a78f497497f",
+            "data.py": "bb86952142f7eaee0aca3b0d221a3f1d5ec631b5ed525f2ccdde6b5cca48b662",
+            "models.py": "d57a8b3c9574369e6ea5282c8810ca01ad9288f7c7ea2c4b4f0f15427df2410f"
+          }
+        },
+        "maintenance_authority": "none",
+        "model_version": "ae05-causal-observation/2.0.0",
+        "physical_validation": false,
+        "reason": "invalid_cadence_clock",
+        "schema": "ae05-causal-health-v2",
+        "scope": "fixed 60 s authored proxy samples at 600, 1800 or 3600 s only",
+        "status": "abstain",
+        "unit_id": "unit-1048"
+      }
+    },
+    {
+      "arm": "threshold",
+      "case": "wrong_configuration",
+      "legacy_result": {
+        "arm": "threshold",
+        "cutoff_s": 1800,
+        "health_definition": "1 minus inferred synthetic proxy; not physical health",
+        "health_proxy": 0.8432824404403415,
+        "interval_s": [
+          0.0,
+          14700
+        ],
+        "reason": null,
+        "rul_s": 6900,
+        "schema": "ae05-health-v1",
+        "status": "predicted",
+        "uncertainty": "validation-unit maximum absolute residual radius; no catastrophic-risk probability",
+        "unit_id": "unit-1048",
+        "validity": "toy proxy_wear, load 0.3..1.2, temperature 270..400 K; constant future-duty assumption"
+      },
+      "sample_count": 31,
+      "successor_result": {
+        "arm": "threshold",
+        "cutoff_s": 1800,
+        "input_binding": {
+          "model_sha256": "990d806e4755c56dbecde20530d034ed771c1134a4c5308c214948be5d9c84fd",
+          "observation_sha256": "54eb1c00fbab4b4c0b421094a6803f5a11de1c361b50bf99ecedfab8f6e90788",
+          "sampling_contract_sha256": "e20a3446cff724841d068ca7916db51194a8511b80638207bbebc72afd9e5d16",
+          "source_sha256": {
+            "causal_observation.py": "10e02f23eaeed8d9b394e76ed37e4b5dda7b3cfbb904b7250b8e1a78f497497f",
+            "data.py": "bb86952142f7eaee0aca3b0d221a3f1d5ec631b5ed525f2ccdde6b5cca48b662",
+            "models.py": "d57a8b3c9574369e6ea5282c8810ca01ad9288f7c7ea2c4b4f0f15427df2410f"
+          }
+        },
+        "maintenance_authority": "none",
+        "model_version": "ae05-causal-observation/2.0.0",
+        "physical_validation": false,
+        "reason": "unsupported_configuration",
+        "schema": "ae05-causal-health-v2",
+        "scope": "fixed 60 s authored proxy samples at 600, 1800 or 3600 s only",
+        "status": "abstain",
+        "unit_id": "unit-1048"
+      }
+    },
+    {
+      "arm": "trend",
+      "case": "wrong_configuration",
+      "legacy_result": {
+        "arm": "trend",
+        "cutoff_s": 1800,
+        "health_definition": "1 minus inferred synthetic proxy; not physical health",
+        "health_proxy": 0.8432824404403415,
+        "interval_s": [
+          0.0,
+          31646.64484581227
+        ],
+        "reason": null,
+        "rul_s": 10166.644845812267,
+        "schema": "ae05-health-v1",
+        "status": "predicted",
+        "uncertainty": "validation-unit maximum absolute residual radius; no catastrophic-risk probability",
+        "unit_id": "unit-1048",
+        "validity": "toy proxy_wear, load 0.3..1.2, temperature 270..400 K; constant future-duty assumption"
+      },
+      "sample_count": 31,
+      "successor_result": {
+        "arm": "trend",
+        "cutoff_s": 1800,
+        "input_binding": {
+          "model_sha256": "990d806e4755c56dbecde20530d034ed771c1134a4c5308c214948be5d9c84fd",
+          "observation_sha256": "54eb1c00fbab4b4c0b421094a6803f5a11de1c361b50bf99ecedfab8f6e90788",
+          "sampling_contract_sha256": "e20a3446cff724841d068ca7916db51194a8511b80638207bbebc72afd9e5d16",
+          "source_sha256": {
+            "causal_observation.py": "10e02f23eaeed8d9b394e76ed37e4b5dda7b3cfbb904b7250b8e1a78f497497f",
+            "data.py": "bb86952142f7eaee0aca3b0d221a3f1d5ec631b5ed525f2ccdde6b5cca48b662",
+            "models.py": "d57a8b3c9574369e6ea5282c8810ca01ad9288f7c7ea2c4b4f0f15427df2410f"
+          }
+        },
+        "maintenance_authority": "none",
+        "model_version": "ae05-causal-observation/2.0.0",
+        "physical_validation": false,
+        "reason": "unsupported_configuration",
+        "schema": "ae05-causal-health-v2",
+        "scope": "fixed 60 s authored proxy samples at 600, 1800 or 3600 s only",
+        "status": "abstain",
+        "unit_id": "unit-1048"
+      }
+    },
+    {
+      "arm": "state_space",
+      "case": "wrong_configuration",
+      "legacy_result": {
+        "arm": "state_space",
+        "cutoff_s": 1800,
+        "health_definition": "1 minus inferred synthetic proxy; not physical health",
+        "health_proxy": 0.8432824404403415,
+        "interval_s": [
+          4622.667791131935,
+          15178.034037278125
+        ],
+        "reason": null,
+        "rul_s": 9900.35091420503,
+        "schema": "ae05-health-v1",
+        "status": "predicted",
+        "uncertainty": "validation-unit maximum absolute residual radius; no catastrophic-risk probability",
+        "unit_id": "unit-1048",
+        "validity": "toy proxy_wear, load 0.3..1.2, temperature 270..400 K; constant future-duty assumption"
+      },
+      "sample_count": 31,
+      "successor_result": {
+        "arm": "state_space",
+        "cutoff_s": 1800,
+        "input_binding": {
+          "model_sha256": "990d806e4755c56dbecde20530d034ed771c1134a4c5308c214948be5d9c84fd",
+          "observation_sha256": "54eb1c00fbab4b4c0b421094a6803f5a11de1c361b50bf99ecedfab8f6e90788",
+          "sampling_contract_sha256": "e20a3446cff724841d068ca7916db51194a8511b80638207bbebc72afd9e5d16",
+          "source_sha256": {
+            "causal_observation.py": "10e02f23eaeed8d9b394e76ed37e4b5dda7b3cfbb904b7250b8e1a78f497497f",
+            "data.py": "bb86952142f7eaee0aca3b0d221a3f1d5ec631b5ed525f2ccdde6b5cca48b662",
+            "models.py": "d57a8b3c9574369e6ea5282c8810ca01ad9288f7c7ea2c4b4f0f15427df2410f"
+          }
+        },
+        "maintenance_authority": "none",
+        "model_version": "ae05-causal-observation/2.0.0",
+        "physical_validation": false,
+        "reason": "unsupported_configuration",
+        "schema": "ae05-causal-health-v2",
+        "scope": "fixed 60 s authored proxy samples at 600, 1800 or 3600 s only",
+        "status": "abstain",
+        "unit_id": "unit-1048"
+      }
+    },
+    {
+      "arm": "sequence",
+      "case": "wrong_configuration",
+      "legacy_result": {
+        "arm": "sequence",
+        "cutoff_s": 1800,
+        "health_definition": "1 minus inferred synthetic proxy; not physical health",
+        "health_proxy": 0.8432824404403415,
+        "interval_s": [
+          9060,
+          17292
+        ],
+        "reason": null,
+        "rul_s": 13176,
+        "schema": "ae05-health-v1",
+        "status": "predicted",
+        "uncertainty": "validation-unit maximum absolute residual radius; no catastrophic-risk probability",
+        "unit_id": "unit-1048",
+        "validity": "toy proxy_wear, load 0.3..1.2, temperature 270..400 K; constant future-duty assumption"
+      },
+      "sample_count": 31,
+      "successor_result": {
+        "arm": "sequence",
+        "cutoff_s": 1800,
+        "input_binding": {
+          "model_sha256": "990d806e4755c56dbecde20530d034ed771c1134a4c5308c214948be5d9c84fd",
+          "observation_sha256": "54eb1c00fbab4b4c0b421094a6803f5a11de1c361b50bf99ecedfab8f6e90788",
+          "sampling_contract_sha256": "e20a3446cff724841d068ca7916db51194a8511b80638207bbebc72afd9e5d16",
+          "source_sha256": {
+            "causal_observation.py": "10e02f23eaeed8d9b394e76ed37e4b5dda7b3cfbb904b7250b8e1a78f497497f",
+            "data.py": "bb86952142f7eaee0aca3b0d221a3f1d5ec631b5ed525f2ccdde6b5cca48b662",
+            "models.py": "d57a8b3c9574369e6ea5282c8810ca01ad9288f7c7ea2c4b4f0f15427df2410f"
+          }
+        },
+        "maintenance_authority": "none",
+        "model_version": "ae05-causal-observation/2.0.0",
+        "physical_validation": false,
+        "reason": "unsupported_configuration",
+        "schema": "ae05-causal-health-v2",
+        "scope": "fixed 60 s authored proxy samples at 600, 1800 or 3600 s only",
+        "status": "abstain",
+        "unit_id": "unit-1048"
+      }
+    },
+    {
+      "arm": "hybrid",
+      "case": "wrong_configuration",
+      "legacy_result": {
+        "arm": "hybrid",
+        "cutoff_s": 1800,
+        "health_definition": "1 minus inferred synthetic proxy; not physical health",
+        "health_proxy": 0.8432824404403415,
+        "interval_s": [
+          4172.171447130075,
+          18514.380618780575
+        ],
+        "reason": null,
+        "rul_s": 11343.276032955326,
+        "schema": "ae05-health-v1",
+        "status": "predicted",
+        "uncertainty": "validation-unit maximum absolute residual radius; no catastrophic-risk probability",
+        "unit_id": "unit-1048",
+        "validity": "toy proxy_wear, load 0.3..1.2, temperature 270..400 K; constant future-duty assumption"
+      },
+      "sample_count": 31,
+      "successor_result": {
+        "arm": "hybrid",
+        "cutoff_s": 1800,
+        "input_binding": {
+          "model_sha256": "990d806e4755c56dbecde20530d034ed771c1134a4c5308c214948be5d9c84fd",
+          "observation_sha256": "54eb1c00fbab4b4c0b421094a6803f5a11de1c361b50bf99ecedfab8f6e90788",
+          "sampling_contract_sha256": "e20a3446cff724841d068ca7916db51194a8511b80638207bbebc72afd9e5d16",
+          "source_sha256": {
+            "causal_observation.py": "10e02f23eaeed8d9b394e76ed37e4b5dda7b3cfbb904b7250b8e1a78f497497f",
+            "data.py": "bb86952142f7eaee0aca3b0d221a3f1d5ec631b5ed525f2ccdde6b5cca48b662",
+            "models.py": "d57a8b3c9574369e6ea5282c8810ca01ad9288f7c7ea2c4b4f0f15427df2410f"
+          }
+        },
+        "maintenance_authority": "none",
+        "model_version": "ae05-causal-observation/2.0.0",
+        "physical_validation": false,
+        "reason": "unsupported_configuration",
+        "schema": "ae05-causal-health-v2",
+        "scope": "fixed 60 s authored proxy samples at 600, 1800 or 3600 s only",
+        "status": "abstain",
+        "unit_id": "unit-1048"
+      }
+    },
+    {
+      "arm": "threshold",
+      "case": "wrong_units",
+      "legacy_result": {
+        "arm": "threshold",
+        "cutoff_s": 1800,
+        "health_definition": "1 minus inferred synthetic proxy; not physical health",
+        "health_proxy": 0.8432824404403415,
+        "interval_s": [
+          0.0,
+          14700
+        ],
+        "reason": null,
+        "rul_s": 6900,
+        "schema": "ae05-health-v1",
+        "status": "predicted",
+        "uncertainty": "validation-unit maximum absolute residual radius; no catastrophic-risk probability",
+        "unit_id": "unit-1048",
+        "validity": "toy proxy_wear, load 0.3..1.2, temperature 270..400 K; constant future-duty assumption"
+      },
+      "sample_count": 31,
+      "successor_result": {
+        "arm": "threshold",
+        "cutoff_s": 1800,
+        "input_binding": {
+          "model_sha256": "990d806e4755c56dbecde20530d034ed771c1134a4c5308c214948be5d9c84fd",
+          "observation_sha256": "917c16bb0845555c1fabcd2a7239c5870157a36f0690f3ab926d577cdcc637ed",
+          "sampling_contract_sha256": "e20a3446cff724841d068ca7916db51194a8511b80638207bbebc72afd9e5d16",
+          "source_sha256": {
+            "causal_observation.py": "10e02f23eaeed8d9b394e76ed37e4b5dda7b3cfbb904b7250b8e1a78f497497f",
+            "data.py": "bb86952142f7eaee0aca3b0d221a3f1d5ec631b5ed525f2ccdde6b5cca48b662",
+            "models.py": "d57a8b3c9574369e6ea5282c8810ca01ad9288f7c7ea2c4b4f0f15427df2410f"
+          }
+        },
+        "maintenance_authority": "none",
+        "model_version": "ae05-causal-observation/2.0.0",
+        "physical_validation": false,
+        "reason": "unsupported_units",
+        "schema": "ae05-causal-health-v2",
+        "scope": "fixed 60 s authored proxy samples at 600, 1800 or 3600 s only",
+        "status": "abstain",
+        "unit_id": "unit-1048"
+      }
+    },
+    {
+      "arm": "trend",
+      "case": "wrong_units",
+      "legacy_result": {
+        "arm": "trend",
+        "cutoff_s": 1800,
+        "health_definition": "1 minus inferred synthetic proxy; not physical health",
+        "health_proxy": 0.8432824404403415,
+        "interval_s": [
+          0.0,
+          31646.64484581227
+        ],
+        "reason": null,
+        "rul_s": 10166.644845812267,
+        "schema": "ae05-health-v1",
+        "status": "predicted",
+        "uncertainty": "validation-unit maximum absolute residual radius; no catastrophic-risk probability",
+        "unit_id": "unit-1048",
+        "validity": "toy proxy_wear, load 0.3..1.2, temperature 270..400 K; constant future-duty assumption"
+      },
+      "sample_count": 31,
+      "successor_result": {
+        "arm": "trend",
+        "cutoff_s": 1800,
+        "input_binding": {
+          "model_sha256": "990d806e4755c56dbecde20530d034ed771c1134a4c5308c214948be5d9c84fd",
+          "observation_sha256": "917c16bb0845555c1fabcd2a7239c5870157a36f0690f3ab926d577cdcc637ed",
+          "sampling_contract_sha256": "e20a3446cff724841d068ca7916db51194a8511b80638207bbebc72afd9e5d16",
+          "source_sha256": {
+            "causal_observation.py": "10e02f23eaeed8d9b394e76ed37e4b5dda7b3cfbb904b7250b8e1a78f497497f",
+            "data.py": "bb86952142f7eaee0aca3b0d221a3f1d5ec631b5ed525f2ccdde6b5cca48b662",
+            "models.py": "d57a8b3c9574369e6ea5282c8810ca01ad9288f7c7ea2c4b4f0f15427df2410f"
+          }
+        },
+        "maintenance_authority": "none",
+        "model_version": "ae05-causal-observation/2.0.0",
+        "physical_validation": false,
+        "reason": "unsupported_units",
+        "schema": "ae05-causal-health-v2",
+        "scope": "fixed 60 s authored proxy samples at 600, 1800 or 3600 s only",
+        "status": "abstain",
+        "unit_id": "unit-1048"
+      }
+    },
+    {
+      "arm": "state_space",
+      "case": "wrong_units",
+      "legacy_result": {
+        "arm": "state_space",
+        "cutoff_s": 1800,
+        "health_definition": "1 minus inferred synthetic proxy; not physical health",
+        "health_proxy": 0.8432824404403415,
+        "interval_s": [
+          4622.667791131935,
+          15178.034037278125
+        ],
+        "reason": null,
+        "rul_s": 9900.35091420503,
+        "schema": "ae05-health-v1",
+        "status": "predicted",
+        "uncertainty": "validation-unit maximum absolute residual radius; no catastrophic-risk probability",
+        "unit_id": "unit-1048",
+        "validity": "toy proxy_wear, load 0.3..1.2, temperature 270..400 K; constant future-duty assumption"
+      },
+      "sample_count": 31,
+      "successor_result": {
+        "arm": "state_space",
+        "cutoff_s": 1800,
+        "input_binding": {
+          "model_sha256": "990d806e4755c56dbecde20530d034ed771c1134a4c5308c214948be5d9c84fd",
+          "observation_sha256": "917c16bb0845555c1fabcd2a7239c5870157a36f0690f3ab926d577cdcc637ed",
+          "sampling_contract_sha256": "e20a3446cff724841d068ca7916db51194a8511b80638207bbebc72afd9e5d16",
+          "source_sha256": {
+            "causal_observation.py": "10e02f23eaeed8d9b394e76ed37e4b5dda7b3cfbb904b7250b8e1a78f497497f",
+            "data.py": "bb86952142f7eaee0aca3b0d221a3f1d5ec631b5ed525f2ccdde6b5cca48b662",
+            "models.py": "d57a8b3c9574369e6ea5282c8810ca01ad9288f7c7ea2c4b4f0f15427df2410f"
+          }
+        },
+        "maintenance_authority": "none",
+        "model_version": "ae05-causal-observation/2.0.0",
+        "physical_validation": false,
+        "reason": "unsupported_units",
+        "schema": "ae05-causal-health-v2",
+        "scope": "fixed 60 s authored proxy samples at 600, 1800 or 3600 s only",
+        "status": "abstain",
+        "unit_id": "unit-1048"
+      }
+    },
+    {
+      "arm": "sequence",
+      "case": "wrong_units",
+      "legacy_result": {
+        "arm": "sequence",
+        "cutoff_s": 1800,
+        "health_definition": "1 minus inferred synthetic proxy; not physical health",
+        "health_proxy": 0.8432824404403415,
+        "interval_s": [
+          9060,
+          17292
+        ],
+        "reason": null,
+        "rul_s": 13176,
+        "schema": "ae05-health-v1",
+        "status": "predicted",
+        "uncertainty": "validation-unit maximum absolute residual radius; no catastrophic-risk probability",
+        "unit_id": "unit-1048",
+        "validity": "toy proxy_wear, load 0.3..1.2, temperature 270..400 K; constant future-duty assumption"
+      },
+      "sample_count": 31,
+      "successor_result": {
+        "arm": "sequence",
+        "cutoff_s": 1800,
+        "input_binding": {
+          "model_sha256": "990d806e4755c56dbecde20530d034ed771c1134a4c5308c214948be5d9c84fd",
+          "observation_sha256": "917c16bb0845555c1fabcd2a7239c5870157a36f0690f3ab926d577cdcc637ed",
+          "sampling_contract_sha256": "e20a3446cff724841d068ca7916db51194a8511b80638207bbebc72afd9e5d16",
+          "source_sha256": {
+            "causal_observation.py": "10e02f23eaeed8d9b394e76ed37e4b5dda7b3cfbb904b7250b8e1a78f497497f",
+            "data.py": "bb86952142f7eaee0aca3b0d221a3f1d5ec631b5ed525f2ccdde6b5cca48b662",
+            "models.py": "d57a8b3c9574369e6ea5282c8810ca01ad9288f7c7ea2c4b4f0f15427df2410f"
+          }
+        },
+        "maintenance_authority": "none",
+        "model_version": "ae05-causal-observation/2.0.0",
+        "physical_validation": false,
+        "reason": "unsupported_units",
+        "schema": "ae05-causal-health-v2",
+        "scope": "fixed 60 s authored proxy samples at 600, 1800 or 3600 s only",
+        "status": "abstain",
+        "unit_id": "unit-1048"
+      }
+    },
+    {
+      "arm": "hybrid",
+      "case": "wrong_units",
+      "legacy_result": {
+        "arm": "hybrid",
+        "cutoff_s": 1800,
+        "health_definition": "1 minus inferred synthetic proxy; not physical health",
+        "health_proxy": 0.8432824404403415,
+        "interval_s": [
+          4172.171447130075,
+          18514.380618780575
+        ],
+        "reason": null,
+        "rul_s": 11343.276032955326,
+        "schema": "ae05-health-v1",
+        "status": "predicted",
+        "uncertainty": "validation-unit maximum absolute residual radius; no catastrophic-risk probability",
+        "unit_id": "unit-1048",
+        "validity": "toy proxy_wear, load 0.3..1.2, temperature 270..400 K; constant future-duty assumption"
+      },
+      "sample_count": 31,
+      "successor_result": {
+        "arm": "hybrid",
+        "cutoff_s": 1800,
+        "input_binding": {
+          "model_sha256": "990d806e4755c56dbecde20530d034ed771c1134a4c5308c214948be5d9c84fd",
+          "observation_sha256": "917c16bb0845555c1fabcd2a7239c5870157a36f0690f3ab926d577cdcc637ed",
+          "sampling_contract_sha256": "e20a3446cff724841d068ca7916db51194a8511b80638207bbebc72afd9e5d16",
+          "source_sha256": {
+            "causal_observation.py": "10e02f23eaeed8d9b394e76ed37e4b5dda7b3cfbb904b7250b8e1a78f497497f",
+            "data.py": "bb86952142f7eaee0aca3b0d221a3f1d5ec631b5ed525f2ccdde6b5cca48b662",
+            "models.py": "d57a8b3c9574369e6ea5282c8810ca01ad9288f7c7ea2c4b4f0f15427df2410f"
+          }
+        },
+        "maintenance_authority": "none",
+        "model_version": "ae05-causal-observation/2.0.0",
+        "physical_validation": false,
+        "reason": "unsupported_units",
+        "schema": "ae05-causal-health-v2",
+        "scope": "fixed 60 s authored proxy samples at 600, 1800 or 3600 s only",
+        "status": "abstain",
+        "unit_id": "unit-1048"
+      }
+    },
+    {
+      "arm": "threshold",
+      "case": "wrong_sampling",
+      "legacy_result": {
+        "arm": "threshold",
+        "cutoff_s": 1800,
+        "health_definition": "1 minus inferred synthetic proxy; not physical health",
+        "health_proxy": 0.8432824404403415,
+        "interval_s": [
+          0.0,
+          14700
+        ],
+        "reason": null,
+        "rul_s": 6900,
+        "schema": "ae05-health-v1",
+        "status": "predicted",
+        "uncertainty": "validation-unit maximum absolute residual radius; no catastrophic-risk probability",
+        "unit_id": "unit-1048",
+        "validity": "toy proxy_wear, load 0.3..1.2, temperature 270..400 K; constant future-duty assumption"
+      },
+      "sample_count": 31,
+      "successor_result": {
+        "arm": "threshold",
+        "cutoff_s": 1800,
+        "input_binding": {
+          "model_sha256": "990d806e4755c56dbecde20530d034ed771c1134a4c5308c214948be5d9c84fd",
+          "observation_sha256": "51842331eaedf4b0a6d8cf3ece4665c2ab8c3205a14c11ab95650fa4e8f71a2e",
+          "sampling_contract_sha256": "e20a3446cff724841d068ca7916db51194a8511b80638207bbebc72afd9e5d16",
+          "source_sha256": {
+            "causal_observation.py": "10e02f23eaeed8d9b394e76ed37e4b5dda7b3cfbb904b7250b8e1a78f497497f",
+            "data.py": "bb86952142f7eaee0aca3b0d221a3f1d5ec631b5ed525f2ccdde6b5cca48b662",
+            "models.py": "d57a8b3c9574369e6ea5282c8810ca01ad9288f7c7ea2c4b4f0f15427df2410f"
+          }
+        },
+        "maintenance_authority": "none",
+        "model_version": "ae05-causal-observation/2.0.0",
+        "physical_validation": false,
+        "reason": "unsupported_sampling_metadata",
+        "schema": "ae05-causal-health-v2",
+        "scope": "fixed 60 s authored proxy samples at 600, 1800 or 3600 s only",
+        "status": "abstain",
+        "unit_id": "unit-1048"
+      }
+    },
+    {
+      "arm": "trend",
+      "case": "wrong_sampling",
+      "legacy_result": {
+        "arm": "trend",
+        "cutoff_s": 1800,
+        "health_definition": "1 minus inferred synthetic proxy; not physical health",
+        "health_proxy": 0.8432824404403415,
+        "interval_s": [
+          0.0,
+          31646.64484581227
+        ],
+        "reason": null,
+        "rul_s": 10166.644845812267,
+        "schema": "ae05-health-v1",
+        "status": "predicted",
+        "uncertainty": "validation-unit maximum absolute residual radius; no catastrophic-risk probability",
+        "unit_id": "unit-1048",
+        "validity": "toy proxy_wear, load 0.3..1.2, temperature 270..400 K; constant future-duty assumption"
+      },
+      "sample_count": 31,
+      "successor_result": {
+        "arm": "trend",
+        "cutoff_s": 1800,
+        "input_binding": {
+          "model_sha256": "990d806e4755c56dbecde20530d034ed771c1134a4c5308c214948be5d9c84fd",
+          "observation_sha256": "51842331eaedf4b0a6d8cf3ece4665c2ab8c3205a14c11ab95650fa4e8f71a2e",
+          "sampling_contract_sha256": "e20a3446cff724841d068ca7916db51194a8511b80638207bbebc72afd9e5d16",
+          "source_sha256": {
+            "causal_observation.py": "10e02f23eaeed8d9b394e76ed37e4b5dda7b3cfbb904b7250b8e1a78f497497f",
+            "data.py": "bb86952142f7eaee0aca3b0d221a3f1d5ec631b5ed525f2ccdde6b5cca48b662",
+            "models.py": "d57a8b3c9574369e6ea5282c8810ca01ad9288f7c7ea2c4b4f0f15427df2410f"
+          }
+        },
+        "maintenance_authority": "none",
+        "model_version": "ae05-causal-observation/2.0.0",
+        "physical_validation": false,
+        "reason": "unsupported_sampling_metadata",
+        "schema": "ae05-causal-health-v2",
+        "scope": "fixed 60 s authored proxy samples at 600, 1800 or 3600 s only",
+        "status": "abstain",
+        "unit_id": "unit-1048"
+      }
+    },
+    {
+      "arm": "state_space",
+      "case": "wrong_sampling",
+      "legacy_result": {
+        "arm": "state_space",
+        "cutoff_s": 1800,
+        "health_definition": "1 minus inferred synthetic proxy; not physical health",
+        "health_proxy": 0.8432824404403415,
+        "interval_s": [
+          4622.667791131935,
+          15178.034037278125
+        ],
+        "reason": null,
+        "rul_s": 9900.35091420503,
+        "schema": "ae05-health-v1",
+        "status": "predicted",
+        "uncertainty": "validation-unit maximum absolute residual radius; no catastrophic-risk probability",
+        "unit_id": "unit-1048",
+        "validity": "toy proxy_wear, load 0.3..1.2, temperature 270..400 K; constant future-duty assumption"
+      },
+      "sample_count": 31,
+      "successor_result": {
+        "arm": "state_space",
+        "cutoff_s": 1800,
+        "input_binding": {
+          "model_sha256": "990d806e4755c56dbecde20530d034ed771c1134a4c5308c214948be5d9c84fd",
+          "observation_sha256": "51842331eaedf4b0a6d8cf3ece4665c2ab8c3205a14c11ab95650fa4e8f71a2e",
+          "sampling_contract_sha256": "e20a3446cff724841d068ca7916db51194a8511b80638207bbebc72afd9e5d16",
+          "source_sha256": {
+            "causal_observation.py": "10e02f23eaeed8d9b394e76ed37e4b5dda7b3cfbb904b7250b8e1a78f497497f",
+            "data.py": "bb86952142f7eaee0aca3b0d221a3f1d5ec631b5ed525f2ccdde6b5cca48b662",
+            "models.py": "d57a8b3c9574369e6ea5282c8810ca01ad9288f7c7ea2c4b4f0f15427df2410f"
+          }
+        },
+        "maintenance_authority": "none",
+        "model_version": "ae05-causal-observation/2.0.0",
+        "physical_validation": false,
+        "reason": "unsupported_sampling_metadata",
+        "schema": "ae05-causal-health-v2",
+        "scope": "fixed 60 s authored proxy samples at 600, 1800 or 3600 s only",
+        "status": "abstain",
+        "unit_id": "unit-1048"
+      }
+    },
+    {
+      "arm": "sequence",
+      "case": "wrong_sampling",
+      "legacy_result": {
+        "arm": "sequence",
+        "cutoff_s": 1800,
+        "health_definition": "1 minus inferred synthetic proxy; not physical health",
+        "health_proxy": 0.8432824404403415,
+        "interval_s": [
+          9060,
+          17292
+        ],
+        "reason": null,
+        "rul_s": 13176,
+        "schema": "ae05-health-v1",
+        "status": "predicted",
+        "uncertainty": "validation-unit maximum absolute residual radius; no catastrophic-risk probability",
+        "unit_id": "unit-1048",
+        "validity": "toy proxy_wear, load 0.3..1.2, temperature 270..400 K; constant future-duty assumption"
+      },
+      "sample_count": 31,
+      "successor_result": {
+        "arm": "sequence",
+        "cutoff_s": 1800,
+        "input_binding": {
+          "model_sha256": "990d806e4755c56dbecde20530d034ed771c1134a4c5308c214948be5d9c84fd",
+          "observation_sha256": "51842331eaedf4b0a6d8cf3ece4665c2ab8c3205a14c11ab95650fa4e8f71a2e",
+          "sampling_contract_sha256": "e20a3446cff724841d068ca7916db51194a8511b80638207bbebc72afd9e5d16",
+          "source_sha256": {
+            "causal_observation.py": "10e02f23eaeed8d9b394e76ed37e4b5dda7b3cfbb904b7250b8e1a78f497497f",
+            "data.py": "bb86952142f7eaee0aca3b0d221a3f1d5ec631b5ed525f2ccdde6b5cca48b662",
+            "models.py": "d57a8b3c9574369e6ea5282c8810ca01ad9288f7c7ea2c4b4f0f15427df2410f"
+          }
+        },
+        "maintenance_authority": "none",
+        "model_version": "ae05-causal-observation/2.0.0",
+        "physical_validation": false,
+        "reason": "unsupported_sampling_metadata",
+        "schema": "ae05-causal-health-v2",
+        "scope": "fixed 60 s authored proxy samples at 600, 1800 or 3600 s only",
+        "status": "abstain",
+        "unit_id": "unit-1048"
+      }
+    },
+    {
+      "arm": "hybrid",
+      "case": "wrong_sampling",
+      "legacy_result": {
+        "arm": "hybrid",
+        "cutoff_s": 1800,
+        "health_definition": "1 minus inferred synthetic proxy; not physical health",
+        "health_proxy": 0.8432824404403415,
+        "interval_s": [
+          4172.171447130075,
+          18514.380618780575
+        ],
+        "reason": null,
+        "rul_s": 11343.276032955326,
+        "schema": "ae05-health-v1",
+        "status": "predicted",
+        "uncertainty": "validation-unit maximum absolute residual radius; no catastrophic-risk probability",
+        "unit_id": "unit-1048",
+        "validity": "toy proxy_wear, load 0.3..1.2, temperature 270..400 K; constant future-duty assumption"
+      },
+      "sample_count": 31,
+      "successor_result": {
+        "arm": "hybrid",
+        "cutoff_s": 1800,
+        "input_binding": {
+          "model_sha256": "990d806e4755c56dbecde20530d034ed771c1134a4c5308c214948be5d9c84fd",
+          "observation_sha256": "51842331eaedf4b0a6d8cf3ece4665c2ab8c3205a14c11ab95650fa4e8f71a2e",
+          "sampling_contract_sha256": "e20a3446cff724841d068ca7916db51194a8511b80638207bbebc72afd9e5d16",
+          "source_sha256": {
+            "causal_observation.py": "10e02f23eaeed8d9b394e76ed37e4b5dda7b3cfbb904b7250b8e1a78f497497f",
+            "data.py": "bb86952142f7eaee0aca3b0d221a3f1d5ec631b5ed525f2ccdde6b5cca48b662",
+            "models.py": "d57a8b3c9574369e6ea5282c8810ca01ad9288f7c7ea2c4b4f0f15427df2410f"
+          }
+        },
+        "maintenance_authority": "none",
+        "model_version": "ae05-causal-observation/2.0.0",
+        "physical_validation": false,
+        "reason": "unsupported_sampling_metadata",
+        "schema": "ae05-causal-health-v2",
+        "scope": "fixed 60 s authored proxy samples at 600, 1800 or 3600 s only",
+        "status": "abstain",
+        "unit_id": "unit-1048"
+      }
+    },
+    {
+      "arm": "threshold",
+      "case": "unsupported_cutoff",
+      "legacy_result": {
+        "arm": "threshold",
+        "cutoff_s": 720,
+        "health_definition": "1 minus inferred synthetic proxy; not physical health",
+        "health_proxy": 0.9137805238865049,
+        "interval_s": [
+          180,
+          15780
+        ],
+        "reason": null,
+        "rul_s": 7980,
+        "schema": "ae05-health-v1",
+        "status": "predicted",
+        "uncertainty": "validation-unit maximum absolute residual radius; no catastrophic-risk probability",
+        "unit_id": "unit-1048",
+        "validity": "toy proxy_wear, load 0.3..1.2, temperature 270..400 K; constant future-duty assumption"
+      },
+      "sample_count": 13,
+      "successor_result": {
+        "arm": "threshold",
+        "cutoff_s": 720,
+        "input_binding": {
+          "model_sha256": "990d806e4755c56dbecde20530d034ed771c1134a4c5308c214948be5d9c84fd",
+          "observation_sha256": "f05c7ae7b2af171d619fac1a194e8a64f7dac02c8d128611ae230233dca38644",
+          "sampling_contract_sha256": "e20a3446cff724841d068ca7916db51194a8511b80638207bbebc72afd9e5d16",
+          "source_sha256": {
+            "causal_observation.py": "10e02f23eaeed8d9b394e76ed37e4b5dda7b3cfbb904b7250b8e1a78f497497f",
+            "data.py": "bb86952142f7eaee0aca3b0d221a3f1d5ec631b5ed525f2ccdde6b5cca48b662",
+            "models.py": "d57a8b3c9574369e6ea5282c8810ca01ad9288f7c7ea2c4b4f0f15427df2410f"
+          }
+        },
+        "maintenance_authority": "none",
+        "model_version": "ae05-causal-observation/2.0.0",
+        "physical_validation": false,
+        "reason": "unsupported_calibration_cutoff",
+        "schema": "ae05-causal-health-v2",
+        "scope": "fixed 60 s authored proxy samples at 600, 1800 or 3600 s only",
+        "status": "abstain",
+        "unit_id": "unit-1048"
+      }
+    },
+    {
+      "arm": "trend",
+      "case": "unsupported_cutoff",
+      "legacy_result": {
+        "arm": "trend",
+        "cutoff_s": 720,
+        "health_definition": "1 minus inferred synthetic proxy; not physical health",
+        "health_proxy": 0.9137805238865049,
+        "interval_s": [
+          0.0,
+          36234.395982176386
+        ],
+        "reason": null,
+        "rul_s": 14754.395982176384,
+        "schema": "ae05-health-v1",
+        "status": "predicted",
+        "uncertainty": "validation-unit maximum absolute residual radius; no catastrophic-risk probability",
+        "unit_id": "unit-1048",
+        "validity": "toy proxy_wear, load 0.3..1.2, temperature 270..400 K; constant future-duty assumption"
+      },
+      "sample_count": 13,
+      "successor_result": {
+        "arm": "trend",
+        "cutoff_s": 720,
+        "input_binding": {
+          "model_sha256": "990d806e4755c56dbecde20530d034ed771c1134a4c5308c214948be5d9c84fd",
+          "observation_sha256": "f05c7ae7b2af171d619fac1a194e8a64f7dac02c8d128611ae230233dca38644",
+          "sampling_contract_sha256": "e20a3446cff724841d068ca7916db51194a8511b80638207bbebc72afd9e5d16",
+          "source_sha256": {
+            "causal_observation.py": "10e02f23eaeed8d9b394e76ed37e4b5dda7b3cfbb904b7250b8e1a78f497497f",
+            "data.py": "bb86952142f7eaee0aca3b0d221a3f1d5ec631b5ed525f2ccdde6b5cca48b662",
+            "models.py": "d57a8b3c9574369e6ea5282c8810ca01ad9288f7c7ea2c4b4f0f15427df2410f"
+          }
+        },
+        "maintenance_authority": "none",
+        "model_version": "ae05-causal-observation/2.0.0",
+        "physical_validation": false,
+        "reason": "unsupported_calibration_cutoff",
+        "schema": "ae05-causal-health-v2",
+        "scope": "fixed 60 s authored proxy samples at 600, 1800 or 3600 s only",
+        "status": "abstain",
+        "unit_id": "unit-1048"
+      }
+    },
+    {
+      "arm": "state_space",
+      "case": "unsupported_cutoff",
+      "legacy_result": {
+        "arm": "state_space",
+        "cutoff_s": 720,
+        "health_definition": "1 minus inferred synthetic proxy; not physical health",
+        "health_proxy": 0.9137805238865049,
+        "interval_s": [
+          5670.173365689845,
+          16225.539611836035
+        ],
+        "reason": null,
+        "rul_s": 10947.85648876294,
+        "schema": "ae05-health-v1",
+        "status": "predicted",
+        "uncertainty": "validation-unit maximum absolute residual radius; no catastrophic-risk probability",
+        "unit_id": "unit-1048",
+        "validity": "toy proxy_wear, load 0.3..1.2, temperature 270..400 K; constant future-duty assumption"
+      },
+      "sample_count": 13,
+      "successor_result": {
+        "arm": "state_space",
+        "cutoff_s": 720,
+        "input_binding": {
+          "model_sha256": "990d806e4755c56dbecde20530d034ed771c1134a4c5308c214948be5d9c84fd",
+          "observation_sha256": "f05c7ae7b2af171d619fac1a194e8a64f7dac02c8d128611ae230233dca38644",
+          "sampling_contract_sha256": "e20a3446cff724841d068ca7916db51194a8511b80638207bbebc72afd9e5d16",
+          "source_sha256": {
+            "causal_observation.py": "10e02f23eaeed8d9b394e76ed37e4b5dda7b3cfbb904b7250b8e1a78f497497f",
+            "data.py": "bb86952142f7eaee0aca3b0d221a3f1d5ec631b5ed525f2ccdde6b5cca48b662",
+            "models.py": "d57a8b3c9574369e6ea5282c8810ca01ad9288f7c7ea2c4b4f0f15427df2410f"
+          }
+        },
+        "maintenance_authority": "none",
+        "model_version": "ae05-causal-observation/2.0.0",
+        "physical_validation": false,
+        "reason": "unsupported_calibration_cutoff",
+        "schema": "ae05-causal-health-v2",
+        "scope": "fixed 60 s authored proxy samples at 600, 1800 or 3600 s only",
+        "status": "abstain",
+        "unit_id": "unit-1048"
+      }
+    },
+    {
+      "arm": "sequence",
+      "case": "unsupported_cutoff",
+      "legacy_result": {
+        "arm": "sequence",
+        "cutoff_s": 720,
+        "health_definition": "1 minus inferred synthetic proxy; not physical health",
+        "health_proxy": 0.9137805238865049,
+        "interval_s": [
+          9852,
+          18084
+        ],
+        "reason": null,
+        "rul_s": 13968,
+        "schema": "ae05-health-v1",
+        "status": "predicted",
+        "uncertainty": "validation-unit maximum absolute residual radius; no catastrophic-risk probability",
+        "unit_id": "unit-1048",
+        "validity": "toy proxy_wear, load 0.3..1.2, temperature 270..400 K; constant future-duty assumption"
+      },
+      "sample_count": 13,
+      "successor_result": {
+        "arm": "sequence",
+        "cutoff_s": 720,
+        "input_binding": {
+          "model_sha256": "990d806e4755c56dbecde20530d034ed771c1134a4c5308c214948be5d9c84fd",
+          "observation_sha256": "f05c7ae7b2af171d619fac1a194e8a64f7dac02c8d128611ae230233dca38644",
+          "sampling_contract_sha256": "e20a3446cff724841d068ca7916db51194a8511b80638207bbebc72afd9e5d16",
+          "source_sha256": {
+            "causal_observation.py": "10e02f23eaeed8d9b394e76ed37e4b5dda7b3cfbb904b7250b8e1a78f497497f",
+            "data.py": "bb86952142f7eaee0aca3b0d221a3f1d5ec631b5ed525f2ccdde6b5cca48b662",
+            "models.py": "d57a8b3c9574369e6ea5282c8810ca01ad9288f7c7ea2c4b4f0f15427df2410f"
+          }
+        },
+        "maintenance_authority": "none",
+        "model_version": "ae05-causal-observation/2.0.0",
+        "physical_validation": false,
+        "reason": "unsupported_calibration_cutoff",
+        "schema": "ae05-causal-health-v2",
+        "scope": "fixed 60 s authored proxy samples at 600, 1800 or 3600 s only",
+        "status": "abstain",
+        "unit_id": "unit-1048"
+      }
+    },
+    {
+      "arm": "hybrid",
+      "case": "unsupported_cutoff",
+      "legacy_result": {
+        "arm": "hybrid",
+        "cutoff_s": 720,
+        "health_definition": "1 minus inferred synthetic proxy; not physical health",
+        "health_proxy": 0.9137805238865049,
+        "interval_s": [
+          8274.863984081228,
+          22617.07315573173
+        ],
+        "reason": null,
+        "rul_s": 15445.96856990648,
+        "schema": "ae05-health-v1",
+        "status": "predicted",
+        "uncertainty": "validation-unit maximum absolute residual radius; no catastrophic-risk probability",
+        "unit_id": "unit-1048",
+        "validity": "toy proxy_wear, load 0.3..1.2, temperature 270..400 K; constant future-duty assumption"
+      },
+      "sample_count": 13,
+      "successor_result": {
+        "arm": "hybrid",
+        "cutoff_s": 720,
+        "input_binding": {
+          "model_sha256": "990d806e4755c56dbecde20530d034ed771c1134a4c5308c214948be5d9c84fd",
+          "observation_sha256": "f05c7ae7b2af171d619fac1a194e8a64f7dac02c8d128611ae230233dca38644",
+          "sampling_contract_sha256": "e20a3446cff724841d068ca7916db51194a8511b80638207bbebc72afd9e5d16",
+          "source_sha256": {
+            "causal_observation.py": "10e02f23eaeed8d9b394e76ed37e4b5dda7b3cfbb904b7250b8e1a78f497497f",
+            "data.py": "bb86952142f7eaee0aca3b0d221a3f1d5ec631b5ed525f2ccdde6b5cca48b662",
+            "models.py": "d57a8b3c9574369e6ea5282c8810ca01ad9288f7c7ea2c4b4f0f15427df2410f"
+          }
+        },
+        "maintenance_authority": "none",
+        "model_version": "ae05-causal-observation/2.0.0",
+        "physical_validation": false,
+        "reason": "unsupported_calibration_cutoff",
+        "schema": "ae05-causal-health-v2",
+        "scope": "fixed 60 s authored proxy samples at 600, 1800 or 3600 s only",
+        "status": "abstain",
+        "unit_id": "unit-1048"
+      }
+    },
+    {
+      "arm": "threshold",
+      "case": "missing_vibration",
+      "legacy_result": {
+        "arm": "threshold",
+        "cutoff_s": 1800,
+        "health_definition": "1 minus inferred synthetic proxy; not physical health",
+        "reason": "missing_sensor",
+        "schema": "ae05-health-v1",
+        "status": "abstain",
+        "uncertainty": "validation-unit maximum absolute residual radius; no catastrophic-risk probability",
+        "unit_id": "unit-1048",
+        "validity": "toy proxy_wear, load 0.3..1.2, temperature 270..400 K; constant future-duty assumption"
+      },
+      "sample_count": 31,
+      "successor_result": {
+        "arm": "threshold",
+        "cutoff_s": 1800,
+        "input_binding": {
+          "model_sha256": "990d806e4755c56dbecde20530d034ed771c1134a4c5308c214948be5d9c84fd",
+          "observation_sha256": "fdb1656121e6624f290c096a085bb9bac8507d3fe11a70a2cc176d0f366ce9e9",
+          "sampling_contract_sha256": "e20a3446cff724841d068ca7916db51194a8511b80638207bbebc72afd9e5d16",
+          "source_sha256": {
+            "causal_observation.py": "10e02f23eaeed8d9b394e76ed37e4b5dda7b3cfbb904b7250b8e1a78f497497f",
+            "data.py": "bb86952142f7eaee0aca3b0d221a3f1d5ec631b5ed525f2ccdde6b5cca48b662",
+            "models.py": "d57a8b3c9574369e6ea5282c8810ca01ad9288f7c7ea2c4b4f0f15427df2410f"
+          }
+        },
+        "maintenance_authority": "none",
+        "model_version": "ae05-causal-observation/2.0.0",
+        "physical_validation": false,
+        "reason": "missing_sensor",
+        "schema": "ae05-causal-health-v2",
+        "scope": "fixed 60 s authored proxy samples at 600, 1800 or 3600 s only",
+        "status": "abstain",
+        "unit_id": "unit-1048"
+      }
+    },
+    {
+      "arm": "trend",
+      "case": "missing_vibration",
+      "legacy_result": {
+        "arm": "trend",
+        "cutoff_s": 1800,
+        "health_definition": "1 minus inferred synthetic proxy; not physical health",
+        "reason": "missing_sensor",
+        "schema": "ae05-health-v1",
+        "status": "abstain",
+        "uncertainty": "validation-unit maximum absolute residual radius; no catastrophic-risk probability",
+        "unit_id": "unit-1048",
+        "validity": "toy proxy_wear, load 0.3..1.2, temperature 270..400 K; constant future-duty assumption"
+      },
+      "sample_count": 31,
+      "successor_result": {
+        "arm": "trend",
+        "cutoff_s": 1800,
+        "input_binding": {
+          "model_sha256": "990d806e4755c56dbecde20530d034ed771c1134a4c5308c214948be5d9c84fd",
+          "observation_sha256": "fdb1656121e6624f290c096a085bb9bac8507d3fe11a70a2cc176d0f366ce9e9",
+          "sampling_contract_sha256": "e20a3446cff724841d068ca7916db51194a8511b80638207bbebc72afd9e5d16",
+          "source_sha256": {
+            "causal_observation.py": "10e02f23eaeed8d9b394e76ed37e4b5dda7b3cfbb904b7250b8e1a78f497497f",
+            "data.py": "bb86952142f7eaee0aca3b0d221a3f1d5ec631b5ed525f2ccdde6b5cca48b662",
+            "models.py": "d57a8b3c9574369e6ea5282c8810ca01ad9288f7c7ea2c4b4f0f15427df2410f"
+          }
+        },
+        "maintenance_authority": "none",
+        "model_version": "ae05-causal-observation/2.0.0",
+        "physical_validation": false,
+        "reason": "missing_sensor",
+        "schema": "ae05-causal-health-v2",
+        "scope": "fixed 60 s authored proxy samples at 600, 1800 or 3600 s only",
+        "status": "abstain",
+        "unit_id": "unit-1048"
+      }
+    },
+    {
+      "arm": "state_space",
+      "case": "missing_vibration",
+      "legacy_result": {
+        "arm": "state_space",
+        "cutoff_s": 1800,
+        "health_definition": "1 minus inferred synthetic proxy; not physical health",
+        "reason": "missing_sensor",
+        "schema": "ae05-health-v1",
+        "status": "abstain",
+        "uncertainty": "validation-unit maximum absolute residual radius; no catastrophic-risk probability",
+        "unit_id": "unit-1048",
+        "validity": "toy proxy_wear, load 0.3..1.2, temperature 270..400 K; constant future-duty assumption"
+      },
+      "sample_count": 31,
+      "successor_result": {
+        "arm": "state_space",
+        "cutoff_s": 1800,
+        "input_binding": {
+          "model_sha256": "990d806e4755c56dbecde20530d034ed771c1134a4c5308c214948be5d9c84fd",
+          "observation_sha256": "fdb1656121e6624f290c096a085bb9bac8507d3fe11a70a2cc176d0f366ce9e9",
+          "sampling_contract_sha256": "e20a3446cff724841d068ca7916db51194a8511b80638207bbebc72afd9e5d16",
+          "source_sha256": {
+            "causal_observation.py": "10e02f23eaeed8d9b394e76ed37e4b5dda7b3cfbb904b7250b8e1a78f497497f",
+            "data.py": "bb86952142f7eaee0aca3b0d221a3f1d5ec631b5ed525f2ccdde6b5cca48b662",
+            "models.py": "d57a8b3c9574369e6ea5282c8810ca01ad9288f7c7ea2c4b4f0f15427df2410f"
+          }
+        },
+        "maintenance_authority": "none",
+        "model_version": "ae05-causal-observation/2.0.0",
+        "physical_validation": false,
+        "reason": "missing_sensor",
+        "schema": "ae05-causal-health-v2",
+        "scope": "fixed 60 s authored proxy samples at 600, 1800 or 3600 s only",
+        "status": "abstain",
+        "unit_id": "unit-1048"
+      }
+    },
+    {
+      "arm": "sequence",
+      "case": "missing_vibration",
+      "legacy_result": {
+        "arm": "sequence",
+        "cutoff_s": 1800,
+        "health_definition": "1 minus inferred synthetic proxy; not physical health",
+        "reason": "missing_sensor",
+        "schema": "ae05-health-v1",
+        "status": "abstain",
+        "uncertainty": "validation-unit maximum absolute residual radius; no catastrophic-risk probability",
+        "unit_id": "unit-1048",
+        "validity": "toy proxy_wear, load 0.3..1.2, temperature 270..400 K; constant future-duty assumption"
+      },
+      "sample_count": 31,
+      "successor_result": {
+        "arm": "sequence",
+        "cutoff_s": 1800,
+        "input_binding": {
+          "model_sha256": "990d806e4755c56dbecde20530d034ed771c1134a4c5308c214948be5d9c84fd",
+          "observation_sha256": "fdb1656121e6624f290c096a085bb9bac8507d3fe11a70a2cc176d0f366ce9e9",
+          "sampling_contract_sha256": "e20a3446cff724841d068ca7916db51194a8511b80638207bbebc72afd9e5d16",
+          "source_sha256": {
+            "causal_observation.py": "10e02f23eaeed8d9b394e76ed37e4b5dda7b3cfbb904b7250b8e1a78f497497f",
+            "data.py": "bb86952142f7eaee0aca3b0d221a3f1d5ec631b5ed525f2ccdde6b5cca48b662",
+            "models.py": "d57a8b3c9574369e6ea5282c8810ca01ad9288f7c7ea2c4b4f0f15427df2410f"
+          }
+        },
+        "maintenance_authority": "none",
+        "model_version": "ae05-causal-observation/2.0.0",
+        "physical_validation": false,
+        "reason": "missing_sensor",
+        "schema": "ae05-causal-health-v2",
+        "scope": "fixed 60 s authored proxy samples at 600, 1800 or 3600 s only",
+        "status": "abstain",
+        "unit_id": "unit-1048"
+      }
+    },
+    {
+      "arm": "hybrid",
+      "case": "missing_vibration",
+      "legacy_result": {
+        "arm": "hybrid",
+        "cutoff_s": 1800,
+        "health_definition": "1 minus inferred synthetic proxy; not physical health",
+        "reason": "missing_sensor",
+        "schema": "ae05-health-v1",
+        "status": "abstain",
+        "uncertainty": "validation-unit maximum absolute residual radius; no catastrophic-risk probability",
+        "unit_id": "unit-1048",
+        "validity": "toy proxy_wear, load 0.3..1.2, temperature 270..400 K; constant future-duty assumption"
+      },
+      "sample_count": 31,
+      "successor_result": {
+        "arm": "hybrid",
+        "cutoff_s": 1800,
+        "input_binding": {
+          "model_sha256": "990d806e4755c56dbecde20530d034ed771c1134a4c5308c214948be5d9c84fd",
+          "observation_sha256": "fdb1656121e6624f290c096a085bb9bac8507d3fe11a70a2cc176d0f366ce9e9",
+          "sampling_contract_sha256": "e20a3446cff724841d068ca7916db51194a8511b80638207bbebc72afd9e5d16",
+          "source_sha256": {
+            "causal_observation.py": "10e02f23eaeed8d9b394e76ed37e4b5dda7b3cfbb904b7250b8e1a78f497497f",
+            "data.py": "bb86952142f7eaee0aca3b0d221a3f1d5ec631b5ed525f2ccdde6b5cca48b662",
+            "models.py": "d57a8b3c9574369e6ea5282c8810ca01ad9288f7c7ea2c4b4f0f15427df2410f"
+          }
+        },
+        "maintenance_authority": "none",
+        "model_version": "ae05-causal-observation/2.0.0",
+        "physical_validation": false,
+        "reason": "missing_sensor",
+        "schema": "ae05-causal-health-v2",
+        "scope": "fixed 60 s authored proxy samples at 600, 1800 or 3600 s only",
+        "status": "abstain",
+        "unit_id": "unit-1048"
+      }
+    }
+  ],
+  "scheduled_count": 40,
+  "source_sha256": {
+    "examples/model.json": "0a19fb35f1e574356bc714abc7c4c53ae3a0c341613d8ee213694f28165f053d",
+    "src/propulsion_durability/data.py": "bb86952142f7eaee0aca3b0d221a3f1d5ec631b5ed525f2ccdde6b5cca48b662",
+    "src/propulsion_durability/models.py": "d57a8b3c9574369e6ea5282c8810ca01ad9288f7c7ea2c4b4f0f15427df2410f",
+    "successors/causal-observation-v2/causal_observation.py": "10e02f23eaeed8d9b394e76ed37e4b5dda7b3cfbb904b7250b8e1a78f497497f",
+    "successors/causal-observation-v2/check_source_export.py": "4db2616e562c4d5d38e7c6d9e2693b3783baf1b7ba52a583091f581f9691c0b6",
+    "successors/causal-observation-v2/diagnose.py": "c2069c3418f8dcfc42286c65cca20630d1d8e30e1c4876e6048350d11173b72c",
+    "successors/causal-observation-v2/protocol.json": "72b6d62c5d9349bca3b45b873e0cad9835c902a92cd6c0b1382b70ffa314bf5d",
+    "successors/causal-observation-v2/tests/test_causal_observation.py": "5de1d43e178cc022f68752ab8994c5c783cae729e198bcded55f1f3c9986a7ce"
+  },
+  "stage": "post_outcome_exploratory_correction",
+  "successor_status_counts": {
+    "abstain": 35,
+    "predicted": 5
+  }
+}

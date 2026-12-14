@@ -1,0 +1,21 @@
+{
+  "version": "ae05/crack-prefix/1.0.0",
+  "question": "How do two fixed two-point timing extrapolators compare on later reported surface-crack reaches, and can total-cycle normalization conceal error in the remaining propagation time?",
+  "evidence": "Conditional descriptive reanalysis of the already source-exposed NASA-TN-D-8224 intake. Its one-assessor transcription and physical chronology remain unverified;this is no new empirical holdout or physical prognostic validation.",
+  "source_intake_sha256": "97744ac9ac3c49aee3f45b4b94bf7f82dbfdf7802fc3224b7e2b8652f55a2894",
+  "source_inventory": {"rows": 43, "first_two_reaches_available": 42, "targets_per_row": 3, "arms": 2, "scheduled_slots": 258},
+  "observation": "Anonymous strict payload with only c=0.1mm/N1 and c=0.2mm/N2,units and schema. Require nonnegative integer cycles,N2>N1. No record identity,stress,R,mechanism,source B,penetration,linear extent,Nf or later reach enters prediction. Missing prefix explicitly abstains.",
+  "targets_mm_exact": ["1/2","1","5/2"],
+  "arms": {"constant_surface_rate": "Nhat=N2+(c-0.2)/0.1*(N2-N1)", "constant_log_surface_rate": "Nhat=N2+ln(c/0.2)/ln(2)*(N2-N1)"},
+  "model_scope": "Authored extrapolation of surface coordinates in constant source conditions,without material Paris coefficient,depth law,failure forecast,physical uncertainty or deployment. Include all available prefixes;never select cases using future mechanism tags.",
+  "arithmetic": "Exact rational linear law;positive48-term atanh logarithms after binary reduction with explicit tail,96bit outward factor rounding and <=1e-20cycle prediction-width gate. Decimal120 independent logarithms;bounds are arithmetic only.",
+  "scoring": "Observed reaches only: signed timing error and absolute relative error against observed remaining time Ntarget-N2;also total-cycle normalization against Ntarget. Retain per-row maxima and point summaries without IID confidence claims. Fixed inclusive10% arithmetic diagnostic is authored,not physical approval or calibrated prediction coverage.",
+  "competing_fracture": "For source b no target time or point error is invented. Compare hypothetical predicted target cycle with reported Nf solely as ordinal conflict/after-fracture-unscored/same-printed-cycle-unresolved. After-fracture extrapolation is counterfactual,not a validated target prediction or surviving crack.",
+  "missingness": "Source d remains lost-outcome/unscored;not-reported and missing-prefix slots remain separate. No Nf substitution,continuation or imputation.",
+  "causality_controls": "Eight mutations per43source rows alter life,future reaches,posthoc mechanism,loading metadata,source fit,identity,future status and future label. Assert identical anonymous prefixes and all six predictions;344mutations/2064slots. Strict public prefix API refuses added future fields. This is software isolation,not authenticated acquisition chronology.",
+  "audit": "Separate CSV prefixes,Decimal120 timing,exact score/summary rebuild and complete source/arm/target inventory. Primary mutation-execution inventory is checked;independent physical source review remains absent.",
+  "freeze": "Before first complete comparison;all source records already exposed. No outcome-dependent arm,cutoff,target,normalizer or diagnostic changes. Preserve first results;scientific correction requires successor and deviation.",
+  "unverified_gates": ["Independent source transcription review", "Authenticated specimen/acquisition and observable-prefix histories", "Physical uncertainty,measurement effects and material transfer", "Genuinely separated evaluation and model selection", "Component or inspection life"],
+  "native_predictor_admission": false,
+  "resource_scope": "Existing offline stdlib runtimes,bounded evidence,no new sources or copies,dependency installs,hardware,provider calls or operating authority. Source export/fresh installation remain storage-gated."
+}

@@ -1,0 +1,18 @@
+{
+  "study": "ae05/gfrp-stationary-warp/1.0.0",
+  "optics_receipt_sha256": "fa55eaf8195f88742fbc39843444413d8d0c8158a5a38a9ade7d6c41feceffbc",
+  "spline_spacing_mm": "5/2",
+  "shift_quantum_mm": "1/1000",
+  "template_names": ["reference_minimum_span", "reference_span_times_three", "near_floor_minimum_span"],
+  "derivative_caps": ["reference", "1/40", "1/10"],
+  "initial_sample_spacing_mm": "5",
+  "maximum_constraint_rounds": 10,
+  "maximum_pivots": 1600,
+  "solution_quantum": "1/1000000000",
+  "residual_subdivision_depth": 3,
+  "primary": "Seek one stationary C2 cubic spline in the original transverse image coordinate, with per-frame affine axial terms and one consistent reading function per frame. Use nominal axial scale and the inherited five DEM_02 frames and rate/reading limits.",
+  "templates": "Round the predecessor's minimum-span necessary-relaxation witness for the independent-fit reference cap, a threefold expansion around its centered origin, and the minimum-span witness near the lower contrast cap. Test the reference, 0.025 and 0.1 per square mm derivative caps in order, stopping when a template attains the full-strip bounds.",
+  "search": "At each template use interval-constant third derivatives with exact bounds, and a restricted pointwise linear relaxation of one common residual-band excess. Floating simplex proposals only guide search. A positive exact finite dual can exclude the registered spline family at one fixed template and cap. Otherwise reconstruct a rational proposal and check full-strip cubic ranges. Add unfavorable endpoint or subdivision samples. Retain refusals, certified exclusions and attaining witnesses.",
+  "audit": "Check finite nonnegative dual combinations against independently evaluated spline contrasts. Check accepted residuals over every literal source segment using exact cubic interpolation and full-strip Bernstein bounds.",
+  "scope": "A finite constructive search under a stationary optical correction. A family exclusion at one tested shift does not exclude other shift schedules or smoother functions outside the registered spline family. All calibrated camera and material-transfer claims remain open."
+}

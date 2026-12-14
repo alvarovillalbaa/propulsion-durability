@@ -1,0 +1,9 @@
+{
+  "study": "ae05/gfrp-spatial-drive-span/1.0.0",
+  "parent_receipt_sha256": "d11fa74f42088048bd09b92c9680d1994c1357d82abda063193076510ae9c20a",
+  "reading_allowance_per_frame_mm": "1/40",
+  "maximum_shift_rectangle_depth": 10,
+  "nominal": "Retain every pre-edge affine-width interval from the parent. Project the one-dimensional supported coupon envelope to the union of all attainable rate intervals. Use the same coupon specimens, median rates and gap rule. Find the exact minimum axial ordinate error per frame when an arbitrary local supported coupon energy can be chosen at every transverse position and the two images can differ by any affine registration term.",
+  "shift_robustness": "Test all three early DEM_02 intervals previously excluded by the constant-energy width criterion. Use the inherited independent transverse shift box of plus or minus 5 mm and the authored 25 micrometer per-frame reading allowance. Cover the entire box with invariant three-point witnesses if possible. Keep open leaves and compare the attained nominal allowance to the robust lower bound.",
+  "scope": "Permit arbitrary spatial variation of coupon energy within recorded support, including jumps across unsupported energy intervals. Permit unrestricted affine alignment per pair. The min-max projected rate comparison is descriptive. The result has no inference of a spatial fracture energy field, specimen-scale calibration, or operating limit."
+}

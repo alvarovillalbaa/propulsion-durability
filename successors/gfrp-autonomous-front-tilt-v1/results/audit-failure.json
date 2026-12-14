@@ -1,0 +1,10 @@
+{
+  "status": "FAIL",
+  "stage": "first Gitless independent audit",
+  "freeze_sha256": "477e537657569b7565920b02e468380f53298c2218a5ccbdd85e519445a81fbe",
+  "study_sha256": "0a2f90c7df04c4a50686ec513935f9953fc9f96882002bd557e3ec39e019c71f",
+  "error": "ValueError: too many values to unpack (expected 3)",
+  "location": "audit_autonomous_tilt.py:142",
+  "cause": "Splitting the full key on slash characters also splits the registered fractional tilt labels 1/4 and 1/2.",
+  "scope": "The first audit stopped before recording a successful result. The sealed capture is retained."
+}

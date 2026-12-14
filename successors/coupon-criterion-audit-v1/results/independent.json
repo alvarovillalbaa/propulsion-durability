@@ -1,0 +1,11 @@
+{
+  "absolute_tolerance": "1e-45",
+  "analysis_code_imported": false,
+  "maximum_absolute_difference": "5.508044855367181861919E-53",
+  "numeric_comparisons": 684,
+  "physical_validation": false,
+  "precision": 80,
+  "status": "PASS",
+  "support_comparisons": 342,
+  "threshold_comparisons": 114
+}

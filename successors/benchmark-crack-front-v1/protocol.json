@@ -1,0 +1,19 @@
+{
+  "version": "ae05/benchmark-crack-front/1.0.0",
+  "question": "How much leading-front geometry do scalar crack-extension readings lose, and does a measured front shape transfer after alignment with the next center reading?",
+  "registration": "Versioned public Appendix B demonstrator profiles. File names, column format, an initial schema sample for each specimen, and transverse support were inspected. Freeze the common span and method before scoring longitudinal geometry or transfer errors.",
+  "dataset_doi": "10.17632/vbs8kbv9wt.2",
+  "paper_doi": "10.1016/j.compositesb.2023.110529",
+  "acquisition_sha256": "903ad5b452416f24cde7fe3603e959f68ea7af9dad8aa826b1885221cacb4bcf",
+  "specimens": ["DEM_02", "DEM_03", "DEM_04"],
+  "expected_snapshots_per_specimen": 8,
+  "expected_source_rows": 43640,
+  "transverse_span_mm": [0, 145],
+  "probe_fractions": ["1/4", "1/2", "3/4"],
+  "integral_ticks_per_mm2": 1000000000,
+  "source": "Use all 24 publisher-matched processed crack-extension coordinate files from the Appendix B CSV folders. Read extension then transverse coordinate, in millimetres. The DEM_02 header identifies both columns; the two homologous headerless folders use the same exporter format. Use cycle labels in the file names as observed image checkpoints. Refuse schema, support, monotonic transverse coordinate, digest or roster failures. The measurements are a finite set of optical front detections.",
+  "shape": "Treat each file as a piecewise-affine crack extension function of the transverse coordinate. Evaluate on the common fixed camera span from 0 to 145 mm, entirely inside every profile. Retain both endpoints of that span and use affine interpolation at the upper boundary and probes. Preserve literal source row counts and the original support. Do not extrapolate to the unobserved physical edges. Report the width-mean, center, sparse three-probe maximum, minimum, maximum, leading underestimates and exact minimax scalar error.",
+  "comparisons": "For each consecutive pair, compare a flat front at the target's current center against the previous full profile shifted to that center. Both arms receive the same one current scalar reading. Separately compare these arms across the authored matched DEM_03 and DEM_04 test schedules in both directions, using the same ordinal published checkpoint and recording the actual cycle difference. DEM_02 has its own sequence only. Score every pair by width-mean absolute and maximum absolute spatial error, with no tuning.",
+  "audit": "Integrate absolute residual over the union of source and target knots, resolving every sign crossing. Use exact rational segment areas and directed outward rounding to one billion ticks per square millimetre. Certify direction only for disjoint score intervals. Independently decode every coordinate and verify the shape metrics and residual integrals using a separate weighted interpolation and sign-crossing construction.",
+  "limits": "Known checkpoint geometry and conditional center measurement on processed detected profiles, rather than future-cycle prediction. Cross-specimen matches use corresponding relative stages, not identical cycle counts. The camera coordinate is the registered common support and does not establish physical registration outside it. No extrapolation to an unmeasured front, probability claim, structural service limit or real-time sensing claim follows."
+}

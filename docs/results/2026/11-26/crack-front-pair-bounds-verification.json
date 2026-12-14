@@ -1,0 +1,24 @@
+{
+  "study": "ae05/crack-front-pair-bounds/1.0.0",
+  "status": "PASS",
+  "dataset_doi": "10.17632/vbs8kbv9wt.2",
+  "retreat_source_receipt_sha256": "4d89e3b1e705687deb5550cf308ad25e9db4bc949e510016600d45710b8118d9",
+  "freeze_sha256": "281c21348709c9d781598cb98e1d06e099a765441b4cf25ddeecca1f0d06cb29",
+  "artifact": {
+    "path": "successors/crack-front-pair-bounds-v1/results/pair-bounds.json",
+    "sha256": "14a1be01ec9b67af8e6f7b8cf18dc8dae0e41812f9236ae15f545fdff476b278"
+  },
+  "files_sha256": {
+    "successors/crack-front-pair-bounds-v1/freeze.json": "281c21348709c9d781598cb98e1d06e099a765441b4cf25ddeecca1f0d06cb29",
+    "successors/crack-front-pair-bounds-v1/results/first-attempt.json": "e02aa88bc9f91802568ce2e6443495bcf3920eda80974a3db1e1706ad0eda542"
+  },
+  "audit": {
+    "python": "3.12.14",
+    "pairs": 28,
+    "covered_intervals": 588,
+    "placement_witnesses": 1176,
+    "adjacent_prior_interval_checks": 147,
+    "reference_areas_excluded_from_payload": true
+  },
+  "scope": "Research-only projected area intervals for one measured GFRP demonstrator. The geometry is a necessary pairwise relaxation and does not validate a joint camera trajectory, physical metrology or maintenance decisions."
+}

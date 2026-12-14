@@ -1,0 +1,10 @@
+{
+  "study": "ae05/gfrp-exported-grid/1.0.0",
+  "status": "audit_import_failed",
+  "freeze_sha256": "a7924c7793ce4f352565d1faffd6f54cad4477301a67a3cadf32d6e180145f07",
+  "study_sha256": "a7dac68284b32cf8cd144132bebd5a9dc8819c1dfd36f2c381ed8c272b408315",
+  "python": "3.12.14",
+  "exit_code": 1,
+  "diagnostic": "audit_grid.py:132: SyntaxError: '(' was never closed",
+  "scope": "The captured calculation completed before the independent audit hit a missing closing parenthesis. The original freeze, outcome and audit source remain unchanged."
+}

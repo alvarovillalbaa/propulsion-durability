@@ -1,0 +1,9 @@
+{
+  "files_sha256": {
+    "README.md": "35263cfdfd91c8867722ef5a9ca25ac688bb071eaf73db7ad69cae49a8f8b35c",
+    "protocol.json": "ebacc17de1a485432f591852df1d91c46fd10fcc4f925d19f48d203cbdad33d7",
+    "replay.py": "798e668deb608d8cd9ac04dffcb1c8e5472dda9a139e31069c4d4e995227084a"
+  },
+  "recorded_at": "2026-11-25T07:25:21.460880+00:00",
+  "version": "ae05/delamination-donor-corners/1.0.1"
+}

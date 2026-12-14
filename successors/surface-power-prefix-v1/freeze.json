@@ -1,0 +1,20 @@
+{
+  "before_first_complete_matrix": true,
+  "external_preregistration": false,
+  "files_sha256": {
+    "README.md": "4588c30b5ab92e20a71331dbc3986d140d609163635345dbee6908c03aa94352",
+    "audit.py": "969e7810f80112328e70da56d3f669aea81397ced417b741882c16abbd8076df",
+    "inputs.json": "d932bd4a86c66c6bca925b79a43473381b849b9490b75aae15947431647a3255",
+    "model.py": "8fbc3d4ceb899ad3a03b539b593abaec5445ec7e791de541fbe8d3d326c053de",
+    "numeric.py": "b95e1aa8909fc58b6627af6c01f9f9743b849aa4f01bf2cbb172c9673d0d836b",
+    "protocol.json": "03b3186e5b59cfcdf0c9897b2306369e315b5e298530f2f8be67c75467d0ac0a",
+    "records.py": "91512ceddab12f0590588425b43cf5891fe01600f879441a3a9a5ca9d1830708",
+    "reference.md": "fdc38a80e1af54117e926854724425ff22e024c8ad0fcaf1b6f6e187cf5622cd",
+    "source-binding.json": "242eeee50dae30cae988ed0f7273e54a43d8f1d884b2a640167e7c33c95bc0ae",
+    "source-review.json": "b449a4356e75f1857f1e62529c606faeb04bbed4bdfe742cbace14bc87845fae",
+    "study.py": "eefe32e08a9bd55dbdfaeea2ab97325d8ea450b995bec0bb556b91b0216a5a3d",
+    "tests/test_power_prefix.py": "9f7ae44e2a0c5457bb3707a452fcf7d50452fa9fa83ab5ea4ecc7e2a0672488f"
+  },
+  "recorded_at": "2026-11-19T13:24:38.101117+00:00",
+  "version": "ae05/surface-power-prefix/1.0.0"
+}

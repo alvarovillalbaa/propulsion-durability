@@ -1,0 +1,13 @@
+{
+  "source_url": "https://ntrs.nasa.gov/api/citations/19760023517/downloads/19760023517.pdf",
+  "report_id": "NASA-TN-D-8224;NTRS19760023517",
+  "selection": "Published 2024-T3 notched-sheet crack-length/cycle histories with declared R and maximum net-section stress; Table I on PDF pages20-21 and source footnotes. Source exposed during online scope review; not an untouched holdout.",
+  "direct_GETs": 1,
+  "maximum_bytes": 2097152,
+  "maximum_seconds": 45,
+  "automatic_retries": 0,
+  "redirects": 0,
+  "fallbacks": 0,
+  "head_observation": {"http_status": 200, "content_type": "application/pdf", "content_length": 1403587},
+  "preserve": "Every terminal transfer result; no automatic retry or body replacement. Download is retained once in owning repository; rendered pages are temporary review intermediates."
+}

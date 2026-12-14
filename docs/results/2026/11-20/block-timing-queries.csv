@@ -1,0 +1,15 @@
+record,delta_cycles,feasible,failed_switch_index,forward_intervals
+ExpDataT11B05DEM01.txt,0,False,4,4
+ExpDataT11B05DEM01.txt,9,False,9,9
+ExpDataT11B05DEM01.txt,10,False,9,9
+ExpDataT11B05DEM01.txt,11,True,,25
+ExpDataT11B05DEM01.txt,14,True,,25
+ExpDataT11B05DEM01.txt,19,True,,25
+ExpDataT11B05DEM01.txt,39,True,,25
+ExpDataT12B02DEM02.txt,0,False,2,2
+ExpDataT12B02DEM02.txt,7,False,18,18
+ExpDataT12B02DEM02.txt,10,False,18,18
+ExpDataT12B02DEM02.txt,11,True,,19
+ExpDataT12B02DEM02.txt,12,True,,19
+ExpDataT12B02DEM02.txt,14,True,,19
+ExpDataT12B02DEM02.txt,29,True,,19

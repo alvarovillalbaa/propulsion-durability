@@ -1,0 +1,38 @@
+{
+  "status": "PASS",
+  "python": "3.11.16 (main, Aug 12 2026, 23:03:19) [Clang 21.0.0 (clang-2100.1.1.101)]",
+  "network_denial_probes": 3,
+  "copied_source_export": false,
+  "records": [
+    {
+      "argv": [
+        "successors/nist-fatigue-tail-v1/study.py",
+        "replay",
+        "--freeze-sha256",
+        "05ce8b858ac511b5fa4909a119ccd140270aa8302638c469fc383819bfdc0693",
+        "--study-sha256",
+        "6b6c95672c5ab6f771467f79a569a9576bb6acbad07511993d5db9d4e947289e",
+        "--audit-sha256",
+        "82f34855cb111da8fcd1b133b043b728aa235f3a434f5341004248a4249ffb3a"
+      ],
+      "returncode": 0,
+      "stdout": "{\"status\": \"PASS\", \"file\": \"study.json\", \"sha256\": \"6b6c95672c5ab6f771467f79a569a9576bb6acbad07511993d5db9d4e947289e\"}\n",
+      "stderr": ""
+    },
+    {
+      "argv": [
+        "successors/nist-fatigue-tail-v1/study.py",
+        "audit-replay",
+        "--freeze-sha256",
+        "05ce8b858ac511b5fa4909a119ccd140270aa8302638c469fc383819bfdc0693",
+        "--study-sha256",
+        "6b6c95672c5ab6f771467f79a569a9576bb6acbad07511993d5db9d4e947289e",
+        "--audit-sha256",
+        "82f34855cb111da8fcd1b133b043b728aa235f3a434f5341004248a4249ffb3a"
+      ],
+      "returncode": 0,
+      "stdout": "{\"status\": \"PASS\", \"file\": \"independent.json\", \"sha256\": \"82f34855cb111da8fcd1b133b043b728aa235f3a434f5341004248a4249ffb3a\"}\n",
+      "stderr": ""
+    }
+  ]
+}

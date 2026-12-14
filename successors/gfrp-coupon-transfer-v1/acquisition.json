@@ -1,0 +1,47 @@
+{
+  "doi": "10.17632/vbs8kbv9wt.2",
+  "files": {
+    "E 01.txt": {
+      "bytes": 729083,
+      "publisher_file_id": "5d0efd9b-19b5-4734-bbca-4a925e816b90",
+      "sha256": "5d96492496cd3126df22f79b0a4704f5c1a735974aa9d643de7ae9828c77d942"
+    },
+    "E 04.txt": {
+      "bytes": 611113,
+      "publisher_file_id": "1e036ed6-c58a-4460-af5c-d4a1692777c3",
+      "sha256": "bbaf6b94bab5eeec075714462bb15ad7f65845c5a24aeb74b52b7689e691ab5f"
+    },
+    "F 11.txt": {
+      "bytes": 922347,
+      "publisher_file_id": "46db7ca7-b83e-43bd-9f96-cd97497345d0",
+      "sha256": "79d107b7d9434a73cc63cb40ec9fd1a6194a9b563434b604fb6b16fb00a48165"
+    },
+    "F 16.txt": {
+      "bytes": 545783,
+      "publisher_file_id": "a585691c-9fa7-47ff-ad0f-bdc8c159a0c3",
+      "sha256": "d2f1ab7cd23314f70d164bf77fb27dcf60f162c75e76820db685cf43efd18eaf"
+    },
+    "F 17.txt": {
+      "bytes": 506397,
+      "publisher_file_id": "df316d57-3bfb-4d42-a957-8cadbc51bbf4",
+      "sha256": "daf154f2efddb19c19ecbba628cbb3d28d9a8d85aecc2dbe38f7313b753af2e1"
+    },
+    "fig7_dadN_test.m": {
+      "bytes": 3894,
+      "publisher_file_id": "24fba2dc-df8a-47a1-913a-76404423f899",
+      "sha256": "aaa20b0c73b631fb6d4bb1f171da90787349d48ba4e1352d14edde93fe9fd246"
+    },
+    "importDadNData.m": {
+      "bytes": 1413,
+      "publisher_file_id": "a0d61e73-1142-4eba-b803-17ca246f353b",
+      "sha256": "dd7da883dc8d9fafb0d940d3dec713c945ae2ae9fb204b6ab82e7185b355095f"
+    }
+  },
+  "listing_sha256": {
+    "data-listing.json": "0ad036b7a34f7e63cb6af0669a54ba320704ef71f74cd1f2c900417ed0ab626c",
+    "figure-listing.json": "0fb3b8a81ca635682864b79f064503fec8d5d4bd4fd05135f1b73f7ffaf0c222"
+  },
+  "plan_sha256": "9310c16ae5e2f14e7a2a8549a2dd10ca750b59f9f81cd2f91bf1f4ad3f9d572d",
+  "status": "PASS",
+  "total_body_bytes": 3320030
+}

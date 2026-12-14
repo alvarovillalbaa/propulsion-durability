@@ -1,0 +1,11 @@
+{
+  "study": "ae05/crack-front-lateral-speed/1.0.0",
+  "parent_receipt_sha256": "ce1b0cffc7d3c84f6b45dc692ff683111294e33a3e62b95094f00c4f602ae081",
+  "specimen": "DEM_02",
+  "forced_advance_cycles": [452, 682],
+  "binding_pair_cycles": [682, 932],
+  "initial_pair_travel_upper_mm": "2",
+  "pair_travel_resolution_mm": "1/1000000000",
+  "rate_cycle_unit": 100,
+  "scope": "For the eight inherited images, bound the least total lateral variation and least maximum absolute lateral rate that admit a valley in contrast with constant axial bow. The exclusion permits either direction at each pair and imposes only the inherited absolute shift box. Find an attaining whole-history path by extending the critical pair at an upper cap. Check the inherited 2 and 10 mm total-variation budgets, and preserve any unresolved enclosure. This is a registered post-outcome sensitivity of one wind-energy GFRP specimen."
+}

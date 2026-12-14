@@ -1,0 +1,24 @@
+{
+  "study": "ae05/gfrp-width-scale/1.0.0",
+  "fiducial_receipt_sha256": "e374f9bb2f4abe7286973de4b0e25f6a3b2c117ec8f6b1ae516b6f081c378612",
+  "geometry_source": {
+    "path": "successors/gfrp-coupon-demonstrator-v1/source/carreras-et-al-2023.pdf",
+    "sha256": "faf75f1e4a8ca39c8dba9b3a7aa3c1f9bde886f28c4726a6125cf02e1592710f",
+    "doi": "10.1016/j.compositesb.2023.110529",
+    "location": "section 3.2, Figure 5 and the design width in the discussion of the J-integral"
+  },
+  "nominal_plate_width_mm": 150,
+  "image_dimensions": [2448, 2048],
+  "scan_rows": [880, 930, 980, 1030],
+  "vertical_radius_px": 2,
+  "contrast_widths_px": [2, 4, 8],
+  "minimum_average_contrast": 5,
+  "edge_search_x": {
+    "03-ref": {"left": [479, 498], "right": [2311, 2331]},
+    "03-late": {"left": [478, 498], "right": [2309, 2332]},
+    "04-ref": {"left": [331, 350], "right": [2154, 2175]},
+    "04-late": {"left": [336, 360], "right": [2158, 2183]}
+  },
+  "overlap_fractions": ["1/4", "1/2", "3/4"],
+  "pitch_ticks_per_mm": 1000000000
+}

@@ -1,0 +1,13 @@
+{
+  "version": "ae05/crack-front-directional/1.0.0",
+  "question": "Do unequal rise and fall limits reduce the sharp peak interval for three GFRP crack-front readings while retaining archival transfer?",
+  "registration": "The earlier symmetric fits and archived outcomes are known. Freeze the directional class, whole-specimen folds, fitting and scoring rules before directional optimization and scoring.",
+  "dataset_doi": "10.17632/vbs8kbv9wt.2",
+  "parent_receipt_sha256": "80960868a2891b1a999b84a71f83ed2dfe8955c2eb993baf667e5731ca4c7c05",
+  "readings": 3,
+  "model": "A raw continuous front stays within r of a trend with nonnegative rise and fall caps p and m on the inherited span. At tube diameter t choose the smallest p and m that admit all donor profiles. Enumerate the exact directed defect frontiers using old source knots and supporting constraints. Put each probe in its equal-size bin at fraction p/(p+m) from the left. Use bin centers when both caps are zero.",
+  "optimization": "The global sharp width is t plus the minimum directed covering radius plus twice axial tolerance. Optimize over the union of defect values at both slope-envelope vertices and endpoints. Include the inherited symmetric solution as a checked feasible upper bound. Break ties by smaller tube diameter and then smaller rise slope. Keep the frontier and selected slopes for each fold.",
+  "primary": "On 40 to 50 N m transfer at ±0.25 mm axial error, require strictly narrower conditional worst-case width and peak inclusion for every reading perturbation at all eight reserved checkpoints. Separately score nominal and robust consistency, full-front membership, worst upper miss and actual interval widths.",
+  "secondary": "Keep both low-moment repeat directions and both inherited error radii. Also report the fitted slopes at the original fixed layout for the conditional width comparison. Independently verify the upper interval from pair intersections and peak inclusion from perturbation corners.",
+  "limits": "Reanalyzed processed optical fronts from three GFRP wind-energy demonstrators. The caps and tube radius describe this conditional class. Sensor-position and reading calibration, behavior between checkpoints, and independent specimen and component transfer remain open."
+}

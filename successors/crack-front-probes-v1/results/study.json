@@ -1,0 +1,493 @@
+{
+  "all_snapshot_retrospective": {
+    "center_required": {
+      "certificate": {
+        "attaining_layouts": 3,
+        "eligible_layouts": 496,
+        "strictly_better_layouts": 0
+      },
+      "coordinates_mm": [
+        "20",
+        "65",
+        "145/2"
+      ],
+      "donor_mean_mm": "286012000000001/2400000000000000",
+      "donor_worst_mm": "819/2000"
+    },
+    "free": {
+      "certificate": {
+        "attaining_layouts": 2,
+        "eligible_layouts": 5456,
+        "strictly_better_layouts": 0
+      },
+      "coordinates_mm": [
+        "15",
+        "25",
+        "60"
+      ],
+      "donor_mean_mm": "98053000000001/2400000000000000",
+      "donor_worst_mm": "819/5000"
+    }
+  },
+  "candidates_mm": [
+    "0",
+    "5",
+    "10",
+    "15",
+    "20",
+    "25",
+    "30",
+    "35",
+    "145/4",
+    "40",
+    "45",
+    "50",
+    "55",
+    "60",
+    "65",
+    "70",
+    "145/2",
+    "75",
+    "80",
+    "85",
+    "90",
+    "95",
+    "100",
+    "105",
+    "435/4",
+    "110",
+    "115",
+    "120",
+    "125",
+    "130",
+    "135",
+    "140",
+    "145"
+  ],
+  "dataset_doi": "10.17632/vbs8kbv9wt.2",
+  "fixed_sites_mm": [
+    "145/4",
+    "145/2",
+    "435/4"
+  ],
+  "folds": [
+    {
+      "donor": "one_step",
+      "donor_snapshots": 8,
+      "fits": {
+        "center_required": {
+          "certificate": {
+            "attaining_layouts": 2,
+            "eligible_layouts": 496,
+            "strictly_better_layouts": 0
+          },
+          "coordinates_mm": [
+            "15",
+            "20",
+            "145/2"
+          ],
+          "donor_mean_mm": "16310000000001/800000000000000",
+          "donor_worst_mm": "2039/25000",
+          "held_out_misses_above_donor_max": 9,
+          "matched_miss_vs_fixed": {
+            "higher": 0,
+            "lower": 13,
+            "tied": 3
+          },
+          "max_excess_over_donor_max_mm": "73471/100000"
+        },
+        "free": {
+          "certificate": {
+            "attaining_layouts": 61,
+            "eligible_layouts": 5456,
+            "strictly_better_layouts": 0
+          },
+          "coordinates_mm": [
+            "15",
+            "20",
+            "25"
+          ],
+          "donor_mean_mm": "2039/200000",
+          "donor_worst_mm": "2039/25000",
+          "held_out_misses_above_donor_max": 7,
+          "matched_miss_vs_fixed": {
+            "higher": 3,
+            "lower": 13,
+            "tied": 0
+          },
+          "max_excess_over_donor_max_mm": "4999/1250"
+        }
+      },
+      "held_out_summary": {
+        "center_only": {
+          "maximum_mm": "661099/50000",
+          "mean_mm": "6745755324736944317/1305392849819200000",
+          "median_mm": "127328486328976683/32634821245480000"
+        },
+        "center_required": {
+          "maximum_mm": "81627/100000",
+          "mean_mm": "171583/1600000",
+          "median_mm": "3269/40000"
+        },
+        "fixed": {
+          "maximum_mm": "195839/50000",
+          "mean_mm": "6142485172425629/4094142346780000",
+          "median_mm": "57319/50000"
+        },
+        "free": {
+          "maximum_mm": "102019/25000",
+          "mean_mm": "669817/1600000",
+          "median_mm": "0"
+        }
+      },
+      "snapshots": [
+        {
+          "cycle": 10010,
+          "leading_mm": "27332016417261/2500000000000",
+          "miss_mm": {
+            "center_only": "6884/3125",
+            "center_required": "8159/100000",
+            "fixed": "8159/50000",
+            "free": "8159/100000"
+          },
+          "specimen": "DEM_03"
+        },
+        {
+          "cycle": 51010,
+          "leading_mm": "231707210404307/10000000000000",
+          "miss_mm": {
+            "center_only": "155166282552523427/40793526556850000",
+            "center_required": "0",
+            "fixed": "6527/20000",
+            "free": "0"
+          },
+          "specimen": "DEM_03"
+        },
+        {
+          "cycle": 150010,
+          "leading_mm": "162377351581751/5000000000000",
+          "miss_mm": {
+            "center_only": "962841/100000",
+            "center_required": "0",
+            "fixed": "179513/100000",
+            "free": "0"
+          },
+          "specimen": "DEM_03"
+        },
+        {
+          "cycle": 475010,
+          "leading_mm": "92635485871867/2500000000000",
+          "miss_mm": {
+            "center_only": "661099/50000",
+            "center_required": "0",
+            "fixed": "126507/50000",
+            "free": "0"
+          },
+          "specimen": "DEM_03"
+        },
+        {
+          "cycle": 490366,
+          "leading_mm": "413710387496073/10000000000000",
+          "miss_mm": {
+            "center_only": "252959/25000",
+            "center_required": "0",
+            "fixed": "195839/50000",
+            "free": "0"
+          },
+          "specimen": "DEM_03"
+        },
+        {
+          "cycle": 550366,
+          "leading_mm": "22936081671477/500000000000",
+          "miss_mm": {
+            "center_only": "399953/100000",
+            "center_required": "0",
+            "fixed": "342817/100000",
+            "free": "0"
+          },
+          "specimen": "DEM_03"
+        },
+        {
+          "cycle": 600366,
+          "leading_mm": "488131204739961/10000000000000",
+          "miss_mm": {
+            "center_only": "81627/100000",
+            "center_required": "81627/100000",
+            "fixed": "81627/100000",
+            "free": "8979/10000"
+          },
+          "specimen": "DEM_03"
+        },
+        {
+          "cycle": 670366,
+          "leading_mm": "10903787713787/200000000000",
+          "miss_mm": {
+            "center_only": "4897/20000",
+            "center_required": "4897/20000",
+            "fixed": "4897/20000",
+            "free": "102019/25000"
+          },
+          "specimen": "DEM_03"
+        },
+        {
+          "cycle": 10005,
+          "leading_mm": "212832349728693/25000000000000",
+          "miss_mm": {
+            "center_only": "57301/50000",
+            "center_required": "16371/100000",
+            "fixed": "24557/100000",
+            "free": "0"
+          },
+          "specimen": "DEM_04"
+        },
+        {
+          "cycle": 50005,
+          "leading_mm": "36183647729713/2000000000000",
+          "miss_mm": {
+            "center_only": "163727/100000",
+            "center_required": "4093/50000",
+            "fixed": "24559/100000",
+            "free": "0"
+          },
+          "specimen": "DEM_04"
+        },
+        {
+          "cycle": 150005,
+          "leading_mm": "140421111750589/5000000000000",
+          "miss_mm": {
+            "center_only": "573147/100000",
+            "center_required": "8187/100000",
+            "fixed": "40939/50000",
+            "free": "8187/100000"
+          },
+          "specimen": "DEM_04"
+        },
+        {
+          "cycle": 475005,
+          "leading_mm": "344746394580331/10000000000000",
+          "miss_mm": {
+            "center_only": "216183/20000",
+            "center_required": "0",
+            "fixed": "73699/50000",
+            "free": "0"
+          },
+          "specimen": "DEM_04"
+        },
+        {
+          "cycle": 490578,
+          "leading_mm": "97617510653583/2500000000000",
+          "miss_mm": {
+            "center_only": "532087/50000",
+            "center_required": "0",
+            "fixed": "50753/20000",
+            "free": "0"
+          },
+          "specimen": "DEM_04"
+        },
+        {
+          "cycle": 550578,
+          "leading_mm": "436435524976479/10000000000000",
+          "miss_mm": {
+            "center_only": "614121/100000",
+            "center_required": "2047/25000",
+            "fixed": "59849803225301589/20470711733900000",
+            "free": "2047/25000"
+          },
+          "specimen": "DEM_04"
+        },
+        {
+          "cycle": 600578,
+          "leading_mm": "226448548996583/5000000000000",
+          "miss_mm": {
+            "center_only": "49139/20000",
+            "center_required": "819/10000",
+            "fixed": "49139/20000",
+            "free": "819/10000"
+          },
+          "specimen": "DEM_04"
+        },
+        {
+          "cycle": 670578,
+          "leading_mm": "122028717487617/2500000000000",
+          "miss_mm": {
+            "center_only": "819/10000",
+            "center_required": "819/10000",
+            "fixed": "819/10000",
+            "free": "139227/100000"
+          },
+          "specimen": "DEM_04"
+        }
+      ],
+      "target": "two_steps",
+      "target_snapshots": 16
+    },
+    {
+      "donor": "two_steps",
+      "donor_snapshots": 16,
+      "fits": {
+        "center_required": {
+          "certificate": {
+            "attaining_layouts": 3,
+            "eligible_layouts": 496,
+            "strictly_better_layouts": 0
+          },
+          "coordinates_mm": [
+            "20",
+            "65",
+            "145/2"
+          ],
+          "donor_mean_mm": "237079/1600000",
+          "donor_worst_mm": "819/2000",
+          "held_out_misses_above_donor_max": 0,
+          "matched_miss_vs_fixed": {
+            "higher": 0,
+            "lower": 8,
+            "tied": 0
+          },
+          "max_excess_over_donor_max_mm": "0"
+        },
+        "free": {
+          "certificate": {
+            "attaining_layouts": 3,
+            "eligible_layouts": 5456,
+            "strictly_better_layouts": 0
+          },
+          "coordinates_mm": [
+            "15",
+            "25",
+            "60"
+          ],
+          "donor_mean_mm": "73587/1600000",
+          "donor_worst_mm": "819/5000",
+          "held_out_misses_above_donor_max": 0,
+          "matched_miss_vs_fixed": {
+            "higher": 0,
+            "lower": 8,
+            "tied": 0
+          },
+          "max_excess_over_donor_max_mm": "0"
+        }
+      },
+      "held_out_summary": {
+        "center_only": {
+          "maximum_mm": "517899/50000",
+          "mean_mm": "1556649527950922850481005061/326226400578400000000000000",
+          "median_mm": "236273046372890506783000723/81556600144600000000000000"
+        },
+        "center_required": {
+          "maximum_mm": "6117/25000",
+          "mean_mm": "48933000000001/800000000000000",
+          "median_mm": "8154000000001/200000000000000"
+        },
+        "fixed": {
+          "maximum_mm": "77481/25000",
+          "mean_mm": "986859000000011/800000000000000",
+          "median_mm": "77471/100000"
+        },
+        "free": {
+          "maximum_mm": "2039/25000",
+          "mean_mm": "24466000000001/800000000000000",
+          "median_mm": "0"
+        }
+      },
+      "snapshots": [
+        {
+          "cycle": 163,
+          "leading_mm": "709475549956467/100000000000000",
+          "miss_mm": {
+            "center_only": "260957000000001/100000000000000",
+            "center_required": "0",
+            "fixed": "11213/12500",
+            "free": "8155000000001/100000000000000"
+          },
+          "specimen": "DEM_02"
+        },
+        {
+          "cycle": 452,
+          "leading_mm": "50152960615237/5000000000000",
+          "miss_mm": {
+            "center_only": "154944000000001/100000000000000",
+            "center_required": "8154000000001/100000000000000",
+            "fixed": "32619000000001/100000000000000",
+            "free": "0"
+          },
+          "specimen": "DEM_02"
+        },
+        {
+          "cycle": 682,
+          "leading_mm": "4762527264459/400000000000",
+          "miss_mm": {
+            "center_only": "42406000000001/20000000000000",
+            "center_required": "0",
+            "fixed": "4077500000001/10000000000000",
+            "free": "0"
+          },
+          "specimen": "DEM_02"
+        },
+        {
+          "cycle": 932,
+          "leading_mm": "67276089894723/5000000000000",
+          "miss_mm": {
+            "center_only": "93779/50000",
+            "center_required": "1631/20000",
+            "fixed": "32619/50000",
+            "free": "0"
+          },
+          "specimen": "DEM_02"
+        },
+        {
+          "cycle": 5902,
+          "leading_mm": "6035187883577/250000000000",
+          "miss_mm": {
+            "center_only": "32464804463304547/10194575018075000",
+            "center_required": "0",
+            "fixed": "24467/50000",
+            "free": "1631/20000"
+          },
+          "specimen": "DEM_02"
+        },
+        {
+          "cycle": 45002,
+          "leading_mm": "84217478760933/2500000000000",
+          "miss_mm": {
+            "center_only": "212073/25000",
+            "center_required": "0",
+            "fixed": "163133/100000",
+            "free": "0"
+          },
+          "specimen": "DEM_02"
+        },
+        {
+          "cycle": 61002,
+          "leading_mm": "355614646544909/10000000000000",
+          "miss_mm": {
+            "center_only": "799317/100000",
+            "center_required": "2039/25000",
+            "fixed": "59133/25000",
+            "free": "2039/25000"
+          },
+          "specimen": "DEM_02"
+        },
+        {
+          "cycle": 310002,
+          "leading_mm": "218577815636469/5000000000000",
+          "miss_mm": {
+            "center_only": "517899/50000",
+            "center_required": "6117/25000",
+            "fixed": "77481/25000",
+            "free": "0"
+          },
+          "specimen": "DEM_02"
+        }
+      ],
+      "target": "one_step",
+      "target_snapshots": 8
+    }
+  ],
+  "freeze_sha256": "d39faae5e36daf22ddc6d3bc11b2dccff2a2c6aa873e00507c0940c3d1021173",
+  "parent_freeze_sha256": "e19e410aa3163df333b3cfe05c2d859da1113412e87bb4d28617311884ee7b83",
+  "primary_improvement_in_both_directions": true,
+  "snapshot_count": 24,
+  "source_rows": 43640,
+  "version": "ae05/crack-front-probes/1.0.0"
+}

@@ -1,0 +1,17 @@
+{
+  "dataset_doi": "10.17632/gj69dy4pcp.1",
+  "dataset_url": "https://data.mendeley.com/datasets/gj69dy4pcp/1",
+  "authors": ["Simon Mosbjerg Jensen","Laura Carreras","Brian Lau Verndal Bak","Esben Lindgaard"],
+  "publication_doi": "10.1016/j.ijfatigue.2023.107595",
+  "primary_material_scope": "The dataset README/snapshot describe two repetitions of glass/epoxy double-cantilever-beam mode-I delamination under pure bending and real-time energy-release-rate control,with constant-amplitude blocks of different amplitude/mean. This is not the earlier NASA2024-T3surface crack coordinate or the native electric-motor proxy.",
+  "admitted_files": "Both exact version1root numeric text files and README;all three sizes/SHA256match the official file listing. Full source/readback receipt is source/acquisition.json. No raw images or all-folder completeness is claimed.",
+  "numeric_scope": "16777reported rows,100662numeric cells,46contiguous blocks. Coordinates and supplied rates may be negative and coordinates may decrease. Preserve them;do not interpret negative image-derived location/rate as physical healing or discard it. Each filename supplies a stable representation identity,not an authenticated physical serial.",
+  "provided_rate_semantics": "README/snapshot state centred moving linear fits,computed separately per block,with Delta_N2000cycles and Delta_a2mm. Exact window-combination/edge implementation is not provided in the admitted files. Supplied derivative/VA-CA ratio cannot be silently treated as past-only online features. New fixed-cycle centred/backward windows are our declared operators,not a reproduction of the authors' dual-window algorithm.",
+  "unknowns": ["Physical specimen serial/lot,absolute crack origin and full geometry calibration","R-ratio/minimum load per block,absolute Gc and complete load traces","Image/calibration/clock uncertainty and raw-image audit","Exact physical switching cycle between adjacent observations and reasons for gaps/end of record","Failure events and prospective held-out validation"],
+  "paper_access": {"publisher":"Public abstract/search metadata read;full article open returned403,no bypass/retry.","author_portal":"Bibliographic metadata read;direct PDF open returned403,no bypass/retry.","full_paper_read":false,"author_model_reproduced":false},
+  "rights": {"source_license":"CC BY4.0in official snapshot","license_url":"https://creativecommons.org/licenses/by/4.0/","attribution":"Jensen,Carreras,Bak,Lindgaard(2023),Mendeley Data v1,10.17632/gj69dy4pcp.1. Raw bytes unchanged;all new windows,forecasts,scores and interpretations are derived changes,not author endorsement."},
+  "review_assessors": 1,
+  "independent_physical_or_transcription_review": false,
+  "exposure": "All registered numeric source rows inspected before scientific freeze. Two repetitions do not become16777independent specimens. No protected holdout or native predictor admission.",
+  "transport_failures_preserved": "Two urllib DNS failures and one curl404on the guessed versions endpoint. Correct version-specific snapshot,file listing and public file URLs succeed through existing curl. No failed source bytes or headers overwritten."
+}

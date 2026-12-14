@@ -1,0 +1,10 @@
+{
+  "common_bins": 27,
+  "factor_two_impossible_bins": 4,
+  "forecasts_checked": 405,
+  "outside_donor_range": 54,
+  "power_laws_verified": 10,
+  "raw_rows_independently_checked": 70519,
+  "status": "PASS",
+  "study_sha256": "644f7e7d8e8a46212c33e169c2c5df191c570b42596fcad667b9a50887e0b36d"
+}

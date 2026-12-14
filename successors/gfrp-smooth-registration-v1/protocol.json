@@ -1,0 +1,14 @@
+{
+  "study": "ae05/gfrp-smooth-registration/1.0.0",
+  "quadratic_receipt_sha256": "c09b9eb31da508c35b26cc86a9769b714fc8036aac32523e1f264753108392a9",
+  "contrast_grid_intervals": 16,
+  "local_stencil_steps_mm": ["1/4", "1/2", "1", "2"],
+  "maximum_relative_shift_splits": 96,
+  "contrast_bound_width_per_mm2": "1/10000",
+  "smoothing_half_widths_mm": ["1/256", "1/64", "1/16", "1/8", "1/4", "1/2", "3/4", "1", "3/2", "2"],
+  "residual_subdivision_depth": 3,
+  "primary": "At common unit axial scale minimize the per-frame essential supremum of the third derivative of independent axial corrections, with continuous second derivative and Lipschitz curvature. Bound the first DEM_02 pair and transfer the lower certificate to every simultaneous five-frame fit.",
+  "lower": "Use the inherited fixed 55–95 mm substrip. Enumerate all four-point subsets of the coarse mesh and contiguous four-point uniform stencils of each registered spacing. Normalize each signed contrast by its gain from a per-frame third derivative bound. Cover all relative shifts by the greater of the nominal support and a midpoint support, evaluated at every knot and line crossing.",
+  "upper": "For zero shifts, the quadratic study's best shifts, and the centered realization of the minimizing projected midpoint, construct a relative correction by twice averaging the full-strip measured growth over a box of registered half width. Extend the growth linearly beyond strip endpoints only for this construction. Split the correction evenly between the frames after translation. Bound its third derivative exactly and certify the continuous residual width by rational Bernstein subdivision. Keep all candidates, including width failures and unresolved widths.",
+  "scope": "A sensitivity to an authored observation model on the reused DEM_02 first pair. It admits arbitrary affine and quadratic components. No calibrated lens distortion, material life or physical failure rule follows. The five-frame implication is a lower bound only."
+}

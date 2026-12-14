@@ -1,0 +1,63 @@
+{
+  "status": "PASS",
+  "study": "ae05/crack-front-area-fault/1.0.0",
+  "scope": "Sharp projected-area hull under one unidentified corrupt report with fixed positions and a frozen directional tube. The minimum count holds over continuous placement with the stated spacing. The selected coordinates are optimized on the registered symmetric grid.",
+  "source": {
+    "doi": "10.17632/vbs8kbv9wt.2",
+    "parent_receipt_path": "docs/results/2026/11-26/crack-front-area-verification.json",
+    "parent_receipt_sha256": "d1075da4e605aad9cb0886ed190bf3c7c67e8f689e3cfab01dc034f412609c99",
+    "source_rows": 43640,
+    "reserved_profiles": 16,
+    "retained_parent_full_profile_incompatibilities": [["DEM_04", 475005], ["DEM_03", 51010], ["DEM_03", 150010]]
+  },
+  "primary": {
+    "fold": "40_to_50_Nm",
+    "minimum_spacing_mm": 5,
+    "axial_reading_error_mm": 0.25,
+    "minimum_installed_known_loss": 5,
+    "minimum_installed_unknown_fault": 7,
+    "minimum_equal_center_unknown_fault": 8,
+    "selected_positions_mm": [11, 32, 44, 72.5, 101, 113, 134],
+    "intact_width_mm2_rounded": 1339.72,
+    "selected_unknown_fault_width_mm2_rounded": 1238.75,
+    "seven_equal_center_unknown_fault_width_mm2_rounded": 1381.90,
+    "five_known_loss_layout_unknown_fault_width_mm2_rounded": 2169.41,
+    "selected_high_moment_cases_covered": 448,
+    "selected_high_moment_cases_covered_if_all_readings_trusted": 230,
+    "six_position_normalized_geometric_lower_bound": "37/200",
+    "intact_normalized_geometric_target": "1/6",
+    "criterion_met": true
+  },
+  "checks": {
+    "capture_python": "3.12.14",
+    "frozen_files": 7,
+    "independent_exhaustive_grid_layouts": 36236,
+    "independent_archived_reading_patterns": 2528,
+    "independent_explicit_continuous_front_witnesses": 18,
+    "gitless_replay": {
+      "python": "3.11.16",
+      "files": 63,
+      "bytes": 2212962,
+      "socket_and_dns_probes_denied": 2,
+      "byte_identical": true,
+      "independent_audit_replayed": true,
+      "negative_controls_refused": 5
+    },
+    "successor_unit_tests_per_interpreter": 3,
+    "owner_unit_tests": 17,
+    "native_pilot_and_main_forecast_slots_replayed": [840, 5040],
+    "native_decimal_intervals": 100467,
+    "native_gitless_commands_passed": 9,
+    "native_gitless_socket_refused": true,
+    "fnd01_envelopes": 15,
+    "fnd01_linked_bundle": "PASS",
+    "fnd01_negative_controls_refused": 3,
+    "owner_git_diff_check": "PASS"
+  },
+  "files_sha256": {
+    "successors/crack-front-area-fault-v1/freeze.json": "2260f86624746acc9ca97b9afc34f9146598fcab55b8eaa31a626a1b75c8b696",
+    "successors/crack-front-area-fault-v1/results/first-attempt.json": "a8bcd4133cbe6e3962008e61c02ccb020ba2cdd52f0493683e20fd760c46a2c8",
+    "successors/crack-front-area-fault-v1/results/study.json": "d3a7382ab5076b1156888508da17e88d9ae4ed6e94bfa332b0073550f50b58f1",
+    "docs/results/2026/11-26/crack-front-area-fault-findings.md": "fefd95bc673353a6aad8d07c420468308c5fd04f6e697acd2e103376850858a1"
+  }
+}

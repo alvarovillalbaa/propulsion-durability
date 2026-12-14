@@ -1,0 +1,11 @@
+{
+  "version": "ae05/delamination-history-clock-joint/1.0.0",
+  "parent": "ae05/delamination-history-clock/1.0.0",
+  "parent_readings_sha256": "8cf03fdcf37daee17a3ad4143c939d047b7a01a81f21beee21c62e73f14a2349",
+  "parent_study_sha256": "62a227b74959755e6978092a9d6b13436581726222362f224eacb481a4583144",
+  "question": "Can the ranking reverse when each figure ordinate must take one reading shared by the two neighbouring increments?",
+  "timing": "Post-analysis tightening. The broad interval results and a preliminary exact calculation were already observed. This rechecks the same outcomes with the fixed donor fits and correlated target increments.",
+  "algorithm": "Work exactly on the better-of-two MAE difference. Its piecewise affine regions are delimited by cumulative ordinate bounds and neighbour differences equal to either model forecast increment. Boundaries of adjacent-increment differences connect nodes into paths. At every vertex, each connected component of active difference constraints must contain an active ordinate bound. Enumerate reachable node values by propagating both predictions from each possible bound along its unique path. Retain values within all individual node boxes when assembling candidate sequences. Dynamic programming over neighbouring candidates yields attained extrema.",
+  "audit": "Build candidate sets independently with sums along each path, evaluate reversed recurrence and verify both endpoint witnesses directly. Enforce containment inside the broad independent-increment bound. All registered target cases are retained.",
+  "limits": "Each cumulative reading can range within its figure enclosure. The analysis covers these target bounds while the donor fits remain fixed. The extrema do not treat the increments as independent specimens or establish parameter uncertainty."
+}

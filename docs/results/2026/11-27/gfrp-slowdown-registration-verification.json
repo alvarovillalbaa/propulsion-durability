@@ -1,0 +1,115 @@
+{
+  "study": "ae05/gfrp-slowdown-registration/1.0.0",
+  "status": "PASS",
+  "freeze_sha256": "e217420a5ed0e1eea474b9c3b245ab3127a75e05395369e8d1a55b741d3e84b7",
+  "source": {
+    "dataset": "https://data.mendeley.com/datasets/vbs8kbv9wt/2",
+    "dataset_doi": "10.17632/vbs8kbv9wt.2",
+    "article_doi": "10.1016/j.compositesb.2023.110529",
+    "license": "CC BY 4.0",
+    "parent_receipt": "docs/results/2026/11-27/gfrp-spatial-growth-verification.json",
+    "parent_receipt_sha256": "e39bd8fb33a5222e92b22a483133173e43ce28856c1e6149bb845f0b08769968",
+    "parent_study_sha256": "7e6201c999ac056d7ee6f170e22c1d7252bd1331c0d59d4ee1382e11a9f5ba28",
+    "same_processed_profiles": 8,
+    "demonstrator_test_torque_N_m": 40
+  },
+  "primary": {
+    "strict_slowdown_at_5_mm_transverse_zero_axial": 4,
+    "smallest_full_width_axial_margin_at_5_mm_transverse": {
+      "specimen": "DEM_03",
+      "cycles": [
+        51010,
+        150010,
+        475010
+      ],
+      "axial_allowance_erasing_strict_slowdown_mm": "488954654665741/8480000000000000",
+      "minimum_mm_per_cycle": "44450423151431/29250000000000000000",
+      "source_transverse_mm": [
+        "91787396147877/2000000000000",
+        "111787396147877/2000000000000",
+        "91787396147877/2000000000000"
+      ],
+      "target_transverse_mm": "101787396147877/2000000000000"
+    },
+    "transverse_only_crossing_bracket_mm": [
+      "5485/1024",
+      "43885/8192"
+    ],
+    "other_transitions_strict_through_10_mm_transverse": 3
+  },
+  "checks": {
+    "capture_python": "3.12.14",
+    "focused_unit_tests": {
+      "3.11.16": 3,
+      "3.12.14": 3
+    },
+    "independent_source_audit": {
+      "event_coordinates_checked": 254961,
+      "literal_profiles_checked": 8,
+      "literal_rows_checked": 14524,
+      "minima_and_axial_witnesses_checked": 50,
+      "registration_radii_checked": 26,
+      "status": "PASS",
+      "study_sha256": "bf7bbffe4c915391d1f1a39e7da9aa0b3809cbdb8bd44171a49d0520f5917c4f",
+      "transverse_crossings_checked": 4
+    },
+    "isolated_stage": {
+      "audit_runtime": "3.12.14",
+      "byte_identical_replay": true,
+      "denial_probes": [
+        "socket creation",
+        "DNS",
+        "original workspace read",
+        "write",
+        "directory creation"
+      ],
+      "duplicated_payload_bytes": 0,
+      "file_count": 104,
+      "gitless": true,
+      "independent_audit": true,
+      "logical_bytes": 9442606,
+      "method": "Same-volume hard links under a write-denying Python audit hook",
+      "replay_runtime": "3.11.16",
+      "source_and_staged_sha256_verified": true,
+      "status": "PASS",
+      "tamper_refusals": [
+        "wrong freeze pin",
+        "wrong study pin",
+        "altered slowdown minimum"
+      ]
+    },
+    "native_unit_tests": 17,
+    "native_verification": {
+      "status": "PASS",
+      "pilot_forecast_slots": 840,
+      "main_forecast_slots": 5040,
+      "policy_v2_slots": 1296,
+      "decimal_intervals": 100467,
+      "source_snapshots": "digest PASS",
+      "cutoff_state_continuity": "PASS"
+    },
+    "native_head_export": {
+      "status": "PASS",
+      "source_revision": "0d177538b7027904483652828a24673a4a2aed21",
+      "commands": 10,
+      "analysis_checks": 3,
+      "socket_refused": true,
+      "python": "3.12.14"
+    },
+    "native_fnd01": {
+      "envelopes": 15,
+      "linked_bundle": "PASS",
+      "tamper_rejections": 3
+    },
+    "git_diff_check": "PASS"
+  },
+  "evidence_boundary": "Retrospective sharp bounds on processed GFRP profiles under independently bounded, uniform registration shifts and piecewise-linear interpolation on observed support. Actual camera errors, distortions and material or component qualification remain unresolved.",
+  "files_sha256": {
+    "successors/gfrp-slowdown-registration-v1/freeze.json": "e217420a5ed0e1eea474b9c3b245ab3127a75e05395369e8d1a55b741d3e84b7",
+    "successors/gfrp-slowdown-registration-v1/results/study.json": "bf7bbffe4c915391d1f1a39e7da9aa0b3809cbdb8bd44171a49d0520f5917c4f",
+    "successors/gfrp-slowdown-registration-v1/results/first-attempt.json": "e6e0b4856fb5ac54550995a4d8179feae76261cda84e3d479086acd0be355ea4",
+    "successors/gfrp-slowdown-registration-v1/results/audit.json": "d07d33ef79e3fb9022666da02759487320be119607d069239296cccd10b869a4",
+    "successors/gfrp-slowdown-registration-v1/results/export-manifest.json": "e25420b6ad1f3a5aa02f0c3820be7a26423c21fa92deff1a945931fc17815b5f",
+    "docs/results/2026/11-27/gfrp-slowdown-registration-findings.md": "6b72bea67c401b3a03175ed29d85f9a9650c44b11d64ac30a8eea1226a746a7a"
+  }
+}

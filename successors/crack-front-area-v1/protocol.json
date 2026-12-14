@@ -1,0 +1,15 @@
+{
+  "version": "ae05/crack-front-area/1.0.0",
+  "question": "Does optimizing three readings for projected delamination area reduce the sharp area interval while retaining coverage of held-out GFRP profiles?",
+  "registration": "Reanalyze the directional study's full specimen folds and archived outcomes. Freeze the area objective, comparator layouts, error radii and audit before calculating these area intervals.",
+  "dataset_doi": "10.17632/vbs8kbv9wt.2",
+  "directional_receipt_sha256": "98fce8ec23a96c59869bfe1a996cad4f98c61dfd09210b02d7c5fef29916816f",
+  "benchmark_receipt_sha256": "18d39de27fe6f825e3be83b4613ef47a3800f3f9e8ae8df4b0f713a81e555c63",
+  "resample_span_mm": 145,
+  "probe_count": 3,
+  "axial_error_mm": ["0", "1/4"],
+  "comparisons": "Apply exact integrated directional cone envelopes to the frozen peak fit with its original probe positions, the same fit at equal-bin centers, and a donor-only tube fit optimized for area at the equal-bin centers. Optimize over the certified diameter breakpoints and retain each candidate and the full held-out cases. Ties resolve by narrower tube diameter, then smaller rise slope.",
+  "primary": "For the transfer from two 40 N m programs to the 50 N m specimen, require strictly narrower sharp area width than the inherited peak fit and positions and coverage of all eight projected areas for every allowed reading error at 0.25 mm. Report both the integral in mm2 relative to the source axial origin and the equivalent width-mean extension in mm.",
+  "secondary": "Retain reverse 40 N m transfers, all inconsistent sets, nominal and full error-box coverage, widest and mean nominal interval widths, whole-profile compatibility, and the first-to-last area difference from independent per-image intervals. No increase in nominal coverage is treated as empirical calibration.",
+  "limits": "Processed optical front coordinates of three GFRP wind-energy demonstrators. The area uses a fixed camera span and projected extension, with no extrapolation along the hidden edges or to a three-dimensional crack surface. Sharpness concerns a conditional continuous shape class with fixed transverse positions and bounded axial reading errors."
+}

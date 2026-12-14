@@ -1,0 +1,6 @@
+{
+  "study": "ae05/gfrp-optical-drift-spline/1.2.0",
+  "parent_receipt_sha256": "81f2cac50df5e4bba5944d63dd49bb86b379ccb3888bd9bf9346ff4c50f8c09a",
+  "proposal_seconds": 55,
+  "deviation": "Use the archived full-strip shift vector only, the same local-coefficient grid, and the same residual and rate semantics. Include all literal interval controls in the proposal. Preserve the earlier off-grid failures."
+}

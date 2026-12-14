@@ -1,0 +1,14 @@
+{
+  "study": "gfrp-coupon-transfer-v1",
+  "acquisition_sha256": "73405c617133d17e7cffcd331c7ff03e1ed4d8d4e7ccadf35fef395b588a06b0",
+  "specimens": ["E 01", "E 04", "F 11", "F 16", "F 17"],
+  "poisson_ratio": "0.33",
+  "energy_min_J_m2": 150,
+  "energy_max_J_m2": 400,
+  "energy_bin_width_J_m2": 5,
+  "minimum_rows_per_bin_per_specimen": 5,
+  "fit_reference_J_m2": 250,
+  "comparison_factor": 2,
+  "methods": ["equal_specimen_paris", "rate_weighted_paris", "same_bin_donor_median"],
+  "split": "Hold out a complete specimen in each of five folds. Set common energy support from row counts only. Only donor rates determine predictions. Positive medians support logarithmic scoring."
+}

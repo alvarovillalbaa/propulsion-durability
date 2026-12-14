@@ -1,0 +1,8 @@
+{
+  "study": "crack-front-processed-registration-v1.0.2",
+  "parent_freeze_sha256": "91a057993d0eff5801e35a6f581c6975f963a63f332c05467ec2ebf68e0f4d3f",
+  "parent_study_sha256": "f601b6b65d2aaeb0adc8a821f3039dbc0754d06df6f983b800deafb0a66f0fa8",
+  "maximum_axial_rounding_residual_mm": "1/100000",
+  "axis_conventions": ["forward_positive", "reverse_positive", "forward_negative", "reverse_negative"],
+  "source_exposure": "The prior study retained positive axial sign. An exploratory check after observing those residuals indicated a negative sign with reversed rows. This successor tests all four fixed orientations and re-expresses retained texture matches in the verified table orientation."
+}

@@ -1,0 +1,59 @@
+{
+  "status": "PASS",
+  "new_artifacts": [
+    {
+      "path": "docs/results/2026/11-18/nist-fatigue-tail-source.artifact.json",
+      "sha256": "bff661046b572d8cd7eca4d3fad9e30cb822a6e26811dfbcf1589c8e9f2984b8",
+      "payload_sha256": "f82e72a123d89f6782442024d6af271ed27018657ed18e65df970b4e1ec3e205"
+    },
+    {
+      "path": "docs/results/2026/11-18/nist-fatigue-tail-study.artifact.json",
+      "sha256": "75a3ea8d19d7741e2b9d69fc4975d7e02460408088f2f83c588816481c4b2bf4",
+      "payload_sha256": "6b6c95672c5ab6f771467f79a569a9576bb6acbad07511993d5db9d4e947289e"
+    },
+    {
+      "path": "docs/results/2026/11-18/nist-fatigue-tail-independent.artifact.json",
+      "sha256": "623c93b7677b42d0429dc013448a7d2b2b75775dafd81241ccd8615a7af7ae8c",
+      "payload_sha256": "82f34855cb111da8fcd1b133b043b728aa235f3a434f5341004248a4249ffb3a"
+    },
+    {
+      "path": "docs/results/2026/11-18/nist-fatigue-tail-analysis.artifact.json",
+      "sha256": "fbb2e74eaebf5be432e832b1070869330906ff667dd9e6722e32fa1efbfcecc9",
+      "payload_sha256": "0fb12fe83b93c8e371721cb89cf3a2ac715736b5461a9a1a60bc13d54fd3a0f8"
+    },
+    {
+      "path": "docs/results/2026/11-18/nist-fatigue-tail-tails.artifact.json",
+      "sha256": "330a5c629b6d6312750b182cc59b41d649461d0219262e5a53813c36907cb2d1",
+      "payload_sha256": "ead163b0e09f311db67c1f9f83b724b8d546f62c17cdd089326618eae3edd8ad"
+    },
+    {
+      "path": "docs/results/2026/11-18/nist-fatigue-tail-order.artifact.json",
+      "sha256": "9b172ab7a4949730b326b13377a5b34d445aa9ade2389d4fe0954a573a0d465f",
+      "payload_sha256": "ea2d899fe6e4c2bf4b172f9af2f23492c92794d0978b7b11fe608a5b29ca24fc"
+    }
+  ],
+  "tamper_rejections": [
+    {
+      "case": "hash",
+      "rejected": true,
+      "codes": [
+        "payload.digest"
+      ]
+    },
+    {
+      "case": "escape",
+      "rejected": true,
+      "codes": [
+        "path.unauthorized"
+      ]
+    },
+    {
+      "case": "version",
+      "rejected": true,
+      "codes": [
+        "schema.const"
+      ]
+    }
+  ],
+  "no_install": true
+}

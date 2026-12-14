@@ -1,0 +1,16 @@
+{
+  "protocol_id": "ae05-causal-observation-v2",
+  "stage": "post_outcome_exploratory_correction",
+  "counterexample": "Legacy prediction accepts incomplete 60 s sample grids and unrelated configurations. Decimating the existing 1800 s example changes hybrid RUL from 11343.276 s to 7539.919 s without abstention.",
+  "model_input": "examples/model.json",
+  "history": {"generator": "generate_unit", "number": 1048, "split": "evaluation", "regime": "nominal"},
+  "cutoff_s": 1800,
+  "cases": ["complete", "decimated", "irregular_clock", "wrong_configuration", "wrong_units", "wrong_sampling", "unsupported_cutoff", "missing_vibration"],
+  "arms": ["threshold", "trend", "state_space", "sequence", "hybrid"],
+  "scheduled_count": 40,
+  "contract": "Explicit source units, supported configuration and synthetic sensor calibration; complete 0..cutoff grid at 60 s, unit-relative synchronized clock, source RMS bandwidth. Prediction horizons 600/1800/3600 s only, matching original simultaneous interval calibration.",
+  "causality": "Observation construction projects past sensor channels and filters known future maintenance; it does not read event labels, split, latent temperature or future sensor values. An invalid timestamp remains unclassifiable and fails instead of being guessed into the future.",
+  "estimators": "Do not refit or change any estimator equation or interval radius. Complete supported views must reproduce original predictions. Unsupported views abstain rather than impute or integrate across gaps.",
+  "failure_policy": "Malformed models or changed legacy source fail. Observations outside the explicit contract emit abstention with no RUL; nonfinite invalid observations cannot receive an invented semantic hash.",
+  "evidence_boundary": "Previously observed authored proxy fixtures, not new independent units, calibrated physical lifetime, empirical uncertainty or maintenance authority. Original frozen studies remain immutable."
+}

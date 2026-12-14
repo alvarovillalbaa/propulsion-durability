@@ -1,0 +1,8 @@
+{
+  "study": "ae05/gfrp-autonomous-front-bow-threshold/1.0.0",
+  "parent_receipt_sha256": "132a937422a537feb5c723e1c9f5d029f5567c1ff2a33543364159ca5e83a1b0",
+  "upper_translation_mm": "1/40",
+  "edge_bow_bound_mm": "4",
+  "higher_load_pair": [6, 15],
+  "question": "Can the two time-order contradictions at zero translation certify the open lower end of the exact quadratic registration frontier?"
+}

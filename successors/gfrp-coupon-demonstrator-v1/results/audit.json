@@ -1,0 +1,8 @@
+{
+  "coupon_rows_checked": 70519,
+  "front_rows_checked": 14524,
+  "intervals_with_constant_drive_comparison": 3,
+  "inverse_secants_checked": 6,
+  "status": "PASS",
+  "study_sha256": "ce2bd98f128c9a68867acea5f6511d8f47a8a9792aac938670ff96a98bd92648"
+}

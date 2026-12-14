@@ -1,0 +1,182 @@
+{
+  "files": {
+    "README.md": {
+      "bytes": 2059,
+      "mtime_ns": "1795067618997787159",
+      "sha256": "953d65532e43d1a7a2cf1944ae109ddbe29e3dbe3878612115fc8eba506703b0"
+    },
+    "freeze.json": {
+      "bytes": 688,
+      "mtime_ns": "1795067660053311280",
+      "sha256": "1cdf5d43d003dc8cd41cb14a6e9a6a12c79aa85e324ad3ead4df98c646bd253d"
+    },
+    "protocol.json": {
+      "bytes": 1340,
+      "mtime_ns": "1795067618969248224",
+      "sha256": "4330bbd3dcedf307d6fd0a9349257873d34677e66d5d51e9a23981b222a7c533"
+    },
+    "run.py": {
+      "bytes": 8825,
+      "mtime_ns": "1795067619026028629",
+      "sha256": "d8c2e3159b17b36646fb1f5584337958abac638439190d57559e1d0440ec3d24"
+    },
+    "source-binding.json": {
+      "bytes": 3878,
+      "mtime_ns": "1795067660052217343",
+      "sha256": "85ce5241867eabde42120bdf73323d501d7dcb1c6f2d0313877a3cb652711cf0"
+    },
+    "tests/test_type.py": {
+      "bytes": 2150,
+      "mtime_ns": "1795067619110283949",
+      "sha256": "7c0a7d186b5b53f409d165a63d6e61527a0590918a35c270f11672f214df8da3"
+    }
+  },
+  "freeze_sha256": "1cdf5d43d003dc8cd41cb14a6e9a6a12c79aa85e324ad3ead4df98c646bd253d",
+  "parent_files": {
+    "docs/references/model.md": {
+      "bytes": 5198,
+      "mtime_ns": "1793873073800847741",
+      "sha256": "997e2dfcdba787747ffc1b53985f9762d8b9ed6a7a390ebb7439fc158b55a91a"
+    },
+    "docs/results/2026/11-19/nist-raw-first-phases.json": {
+      "bytes": 1307,
+      "mtime_ns": "1795067502885745336",
+      "sha256": "0b8ff6e83f7578a315e6fb168076ad309ac470de18ae3a127eeaa8bfbcd963f2"
+    },
+    "docs/sources/AE-05-propulsion-durability.md": {
+      "bytes": 10980,
+      "mtime_ns": "1793871780969834250",
+      "sha256": "e03e93387229a3e118fa4547cc5772a13d779fc0204f27cba5802d898ec4f346"
+    },
+    "successors/nist-fatigue-tail-v1/acquisition.json": {
+      "bytes": 756,
+      "mtime_ns": "1795017735860378136",
+      "sha256": "323a530e587b18badaee0a65c9f2bc8b7aaf62d2e6e33074c57ef249b7e37661"
+    },
+    "successors/nist-fatigue-tail-v1/freeze.json": {
+      "bytes": 1252,
+      "mtime_ns": "1795018314243174092",
+      "sha256": "05ce8b858ac511b5fa4909a119ccd140270aa8302638c469fc383819bfdc0693"
+    },
+    "successors/nist-fatigue-tail-v1/results/independent.json": {
+      "bytes": 839,
+      "mtime_ns": "1795018316610544022",
+      "sha256": "82f34855cb111da8fcd1b133b043b728aa235f3a434f5341004248a4249ffb3a"
+    },
+    "successors/nist-fatigue-tail-v1/results/study.json": {
+      "bytes": 35208,
+      "mtime_ns": "1795018315215449349",
+      "sha256": "6b6c95672c5ab6f771467f79a569a9576bb6acbad07511993d5db9d4e947289e"
+    },
+    "successors/nist-fatigue-tail-v1/source-audit.json": {
+      "bytes": 1684,
+      "mtime_ns": "1795018266928438571",
+      "sha256": "f16e7f2f7b59a8fdddfdbd81d5d475eb7653b6ba3381f74fc56a5c6f9a2f8efe"
+    },
+    "successors/nist-fatigue-tail-v1/source-card.json": {
+      "bytes": 2036,
+      "mtime_ns": "1795018064528842691",
+      "sha256": "d48581a8d424f532d2594f847ff5286c947b4877a4c7b6af70c9571785f3fb29"
+    },
+    "successors/nist-fatigue-tail-v1/sources/nist-background-table.txt": {
+      "bytes": 491,
+      "mtime_ns": "1795017824089105165",
+      "sha256": "94cede91eadc83194efbd74e55f8350f74055c5adc3ddea5d24f25e08a7d8b5c"
+    },
+    "successors/nist-raw-reconciliation-v1/README.md": {
+      "bytes": 2270,
+      "mtime_ns": "1795067413350190484",
+      "sha256": "4676f3ad8e502675ad78a93038f68e70eb61edb089ad5bd67f6e23addf81bb47"
+    },
+    "successors/nist-raw-reconciliation-v1/audit.py": {
+      "bytes": 8858,
+      "mtime_ns": "1795067315415585215",
+      "sha256": "b300bf47eb1b0af68d03fe162d9534b1d708c71416435d566705f8e4ac60e8ad"
+    },
+    "successors/nist-raw-reconciliation-v1/freeze.json": {
+      "bytes": 1311,
+      "mtime_ns": "1795067414085743785",
+      "sha256": "56af2cfc444389105a76a56e6d5ed774d57b8334310dd2a0d87d25e32d23b8e6"
+    },
+    "successors/nist-raw-reconciliation-v1/protocol.json": {
+      "bytes": 3629,
+      "mtime_ns": "1795067206916505493",
+      "sha256": "86357ff44defcb915cbab35825ead67967d4a2d0c577ea1c1481ba085c16df21"
+    },
+    "successors/nist-raw-reconciliation-v1/raw/background.body": {
+      "bytes": 8418,
+      "mtime_ns": "1795067452495651362",
+      "sha256": "35517dfbc9591eefe667af440b8eff246893ac81c7eb10134a568c6fd793bd93"
+    },
+    "successors/nist-raw-reconciliation-v1/raw/data.failed-body": {
+      "bytes": 1378,
+      "mtime_ns": "1795067438229999857",
+      "sha256": "7814c533818517d8b824c56213abac2b4076786a13a66d85a8481a32bbccf127"
+    },
+    "successors/nist-raw-reconciliation-v1/reconcile.py": {
+      "bytes": 5355,
+      "mtime_ns": "1795067206945042230",
+      "sha256": "74905f94c20c69fdc07bf8c03b0a329c9defd65e273efca0064938e1ddf34ab7"
+    },
+    "successors/nist-raw-reconciliation-v1/record.py": {
+      "bytes": 1557,
+      "mtime_ns": "1795067206859425598",
+      "sha256": "3d221d696aa8ca034305a011159af98a666aa6ee8d5c59b4d98f9f307ce64914"
+    },
+    "successors/nist-raw-reconciliation-v1/reference.md": {
+      "bytes": 4278,
+      "mtime_ns": "1795067413380113485",
+      "sha256": "e8bbc7a1231c189d408bfa5ceeefdf91e50264de8b44d2a65c8238d7dfdd6da0"
+    },
+    "successors/nist-raw-reconciliation-v1/requests.json": {
+      "bytes": 782,
+      "mtime_ns": "1795067206888152548",
+      "sha256": "6779591d4a2142f37da3d1957aec1e94b6b55d387951d51f40efc33951598c06"
+    },
+    "successors/nist-raw-reconciliation-v1/results/acquisition.json": {
+      "bytes": 1458,
+      "mtime_ns": "1795067452639697809",
+      "sha256": "0b2bbf6d730b9c8e40d55b407c63cf63da22c1507460ba7bb08db5daee6b944a"
+    },
+    "successors/nist-raw-reconciliation-v1/results/transfer-background.json": {
+      "bytes": 595,
+      "mtime_ns": "1795067452496018661",
+      "sha256": "fe379b3bd82139a2071b5f71da9db574adce7b37a894aff38d867350495d8946"
+    },
+    "successors/nist-raw-reconciliation-v1/results/transfer-data.json": {
+      "bytes": 607,
+      "mtime_ns": "1795067438230400406",
+      "sha256": "2d0f9962f6a71ca564f47f64af0a067b20769ddf8e4158c34e22b7468fdf99ea"
+    },
+    "successors/nist-raw-reconciliation-v1/results/transfer-plan.json": {
+      "bytes": 1110,
+      "mtime_ns": "1795067420563567326",
+      "sha256": "1848647680ebacf61294ad63afb823be218dfaf408121224430c466c6f2c0985"
+    },
+    "successors/nist-raw-reconciliation-v1/source-binding.json": {
+      "bytes": 1307,
+      "mtime_ns": "1795067414082834149",
+      "sha256": "fa84751b238f1cf88b6cb73bd8726ec9a8b182379b28ca18927da825affab0fd"
+    },
+    "successors/nist-raw-reconciliation-v1/source-review.json": {
+      "bytes": 1003,
+      "mtime_ns": "1795067413408473541",
+      "sha256": "bb8a4033e3b38a5fc13772f30b7cdea29e7835fad45353f5e4b3b275f63adf98"
+    },
+    "successors/nist-raw-reconciliation-v1/study.py": {
+      "bytes": 2794,
+      "mtime_ns": "1795067206973069454",
+      "sha256": "bc074831e14f50216ff2f935d898c379c53bef85d332129807865f0ad7247a95"
+    },
+    "successors/nist-raw-reconciliation-v1/tests/test_reconcile.py": {
+      "bytes": 6099,
+      "mtime_ns": "1795067413494909859",
+      "sha256": "c382ccc7a67e7d35261b0f4c907dd076136e06b22c9895e31a81f9efd4ab35ae"
+    },
+    "successors/nist-raw-reconciliation-v1/transfer.py": {
+      "bytes": 5111,
+      "mtime_ns": "1795067315444750386",
+      "sha256": "ae21945722ea03328151377ba0436cc571b6be99a46b703eb45d66d7b63b4dd8"
+    }
+  }
+}

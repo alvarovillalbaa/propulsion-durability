@@ -1,0 +1,9 @@
+{
+  "audited_coordinate_rows": 43640,
+  "covering_cells": 269,
+  "lower_bound_cycles": 2056,
+  "status": "PASS",
+  "study_sha256": "48f81bc1f54be9a95e75347661577e79b06f2eece79121ec6bf8a6e1ba87c2fe",
+  "verified_cases": 36,
+  "within_tolerance": 36
+}

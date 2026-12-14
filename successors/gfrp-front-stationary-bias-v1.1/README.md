@@ -1,0 +1,5 @@
+# Corrected specimen routing for the stationary distortion audit
+
+This revision preserves the [stationary-bias calculation](../gfrp-front-stationary-bias-v1/README.md) byte for byte except for the study and freeze markers. The first independent audit stopped before numerical checks because its archive reader was given the general benchmark roster. The corrected driver passes the DEM_03 and DEM_04 history roster used by the calculation. The first capture and its audit disposition remain in the original version. [First audit disposition](../gfrp-front-stationary-bias-v1/results/audit-disposition.json)
+
+The source geometries, linear programs, pinned endpoints, per-frame error interpretation and certified claims are those of the original method. The replay verifies the numerical identity between both versions, while the independent audit checks the correctly selected source rows and the exact certificates. [Findings](../../docs/results/2026/12-04/gfrp-front-stationary-bias-findings.md) · [Verification](../../docs/results/2026/12-04/gfrp-front-stationary-bias-verification.json)

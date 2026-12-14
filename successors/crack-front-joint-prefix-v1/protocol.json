@@ -1,0 +1,11 @@
+{
+  "version": "ae05/crack-front-joint-prefix/1.0.0",
+  "pair_receipt_sha256": "fcba2d8297d9121c2d16e35ffbda0f865073be65afd1306b54819b1f9c700f4c",
+  "linear_drift_mm_per_transition": ["-5/2", "-5/4", "-1/2", "0", "1/2", "5/4", "5/2"],
+  "cohort": "DEM_02 at 50 N m, eight nominal checkpoints, the same three-probe fit and seven retreat allowances as the paired export.",
+  "translations": "For each fixed drift d, use one continuous initial shift u. Image i is shifted by u+i*d and every image stays in the archived camera box. Retain empty placement intervals. The drift grid is a catalogue of conditional hypotheses.",
+  "geometry": "Remove the common directional tilt and add i*r to image i at retreat allowance r. Use the slope plus diameter bound between distinct transverse coordinates and zero distance at coincidence. Propagate lower cones forward and upper cones backward in time. If any ordered observation bands conflict, retain the conflicting observations' issue and probe indices and exact excess.",
+  "comparison": "At each observed issue use only its prefix. Under the same initial-shift support, compare exact endpoint bounds to exact joint bounds on projected area change. For a feasible prefix integrate the positive difference between the latest propagated lower and earliest propagated upper for the minimum. Integrate the last upper minus the initial lower for the maximum. Optimize each integral over the entire continuous shift interval, then remove the lifted retreat contribution. Compare zero drift with the old shared pair hull and all nonzero drift rows with the encompassing bounded-drift pair hull. The nominal archive-area coverage check applies at zero drift only.",
+  "interchange": "Export research-only intervals and exact shift witnesses, per-case conflicts and units. Retain raw observations and reference areas in the producer.",
+  "limits": "A fixed-rate drift catalogue and one projected optical span. No calibration, general variable-drift bound, mechanical fitness finding, between-observation claim or operational decision."
+}

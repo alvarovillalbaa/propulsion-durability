@@ -1,0 +1,40 @@
+{
+  "study": "ae05/crack-front-cadence/1.0.0",
+  "status": "PASS",
+  "artifacts_sha256": {
+    "successors/crack-front-cadence-v1/freeze.json": "6c1438433eafea54c373391f44cc917338026530ec18906be63da028aef89e92",
+    "successors/crack-front-cadence-v1/results/first-attempt.json": "e7d26c6d131f4ecccc8969dc63500733eb787aedb635fb45de6952197ac849e2",
+    "successors/crack-front-cadence-v1/results/study.json": "9890ecbca8730b9219daf7b3001269eb6b750090206cad056a5491aa9db20ab0",
+    "successors/crack-front-sparse-forecast-v1/freeze.json": "9e9e103787d7e977af54715cd5b8ea8424ffe90c280927439072ed8dacd60465",
+    "successors/crack-front-sparse-forecast-v1/results/study.json": "15acd2a674a37332cfa2e869c6793f7a9d911d00c7fc2452b5a0c1329d3dbc4f"
+  },
+  "checks": {
+    "coordinate_rows_decoded_twice": 43640,
+    "forecast_roles": 36,
+    "exact_one_step_reconciliations": 14,
+    "exact_profile_area_segments_checked": 511012,
+    "independent_robust_branch_integrals": 2720,
+    "matched_query_age_comparisons": 10,
+    "independent_float_profile_scores": 72,
+    "independent_shared_probe_corners": 288,
+    "independent_matched_age_corner_pairs": 640,
+    "age_effect_changes_sign_at_some_corners": 4,
+    "independent_float_audit_absolute_tolerance_mm": 5e-10,
+    "focused_unit_tests": 3,
+    "native_unit_tests": 17,
+    "native_replays_and_analysis": ["pilot", "main", "policy v2"],
+    "native_decimal_intervals": 100467,
+    "native_fnd01_existing_environment": {"envelopes": 15, "linked_bundle": "PASS", "tamper_rejections": 3},
+    "native_head_gitless_source_export": "PASS"
+  },
+  "isolated_successor_replay": {
+    "files": 53,
+    "bytes": 1872641,
+    "capture_python": "3.12",
+    "replay_python": "3.11",
+    "denied_python_socket_and_dns_probes": 2,
+    "byte_identical_scientific_result": true,
+    "refusals": ["wrong freeze pin", "repeat capture", "changed sparse predecessor result", "changed first attempt", "changed publisher coordinates"]
+  },
+  "scope": "Matched optical queries on the same two GFRP repeat specimens and modeled axial readout error. The archived queries have different elapsed cycle intervals. Real inspection timing, calibrated probes, independent material transfer and operating limits remain unverified."
+}

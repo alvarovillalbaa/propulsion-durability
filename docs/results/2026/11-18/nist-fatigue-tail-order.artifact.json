@@ -1,0 +1,31 @@
+{
+  "artifact_id": "AE-05:nist-fatigue-tail:order:ea2d899fe6e4c2bf4b172f9af2f23492c92794d0978b7b11fe608a5b29ca24fc",
+  "artifact_type": "HypotheticalOrderStatisticSupport",
+  "evidence_class": "derived",
+  "limitations": [
+    "101 source entries are a normalized factual transcription of public NIST curation,not authenticated raw HTTP/specimen records.",
+    "Physical unit IDs,stress ratio,rounding,sampling/censoring and transfer are unverified;no causal training/evaluation or qualified fatigue curve.",
+    "Fits and hypothetical IID order-statistic calculations establish no physical tail calibration,component life,maintenance interval or operating authority."
+  ],
+  "payload_path": "docs/results/2026/11-18/nist-fatigue-order-support.csv",
+  "payload_schema": "ae05/nist-fatigue-tail/1.0.0",
+  "payload_sha256": "ea2d899fe6e4c2bf4b172f9af2f23492c92794d0978b7b11fe608a5b29ca24fc",
+  "producer_version": "ae05/nist-fatigue-tail/1.0.0",
+  "project_id": "AE-05",
+  "provenance": {
+    "created_at": "2026-11-18T16:18:21.706421Z",
+    "parent_artifact_ids": [],
+    "producer_revision": "0d177538b7027904483652828a24673a4a2aed21",
+    "source_refs": [
+      "https://itl.nist.gov/div898/handbook/eda/section4/eda4291.htm",
+      "successors/nist-fatigue-tail-v1/freeze.json SHA256 05ce8b858ac511b5fa4909a119ccd140270aa8302638c469fc383819bfdc0693",
+      "successors/nist-fatigue-tail-v1/source-card.json SHA256 d48581a8d424f532d2594f847ff5286c947b4877a4c7b6af70c9571785f3fb29"
+    ]
+  },
+  "schema_version": "0.1.0",
+  "units": {
+    "life": "cycles",
+    "maximum_stress": "Pa",
+    "probability": "1"
+  }
+}

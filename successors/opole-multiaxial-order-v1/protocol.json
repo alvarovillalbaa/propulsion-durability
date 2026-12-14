@@ -1,0 +1,17 @@
+{
+  "study": "ae05/opole-multiaxial-order/1.0.0",
+  "source_doi": "10.17632/spcvbphfdn.2",
+  "source_url": "https://data.mendeley.com/datasets/spcvbphfdn/2",
+  "metadata_url": "https://data.mendeley.com/public-api/datasets/spcvbphfdn/files?folder_id=root&version=2",
+  "source_file": "FatigueDataS355_7075T651.xlsx",
+  "publisher_sha256": "d582aca0ec357b5be26274f70aa81a8f04dae99cb279d96fd8a3c1532bf33b4b",
+  "publisher_bytes": 26441,
+  "source_license": "CC BY 4.0",
+  "sheets": {"S355": {"records": 145, "runouts": 5}, "7075-T651": {"records": 155, "runouts": 9}},
+  "axial_zero_band_MPa": "0.01",
+  "cohorts": ["all", "bending", "torsion", "combined"],
+  "orderings": ["von_mises_amplitudes", "component_amplitudes", "axial_mean", "shear_mean", "both_means"],
+  "fixed_discrepancy_factors": [2, 3],
+  "question": "How close can any fatigue-life curve respecting the indicated load order come to the experimental cycles, including right-censoring, and how many records conflict with each fixed factor?",
+  "source_exposure": "Workbook structure, counts, near-zero axial stress residues and experimental definitions were inspected before registration. No independent holdout is implied."
+}

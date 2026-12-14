@@ -1,0 +1,5 @@
+R_exact,corner_fraction_rows,corner_rows_with_at_least_90_percent_at_0_1mm,maximum_fraction_exact,minimum_fraction_exact,reported_rows,minimum_fraction_percent_lower_out6,maximum_fraction_percent_upper_out6
+1/2,6,1,48025/48463,1745/2278,10,76.602282,99.096218
+0,7,2,53694/54239,306/451,12,67.849223,98.995188
+-1/2,10,3,110400/116377,15/41,12,36.585365,94.864106
+-1,8,1,234300/248129,100/313,9,31.948881,94.426690

@@ -1,0 +1,36 @@
+{
+  "status": "PASS",
+  "version": "ae05/crack-front-probes/1.0.0",
+  "dataset_doi": "10.17632/vbs8kbv9wt.2",
+  "parent_freeze_sha256": "e19e410aa3163df333b3cfe05c2d859da1113412e87bb4d28617311884ee7b83",
+  "freeze_sha256": "d39faae5e36daf22ddc6d3bc11b2dccff2a2c6aa873e00507c0940c3d1021173",
+  "first_attempt_sha256": "0c6bace613959ce606b8440d1b6c076596ae9161b3133a68fd5185be2cec7679",
+  "study_sha256": "5586198ea2a7f858fe51af7eabcfad54b9950fc58cc751966e1ddb324ac90b91",
+  "scientific_checks": {
+    "publisher_coordinate_files": 24,
+    "source_rows_reread_independently": 43640,
+    "candidate_interpolations_rechecked": 792,
+    "schedules_held_out_as_groups": 2,
+    "layout_certificates": 6,
+    "eligible_layout_evaluations_rechecked_by_coverage": 17856,
+    "strictly_better_layouts_at_reported_certificates": 0,
+    "focused_checks": ["minimax ties", "false optimum rejected", "single site score"]
+  },
+  "successor_byte_identical_replays": ["Python 3.11", "Python 3.12 socket-and-DNS-denied gitless export"],
+  "source_export": {
+    "status": "PASS",
+    "files": 39,
+    "bytes": 1596057,
+    "denied_socket_and_DNS_probes": 2
+  },
+  "native_checks": {
+    "unit_tests": 17,
+    "replayed_stages": ["pilot", "main", "policy v2"],
+    "analysis_reproduced": ["pilot", "main", "policy v2"],
+    "verified_decimal_intervals": 100467,
+    "gitless_source_export": "PASS",
+    "fnd01_existing_environment": {"envelopes": 15, "linked_bundle": "PASS", "tamper_rejections": 3},
+    "git_diff_check": "PASS"
+  },
+  "evidence_scope": "Grouped retrospective transfer on previously analyzed optical checkpoints with ideal measurements. Optimum over the declared site grid and objective. New specimens, physical placements and metrology remain unverified."
+}

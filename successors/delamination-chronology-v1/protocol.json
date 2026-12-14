@@ -1,0 +1,33 @@
+{
+  "version": "ae05/delamination-chronology/1.0.0",
+  "question": "How do persistence and reset/carry trailing slopes compare when a future coordinate target can cross reported loading transitions,without conditioning on future block persistence?",
+  "registration": "Local freeze before the complete new whole-record target/score matrix. Same exposed16777rows/two source repetitions/46blocks. Window,horizon and score grid unchanged from parent;no training search,new specimen,protected holdout,external preregistration or novelty-priority claim.",
+  "window_cycles": 2000,
+  "future_horizon_cycles": 2000,
+  "minimum_fit_points": 3,
+  "score_grid_denominator": 1000000000000,
+  "authored_continuation_rates_mm_per_cycle": ["1/10000","1/1000"],
+  "source": "Reuse both exact publisher-hashed text bodies and README in delamination-block-v1,with original acquisition/file/license checks. No new download,raw-image review,full-paper access or source-body copy.",
+  "observation": "Only current observed N,block identifier and signed coordinate at1e-4mm representation reach either streaming observer. No future load schedule,target,source derivative,VA/CA ratio,event label or generator truth is an input.",
+  "arms": ["PERSISTENCE","RESET_RATE","CARRY_RATE"],
+  "windows": "RESET_RATE is the exact pinned parent observer. CARRY_RATE uses the same pinned observer with a constant internal regression epoch,so its2000cycle window spans source block changes. This does not change source block metadata or reset physical N/a. Minimum3distinct observations;undefined/negative rates retained. Both anchor the forecast at current reported a.",
+  "target": "After the observation pass,select the first row in the same source record with Nj>=Ni+2000,regardless of intervening block labels. No cross-file target,interpolation or cap on actual gap. Source end before the horizon is unavailable observation,not failure/censoring. Target relation and reported transition counts are evaluation-only labels.",
+  "scores": "For each record and anchor block,retain all3pair comparisons,ALL_TARGETS/SAME_SEGMENT/CROSSES_SEGMENT and ALL_ESTIMATED/RATE_WINDOWS_MATURE strata. Each pair uses identical eligible anchor/target rows. Mature requires every non-persistence arm in that pair to have elapsed2000cycles in its own regression epoch. Empty groups remain NO_MATCHED_TARGETS. Source rows and negative coordinates/rates/predictions are never filtered.",
+  "arithmetic": "Reuse the pinned parent integer/Fraction OLS APIs and Score accumulator. Bound each signed/absolute/squared row error and paired absolute-error gap on the existing1e-12grid before integer summation. These are computational enclosures,not confidence/metrology intervals. Shared primitives and written estimand are explicit;no independent arithmetic library or formal proof checker.",
+  "parent_parity": "Every reset support/rate and restricted target must match the old16777row tape. For each record and every anchor block,the SAME_SEGMENT reset/persistence score objects must match old common-causal ALL and MATURE results exactly. Old outcomes remain immutable;this is a successor question,not a correction of the old conditional benchmark.",
+  "isolation": "Reuse all136old prefix cutoffs and8declared future/unused-metadata mutations,checking both new observer states/rates. A separate batch prefix-moment/bisect audit reconstructs every support,target and slope,using pinned independent parent parser/Cramer APIs. No primary observer imports in the audit.",
+  "authored_information_limit": "Two positive postcutoff linear continuations share one observed prefix but differ at2000cycles. Any identical-prefix point prediction has worst absolute error at least half their target separation. The chosen rates are invented controls;this is not an actual-material lower error bound or uncertainty distribution.",
+  "unit_roles": {"cycles":"cycle","coordinate":"mm","growth_rate":"mm/cycle","normalized_G":"1","squared_error":"mm2"},
+  "limits": [
+    "Same exposed reported glass/epoxy mode-I image-derived coordinates from two repetitions;not16777independent specimens,new measurements or authenticated specimen serials.",
+    "New targets remove the old future-block-persistence scoring condition. Future transition/target labels remain retrospective evaluation metadata,never online inputs;no physical future load schedule is supplied.",
+    "Carry/reset are descriptive coordinate extrapolators,not material laws. Negative/decreasing reported coordinates and rates remain,without physical-healing interpretations.",
+    "Gmax/Gc omits minimum load,R-ratio,absolute Gc and complete load histories. Physical switching cycles,geometry/image/clock calibration,full article/raw images,failure events and prospective metrology remain unreviewed.",
+    "The mathematical indistinguishable-prefix control supplies no measured error floor,physical load response,calibrated confidence or lifetime bound.",
+    "Shared hash-pinned inherited parsers,OLS/Cramer APIs,Score/Fraction primitives and source records are explicit;separate window/target controllers do not constitute formal verification or independent physical validation.",
+    "No native predictor,metal crack,blade,motor,inspection,hardware,publication or operating authority. All old scientific outcomes,failed source access and negative native results remain unchanged. No new acquisition,installation or recovered-laptop merge;source export/fresh installation storage-gated."
+  ],
+  "maximum_canonical_tape_bytes": 8388608,
+  "maximum_new_evidence_bytes": 16777216,
+  "failure_policy": "Exclusive first outcomes/tape;retain every row,missing estimate/target,empty group,negative result and source label. Postcapture scientific changes require a successor/deviation."
+}

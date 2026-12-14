@@ -1,0 +1,108 @@
+{
+  "study": "ae05/crack-front-lateral-speed/1.0.0",
+  "status": "PASS",
+  "freeze_sha256": "515e31007d6feea1d649fc4625b9ebe5d969e4b88d13dfa7c27d7d7a5402dc8b",
+  "source": {
+    "dataset": "https://data.mendeley.com/datasets/vbs8kbv9wt/2",
+    "doi": "10.17632/vbs8kbv9wt.2",
+    "specimen": "DEM_02, nominal 50 N m",
+    "parent_receipt": "docs/results/2026/11-27/crack-front-monotone-lateral-verification.json",
+    "parent_receipt_sha256": "ce1b0cffc7d3c84f6b45dc692ff683111294e33a3e62b95094f00c4f602ae081"
+  },
+  "primary": {
+    "minimum_total_variation_enclosure_mm": [
+      "1006060941/536870912",
+      "2012121883/1073741824"
+    ],
+    "minimum_peak_rate_enclosure_mm_per_100_cycles": [
+      "1006060941/1342177280",
+      "2012121883/2684354560"
+    ],
+    "certified_travel_width_exact_mm": "1/1073741824",
+    "certified_rate_width_exact_mm_per_100_cycles": "1/2684354560",
+    "forced_advance_cycles": [
+      452,
+      682
+    ],
+    "forced_advance_floor_mm2": "1141856039715809590029176723/400000000000000000000000000",
+    "critical_pair_cycles": [
+      682,
+      932
+    ],
+    "full_shift_box_mm": [
+      -5,
+      5
+    ],
+    "inherited_travel_budgets_with_same_bounds_mm": [
+      2,
+      10
+    ],
+    "both_bounds_cover_arbitrary_direction_changes": true,
+    "one_path_attains_both_upper_bounds": true,
+    "constant_bow_contribution_mm2": "0"
+  },
+  "checks": {
+    "archived_profiles": 8,
+    "literal_coordinate_rows": 14592,
+    "pair_direction_domains_independently_checked": 6,
+    "literal_witness_contrasts": 8,
+    "focused_tests_per_runtime": 4,
+    "focused_runtimes": [
+      "3.11.16",
+      "3.12.14"
+    ],
+    "capture_runtime": "3.12.14",
+    "isolated_stage": {
+      "audit_runtime": "3.12.14",
+      "byte_identical_replay": true,
+      "denial_probes": [
+        "socket creation",
+        "DNS",
+        "original workspace read",
+        "file write",
+        "directory creation"
+      ],
+      "duplicated_payload_bytes": 0,
+      "file_count": 167,
+      "gitless": true,
+      "independent_audit": true,
+      "logical_bytes": 5425444,
+      "method": "Same-volume hard links under a write-denying Python audit hook",
+      "replay_runtime": "3.11.16",
+      "source_and_staged_sha256_verified": true,
+      "status": "PASS",
+      "tamper_refusals": [
+        "wrong freeze pin",
+        "wrong study pin",
+        "false directional coverage",
+        "false excluded pair extremum",
+        "impossible full-path shift",
+        "inflated reported rate"
+      ]
+    },
+    "native_unit_tests": 17,
+    "native_forecast_replay": {
+      "pilot": 840,
+      "main": 5040
+    },
+    "native_policy_v2_replay": 1296,
+    "native_decimal_intervals": 100467,
+    "native_analysis_and_contract_exports_reproduced": true,
+    "native_fnd01_envelopes": 15,
+    "native_fnd01_linked_bundle": "PASS",
+    "native_fnd01_tamper_refusals": 3,
+    "storage_guard_free_GiB_rounded": 2.5,
+    "storage_guard_reserve_GiB": 30,
+    "fresh_installation": false,
+    "git_diff_check": "PASS"
+  },
+  "files_sha256": {
+    "successors/crack-front-lateral-speed-v1/freeze.json": "515e31007d6feea1d649fc4625b9ebe5d969e4b88d13dfa7c27d7d7a5402dc8b",
+    "successors/crack-front-lateral-speed-v1/results/first-attempt.json": "1bcfc650460f83f4bad96dfcefad624251c1ef64180ed97fc225644c73ef5160",
+    "successors/crack-front-lateral-speed-v1/results/study.json": "185d76f8441bac224d0746db0b8098be3b5e3173531cd5ff13cc8e9edd9c81a1",
+    "successors/crack-front-lateral-speed-v1/results/audit.json": "d3ab1bbffc4b7b19c10c8117d2a20feea4ea85ddbbbcdf420c3724b6cd461a78",
+    "successors/crack-front-lateral-speed-v1/results/export-manifest.json": "413081c28918dad8f0533922667849c2377564ec2205c946b7863b98a88f38e6",
+    "docs/results/2026/11-27/crack-front-lateral-speed-findings.md": "433ee1b909e01b329abed1d3126d843f6e7259434e0e496a0ce76609e6a3b4be"
+  },
+  "evidence_boundary": "The calculated bounds concern the registration model for eight already studied wind-energy GFRP images. Actual camera displacement, crack kinetics and independent-specimen transfer require additional measurements."
+}

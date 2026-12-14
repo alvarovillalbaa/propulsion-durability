@@ -1,0 +1,19 @@
+{
+  "study": "ae05/gfrp-front-retiming/1.0.0",
+  "affine_history_receipt_sha256": "26749ff6124a43a3eabecb1f4f604ca7d721685ec9783439db27e6920609ac5b",
+  "kernel_sha256": {
+    "successors/continuous-growth-v1/model.py": "e5d917aea858c1610bbc94544e80a198c1408a400f045d97738e14c0fd471a7f",
+    "successors/continuous-growth-v1/simplex.py": "be2bd8b8f4a28b078ef3341135692d5e887b698cc0a6b8089d8d3a2de5a576e8",
+    "successors/continuous-growth-v1/record.py": "c9c85bceefc7884944e50982d2132151838b847efc6f466fe3cec8d6e1342427",
+    "successors/rate-sharing-v1/linear.py": "d57caa9d626a4f9d050e647ea73c9f9ffbfb26f169e13a686dc0aab3100f429b"
+  },
+  "directions": [["DEM_03", "DEM_04"], ["DEM_04", "DEM_03"]],
+  "target_time_rule": "Interpolate axial position at a common transverse coordinate linearly between consecutive checkpoints of the counterpart in the same load phase. Each source checkpoint chooses one time, axial translation and tilt; no interval straddles the load switch.",
+  "ordered_time_minimum_gap_cycles": 1,
+  "tilt_origin_mm": 75,
+  "tilt_report_baseline_mm": 25,
+  "max_constraint_updates": 48,
+  "max_pivots": 2000,
+  "proposal_settings": [["float", "1e-10", false], ["decimal", "1e-40", false], ["decimal", "1e-40", true]],
+  "lineage": "Floating-point reconnaissance on the whole archived grid indicated directional asymmetry and motivated an ordered time witness. Frozen calculations use exact rational primal and dual acceptance."
+}

@@ -1,0 +1,34 @@
+{
+  "status": "PASS",
+  "version": "ae05/benchmark-crack-front/1.0.0",
+  "dataset_doi": "10.17632/vbs8kbv9wt.2",
+  "licence": "CC BY 4.0",
+  "acquisition_sha256": "903ad5b452416f24cde7fe3603e959f68ea7af9dad8aa826b1885221cacb4bcf",
+  "source_bodies": 24,
+  "source_body_bytes": 1516106,
+  "source_publisher_sha256_matches": 24,
+  "freeze_sha256": "e19e410aa3163df333b3cfe05c2d859da1113412e87bb4d28617311884ee7b83",
+  "study_sha256": "8fe423eca49ebf43fb95fcc463b88c257fe89bd2913d76d3956ff7b2c1883b3b",
+  "counts": {
+    "snapshots": 24,
+    "source_rows": 43640,
+    "source_rows_inside_span": 42618,
+    "comparison_cases": 37,
+    "integrated_and_rechecked_error_pieces": 262648
+  },
+  "byte_identical_replays": ["Python 3.11", "Python 3.12.14"],
+  "gitless_offline_successor": {
+    "status": "PASS",
+    "files": 39,
+    "bytes": 1616334,
+    "denied_socket_and_DNS_probes": 2,
+    "study_sha256": "8fe423eca49ebf43fb95fcc463b88c257fe89bd2913d76d3956ff7b2c1883b3b"
+  },
+  "native_commands_passed": 11,
+  "native_unit_tests_passed": 17,
+  "focused_unit_tests_passed": 4,
+  "native_decimal_replay_intervals": 100467,
+  "fnd01": {"envelopes": 15, "linked_bundle": "PASS", "tamper_rejections": 3},
+  "git_diff_check": "PASS",
+  "evidence_scope": "Processed measured fronts across a common camera span at 24 discrete checkpoints. Reconstructed spatial shape conditional on the detected target center. Measurement error and between-checkpoint growth remain open."
+}

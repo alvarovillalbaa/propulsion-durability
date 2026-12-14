@@ -1,0 +1,9 @@
+{
+  "study": "ae05/opole-separate-mean-weights/1.0.0",
+  "cross_material_receipt_sha256": "43e583d8a71a870be184862e43501db34f38cb3f53cc1ddf4684caa7872483e7",
+  "weights": "Two coefficients in the closed unit square. Add each weight times its own mean stress to the corresponding cyclic stress amplitude.",
+  "fit": "Minimize exactly the worst squared life discrepancy using the recipient training programmes and their original axial near-zero rule. Preserve training runouts as lower bounds. Keep the archived common coefficient on both axes whenever it attains the new optimum. Otherwise split the axial domain at adverse rectangle edges and choose the midpoint of the feasible rectangle with largest area, breaking ties by the sum of widths and then the lowest axial and shear lower edges.",
+  "primary": "Compare training factor, withheld life coverage, two-sided support, paired multiplicative interval widths, and runout compatibility against the archived common-weight result on the same 23 whole-programme holdouts.",
+  "controls": "Verify the common-weight forecasts and recompute each new fit from a literal worksheet parse and an independent two-dimensional coverage calculation. Verify all boundaries and singleton knots using rational arithmetic.",
+  "scope": "Retrospective in-phase bending and torsion tests on S355 and 7075-T651 at the archive's 20-percent stiffness-loss endpoint. These coordinate weights are not installed component life parameters."
+}

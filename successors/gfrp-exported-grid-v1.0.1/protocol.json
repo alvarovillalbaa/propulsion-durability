@@ -1,0 +1,6 @@
+{
+  "study": "ae05/gfrp-exported-grid/1.0.1",
+  "original_freeze_sha256": "a7924c7793ce4f352565d1faffd6f54cad4477301a67a3cadf32d6e180145f07",
+  "original_study_sha256": "a7dac68284b32cf8cd144132bebd5a9dc8819c1dfd36f2c381ed8c272b408315",
+  "deviation": "Close the parenthesis in the independent witness audit. Replay the frozen calculation and run the corrected independent audit on its original evidence."
+}

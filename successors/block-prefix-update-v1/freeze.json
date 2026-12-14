@@ -1,0 +1,13 @@
+{
+  "before_first_calculation": true,
+  "files_sha256": {
+    "README.md": "389d63e4c749952e723eddfad9d911b47e9670b251b756df5849cdf31f360662",
+    "independent.py": "9e684301affb0d523593e00afa3baed2922445befdc6360d153b22c10f66cf69",
+    "model.py": "0d37730fef02e4928caa8ae7f6ae227341ad1dacbb9be79feb5bf59e23fe269a",
+    "protocol.json": "acf65499d168d78241be5744e63ef028ef636acfa42614ca529a5af1d024696d",
+    "run.py": "186d4315ba1829be3a1167776dd749e6e34d5bfca1b2a1903b6ff6fc1e3ebe82",
+    "tests/test_update.py": "901728ec003ef6ca5fe591068dd84f456e3d97e1a2f314dcb1bf2ad71cefd600"
+  },
+  "recorded_at": "2026-11-25T05:12:53.837983+00:00",
+  "version": "ae05/block-prefix-update/1.0.0"
+}

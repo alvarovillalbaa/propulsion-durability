@@ -1,0 +1,13 @@
+{
+  "before_first_calculation": true,
+  "files_sha256": {
+    "README.md": "32ebf24ee5cf8d6232a3fb35fb38cbf3b7a650d38a7bbbc23619a74d22582f9f",
+    "fit.py": "6dea5b4f23df963ff2317b8226abf345b9013bc1478f9271dadbb53e00713d34",
+    "independent.py": "9f1b2434aa4fae9462c3bacd62a47ce542a068df2c18060351b1b05022b20312",
+    "protocol.json": "97687287aa59dd9b3ea8bb4a3a2dd40d89414a555d5ba8a25cfa07d1e5488747",
+    "run.py": "a0bdb79ad40bfae736a8f984087e55efc9eec09d16ace57e4acbd037449aa474",
+    "tests/test_fit.py": "4f3106178639770f3ee9bd0ce0ea9f01ac0356ced39d686f27143012695801a4"
+  },
+  "recorded_at": "2026-11-25T06:40:48.822885+00:00",
+  "version": "ae05/block-load-memory/1.0.0"
+}

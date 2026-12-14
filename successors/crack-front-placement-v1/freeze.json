@@ -1,0 +1,10 @@
+{
+  "before_first_offset_calculation": true,
+  "files_sha256": {
+    "README.md": "64d3c2fd1eb5157cd20d17b2539dc649a9dfe9572f51e2f056cb719a0730172b",
+    "offsets.py": "ed9f59f67026f1cf72b4edcb6fb826cfdddb98c14fd9d684602348df7dd93758",
+    "protocol.json": "5aecb50a5204032376b7a8501fbff6a86b9462b80822ed8e1a66d290d4ccc67d",
+    "run.py": "a5ff61436aa8d1139fa34cb9b0c5b0dd03983268f3fdecd8d6cba6f1daaf53c6"
+  },
+  "version": "ae05/crack-front-placement/1.0.0"
+}

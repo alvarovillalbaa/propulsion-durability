@@ -1,0 +1,9 @@
+{
+  "before_first_layout_optimization": true,
+  "files_sha256": {
+    "README.md": "023d9de005e62ba883fed02f5008815ffe9409a5ef779b813042dd853c344025",
+    "protocol.json": "e0b556473d43a7a54e24dc9e6648b12db3966a3fa37ddaa902be64fea2aeedcf",
+    "run.py": "8678a79528f6ca9927cdd6fa7085eb658d2a3b63e0e3faddb9b392e72ed4bac8"
+  },
+  "version": "ae05/crack-front-probes/1.0.0"
+}

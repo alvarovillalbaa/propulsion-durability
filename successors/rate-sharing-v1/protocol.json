@@ -1,0 +1,31 @@
+{
+  "version": "ae05/rate-sharing/1.0.0",
+  "margins": ["0", "1/100", "1/10", "1/4", "1/2"],
+  "source_rows": 16777,
+  "observed_blocks": 46,
+  "planned_slots": 52,
+  "common_load_levels": 8,
+  "units": {"coordinate_allowance": "mm", "rate_gap": "mm/(1000 cycle)", "reported_clock": "cycle", "switch_margin": "1"},
+  "basis_attempts": [
+    ["float", "1e-10", false],
+    ["float", "1e-11", false],
+    ["float", "1e-9", false],
+    ["float", "1e-12", true],
+    ["float", "1e-10", true],
+    ["decimal", "1e-35", false]
+  ],
+  "max_pivots": 6000,
+  "max_support_queries_per_margin": 63,
+  "max_constraints": 2100,
+  "max_variables": 65,
+  "method": "Reuse both parent endpoint optima. Minimize maximum cross-record rate gap on the unconstrained optimum face. Recursively test the chords with exact weighted-sum duals and certify the constant tail. Capture each proposed basis before exact verification.",
+  "limits": [
+    "Two exposed records and eight matching nominal load levels. Signed coordinate readings, censored stops and six absent planned blocks retain their original semantics.",
+    "Within each record the fitted rates are nonnegative and ordered by nominal load. Every switch lies in its own margin-trimmed reported gap.",
+    "Each fixed margin has a complete rate-gap frontier. Interpolating across margins or calibrating measured switch times is outside scope.",
+    "Rate gaps are mathematical allowances in this retrospective class. No physical rate difference, fatigue law, failure time, metrology bound or operating authority is inferred."
+  ],
+  "physical_validation": false,
+  "new_measurements": 0,
+  "operating_authority": "none"
+}

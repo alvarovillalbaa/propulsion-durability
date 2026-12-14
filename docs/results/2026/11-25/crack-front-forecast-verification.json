@@ -1,0 +1,54 @@
+{
+  "status": "PASS",
+  "version": "ae05/crack-front-forecast/1.0.0",
+  "sources": {
+    "dataset_doi": "10.17632/vbs8kbv9wt.2",
+    "license": "CC BY 4.0",
+    "acquisition_sha256": "903ad5b452416f24cde7fe3603e959f68ea7af9dad8aa826b1885221cacb4bcf",
+    "benchmark_freeze_sha256": "e19e410aa3163df333b3cfe05c2d859da1113412e87bb4d28617311884ee7b83",
+    "benchmark_result_sha256": "8fe423eca49ebf43fb95fcc463b88c257fe89bd2913d76d3956ff7b2c1883b3b",
+    "order_freeze_sha256": "36a38942f1238eb4b90f0bdafc784cdb8eee24f8a9320396a832039e2826a10f",
+    "order_result_sha256": "7557fc00dc43969454a75ae983a7d43f4f99210ca95e33a58b139e8bc8f9ebcf",
+    "publisher_profiles_reconciled": 24,
+    "coordinate_rows_decoded_twice": 43640
+  },
+  "freeze": {
+    "path": "successors/crack-front-forecast-v1/freeze.json",
+    "sha256": "82cfc736981f5091c87aab54de8584bfebc9eeeb104610dc5a4ef5a2b3def18d"
+  },
+  "first_attempt": {
+    "path": "successors/crack-front-forecast-v1/results/first-attempt.json",
+    "sha256": "f5a37b9a2a6f9d1c6defd096e3442898a9bdb00dacd1642f88d19065f2193eda"
+  },
+  "result": {
+    "path": "successors/crack-front-forecast-v1/results/study.json",
+    "sha256": "4eb1117d1d2a318bd723b15d2e65665d860a597a312a31df14d512778ea82587",
+    "target_checkpoints_forecast": 14,
+    "scored_forecast_profiles": 82,
+    "independently_verified_error_segments": 709430,
+    "reciprocal_spatial_error_checks": 7,
+    "cutoff_and_equal_mean_checks": 14,
+    "directions_with_lower_pooled_spatial_error": 2
+  },
+  "checks": {
+    "owner_unit_tests_passed": 17,
+    "focused_unit_tests_passed": 4,
+    "workspace_unit_tests_passed": 18,
+    "owner_study_replays": ["pilot", "main", "policy v2"],
+    "owner_analysis_reproduced": ["pilot", "main", "policy v2"],
+    "owner_native_decimal_intervals_verified": 100467,
+    "owner_fnd01_existing_environment": {"envelopes": 15, "linked_bundle": "PASS", "tamper_rejections": 3},
+    "owner_gitless_head_source_export": "PASS",
+    "git_diff_check": "PASS",
+    "successor_gitless_export": {
+      "files": 45,
+      "bytes": 1744606,
+      "capture_python": "3.12",
+      "replay_python": "3.11.16",
+      "socket_and_dns_probes_denied": 2,
+      "byte_identical_result": true,
+      "wrong_external_pin_and_changed_parent_result_rejected": true
+    }
+  },
+  "scope": "Repeat-schedule GFRP wind-energy demonstrators with shared transverse registration, complete archived donor and target observations limited to the forecast prefix. Endpoint query labels come from the archive. The reciprocal comparisons share two specimens."
+}

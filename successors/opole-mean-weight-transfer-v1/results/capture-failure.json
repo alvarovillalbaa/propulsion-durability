@@ -1,0 +1,10 @@
+{
+  "status": "FAILED",
+  "phase": "serialize first evaluated result",
+  "exit_code": 1,
+  "error": "TypeError: Object of type Fraction is not JSON serializable",
+  "freeze_sha256": "315a62f688a6ffd1a2d66ebe7e23d67453e0db3434259b1c928396efbcb798b6",
+  "first_attempt_sha256": "8ff10942d50aace5a5f498474ead8072bfc693f03d43ab4fb2db2a54fed21da3",
+  "empty_result_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "detail": "The evaluation returned rational mean weights and interval endpoints. Its inherited JSON writer created the result path and raised while encoding those values. The empty file and first-attempt marker are retained. The corrected writer serializes those exact fractions as rational strings."
+}

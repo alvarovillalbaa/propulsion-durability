@@ -1,0 +1,15 @@
+{
+  "study": "ae05/crack-front-registration-threshold/1.0.0",
+  "parent_receipt_sha256": "1cf1331d40bec597236bad287b1c84c7fbb709680ba7dc94ecc3e3c4cc985e6b",
+  "primary_specimen": "DEM_02",
+  "positive_full_support_controls": ["DEM_03", "DEM_04"],
+  "lateral_upper_bracket_mm": "5/4",
+  "axial_drift_slices_mm_per_100000_cycles": ["0", "2", "16", "64", "128", "independent"],
+  "absolute_inverse_width": "1/1000",
+  "maximum_center_splits_per_probe": 512,
+  "maximum_parameter_iterations": 24,
+  "primary": "Enclose the first per-image lateral residual radius admitting a zero ordered reversal at each registered axial drift, using the same 50 N m eight-front specimen, contrast, cycle counts, absolute translation domain and equivalent axial bow cap. Separately enclose the first axial drift admitting a zero ordered reversal when the lateral residual is zero.",
+  "proof": "An excluded endpoint must cover the entire unknown shared center domain with relaxed interval cells that exclude every valley pivot by a positive cycle at zero rate. The feasible endpoint must retain one center, measured-contrast shift brackets, signed bow and corrected contrast values. Use monotonicity and retain open brackets when a resource limit prevents target-width proof. Exact zero is permitted only with a witness.",
+  "controls": "The parent provides an upper radius bracket and an independent-bow witness at zero radius. Its realized signed bow differences bound the finite drift search. Retain the parent full-support positives for both 40 N m comparisons as exclusions throughout all subdomains.",
+  "scope": "Post-outcome inverse reanalysis of the archived geometry. Slice spacing and numerical width are authored; the numbers are conditional identification thresholds in the registration model, not actual instrumental error or measured crack kinetics."
+}

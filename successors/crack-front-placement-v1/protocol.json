@@ -1,0 +1,13 @@
+{
+  "version": "ae05/crack-front-placement/1.0.0",
+  "parent": "crack-front-probes-v1",
+  "parent_freeze_sha256": "d39faae5e36daf22ddc6d3bc11b2dccff2a2c6aa873e00507c0940c3d1021173",
+  "parent_result_sha256": "5586198ea2a7f858fe51af7eabcfad54b9950fc58cc751966e1ddb324ac90b91",
+  "offset_radii_mm": ["0", "1", "5/2", "5"],
+  "primary_radius_mm": "5/2",
+  "added_reading_error_example_mm": "1/10",
+  "geometry": "Keep the inherited common camera span and two whole-schedule folds. Admit the parent candidate sites that can move by the full 5 mm in both directions without leaving the observed span. Require a nominal center site for every layout.",
+  "primary": "At 2.5 mm radius, compare independent-offset worst misses on the target for the fixed layout, the inherited nominal donor fit, and one layout refit on the donor under independent offsets. A robust refit improvement over the nominal donor fit requires a strictly smaller held-out worst miss in both directions.",
+  "secondary": "Retain all arms for all four radii and rule out extrapolation of either radius or ranking. Evaluate exactly one common signed offset shared by all sites as a separate error model. The robust arm optimizes only the independent-offset criterion. Report a worked additive reading-error example for the primary radius.",
+  "registration": "The optical archive and nominal-layout scores are known. Freeze offset models, radii and comparisons before any displaced scoring or robust refit."
+}

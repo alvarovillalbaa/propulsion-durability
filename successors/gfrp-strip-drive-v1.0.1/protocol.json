@@ -1,0 +1,9 @@
+{
+  "study": "ae05/gfrp-strip-drive/1.0.1",
+  "first_freeze_sha256": "2b171dbdc2384251f408d120014c3597e4bd399ea9b418c36c5592240f013356",
+  "first_study_sha256": "3feebdeadfad34367a356dd0d123c7d8e5c1cbe8a46064216d50e064e02a1989",
+  "failed_audit_sha256": "ef982cd856459760c047c66776f895576661c9f00e5fb94993d3d09ceee156c9",
+  "accepted_coupon_adapter_sha256": "4396e0d338f2e474f9f45211c42e35d6b5e8aa3c1d85fdc1f0efadd3898ab69b",
+  "deviation": "Use the accepted PublisherText adapter, which removes one trailing space after the last semicolon during audit reads only. Preserve source files, values, parent input pins and the first captured outcome. Require all scientific data to match the first result exactly.",
+  "interpretation": "Technical audit correction after the first calculation. Same retrospective cohort and exact computation, without new confirmation data."
+}

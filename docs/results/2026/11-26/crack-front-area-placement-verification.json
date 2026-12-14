@@ -1,0 +1,69 @@
+{
+  "study": "ae05/crack-front-area-placement/1.0.0",
+  "status": "PASS",
+  "source": {
+    "dataset_doi": "10.17632/vbs8kbv9wt.2",
+    "paired_area_receipt_sha256": "0364c92d5bbc3f40b1042494886dee2c1cf2cbbb490e6d55a4c93c8e229154ec",
+    "source_rows": 43640,
+    "adjacent_roles": 13,
+    "first_to_last_roles": 3,
+    "transverse_radii_mm": [0, 2.5, 5, 10],
+    "axial_reading_radius_mm": 0.25
+  },
+  "primary": {
+    "criterion_met": true,
+    "fold": "40_to_50_Nm",
+    "transverse_radius_mm": 5,
+    "bounded_between_image_drift_mm": 2.5,
+    "admitted_and_covered_injected_cases": {"independent": 350, "bounded_drift": 182, "shared": 70},
+    "mean_hull_width_mm2_rounded": {"independent": 2654.10, "bounded_drift": 2592.01, "shared": 2586.55},
+    "matched_mean_reduction_vs_independent_mm2_rounded": {"bounded_drift": 61.50, "shared": 67.55},
+    "nominal_shared_extra_width_vs_exact_positions_mm2_rounded": {
+      "minimum": 29.49,
+      "maximum": 44.17,
+      "mean": 33.57,
+      "quadratic_floor": 29.49
+    }
+  },
+  "ten_mm_sensitivity": {
+    "matched_injected_cases": 350,
+    "covered_by_independent_and_known_positions": 350,
+    "positive_lower_ends": {"independent": 23, "known_positions": 50}
+  },
+  "retained_low_moment_adjacent_roles_with_at_least_one_front_outside_tube": 4,
+  "checks": {
+    "independent_pair_radius_groups": 64,
+    "independent_shift_scenarios": 2432,
+    "independent_single_frame_projections": 20224,
+    "successor_tests_per_interpreter": 3,
+    "parent_targeted_tests": 3,
+    "parent_rational_extrema_reaudited": 128,
+    "native_unit_tests": 17,
+    "native_forecast_slots_replayed_pilot_main": [840, 5040],
+    "native_decimal_intervals": 100467,
+    "native_gitless_commands_passed": 9,
+    "native_gitless_socket_refused": true,
+    "fnd01_envelopes": 15,
+    "fnd01_linked_bundle": "PASS",
+    "fnd01_negative_controls_refused": 3,
+    "git_diff_check": "PASS",
+    "gitless_successor_replay": {
+      "python": "3.11.16",
+      "verified_files": 83,
+      "bytes": 2457564,
+      "commands": 7,
+      "socket_and_dns_denial_probes_per_command": 2,
+      "exact_replay": true,
+      "independent_audit": true,
+      "expected_refusals": ["wrong pin", "changed method", "changed parent result", "changed attempt marker"],
+      "fresh_installation": false
+    }
+  },
+  "files_sha256": {
+    "successors/crack-front-area-placement-v1/freeze.json": "734a374b78f496a1e554941166d4b558951f987a41d5adac4295122c90811501",
+    "successors/crack-front-area-placement-v1/results/first-attempt.json": "b0ff51e104f6828a5d17b5de1ebd6fa23ce4ea195a8b514f5835ef40ff5ea772",
+    "successors/crack-front-area-placement-v1/results/study.json": "e5eb65005c7c03dfd6c4bddbd934fc8c82ebdabadaa73c6050e05e43c8458c00",
+    "docs/results/2026/11-26/crack-front-area-placement-findings.md": "2499786269d5f495715c52a70263dbaffea0273feb3aa792047a8de6e934eef4"
+  },
+  "scope": "Conditional area-change hulls on the fixed observed span under modeled whole-image translations and bounded axial errors. Actual metrology, independent site motion and transfer to a component remain open."
+}

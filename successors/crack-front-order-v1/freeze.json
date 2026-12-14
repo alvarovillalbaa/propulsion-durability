@@ -1,0 +1,11 @@
+{
+  "before_first_order_calculation": true,
+  "files_sha256": {
+    "README.md": "27c1af9dccc21774ada2d5e2f2ad3bcb42b0a7e76937f82c1d557b2849a4b918",
+    "order.py": "e5fe66bf7a42642805a25fb17c0b444141ac2bf150caa17a6904d6ef325bbedb",
+    "protocol.json": "93873ca7f3183676ff1c44f2d850a8f142e0b527facfa7e90245106bd7f2690e",
+    "run.py": "23cf051309e5d315b94b10ccd52ec18c76a2ae028103172c5d3e6630c232fc47",
+    "tests/test_order.py": "54fb5b31843a2ae9a9672ef42ddd3b49c3128ad8b105b5650389e54a8fcdba06"
+  },
+  "version": "ae05/crack-front-order/1.0.0"
+}

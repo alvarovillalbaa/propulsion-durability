@@ -1,0 +1,9 @@
+{
+  "study": "ae05/gfrp-front-stationary-bias/1.0.0",
+  "coupling_receipt_sha256": "a1ec273446920c9c4bf7629157ca35ab4975cb5d6bc34f1389ab32a3a486541e",
+  "static_registration_scopes": ["40_Nm", "60_Nm", "shared"],
+  "shared_pinned_pair": [["40_Nm", "1"], ["60_Nm", "0"]],
+  "simultaneity": "Each load phase starts and ends at its own first and last archived checkpoint. Each clock is a continuous strictly increasing correspondence pinning both endpoints.",
+  "registration": "Allow an unrestricted stationary axial displacement profile common to the scope and a separate affine axial correction at each matched instant. Transverse processed coordinates stay fixed.",
+  "witness": "Use equal fractions of each recorded phase for the upper certificate. A diagnostic found that the selected pinned endpoints attain that lower certificate in both shared comparisons and both 60 Nm comparisons."
+}

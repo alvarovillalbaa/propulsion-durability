@@ -1,0 +1,14 @@
+{
+  "owner_files": {
+    "docs/references/model.md": "997e2dfcdba787747ffc1b53985f9762d8b9ed6a7a390ebb7439fc158b55a91a",
+    "docs/sources/AE-05-propulsion-durability.md": "e03e93387229a3e118fa4547cc5772a13d779fc0204f27cba5802d898ec4f346",
+    "successors/nist-fatigue-tail-v1/acquisition.json": "323a530e587b18badaee0a65c9f2bc8b7aaf62d2e6e33074c57ef249b7e37661",
+    "successors/nist-fatigue-tail-v1/freeze.json": "05ce8b858ac511b5fa4909a119ccd140270aa8302638c469fc383819bfdc0693",
+    "successors/nist-fatigue-tail-v1/results/independent.json": "82f34855cb111da8fcd1b133b043b728aa235f3a434f5341004248a4249ffb3a",
+    "successors/nist-fatigue-tail-v1/results/study.json": "6b6c95672c5ab6f771467f79a569a9576bb6acbad07511993d5db9d4e947289e",
+    "successors/nist-fatigue-tail-v1/source-audit.json": "f16e7f2f7b59a8fdddfdbd81d5d475eb7653b6ba3381f74fc56a5c6f9a2f8efe",
+    "successors/nist-fatigue-tail-v1/source-card.json": "d48581a8d424f532d2594f847ff5286c947b4877a4c7b6af70c9571785f3fb29",
+    "successors/nist-fatigue-tail-v1/sources/nist-background-table.txt": "94cede91eadc83194efbd74e55f8350f74055c5adc3ddea5d24f25e08a7d8b5c"
+  },
+  "scope": "Old transcription,source limits,failures and fitted outcomes remain exact;new raw reconciliation neither replaces them nor creates independent confirmation."
+}

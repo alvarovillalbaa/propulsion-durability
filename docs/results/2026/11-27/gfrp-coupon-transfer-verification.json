@@ -1,0 +1,116 @@
+{
+  "study": "gfrp-coupon-transfer-v1.0.1",
+  "status": "PASS",
+  "freeze_sha256": "68d590437bc9bd7cf42e44d60b90eb9c7e1308b1ba007632dd0eb2ed37ad1372",
+  "source": {
+    "record": "https://data.mendeley.com/datasets/vbs8kbv9wt/2",
+    "doi": "10.17632/vbs8kbv9wt.2",
+    "article_doi": "10.1016/j.compositesb.2023.110529",
+    "license": "CC BY 4.0",
+    "publisher_verified_bodies": 7,
+    "source_bytes": 3320030,
+    "specimens": [
+      "E 01",
+      "E 04",
+      "F 11",
+      "F 16",
+      "F 17"
+    ]
+  },
+  "primary": {
+    "held_out_score_by_method": {
+      "equal_specimen_paris": {
+        "equal_specimen_MAE_log10": "0.13970950480641414398417613305659273827504280326933",
+        "scored": 135,
+        "within_factor": 122
+      },
+      "rate_weighted_paris": {
+        "equal_specimen_MAE_log10": "0.14240999391044441180343553679621635298623976247101",
+        "scored": 135,
+        "within_factor": 120
+      },
+      "same_bin_donor_median": {
+        "equal_specimen_MAE_log10": "0.14600591964774320016743379962113290465870222899348",
+        "scored": 135,
+        "within_factor": 118
+      }
+    },
+    "within_bin_factor_two_impossible_count": 4,
+    "outside_donor_range": 54,
+    "shared_energy_bins": 27
+  },
+  "checks": {
+    "capture_python": "3.12.14",
+    "focused_tests_per_runtime": 4,
+    "focused_runtimes": [
+      "3.11.16",
+      "3.12.14"
+    ],
+    "literal_audit": {
+      "common_bins": 27,
+      "factor_two_impossible_bins": 4,
+      "forecasts_checked": 405,
+      "outside_donor_range": 54,
+      "power_laws_verified": 10,
+      "raw_rows_independently_checked": 70519,
+      "status": "PASS",
+      "study_sha256": "644f7e7d8e8a46212c33e169c2c5df191c570b42596fcad667b9a50887e0b36d"
+    },
+    "isolated_stage": {
+      "audit_runtime": "3.12.14",
+      "byte_identical_replay": true,
+      "denial_probes": [
+        "socket creation",
+        "DNS",
+        "original workspace read",
+        "file write",
+        "directory creation"
+      ],
+      "duplicated_payload_bytes": 0,
+      "file_count": 26,
+      "gitless": true,
+      "independent_audit": true,
+      "logical_bytes": 3452290,
+      "method": "Same-volume hard links under a write-denying Python audit hook",
+      "replay_runtime": "3.11.16",
+      "source_and_staged_sha256_verified": true,
+      "status": "PASS",
+      "tamper_refusals": [
+        "wrong freeze pin",
+        "wrong study pin",
+        "injected held-out donor",
+        "false power-law slope",
+        "invented raw-bin median"
+      ]
+    },
+    "native_unit_tests": 17,
+    "native_head_gitless_source_export": "PASS",
+    "native_replay_analysis_and_decimal_verification": "PASS",
+    "native_fnd01_envelopes": 15,
+    "native_fnd01_tamper_rejections": 3,
+    "git_diff_check": "PASS"
+  },
+  "files_sha256": {
+    "successors/gfrp-coupon-transfer-v1/acquisition-plan.json": "9310c16ae5e2f14e7a2a8549a2dd10ca750b59f9f81cd2f91bf1f4ad3f9d572d",
+    "successors/gfrp-coupon-transfer-v1/acquisition.json": "73405c617133d17e7cffcd331c7ff03e1ed4d8d4e7ccadf35fef395b588a06b0",
+    "successors/gfrp-coupon-transfer-v1/freeze.json": "e47a9391e84fe85f0675a708c7665ffa3d902f841ade6b911c8347f96854d8ed",
+    "successors/gfrp-coupon-transfer-v1/results/first-attempt.json": "02f99609ad9dfb88e89ae641f546e6c52d8853fab015876c71e2dbc5b612d541",
+    "successors/gfrp-coupon-transfer-v1/source/E 01.txt": "5d96492496cd3126df22f79b0a4704f5c1a735974aa9d643de7ae9828c77d942",
+    "successors/gfrp-coupon-transfer-v1/source/E 04.txt": "bbaf6b94bab5eeec075714462bb15ad7f65845c5a24aeb74b52b7689e691ab5f",
+    "successors/gfrp-coupon-transfer-v1/source/F 11.txt": "79d107b7d9434a73cc63cb40ec9fd1a6194a9b563434b604fb6b16fb00a48165",
+    "successors/gfrp-coupon-transfer-v1/source/F 16.txt": "d2f1ab7cd23314f70d164bf77fb27dcf60f162c75e76820db685cf43efd18eaf",
+    "successors/gfrp-coupon-transfer-v1/source/F 17.txt": "daf154f2efddb19c19ecbba628cbb3d28d9a8d85aecc2dbe38f7313b753af2e1",
+    "successors/gfrp-coupon-transfer-v1/source/fig7_dadN_test.m": "aaa20b0c73b631fb6d4bb1f171da90787349d48ba4e1352d14edde93fe9fd246",
+    "successors/gfrp-coupon-transfer-v1/source/importDadNData.m": "dd7da883dc8d9fafb0d940d3dec713c945ae2ae9fb204b6ab82e7185b355095f",
+    "successors/gfrp-coupon-transfer-v1/source/data-listing.json": "0ad036b7a34f7e63cb6af0669a54ba320704ef71f74cd1f2c900417ed0ab626c",
+    "successors/gfrp-coupon-transfer-v1/source/figure-listing.json": "0fb3b8a81ca635682864b79f064503fec8d5d4bd4fd05135f1b73f7ffaf0c222",
+    "successors/gfrp-coupon-transfer-v1.0.1/protocol.json": "20f97d1d297348a5999274ce20416ff10b1eb01fc4659a457698a2673f980709",
+    "successors/gfrp-coupon-transfer-v1.0.1/freeze.json": "68d590437bc9bd7cf42e44d60b90eb9c7e1308b1ba007632dd0eb2ed37ad1372",
+    "successors/gfrp-coupon-transfer-v1.0.1/results/first-attempt.json": "f32c9ccc8da2bf0c57a1963c453865479411c9dd1463d4b8f533ec8347fa9dc4",
+    "successors/gfrp-coupon-transfer-v1.0.1/results/study.json": "644f7e7d8e8a46212c33e169c2c5df191c570b42596fcad667b9a50887e0b36d",
+    "successors/gfrp-coupon-transfer-v1.0.1/results/audit.json": "b7ba0e732a403f5e8edf5d92e804cccd04a70b2a5e3115ca1f197f9925fbfa8a",
+    "successors/gfrp-coupon-transfer-v1.0.1/results/export-manifest.json": "29bd10a87480280f952c7618c1a8bbacc3662e4d5b661a0534ca8c1d5492ac99",
+    "docs/results/2026/11-27/gfrp-coupon-transfer-findings.md": "8989734c955ea9ef929ae75afae36d83513ede88bd01bc0228ffd8b91756c14b"
+  },
+  "evidence_boundary": "Retrospective transfer across five archival coupons on supported bin medians. The source preparation, fatigue rate extraction, demonstrator geometry and manufacturing lot are outside the measured predictive scope."
+}

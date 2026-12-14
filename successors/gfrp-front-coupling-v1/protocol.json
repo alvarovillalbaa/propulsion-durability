@@ -1,0 +1,8 @@
+{
+  "study": "ae05/gfrp-front-coupling/1.0.0",
+  "directional_retiming_receipt_sha256": "60d02d3ed5e72b97713331229c2fd488e9824ae4b09d9f250ff7ced864b5cf45",
+  "phase_cycles": "Normalize each specimen from its first to last archive cycle in each phase. Pin both endpoints of the shared pairing.",
+  "residual": "Worst absolute axial error in the original processed coordinates, with a continuous piecewise-linear affine correction along the pairing.",
+  "rate_factor": "For a strictly increasing pairing, both the normalized local slope and its reciprocal must not exceed the same factor.",
+  "lineage": "An exact preliminary calculation indicated that the inherited residual and reciprocal-rate lower bounds are attained in all four cases. The frozen study repeats those tests with separate edge and reachability audits; no new specimens or measurement readings enter."
+}

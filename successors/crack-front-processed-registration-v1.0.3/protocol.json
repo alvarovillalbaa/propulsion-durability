@@ -1,0 +1,12 @@
+{
+  "study": "crack-front-processed-registration-v1.0.3",
+  "prior_axis_freeze_sha256": "3046decf15f64bb7a2307640cd534530c2691aaac4cb6512fd5e54da98e10de2",
+  "axis_traversal": ["forward_positive", "forward_negative", "reverse_positive", "reverse_negative"],
+  "prior_attempt": {
+    "runtime": "Python 3.12.14",
+    "exit_code": 1,
+    "error": "ValueError: registered axis combinations",
+    "site": "run_axes.py:70",
+    "reason": "The registered list contained the same four axis combinations in a different order from the implementation."
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "study": "ae05/opole-optimal-intervals/1.0.0",
+  "weight_sensitivity_receipt_sha256": "720a5ec2f7901dabb1096967afb72782ff254360558b2018a641d188ae20394d",
+  "primary": "Construct the exact union, enclosing interval and intersection of the single-fit fatigue intervals across every pair attaining the minimum training factor in each Opole programme holdout. Compare two-sided support, agreement intervals, multiplicative widths and observed life containment with the archived selected pair.",
+  "geometry": "The prediction function receives training tests and only the stress coordinates and identifiers of withheld tests. Split the coefficient square at training and query dominance changes with exact closed knots. Recover the ordered lower and upper life anchor at each allowed point, maintaining the actual pair instead of combining independent endpoint extrema.",
+  "rules": "The enclosing interval is finite only when every admitted pair supplies two anchors. The agreement rule issues a finite prediction only when that same support condition holds and the intersection is nonempty. Use exact rational endpoint arithmetic in cycles scaled by the square root of the squared minimax factor. Score observed failures by point containment and stops only against the upper endpoint.",
+  "controls": "Reparse the source with the literal reader. Independently recover the endpoint pairs by painting each stratum with the strongest available lower and upper anchor first. Recheck interval inclusion over every endpoint and intervening slot, and compare the selected-fit and all-optima score categories with the prior verified analysis.",
+  "scope": "Retrospective coefficient ambiguity for the registered in-phase loading programmes and 20-percent stiffness-loss endpoint. The intervals are exact within the training order model. Population calibration, independent material lots and installed-component predictions remain open."
+}

@@ -1,0 +1,11 @@
+{
+  "study": "ae05/opole-mean-weight-transfer/1.0.0",
+  "parent_receipt_sha256": "ea20049d8311e59b2a332aa79dc285440d850b814a1e7d0c44302944d6ba68ab",
+  "mean_weight_domain": ["0", "1"],
+  "training_arms": ["runouts_retained", "events_only"],
+  "rule": "Order the two component amplitudes augmented by the same nonnegative fraction of their own mean stresses. Preserve the inherited axial near-zero rule, nonnegative mean-stress cohort, materials and whole-programme folds.",
+  "fit": "For each training fold, exactly minimize the squared observation discrepancy factor over the full weight interval, separately with all training tests and with only recorded failures. Retain every minimizing range and its open or closed ends. Select the midpoint of the widest minimizing interval, breaking exact ties toward the lowest interval. Fit selection uses only training tests.",
+  "primary": "Score two-sided support, event coverage and runout compatibility on the same withheld programmes as the parent. Report both the chosen training midpoint and whether support and compatibility persist over every training-optimal weight. Compare the earlier amplitude-only and separate mean-stress orders on these same tests.",
+  "controls": "Verify exact baseline forecasts at weight zero. Parse literal workbook rows and derive order transitions independently, verify the global fit and all minimizing intervals, then check every held-out observation and every optimum-region support claim.",
+  "scope": "Retrospective ordering comparison on the previously exposed Opole data. The mean weight is a coefficient of the studied coordinate family, with no transfer claim to unknown stress signs, histories or components."
+}
