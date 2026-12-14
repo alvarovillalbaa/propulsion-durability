@@ -1,0 +1,11 @@
+{
+  "status": "FAILED_BEFORE_RESULT",
+  "study": "ae05/opole-directional-calibration/1.0.0",
+  "freeze_sha256": "9d0ceb6c44a1679501b7c5adb466948e77838be2ffd6ed36ff0a82da564ba561",
+  "python": "3.12.14",
+  "location": "run_directional.py:85",
+  "expression": "row[\"cycles\"]**2",
+  "error": "TypeError: unsupported operand type(s) for ** or pow(): 'str' and 'int'",
+  "first_attempt": "first-attempt.json",
+  "study_result": null
+}

@@ -1,0 +1,10 @@
+{
+  "status": "FAILED_BEFORE_COMPLETE_NUMERICAL_OUTCOME",
+  "freeze_sha256": "1a468eb92331e75b4a5d886a704e54eef222138ce2cae09dded2d7c0c0dbb7f6",
+  "first_attempt_sha256": "74af09b31f8f45816f5bf9b42ae6f7999c142b032807e37772757ad3f6b431b0",
+  "failure_probe": "DEM_02|163/452|-5/-5|independent",
+  "exception": "ValueError: no exact calibration basis for DEM_02|163/452|-5/-5|independent",
+  "diagnosis": "On the 2461-row problem both floating attempts and the Decimal attempt exhausted the registered 300-pivot proposal budget.",
+  "outcome_recorded": false,
+  "successor": "ae05/gfrp-axial-scale/1.0.2"
+}

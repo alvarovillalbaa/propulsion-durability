@@ -1,0 +1,39 @@
+{
+  "status": "PASS",
+  "independent_decoder": "macOS sips, converted to cropped 24-bit BMP",
+  "sips": "sips-316",
+  "macOS_build": "25F84",
+  "command": [
+    "/usr/bin/sips",
+    "-s",
+    "format",
+    "bmp",
+    "-c",
+    "422",
+    "271",
+    "--cropOffset",
+    "430",
+    "185",
+    "<original PNG>",
+    "--out",
+    "<temporary BMP>"
+  ],
+  "equality": "SHA-256 of top-to-bottom single-channel pixel bytes",
+  "crop_width_height": [
+    271,
+    422
+  ],
+  "matching_images": 9,
+  "grayscale_pixels_exactly_compared": 1029258,
+  "crop_sha256": {
+    "0000000_REF.png": "5bd8fd7c3cf3301b92a6178e17c5b5fafa5320fe1da86c82ae09e213c24c19a1",
+    "0000163.png": "f02d852b4166e441daf144fa7a8a63979bad7a7a074487f67b85a78464b81a26",
+    "0000452.png": "55d5a0feccb0796c8c1d72ba65a4c54e10b7d20b2a082ef985c45b51e4d656c9",
+    "0000682.png": "01b70b475a49559b41d6486e67363606007a0ca88d122c0d3460ca364dd3ad12",
+    "0000932.png": "b793d909c123fb68078bbf3dbfcf9f6bc8d3e4b65b0fa323516140e57e1b473a",
+    "0005902.png": "2d22095fe17c61fd7ae8d9d958bc32ac5fffbafff267fafc245f8bb239f33665",
+    "0045002.png": "eb968c848a745546183328b8bb06440485dfe4e6962db7a45a2efa54ec48734d",
+    "0061002.png": "317076450efac16747bba20e07eada575f09885484c6993019a18392e5f058e0",
+    "0310002.png": "829a562a59bad6da6c24a14e0480f126dcc7010a738a16c4e717ea87318c81d7"
+  }
+}

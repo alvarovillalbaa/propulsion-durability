@@ -1,0 +1,7 @@
+{
+  "status": "FAILED",
+  "study": "ae05/opole-calibration-assignment/1.0.0",
+  "freeze_sha256": "aa3101bdb964014e91fcc52afc24d32066e819a817679c9aeb7509ea52fb1361",
+  "failure": "TypeError: Object of type Fraction is not JSON serializable",
+  "boundary": "The inherited encoder rejected an exact rational value while hashing the first held-out assignment. No outcome file was written."
+}

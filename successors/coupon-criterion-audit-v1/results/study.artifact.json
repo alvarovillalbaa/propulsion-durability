@@ -1,0 +1,35 @@
+{
+  "artifact_id": "AE-05:79fe43abe8db9e66483707e712dbcbc643bed7dbbc77f0ce636cc8147926a462",
+  "artifact_type": "ReportedCouponCriterionInfluenceAudit",
+  "evidence_class": "derived",
+  "limitations": [
+    "Exploratory reuse of the same 18 rounded published rows; 20 listed coupons and two missing outcomes. No independent confirmation or new measurements.",
+    "Reported coordinate in source-declared mean-stress context; no independently verified mechanical stress basis or specimen fracture records.",
+    "The cryotank comparison target is not a blade allowable, survival probability or physical operating admission. LOO is influence, not a confidence interval or missing-row bound.",
+    "No exact NASA curve reproduction, qualified fatigue law, Miner damage, remaining life or component transfer. Gitless export is storage gated."
+  ],
+  "payload_path": "study.json",
+  "payload_schema": "coupon-criterion-audit/1.0.0",
+  "payload_sha256": "79fe43abe8db9e66483707e712dbcbc643bed7dbbc77f0ce636cc8147926a462",
+  "producer_version": "coupon-criterion-audit/1.0.0",
+  "project_id": "AE-05",
+  "provenance": {
+    "created_at": "2026-11-18T10:11:05.326817Z",
+    "parent_artifact_ids": [
+      "AE-05:7a25bad121a02d521dbeac42440db1f568d4c4cd323676b2489b41f38fdf54af"
+    ],
+    "producer_revision": "f30897cf57adc884f79df782948520ae067708e0609aa16060e4ff4f11b9ff80",
+    "source_refs": [
+      "NASA/TP-20260001601; DOI10.64631/GJBM4158",
+      "canonical PDF SHA256 9a74878a508f5431e855b6b024417ab4d04b2a43fc0135ca0384302bfd715545",
+      "freeze.json SHA256 6c5ded8c1a0dc44c47ab00448ec8af2c3f41972d70f0d069259a8655dd09c1f7",
+      "parent data SHA256 4d303cf8df8d97e30a808612da3c301fc327e4e26716597d22e0efb94ccae3b4"
+    ]
+  },
+  "schema_version": "0.1.0",
+  "units": {
+    "log_coordinates": "dimensionless",
+    "published_cycles": "cycles",
+    "reported_stress": "ksi"
+  }
+}

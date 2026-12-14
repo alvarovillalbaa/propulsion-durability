@@ -1,0 +1,14 @@
+{
+  "coupon_pair_cells_checked": 9100,
+  "coupon_shared_medians_checked": 135,
+  "drive_comparisons_checked": 4,
+  "first_outcome_scientific_values_preserved": true,
+  "first_study_sha256": "3feebdeadfad34367a356dd0d123c7d8e5c1cbe8a46064216d50e064e02a1989",
+  "literal_coupon_rows_checked": 70519,
+  "literal_front_rows_checked": 14524,
+  "merged_front_knots_checked": 7356,
+  "profiles_checked": 8,
+  "spatial_intervals_checked": 6,
+  "status": "PASS",
+  "study_sha256": "3943e03037be94ab988c133893dcbcb2bcf07c6fad1c331c6b1ab2be7ce37d07"
+}

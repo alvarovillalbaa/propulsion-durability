@@ -1,0 +1,18 @@
+{
+  "advance_floor_mm2": "1141856039715809590029176723/400000000000000000000000000",
+  "archived_profiles": 8,
+  "critical_pair_fall_ceiling_mm2_at_lower": "-1638181623286739893661/6553600000000000000000000000000",
+  "literal_coordinate_rows": 14592,
+  "literal_witness_contrasts": 8,
+  "pair_direction_domains_independently_checked": 6,
+  "rate_enclosure_mm_per_cycle_unit": [
+    "1006060941/1342177280",
+    "2012121883/2684354560"
+  ],
+  "status": "PASS",
+  "study_sha256": "185d76f8441bac224d0746db0b8098be3b5e3173531cd5ff13cc8e9edd9c81a1",
+  "total_variation_enclosure_mm": [
+    "1006060941/536870912",
+    "2012121883/1073741824"
+  ]
+}

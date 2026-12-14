@@ -1,0 +1,1 @@
+{"bridge_checks":2640,"coordinate_checks":1006620,"counts":{"basis_attempts":42,"basis_refusals":2,"positive_best_tie_penalties":40,"roles":40,"source_rows":16777},"dual_supports_rebuilt":1332,"freeze_sha256":"d7680e3ce25b9de4681fec9345f5f08a5b227a0a4b8fddc07adc2473d8ca26af","literal_source_numeric_fields":100662,"physical_fatigue_law_identified":false,"status":"PASS"}

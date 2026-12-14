@@ -1,0 +1,8 @@
+{
+  "heldout_marker_comparisons": 405,
+  "literal_square_centroids": 729,
+  "status": "PASS",
+  "study_sha256": "ef2ee0a11a4e45005f628f7e72d2d409b43a8089c74b0309a2d08f183ccf2dcd",
+  "verified_original_frames": 9,
+  "verified_threshold_pair_fits": 45
+}

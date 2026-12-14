@@ -1,0 +1,8 @@
+{
+  "status": "FAILED_BEFORE_FIRST_NUMERICAL_OUTCOME",
+  "freeze_sha256": "fa4e9ee81938ceed671d5bf23e336156857c891dc2b017e8f66ab02fd768f531",
+  "first_attempt_sha256": "06d09c11a10b7f02797a2d673206905bafe6623608d668562158988285120dd7",
+  "error": "ValueError: too many values to unpack (expected 2)",
+  "location": "run_common.py decoded the legacy upper-probe label with a slash split before loading the first shifted hull.",
+  "deviation": "Use the inherited structured coordinate array and delimit new coordinate keys unambiguously. Supply structured coordinates also to the direct joint audit. Keep the scientific protocol, source, denominator and search budget."
+}

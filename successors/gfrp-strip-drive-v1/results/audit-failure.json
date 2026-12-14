@@ -1,0 +1,12 @@
+{
+  "study": "ae05/gfrp-strip-drive/1.0.0",
+  "status": "FAILED_INDEPENDENT_AUDIT",
+  "freeze_sha256": "2b171dbdc2384251f408d120014c3597e4bd399ea9b418c36c5592240f013356",
+  "study_sha256": "3feebdeadfad34367a356dd0d123c7d8e5c1cbe8a46064216d50e064e02a1989",
+  "interpreter": "3.12.14",
+  "exit_code": 1,
+  "first_rejected_check": "ValueError: literal sorted source records",
+  "site": "gfrp-coupon-transfer-v1/audit_coupon.py:32",
+  "diagnosis": "The audit passed the publisher files directly to a reader that requires an empty final field. The publisher adds one ASCII space after the terminal semicolon. The already accepted coupon study removed exactly that space in a read-only adapter.",
+  "scientific_scope": "The original calculation consumed the already verified coupon medians. The failed audit stopped before its first coupon median check; no numerical result was modified."
+}

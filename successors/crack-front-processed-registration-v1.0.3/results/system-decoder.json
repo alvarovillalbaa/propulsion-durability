@@ -1,0 +1,28 @@
+{
+  "status": "PASS",
+  "independent_decoder": "macOS sips to uncompressed 24-bit BMP",
+  "sips": "sips-316",
+  "macOS_build": "25F84",
+  "command": [
+    "/usr/bin/sips",
+    "-s",
+    "format",
+    "bmp",
+    "<publisher PNG>",
+    "--out",
+    "<temporary BMP>"
+  ],
+  "equality": "SHA-256 of RGB bytes in top-to-bottom row order",
+  "matching_images": 8,
+  "rgb_pixels_exactly_compared": 16649472,
+  "rgb_sha256": {
+    "CrackfrontImage000163.png": "1534ab223e3ab1ab59b7324a3c5084bda99ca50a59dea8ee1ec81668c9fae0b8",
+    "CrackfrontImage000452.png": "8890c1fac1d25677ee463e48c1eef08aef9def0b5eb0515023abdd60a2595719",
+    "CrackfrontImage000682.png": "81fc35fa17aaaeaa3f14cd8d950810307d3af21a9f6b8880ae7b42739021b393",
+    "CrackfrontImage000932.png": "d9705946c0a6513035a814a61be493660372128fa451a81175ebe2186d8429b1",
+    "CrackfrontImage005902.png": "ecb64850c8dbfbf9bf344b51374120697ab28105d10e906119673ad7521eb48f",
+    "CrackfrontImage045002.png": "9f88766ab5ea45d18566dc0fb3db2d1520ce6b4c573a92a3a1a47202d5925e4c",
+    "CrackfrontImage061002.png": "d5e677a38c1f43d3029ce2e56f4f8fde9af49cbe5266a1a26ef745f575a7bd34",
+    "CrackfrontImage310002.png": "d600568bae466de5dada65619552ebdbb0ef1d74def5a8a853b42c2aeacafeda"
+  }
+}

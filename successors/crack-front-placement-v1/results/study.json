@@ -1,0 +1,3962 @@
+{
+  "candidate_layouts_per_fold": 435,
+  "candidate_sites_mm": [
+    "5",
+    "10",
+    "15",
+    "20",
+    "25",
+    "30",
+    "35",
+    "145/4",
+    "40",
+    "45",
+    "50",
+    "55",
+    "60",
+    "65",
+    "70",
+    "145/2",
+    "75",
+    "80",
+    "85",
+    "90",
+    "95",
+    "100",
+    "105",
+    "435/4",
+    "110",
+    "115",
+    "120",
+    "125",
+    "130",
+    "135",
+    "140"
+  ],
+  "dataset_doi": "10.17632/vbs8kbv9wt.2",
+  "freeze_sha256": "1a8f6a8e9b85a771d6572c69c5f560f08de9a676c9c68e97b33a9a6c47217274",
+  "parent_result_sha256": "5586198ea2a7f858fe51af7eabcfad54b9950fc58cc751966e1ddb324ac90b91",
+  "primary_reading_error_example_mm": {
+    "error_bound": "1/10",
+    "folds": [
+      {
+        "fixed": {
+          "common": "229399/50000",
+          "independent": "229399/50000"
+        },
+        "nominal": {
+          "common": "6747/6250",
+          "independent": "6747/6250"
+        },
+        "robust": {
+          "common": "6747/6250",
+          "independent": "6747/6250"
+        }
+      },
+      {
+        "fixed": {
+          "common": "385171/100000",
+          "independent": "385171/100000"
+        },
+        "nominal": {
+          "common": "11787/20000",
+          "independent": "11787/20000"
+        },
+        "robust": {
+          "common": "11787/20000",
+          "independent": "11787/20000"
+        }
+      }
+    ]
+  },
+  "primary_robust_improves_independent_max_in_both_transfers": false,
+  "results": [
+    {
+      "folds": [
+        {
+          "coordinates_mm": {
+            "fixed": [
+              "145/4",
+              "145/2",
+              "435/4"
+            ],
+            "nominal": [
+              "15",
+              "20",
+              "145/2"
+            ],
+            "robust": [
+              "15",
+              "20",
+              "145/2"
+            ]
+          },
+          "donor": "one_step",
+          "robust_donor_fit": {
+            "certificate": {
+              "attaining_layouts": 2,
+              "eligible_layouts": 435,
+              "strictly_better_layouts": 0
+            },
+            "coordinates_mm": [
+              "15",
+              "20",
+              "145/2"
+            ],
+            "donor_mean_mm": "16310000000001/800000000000000",
+            "donor_worst_mm": "2039/25000"
+          },
+          "snapshots": [
+            {
+              "arms": {
+                "fixed": {
+                  "common_attaining_offset_mm": "0",
+                  "common_miss_mm": "8159/50000",
+                  "independent_attaining_offsets_mm": [
+                    "0",
+                    "0",
+                    "0"
+                  ],
+                  "independent_miss_mm": "8159/50000"
+                },
+                "nominal": {
+                  "common_attaining_offset_mm": "0",
+                  "common_miss_mm": "8159/100000",
+                  "independent_attaining_offsets_mm": [
+                    "0",
+                    "0",
+                    "0"
+                  ],
+                  "independent_miss_mm": "8159/100000"
+                },
+                "robust": {
+                  "common_attaining_offset_mm": "0",
+                  "common_miss_mm": "8159/100000",
+                  "independent_attaining_offsets_mm": [
+                    "0",
+                    "0",
+                    "0"
+                  ],
+                  "independent_miss_mm": "8159/100000"
+                }
+              },
+              "cycle": 10010,
+              "specimen": "DEM_03"
+            },
+            {
+              "arms": {
+                "fixed": {
+                  "common_attaining_offset_mm": "0",
+                  "common_miss_mm": "6527/20000",
+                  "independent_attaining_offsets_mm": [
+                    "0",
+                    "0",
+                    "0"
+                  ],
+                  "independent_miss_mm": "6527/20000"
+                },
+                "nominal": {
+                  "common_attaining_offset_mm": "0",
+                  "common_miss_mm": "0",
+                  "independent_attaining_offsets_mm": [
+                    "0",
+                    "0",
+                    "0"
+                  ],
+                  "independent_miss_mm": "0"
+                },
+                "robust": {
+                  "common_attaining_offset_mm": "0",
+                  "common_miss_mm": "0",
+                  "independent_attaining_offsets_mm": [
+                    "0",
+                    "0",
+                    "0"
+                  ],
+                  "independent_miss_mm": "0"
+                }
+              },
+              "cycle": 51010,
+              "specimen": "DEM_03"
+            },
+            {
+              "arms": {
+                "fixed": {
+                  "common_attaining_offset_mm": "0",
+                  "common_miss_mm": "179513/100000",
+                  "independent_attaining_offsets_mm": [
+                    "0",
+                    "0",
+                    "0"
+                  ],
+                  "independent_miss_mm": "179513/100000"
+                },
+                "nominal": {
+                  "common_attaining_offset_mm": "0",
+                  "common_miss_mm": "0",
+                  "independent_attaining_offsets_mm": [
+                    "0",
+                    "0",
+                    "0"
+                  ],
+                  "independent_miss_mm": "0"
+                },
+                "robust": {
+                  "common_attaining_offset_mm": "0",
+                  "common_miss_mm": "0",
+                  "independent_attaining_offsets_mm": [
+                    "0",
+                    "0",
+                    "0"
+                  ],
+                  "independent_miss_mm": "0"
+                }
+              },
+              "cycle": 150010,
+              "specimen": "DEM_03"
+            },
+            {
+              "arms": {
+                "fixed": {
+                  "common_attaining_offset_mm": "0",
+                  "common_miss_mm": "126507/50000",
+                  "independent_attaining_offsets_mm": [
+                    "0",
+                    "0",
+                    "0"
+                  ],
+                  "independent_miss_mm": "126507/50000"
+                },
+                "nominal": {
+                  "common_attaining_offset_mm": "0",
+                  "common_miss_mm": "0",
+                  "independent_attaining_offsets_mm": [
+                    "0",
+                    "0",
+                    "0"
+                  ],
+                  "independent_miss_mm": "0"
+                },
+                "robust": {
+                  "common_attaining_offset_mm": "0",
+                  "common_miss_mm": "0",
+                  "independent_attaining_offsets_mm": [
+                    "0",
+                    "0",
+                    "0"
+                  ],
+                  "independent_miss_mm": "0"
+                }
+              },
+              "cycle": 475010,
+              "specimen": "DEM_03"
+            },
+            {
+              "arms": {
+                "fixed": {
+                  "common_attaining_offset_mm": "0",
+                  "common_miss_mm": "195839/50000",
+                  "independent_attaining_offsets_mm": [
+                    "0",
+                    "0",
+                    "0"
+                  ],
+                  "independent_miss_mm": "195839/50000"
+                },
+                "nominal": {
+                  "common_attaining_offset_mm": "0",
+                  "common_miss_mm": "0",
+                  "independent_attaining_offsets_mm": [
+                    "0",
+                    "0",
+                    "0"
+                  ],
+                  "independent_miss_mm": "0"
+                },
+                "robust": {
+                  "common_attaining_offset_mm": "0",
+                  "common_miss_mm": "0",
+                  "independent_attaining_offsets_mm": [
+                    "0",
+                    "0",
+                    "0"
+                  ],
+                  "independent_miss_mm": "0"
+                }
+              },
+              "cycle": 490366,
+              "specimen": "DEM_03"
+            },
+            {
+              "arms": {
+                "fixed": {
+                  "common_attaining_offset_mm": "0",
+                  "common_miss_mm": "342817/100000",
+                  "independent_attaining_offsets_mm": [
+                    "0",
+                    "0",
+                    "0"
+                  ],
+                  "independent_miss_mm": "342817/100000"
+                },
+                "nominal": {
+                  "common_attaining_offset_mm": "0",
+                  "common_miss_mm": "0",
+                  "independent_attaining_offsets_mm": [
+                    "0",
+                    "0",
+                    "0"
+                  ],
+                  "independent_miss_mm": "0"
+                },
+                "robust": {
+                  "common_attaining_offset_mm": "0",
+                  "common_miss_mm": "0",
+                  "independent_attaining_offsets_mm": [
+                    "0",
+                    "0",
+                    "0"
+                  ],
+                  "independent_miss_mm": "0"
+                }
+              },
+              "cycle": 550366,
+              "specimen": "DEM_03"
+            },
+            {
+              "arms": {
+                "fixed": {
+                  "common_attaining_offset_mm": "0",
+                  "common_miss_mm": "81627/100000",
+                  "independent_attaining_offsets_mm": [
+                    "0",
+                    "0",
+                    "0"
+                  ],
+                  "independent_miss_mm": "81627/100000"
+                },
+                "nominal": {
+                  "common_attaining_offset_mm": "0",
+                  "common_miss_mm": "81627/100000",
+                  "independent_attaining_offsets_mm": [
+                    "0",
+                    "0",
+                    "0"
+                  ],
+                  "independent_miss_mm": "81627/100000"
+                },
+                "robust": {
+                  "common_attaining_offset_mm": "0",
+                  "common_miss_mm": "81627/100000",
+                  "independent_attaining_offsets_mm": [
+                    "0",
+                    "0",
+                    "0"
+                  ],
+                  "independent_miss_mm": "81627/100000"
+                }
+              },
+              "cycle": 600366,
+              "specimen": "DEM_03"
+            },
+            {
+              "arms": {
+                "fixed": {
+                  "common_attaining_offset_mm": "0",
+                  "common_miss_mm": "4897/20000",
+                  "independent_attaining_offsets_mm": [
+                    "0",
+                    "0",
+                    "0"
+                  ],
+                  "independent_miss_mm": "4897/20000"
+                },
+                "nominal": {
+                  "common_attaining_offset_mm": "0",
+                  "common_miss_mm": "4897/20000",
+                  "independent_attaining_offsets_mm": [
+                    "0",
+                    "0",
+                    "0"
+                  ],
+                  "independent_miss_mm": "4897/20000"
+                },
+                "robust": {
+                  "common_attaining_offset_mm": "0",
+                  "common_miss_mm": "4897/20000",
+                  "independent_attaining_offsets_mm": [
+                    "0",
+                    "0",
+                    "0"
+                  ],
+                  "independent_miss_mm": "4897/20000"
+                }
+              },
+              "cycle": 670366,
+              "specimen": "DEM_03"
+            },
+            {
+              "arms": {
+                "fixed": {
+                  "common_attaining_offset_mm": "0",
+                  "common_miss_mm": "24557/100000",
+                  "independent_attaining_offsets_mm": [
+                    "0",
+                    "0",
+                    "0"
+                  ],
+                  "independent_miss_mm": "24557/100000"
+                },
+                "nominal": {
+                  "common_attaining_offset_mm": "0",
+                  "common_miss_mm": "16371/100000",
+                  "independent_attaining_offsets_mm": [
+                    "0",
+                    "0",
+                    "0"
+                  ],
+                  "independent_miss_mm": "16371/100000"
+                },
+                "robust": {
+                  "common_attaining_offset_mm": "0",
+                  "common_miss_mm": "16371/100000",
+                  "independent_attaining_offsets_mm": [
+                    "0",
+                    "0",
+                    "0"
+                  ],
+                  "independent_miss_mm": "16371/100000"
+                }
+              },
+              "cycle": 10005,
+              "specimen": "DEM_04"
+            },
+            {
+              "arms": {
+                "fixed": {
+                  "common_attaining_offset_mm": "0",
+                  "common_miss_mm": "24559/100000",
+                  "independent_attaining_offsets_mm": [
+                    "0",
+                    "0",
+                    "0"
+                  ],
+                  "independent_miss_mm": "24559/100000"
+                },
+                "nominal": {
+                  "common_attaining_offset_mm": "0",
+                  "common_miss_mm": "4093/50000",
+                  "independent_attaining_offsets_mm": [
+                    "0",
+                    "0",
+                    "0"
+                  ],
+                  "independent_miss_mm": "4093/50000"
+                },
+                "robust": {
+                  "common_attaining_offset_mm": "0",
+                  "common_miss_mm": "4093/50000",
+                  "independent_attaining_offsets_mm": [
+                    "0",
+                    "0",
+                    "0"
+                  ],
+                  "independent_miss_mm": "4093/50000"
+                }
+              },
+              "cycle": 50005,
+              "specimen": "DEM_04"
+            },
+            {
+              "arms": {
+                "fixed": {
+                  "common_attaining_offset_mm": "0",
+                  "common_miss_mm": "40939/50000",
+                  "independent_attaining_offsets_mm": [
+                    "0",
+                    "0",
+                    "0"
+                  ],
+                  "independent_miss_mm": "40939/50000"
+                },
+                "nominal": {
+                  "common_attaining_offset_mm": "0",
+                  "common_miss_mm": "8187/100000",
+                  "independent_attaining_offsets_mm": [
+                    "0",
+                    "0",
+                    "0"
+                  ],
+                  "independent_miss_mm": "8187/100000"
+                },
+                "robust": {
+                  "common_attaining_offset_mm": "0",
+                  "common_miss_mm": "8187/100000",
+                  "independent_attaining_offsets_mm": [
+                    "0",
+                    "0",
+                    "0"
+                  ],
+                  "independent_miss_mm": "8187/100000"
+                }
+              },
+              "cycle": 150005,
+              "specimen": "DEM_04"
+            },
+            {
+              "arms": {
+                "fixed": {
+                  "common_attaining_offset_mm": "0",
+                  "common_miss_mm": "73699/50000",
+                  "independent_attaining_offsets_mm": [
+                    "0",
+                    "0",
+                    "0"
+                  ],
+                  "independent_miss_mm": "73699/50000"
+                },
+                "nominal": {
+                  "common_attaining_offset_mm": "0",
+                  "common_miss_mm": "0",
+                  "independent_attaining_offsets_mm": [
+                    "0",
+                    "0",
+                    "0"
+                  ],
+                  "independent_miss_mm": "0"
+                },
+                "robust": {
+                  "common_attaining_offset_mm": "0",
+                  "common_miss_mm": "0",
+                  "independent_attaining_offsets_mm": [
+                    "0",
+                    "0",
+                    "0"
+                  ],
+                  "independent_miss_mm": "0"
+                }
+              },
+              "cycle": 475005,
+              "specimen": "DEM_04"
+            },
+            {
+              "arms": {
+                "fixed": {
+                  "common_attaining_offset_mm": "0",
+                  "common_miss_mm": "50753/20000",
+                  "independent_attaining_offsets_mm": [
+                    "0",
+                    "0",
+                    "0"
+                  ],
+                  "independent_miss_mm": "50753/20000"
+                },
+                "nominal": {
+                  "common_attaining_offset_mm": "0",
+                  "common_miss_mm": "0",
+                  "independent_attaining_offsets_mm": [
+                    "0",
+                    "0",
+                    "0"
+                  ],
+                  "independent_miss_mm": "0"
+                },
+                "robust": {
+                  "common_attaining_offset_mm": "0",
+                  "common_miss_mm": "0",
+                  "independent_attaining_offsets_mm": [
+                    "0",
+                    "0",
+                    "0"
+                  ],
+                  "independent_miss_mm": "0"
+                }
+              },
+              "cycle": 490578,
+              "specimen": "DEM_04"
+            },
+            {
+              "arms": {
+                "fixed": {
+                  "common_attaining_offset_mm": "0",
+                  "common_miss_mm": "59849803225301589/20470711733900000",
+                  "independent_attaining_offsets_mm": [
+                    "0",
+                    "0",
+                    "0"
+                  ],
+                  "independent_miss_mm": "59849803225301589/20470711733900000"
+                },
+                "nominal": {
+                  "common_attaining_offset_mm": "0",
+                  "common_miss_mm": "2047/25000",
+                  "independent_attaining_offsets_mm": [
+                    "0",
+                    "0",
+                    "0"
+                  ],
+                  "independent_miss_mm": "2047/25000"
+                },
+                "robust": {
+                  "common_attaining_offset_mm": "0",
+                  "common_miss_mm": "2047/25000",
+                  "independent_attaining_offsets_mm": [
+                    "0",
+                    "0",
+                    "0"
+                  ],
+                  "independent_miss_mm": "2047/25000"
+                }
+              },
+              "cycle": 550578,
+              "specimen": "DEM_04"
+            },
+            {
+              "arms": {
+                "fixed": {
+                  "common_attaining_offset_mm": "0",
+                  "common_miss_mm": "49139/20000",
+                  "independent_attaining_offsets_mm": [
+                    "0",
+                    "0",
+                    "0"
+                  ],
+                  "independent_miss_mm": "49139/20000"
+                },
+                "nominal": {
+                  "common_attaining_offset_mm": "0",
+                  "common_miss_mm": "819/10000",
+                  "independent_attaining_offsets_mm": [
+                    "0",
+                    "0",
+                    "0"
+                  ],
+                  "independent_miss_mm": "819/10000"
+                },
+                "robust": {
+                  "common_attaining_offset_mm": "0",
+                  "common_miss_mm": "819/10000",
+                  "independent_attaining_offsets_mm": [
+                    "0",
+                    "0",
+                    "0"
+                  ],
+                  "independent_miss_mm": "819/10000"
+                }
+              },
+              "cycle": 600578,
+              "specimen": "DEM_04"
+            },
+            {
+              "arms": {
+                "fixed": {
+                  "common_attaining_offset_mm": "0",
+                  "common_miss_mm": "819/10000",
+                  "independent_attaining_offsets_mm": [
+                    "0",
+                    "0",
+                    "0"
+                  ],
+                  "independent_miss_mm": "819/10000"
+                },
+                "nominal": {
+                  "common_attaining_offset_mm": "0",
+                  "common_miss_mm": "819/10000",
+                  "independent_attaining_offsets_mm": [
+                    "0",
+                    "0",
+                    "0"
+                  ],
+                  "independent_miss_mm": "819/10000"
+                },
+                "robust": {
+                  "common_attaining_offset_mm": "0",
+                  "common_miss_mm": "819/10000",
+                  "independent_attaining_offsets_mm": [
+                    "0",
+                    "0",
+                    "0"
+                  ],
+                  "independent_miss_mm": "819/10000"
+                }
+              },
+              "cycle": 670578,
+              "specimen": "DEM_04"
+            }
+          ],
+          "target": "two_steps",
+          "worst_mm": {
+            "fixed": {
+              "common": "195839/50000",
+              "independent": "195839/50000"
+            },
+            "nominal": {
+              "common": "81627/100000",
+              "independent": "81627/100000"
+            },
+            "robust": {
+              "common": "81627/100000",
+              "independent": "81627/100000"
+            }
+          }
+        },
+        {
+          "coordinates_mm": {
+            "fixed": [
+              "145/4",
+              "145/2",
+              "435/4"
+            ],
+            "nominal": [
+              "20",
+              "65",
+              "145/2"
+            ],
+            "robust": [
+              "20",
+              "65",
+              "145/2"
+            ]
+          },
+          "donor": "two_steps",
+          "robust_donor_fit": {
+            "certificate": {
+              "attaining_layouts": 3,
+              "eligible_layouts": 435,
+              "strictly_better_layouts": 0
+            },
+            "coordinates_mm": [
+              "20",
+              "65",
+              "145/2"
+            ],
+            "donor_mean_mm": "237079/1600000",
+            "donor_worst_mm": "819/2000"
+          },
+          "snapshots": [
+            {
+              "arms": {
+                "fixed": {
+                  "common_attaining_offset_mm": "0",
+                  "common_miss_mm": "11213/12500",
+                  "independent_attaining_offsets_mm": [
+                    "0",
+                    "0",
+                    "0"
+                  ],
+                  "independent_miss_mm": "11213/12500"
+                },
+                "nominal": {
+                  "common_attaining_offset_mm": "0",
+                  "common_miss_mm": "0",
+                  "independent_attaining_offsets_mm": [
+                    "0",
+                    "0",
+                    "0"
+                  ],
+                  "independent_miss_mm": "0"
+                },
+                "robust": {
+                  "common_attaining_offset_mm": "0",
+                  "common_miss_mm": "0",
+                  "independent_attaining_offsets_mm": [
+                    "0",
+                    "0",
+                    "0"
+                  ],
+                  "independent_miss_mm": "0"
+                }
+              },
+              "cycle": 163,
+              "specimen": "DEM_02"
+            },
+            {
+              "arms": {
+                "fixed": {
+                  "common_attaining_offset_mm": "0",
+                  "common_miss_mm": "32619000000001/100000000000000",
+                  "independent_attaining_offsets_mm": [
+                    "0",
+                    "0",
+                    "0"
+                  ],
+                  "independent_miss_mm": "32619000000001/100000000000000"
+                },
+                "nominal": {
+                  "common_attaining_offset_mm": "0",
+                  "common_miss_mm": "8154000000001/100000000000000",
+                  "independent_attaining_offsets_mm": [
+                    "0",
+                    "0",
+                    "0"
+                  ],
+                  "independent_miss_mm": "8154000000001/100000000000000"
+                },
+                "robust": {
+                  "common_attaining_offset_mm": "0",
+                  "common_miss_mm": "8154000000001/100000000000000",
+                  "independent_attaining_offsets_mm": [
+                    "0",
+                    "0",
+                    "0"
+                  ],
+                  "independent_miss_mm": "8154000000001/100000000000000"
+                }
+              },
+              "cycle": 452,
+              "specimen": "DEM_02"
+            },
+            {
+              "arms": {
+                "fixed": {
+                  "common_attaining_offset_mm": "0",
+                  "common_miss_mm": "4077500000001/10000000000000",
+                  "independent_attaining_offsets_mm": [
+                    "0",
+                    "0",
+                    "0"
+                  ],
+                  "independent_miss_mm": "4077500000001/10000000000000"
+                },
+                "nominal": {
+                  "common_attaining_offset_mm": "0",
+                  "common_miss_mm": "0",
+                  "independent_attaining_offsets_mm": [
+                    "0",
+                    "0",
+                    "0"
+                  ],
+                  "independent_miss_mm": "0"
+                },
+                "robust": {
+                  "common_attaining_offset_mm": "0",
+                  "common_miss_mm": "0",
+                  "independent_attaining_offsets_mm": [
+                    "0",
+                    "0",
+                    "0"
+                  ],
+                  "independent_miss_mm": "0"
+                }
+              },
+              "cycle": 682,
+              "specimen": "DEM_02"
+            },
+            {
+              "arms": {
+                "fixed": {
+                  "common_attaining_offset_mm": "0",
+                  "common_miss_mm": "32619/50000",
+                  "independent_attaining_offsets_mm": [
+                    "0",
+                    "0",
+                    "0"
+                  ],
+                  "independent_miss_mm": "32619/50000"
+                },
+                "nominal": {
+                  "common_attaining_offset_mm": "0",
+                  "common_miss_mm": "1631/20000",
+                  "independent_attaining_offsets_mm": [
+                    "0",
+                    "0",
+                    "0"
+                  ],
+                  "independent_miss_mm": "1631/20000"
+                },
+                "robust": {
+                  "common_attaining_offset_mm": "0",
+                  "common_miss_mm": "1631/20000",
+                  "independent_attaining_offsets_mm": [
+                    "0",
+                    "0",
+                    "0"
+                  ],
+                  "independent_miss_mm": "1631/20000"
+                }
+              },
+              "cycle": 932,
+              "specimen": "DEM_02"
+            },
+            {
+              "arms": {
+                "fixed": {
+                  "common_attaining_offset_mm": "0",
+                  "common_miss_mm": "24467/50000",
+                  "independent_attaining_offsets_mm": [
+                    "0",
+                    "0",
+                    "0"
+                  ],
+                  "independent_miss_mm": "24467/50000"
+                },
+                "nominal": {
+                  "common_attaining_offset_mm": "0",
+                  "common_miss_mm": "0",
+                  "independent_attaining_offsets_mm": [
+                    "0",
+                    "0",
+                    "0"
+                  ],
+                  "independent_miss_mm": "0"
+                },
+                "robust": {
+                  "common_attaining_offset_mm": "0",
+                  "common_miss_mm": "0",
+                  "independent_attaining_offsets_mm": [
+                    "0",
+                    "0",
+                    "0"
+                  ],
+                  "independent_miss_mm": "0"
+                }
+              },
+              "cycle": 5902,
+              "specimen": "DEM_02"
+            },
+            {
+              "arms": {
+                "fixed": {
+                  "common_attaining_offset_mm": "0",
+                  "common_miss_mm": "163133/100000",
+                  "independent_attaining_offsets_mm": [
+                    "0",
+                    "0",
+                    "0"
+                  ],
+                  "independent_miss_mm": "163133/100000"
+                },
+                "nominal": {
+                  "common_attaining_offset_mm": "0",
+                  "common_miss_mm": "0",
+                  "independent_attaining_offsets_mm": [
+                    "0",
+                    "0",
+                    "0"
+                  ],
+                  "independent_miss_mm": "0"
+                },
+                "robust": {
+                  "common_attaining_offset_mm": "0",
+                  "common_miss_mm": "0",
+                  "independent_attaining_offsets_mm": [
+                    "0",
+                    "0",
+                    "0"
+                  ],
+                  "independent_miss_mm": "0"
+                }
+              },
+              "cycle": 45002,
+              "specimen": "DEM_02"
+            },
+            {
+              "arms": {
+                "fixed": {
+                  "common_attaining_offset_mm": "0",
+                  "common_miss_mm": "59133/25000",
+                  "independent_attaining_offsets_mm": [
+                    "0",
+                    "0",
+                    "0"
+                  ],
+                  "independent_miss_mm": "59133/25000"
+                },
+                "nominal": {
+                  "common_attaining_offset_mm": "0",
+                  "common_miss_mm": "2039/25000",
+                  "independent_attaining_offsets_mm": [
+                    "0",
+                    "0",
+                    "0"
+                  ],
+                  "independent_miss_mm": "2039/25000"
+                },
+                "robust": {
+                  "common_attaining_offset_mm": "0",
+                  "common_miss_mm": "2039/25000",
+                  "independent_attaining_offsets_mm": [
+                    "0",
+                    "0",
+                    "0"
+                  ],
+                  "independent_miss_mm": "2039/25000"
+                }
+              },
+              "cycle": 61002,
+              "specimen": "DEM_02"
+            },
+            {
+              "arms": {
+                "fixed": {
+                  "common_attaining_offset_mm": "0",
+                  "common_miss_mm": "77481/25000",
+                  "independent_attaining_offsets_mm": [
+                    "0",
+                    "0",
+                    "0"
+                  ],
+                  "independent_miss_mm": "77481/25000"
+                },
+                "nominal": {
+                  "common_attaining_offset_mm": "0",
+                  "common_miss_mm": "6117/25000",
+                  "independent_attaining_offsets_mm": [
+                    "0",
+                    "0",
+                    "0"
+                  ],
+                  "independent_miss_mm": "6117/25000"
+                },
+                "robust": {
+                  "common_attaining_offset_mm": "0",
+                  "common_miss_mm": "6117/25000",
+                  "independent_attaining_offsets_mm": [
+                    "0",
+                    "0",
+                    "0"
+                  ],
+                  "independent_miss_mm": "6117/25000"
+                }
+              },
+              "cycle": 310002,
+              "specimen": "DEM_02"
+            }
+          ],
+          "target": "one_step",
+          "worst_mm": {
+            "fixed": {
+              "common": "77481/25000",
+              "independent": "77481/25000"
+            },
+            "nominal": {
+              "common": "6117/25000",
+              "independent": "6117/25000"
+            },
+            "robust": {
+              "common": "6117/25000",
+              "independent": "6117/25000"
+            }
+          }
+        }
+      ],
+      "radius_mm": "0"
+    },
+    {
+      "folds": [
+        {
+          "coordinates_mm": {
+            "fixed": [
+              "145/4",
+              "145/2",
+              "435/4"
+            ],
+            "nominal": [
+              "15",
+              "20",
+              "145/2"
+            ],
+            "robust": [
+              "15",
+              "20",
+              "145/2"
+            ]
+          },
+          "donor": "one_step",
+          "robust_donor_fit": {
+            "certificate": {
+              "attaining_layouts": 1,
+              "eligible_layouts": 435,
+              "strictly_better_layouts": 0
+            },
+            "coordinates_mm": [
+              "15",
+              "20",
+              "145/2"
+            ],
+            "donor_mean_mm": "16310000000001/400000000000000",
+            "donor_worst_mm": "2039/25000"
+          },
+          "snapshots": [
+            {
+              "arms": {
+                "fixed": {
+                  "common_attaining_offset_mm": "-1",
+                  "common_miss_mm": "8159/50000",
+                  "independent_attaining_offsets_mm": [
+                    "-1",
+                    "-1880713884767/5000000000000",
+                    "-1"
+                  ],
+                  "independent_miss_mm": "8159/50000"
+                },
+                "nominal": {
+                  "common_attaining_offset_mm": "-1",
+                  "common_miss_mm": "8159/100000",
+                  "independent_attaining_offsets_mm": [
+                    "-1",
+                    "-1",
+                    "-1880713884767/5000000000000"
+                  ],
+                  "independent_miss_mm": "8159/100000"
+                },
+                "robust": {
+                  "common_attaining_offset_mm": "-1",
+                  "common_miss_mm": "8159/100000",
+                  "independent_attaining_offsets_mm": [
+                    "-1",
+                    "-1",
+                    "-1880713884767/5000000000000"
+                  ],
+                  "independent_miss_mm": "8159/100000"
+                }
+              },
+              "cycle": 10010,
+              "specimen": "DEM_03"
+            },
+            {
+              "arms": {
+                "fixed": {
+                  "common_attaining_offset_mm": "3136740036997/5000000000000",
+                  "common_miss_mm": "20397/50000",
+                  "independent_attaining_offsets_mm": [
+                    "3136740036997/5000000000000",
+                    "308902180931/10000000000000",
+                    "-1"
+                  ],
+                  "independent_miss_mm": "20397/50000"
+                },
+                "nominal": {
+                  "common_attaining_offset_mm": "-1",
+                  "common_miss_mm": "8159/100000",
+                  "independent_attaining_offsets_mm": [
+                    "-1",
+                    "-1",
+                    "308902180931/10000000000000"
+                  ],
+                  "independent_miss_mm": "8159/100000"
+                },
+                "robust": {
+                  "common_attaining_offset_mm": "-1",
+                  "common_miss_mm": "8159/100000",
+                  "independent_attaining_offsets_mm": [
+                    "-1",
+                    "-1",
+                    "308902180931/10000000000000"
+                  ],
+                  "independent_miss_mm": "8159/100000"
+                }
+              },
+              "cycle": 51010,
+              "specimen": "DEM_03"
+            },
+            {
+              "arms": {
+                "fixed": {
+                  "common_attaining_offset_mm": "158974868779/200000000000",
+                  "common_miss_mm": "25499/12500",
+                  "independent_attaining_offsets_mm": [
+                    "158974868779/200000000000",
+                    "-1",
+                    "-1"
+                  ],
+                  "independent_miss_mm": "25499/12500"
+                },
+                "nominal": {
+                  "common_attaining_offset_mm": "471933203903/2000000000000",
+                  "common_miss_mm": "51/625",
+                  "independent_attaining_offsets_mm": [
+                    "-1",
+                    "471933203903/2000000000000",
+                    "-1"
+                  ],
+                  "independent_miss_mm": "51/625"
+                },
+                "robust": {
+                  "common_attaining_offset_mm": "471933203903/2000000000000",
+                  "common_miss_mm": "51/625",
+                  "independent_attaining_offsets_mm": [
+                    "-1",
+                    "471933203903/2000000000000",
+                    "-1"
+                  ],
+                  "independent_miss_mm": "51/625"
+                }
+              },
+              "cycle": 150010,
+              "specimen": "DEM_03"
+            },
+            {
+              "arms": {
+                "fixed": {
+                  "common_attaining_offset_mm": "8858038663677/10000000000000",
+                  "common_miss_mm": "277499/100000",
+                  "independent_attaining_offsets_mm": [
+                    "8858038663677/10000000000000",
+                    "3144838068851/5000000000000",
+                    "-1"
+                  ],
+                  "independent_miss_mm": "277499/100000"
+                },
+                "nominal": {
+                  "common_attaining_offset_mm": "-1",
+                  "common_miss_mm": "0",
+                  "independent_attaining_offsets_mm": [
+                    "-1",
+                    "2410535359543/10000000000000",
+                    "3144838068851/5000000000000"
+                  ],
+                  "independent_miss_mm": "0"
+                },
+                "robust": {
+                  "common_attaining_offset_mm": "-1",
+                  "common_miss_mm": "0",
+                  "independent_attaining_offsets_mm": [
+                    "-1",
+                    "2410535359543/10000000000000",
+                    "3144838068851/5000000000000"
+                  ],
+                  "independent_miss_mm": "0"
+                }
+              },
+              "cycle": 475010,
+              "specimen": "DEM_03"
+            },
+            {
+              "arms": {
+                "fixed": {
+                  "common_attaining_offset_mm": "1755708917621/2000000000000",
+                  "common_miss_mm": "208079/50000",
+                  "independent_attaining_offsets_mm": [
+                    "1755708917621/2000000000000",
+                    "-1",
+                    "-1"
+                  ],
+                  "independent_miss_mm": "208079/50000"
+                },
+                "nominal": {
+                  "common_attaining_offset_mm": "8303379450753/10000000000000",
+                  "common_miss_mm": "51/625",
+                  "independent_attaining_offsets_mm": [
+                    "8303379450753/10000000000000",
+                    "1611797681753/2500000000000",
+                    "-1"
+                  ],
+                  "independent_miss_mm": "51/625"
+                },
+                "robust": {
+                  "common_attaining_offset_mm": "8303379450753/10000000000000",
+                  "common_miss_mm": "51/625",
+                  "independent_attaining_offsets_mm": [
+                    "8303379450753/10000000000000",
+                    "1611797681753/2500000000000",
+                    "-1"
+                  ],
+                  "independent_miss_mm": "51/625"
+                }
+              },
+              "cycle": 490366,
+              "specimen": "DEM_03"
+            },
+            {
+              "arms": {
+                "fixed": {
+                  "common_attaining_offset_mm": "2017171042751/2500000000000",
+                  "common_miss_mm": "179571/50000",
+                  "independent_attaining_offsets_mm": [
+                    "2017171042751/2500000000000",
+                    "7975062523263/10000000000000",
+                    "-1"
+                  ],
+                  "independent_miss_mm": "179571/50000"
+                },
+                "nominal": {
+                  "common_attaining_offset_mm": "1818888228649/10000000000000",
+                  "common_miss_mm": "4081/50000",
+                  "independent_attaining_offsets_mm": [
+                    "1818888228649/10000000000000",
+                    "457660487257/625000000000",
+                    "7975062523263/10000000000000"
+                  ],
+                  "independent_miss_mm": "4081/50000"
+                },
+                "robust": {
+                  "common_attaining_offset_mm": "1818888228649/10000000000000",
+                  "common_miss_mm": "4081/50000",
+                  "independent_attaining_offsets_mm": [
+                    "1818888228649/10000000000000",
+                    "457660487257/625000000000",
+                    "7975062523263/10000000000000"
+                  ],
+                  "independent_miss_mm": "4081/50000"
+                }
+              },
+              "cycle": 550366,
+              "specimen": "DEM_03"
+            },
+            {
+              "arms": {
+                "fixed": {
+                  "common_attaining_offset_mm": "1",
+                  "common_miss_mm": "7724673414618067/9069700009700000",
+                  "independent_attaining_offsets_mm": [
+                    "-504721323037/2000000000000",
+                    "1",
+                    "-430572784207/1000000000000"
+                  ],
+                  "independent_miss_mm": "7724673414618067/9069700009700000"
+                },
+                "nominal": {
+                  "common_attaining_offset_mm": "1",
+                  "common_miss_mm": "7724673414618067/9069700009700000",
+                  "independent_attaining_offsets_mm": [
+                    "5091870165793/10000000000000",
+                    "9782161224257/10000000000000",
+                    "1"
+                  ],
+                  "independent_miss_mm": "7724673414618067/9069700009700000"
+                },
+                "robust": {
+                  "common_attaining_offset_mm": "1",
+                  "common_miss_mm": "7724673414618067/9069700009700000",
+                  "independent_attaining_offsets_mm": [
+                    "5091870165793/10000000000000",
+                    "9782161224257/10000000000000",
+                    "1"
+                  ],
+                  "independent_miss_mm": "7724673414618067/9069700009700000"
+                }
+              },
+              "cycle": 600366,
+              "specimen": "DEM_03"
+            },
+            {
+              "arms": {
+                "fixed": {
+                  "common_attaining_offset_mm": "-135284974347/500000000000",
+                  "common_miss_mm": "4897/20000",
+                  "independent_attaining_offsets_mm": [
+                    "-1",
+                    "-135284974347/500000000000",
+                    "1"
+                  ],
+                  "independent_miss_mm": "4897/20000"
+                },
+                "nominal": {
+                  "common_attaining_offset_mm": "-135284974347/500000000000",
+                  "common_miss_mm": "4897/20000",
+                  "independent_attaining_offsets_mm": [
+                    "-1",
+                    "4059348379/5000000000",
+                    "-135284974347/500000000000"
+                  ],
+                  "independent_miss_mm": "4897/20000"
+                },
+                "robust": {
+                  "common_attaining_offset_mm": "-135284974347/500000000000",
+                  "common_miss_mm": "4897/20000",
+                  "independent_attaining_offsets_mm": [
+                    "-1",
+                    "4059348379/5000000000",
+                    "-135284974347/500000000000"
+                  ],
+                  "independent_miss_mm": "4897/20000"
+                }
+              },
+              "cycle": 670366,
+              "specimen": "DEM_03"
+            },
+            {
+              "arms": {
+                "fixed": {
+                  "common_attaining_offset_mm": "-2798094834909/5000000000000",
+                  "common_miss_mm": "24557/100000",
+                  "independent_attaining_offsets_mm": [
+                    "-2798094834909/5000000000000",
+                    "-1",
+                    "-1"
+                  ],
+                  "independent_miss_mm": "24557/100000"
+                },
+                "nominal": {
+                  "common_attaining_offset_mm": "-1",
+                  "common_miss_mm": "19382642354280869/81858672094100000",
+                  "independent_attaining_offsets_mm": [
+                    "-1",
+                    "-1",
+                    "-1"
+                  ],
+                  "independent_miss_mm": "19382642354280869/81858672094100000"
+                },
+                "robust": {
+                  "common_attaining_offset_mm": "-1",
+                  "common_miss_mm": "19382642354280869/81858672094100000",
+                  "independent_attaining_offsets_mm": [
+                    "-1",
+                    "-1",
+                    "-1"
+                  ],
+                  "independent_miss_mm": "19382642354280869/81858672094100000"
+                }
+              },
+              "cycle": 10005,
+              "specimen": "DEM_04"
+            },
+            {
+              "arms": {
+                "fixed": {
+                  "common_attaining_offset_mm": "-9668424275467/10000000000000",
+                  "common_miss_mm": "24559/100000",
+                  "independent_attaining_offsets_mm": [
+                    "-9668424275467/10000000000000",
+                    "-1",
+                    "-1"
+                  ],
+                  "independent_miss_mm": "24559/100000"
+                },
+                "nominal": {
+                  "common_attaining_offset_mm": "-1",
+                  "common_miss_mm": "4093/50000",
+                  "independent_attaining_offsets_mm": [
+                    "-1",
+                    "-1",
+                    "-1"
+                  ],
+                  "independent_miss_mm": "4093/50000"
+                },
+                "robust": {
+                  "common_attaining_offset_mm": "-1",
+                  "common_miss_mm": "4093/50000",
+                  "independent_attaining_offsets_mm": [
+                    "-1",
+                    "-1",
+                    "-1"
+                  ],
+                  "independent_miss_mm": "4093/50000"
+                }
+              },
+              "cycle": 50005,
+              "specimen": "DEM_04"
+            },
+            {
+              "arms": {
+                "fixed": {
+                  "common_attaining_offset_mm": "-37391480653/625000000000",
+                  "common_miss_mm": "40939/50000",
+                  "independent_attaining_offsets_mm": [
+                    "-37391480653/625000000000",
+                    "-1",
+                    "-1"
+                  ],
+                  "independent_miss_mm": "40939/50000"
+                },
+                "nominal": {
+                  "common_attaining_offset_mm": "-1",
+                  "common_miss_mm": "131/800",
+                  "independent_attaining_offsets_mm": [
+                    "-1",
+                    "-1",
+                    "-1"
+                  ],
+                  "independent_miss_mm": "131/800"
+                },
+                "robust": {
+                  "common_attaining_offset_mm": "-1",
+                  "common_miss_mm": "131/800",
+                  "independent_attaining_offsets_mm": [
+                    "-1",
+                    "-1",
+                    "-1"
+                  ],
+                  "independent_miss_mm": "131/800"
+                }
+              },
+              "cycle": 150005,
+              "specimen": "DEM_04"
+            },
+            {
+              "arms": {
+                "fixed": {
+                  "common_attaining_offset_mm": "1",
+                  "common_miss_mm": "35023877991704817/20471873965325000",
+                  "independent_attaining_offsets_mm": [
+                    "1",
+                    "-1860657234501/2000000000000",
+                    "-1"
+                  ],
+                  "independent_miss_mm": "35023877991704817/20471873965325000"
+                },
+                "nominal": {
+                  "common_attaining_offset_mm": "-1",
+                  "common_miss_mm": "0",
+                  "independent_attaining_offsets_mm": [
+                    "-1",
+                    "-1",
+                    "-1860657234501/2000000000000"
+                  ],
+                  "independent_miss_mm": "0"
+                },
+                "robust": {
+                  "common_attaining_offset_mm": "-1",
+                  "common_miss_mm": "0",
+                  "independent_attaining_offsets_mm": [
+                    "-1",
+                    "-1",
+                    "-1860657234501/2000000000000"
+                  ],
+                  "independent_miss_mm": "0"
+                }
+              },
+              "cycle": 475005,
+              "specimen": "DEM_04"
+            },
+            {
+              "arms": {
+                "fixed": {
+                  "common_attaining_offset_mm": "1",
+                  "common_miss_mm": "28519229010996461/10232442901600000",
+                  "independent_attaining_offsets_mm": [
+                    "1",
+                    "-1",
+                    "-1"
+                  ],
+                  "independent_miss_mm": "28519229010996461/10232442901600000"
+                },
+                "nominal": {
+                  "common_attaining_offset_mm": "-1",
+                  "common_miss_mm": "0",
+                  "independent_attaining_offsets_mm": [
+                    "-1",
+                    "3143024448171/5000000000000",
+                    "-1"
+                  ],
+                  "independent_miss_mm": "0"
+                },
+                "robust": {
+                  "common_attaining_offset_mm": "-1",
+                  "common_miss_mm": "0",
+                  "independent_attaining_offsets_mm": [
+                    "-1",
+                    "3143024448171/5000000000000",
+                    "-1"
+                  ],
+                  "independent_miss_mm": "0"
+                }
+              },
+              "cycle": 490578,
+              "specimen": "DEM_04"
+            },
+            {
+              "arms": {
+                "fixed": {
+                  "common_attaining_offset_mm": "1156015635939/1250000000000",
+                  "common_miss_mm": "62231/20000",
+                  "independent_attaining_offsets_mm": [
+                    "1156015635939/1250000000000",
+                    "-1",
+                    "-1"
+                  ],
+                  "independent_miss_mm": "62231/20000"
+                },
+                "nominal": {
+                  "common_attaining_offset_mm": "-652718878991/2500000000000",
+                  "common_miss_mm": "2047/25000",
+                  "independent_attaining_offsets_mm": [
+                    "-652718878991/2500000000000",
+                    "-51463369299/2500000000000",
+                    "-1"
+                  ],
+                  "independent_miss_mm": "2047/25000"
+                },
+                "robust": {
+                  "common_attaining_offset_mm": "-652718878991/2500000000000",
+                  "common_miss_mm": "2047/25000",
+                  "independent_attaining_offsets_mm": [
+                    "-652718878991/2500000000000",
+                    "-51463369299/2500000000000",
+                    "-1"
+                  ],
+                  "independent_miss_mm": "2047/25000"
+                }
+              },
+              "cycle": 550578,
+              "specimen": "DEM_04"
+            },
+            {
+              "arms": {
+                "fixed": {
+                  "common_attaining_offset_mm": "-254969583007/2500000000000",
+                  "common_miss_mm": "49139/20000",
+                  "independent_attaining_offsets_mm": [
+                    "564012455079/5000000000000",
+                    "-254969583007/2500000000000",
+                    "-38245437451/250000000000"
+                  ],
+                  "independent_miss_mm": "49139/20000"
+                },
+                "nominal": {
+                  "common_attaining_offset_mm": "8063533350587/10000000000000",
+                  "common_miss_mm": "819/5000",
+                  "independent_attaining_offsets_mm": [
+                    "8063533350587/10000000000000",
+                    "3926527483399/10000000000000",
+                    "-254969583007/2500000000000"
+                  ],
+                  "independent_miss_mm": "819/5000"
+                },
+                "robust": {
+                  "common_attaining_offset_mm": "8063533350587/10000000000000",
+                  "common_miss_mm": "819/5000",
+                  "independent_attaining_offsets_mm": [
+                    "8063533350587/10000000000000",
+                    "3926527483399/10000000000000",
+                    "-254969583007/2500000000000"
+                  ],
+                  "independent_miss_mm": "819/5000"
+                }
+              },
+              "cycle": 600578,
+              "specimen": "DEM_04"
+            },
+            {
+              "arms": {
+                "fixed": {
+                  "common_attaining_offset_mm": "1101288754357/1250000000000",
+                  "common_miss_mm": "819/5000",
+                  "independent_attaining_offsets_mm": [
+                    "-61559498421/78125000000",
+                    "1101288754357/1250000000000",
+                    "584460256309/1000000000000"
+                  ],
+                  "independent_miss_mm": "819/5000"
+                },
+                "nominal": {
+                  "common_attaining_offset_mm": "1101288754357/1250000000000",
+                  "common_miss_mm": "819/5000",
+                  "independent_attaining_offsets_mm": [
+                    "-1",
+                    "3108210813219/10000000000000",
+                    "1101288754357/1250000000000"
+                  ],
+                  "independent_miss_mm": "819/5000"
+                },
+                "robust": {
+                  "common_attaining_offset_mm": "1101288754357/1250000000000",
+                  "common_miss_mm": "819/5000",
+                  "independent_attaining_offsets_mm": [
+                    "-1",
+                    "3108210813219/10000000000000",
+                    "1101288754357/1250000000000"
+                  ],
+                  "independent_miss_mm": "819/5000"
+                }
+              },
+              "cycle": 670578,
+              "specimen": "DEM_04"
+            }
+          ],
+          "target": "two_steps",
+          "worst_mm": {
+            "fixed": {
+              "common": "208079/50000",
+              "independent": "208079/50000"
+            },
+            "nominal": {
+              "common": "7724673414618067/9069700009700000",
+              "independent": "7724673414618067/9069700009700000"
+            },
+            "robust": {
+              "common": "7724673414618067/9069700009700000",
+              "independent": "7724673414618067/9069700009700000"
+            }
+          }
+        },
+        {
+          "coordinates_mm": {
+            "fixed": [
+              "145/4",
+              "145/2",
+              "435/4"
+            ],
+            "nominal": [
+              "20",
+              "65",
+              "145/2"
+            ],
+            "robust": [
+              "20",
+              "65",
+              "145/2"
+            ]
+          },
+          "donor": "two_steps",
+          "robust_donor_fit": {
+            "certificate": {
+              "attaining_layouts": 3,
+              "eligible_layouts": 435,
+              "strictly_better_layouts": 0
+            },
+            "coordinates_mm": [
+              "20",
+              "65",
+              "145/2"
+            ],
+            "donor_mean_mm": "260241961950518827/1309738753505600000",
+            "donor_worst_mm": "49139/100000"
+          },
+          "snapshots": [
+            {
+              "arms": {
+                "fixed": {
+                  "common_attaining_offset_mm": "2642836008093/5000000000000",
+                  "common_miss_mm": "97859000000001/100000000000000",
+                  "independent_attaining_offsets_mm": [
+                    "2642836008093/5000000000000",
+                    "-1",
+                    "-1"
+                  ],
+                  "independent_miss_mm": "97859000000001/100000000000000"
+                },
+                "nominal": {
+                  "common_attaining_offset_mm": "1987442552177/2500000000000",
+                  "common_miss_mm": "8155000000001/100000000000000",
+                  "independent_attaining_offsets_mm": [
+                    "1987442552177/2500000000000",
+                    "4022414538761/10000000000000",
+                    "-1"
+                  ],
+                  "independent_miss_mm": "8155000000001/100000000000000"
+                },
+                "robust": {
+                  "common_attaining_offset_mm": "1987442552177/2500000000000",
+                  "common_miss_mm": "8155000000001/100000000000000",
+                  "independent_attaining_offsets_mm": [
+                    "1987442552177/2500000000000",
+                    "4022414538761/10000000000000",
+                    "-1"
+                  ],
+                  "independent_miss_mm": "8155000000001/100000000000000"
+                }
+              },
+              "cycle": 163,
+              "specimen": "DEM_02"
+            },
+            {
+              "arms": {
+                "fixed": {
+                  "common_attaining_offset_mm": "-42503761473/80000000000",
+                  "common_miss_mm": "32619000000001/100000000000000",
+                  "independent_attaining_offsets_mm": [
+                    "-42503761473/80000000000",
+                    "-1",
+                    "-1"
+                  ],
+                  "independent_miss_mm": "32619000000001/100000000000000"
+                },
+                "nominal": {
+                  "common_attaining_offset_mm": "-1",
+                  "common_miss_mm": "8154000000001/100000000000000",
+                  "independent_attaining_offsets_mm": [
+                    "-1",
+                    "8104870003221/10000000000000",
+                    "-1"
+                  ],
+                  "independent_miss_mm": "8154000000001/100000000000000"
+                },
+                "robust": {
+                  "common_attaining_offset_mm": "-1",
+                  "common_miss_mm": "8154000000001/100000000000000",
+                  "independent_attaining_offsets_mm": [
+                    "-1",
+                    "8104870003221/10000000000000",
+                    "-1"
+                  ],
+                  "independent_miss_mm": "8154000000001/100000000000000"
+                }
+              },
+              "cycle": 452,
+              "specimen": "DEM_02"
+            },
+            {
+              "arms": {
+                "fixed": {
+                  "common_attaining_offset_mm": "-1",
+                  "common_miss_mm": "4077500000001/10000000000000",
+                  "independent_attaining_offsets_mm": [
+                    "-1",
+                    "-1",
+                    "-1"
+                  ],
+                  "independent_miss_mm": "4077500000001/10000000000000"
+                },
+                "nominal": {
+                  "common_attaining_offset_mm": "-1",
+                  "common_miss_mm": "0",
+                  "independent_attaining_offsets_mm": [
+                    "-1",
+                    "-1676317673711/10000000000000",
+                    "-1"
+                  ],
+                  "independent_miss_mm": "0"
+                },
+                "robust": {
+                  "common_attaining_offset_mm": "-1",
+                  "common_miss_mm": "0",
+                  "independent_attaining_offsets_mm": [
+                    "-1",
+                    "-1676317673711/10000000000000",
+                    "-1"
+                  ],
+                  "independent_miss_mm": "0"
+                }
+              },
+              "cycle": 682,
+              "specimen": "DEM_02"
+            },
+            {
+              "arms": {
+                "fixed": {
+                  "common_attaining_offset_mm": "599317861191/5000000000000",
+                  "common_miss_mm": "4587/6250",
+                  "independent_attaining_offsets_mm": [
+                    "599317861191/5000000000000",
+                    "-1",
+                    "-1"
+                  ],
+                  "independent_miss_mm": "4587/6250"
+                },
+                "nominal": {
+                  "common_attaining_offset_mm": "-1",
+                  "common_miss_mm": "1631/20000",
+                  "independent_attaining_offsets_mm": [
+                    "-1",
+                    "-2890221725693/5000000000000",
+                    "-1"
+                  ],
+                  "independent_miss_mm": "1631/20000"
+                },
+                "robust": {
+                  "common_attaining_offset_mm": "-1",
+                  "common_miss_mm": "1631/20000",
+                  "independent_attaining_offsets_mm": [
+                    "-1",
+                    "-2890221725693/5000000000000",
+                    "-1"
+                  ],
+                  "independent_miss_mm": "1631/20000"
+                }
+              },
+              "cycle": 932,
+              "specimen": "DEM_02"
+            },
+            {
+              "arms": {
+                "fixed": {
+                  "common_attaining_offset_mm": "1533958163367/2500000000000",
+                  "common_miss_mm": "57089/100000",
+                  "independent_attaining_offsets_mm": [
+                    "1533958163367/2500000000000",
+                    "-1",
+                    "-1"
+                  ],
+                  "independent_miss_mm": "57089/100000"
+                },
+                "nominal": {
+                  "common_attaining_offset_mm": "-1",
+                  "common_miss_mm": "0",
+                  "independent_attaining_offsets_mm": [
+                    "-1",
+                    "-404731424601/5000000000000",
+                    "-1"
+                  ],
+                  "independent_miss_mm": "0"
+                },
+                "robust": {
+                  "common_attaining_offset_mm": "-1",
+                  "common_miss_mm": "0",
+                  "independent_attaining_offsets_mm": [
+                    "-1",
+                    "-404731424601/5000000000000",
+                    "-1"
+                  ],
+                  "independent_miss_mm": "0"
+                }
+              },
+              "cycle": 5902,
+              "specimen": "DEM_02"
+            },
+            {
+              "arms": {
+                "fixed": {
+                  "common_attaining_offset_mm": "3498300492363/5000000000000",
+                  "common_miss_mm": "89723/50000",
+                  "independent_attaining_offsets_mm": [
+                    "3498300492363/5000000000000",
+                    "-1",
+                    "-1"
+                  ],
+                  "independent_miss_mm": "89723/50000"
+                },
+                "nominal": {
+                  "common_attaining_offset_mm": "-1",
+                  "common_miss_mm": "0",
+                  "independent_attaining_offsets_mm": [
+                    "-1",
+                    "1",
+                    "-1"
+                  ],
+                  "independent_miss_mm": "0"
+                },
+                "robust": {
+                  "common_attaining_offset_mm": "-1",
+                  "common_miss_mm": "0",
+                  "independent_attaining_offsets_mm": [
+                    "-1",
+                    "1",
+                    "-1"
+                  ],
+                  "independent_miss_mm": "0"
+                }
+              },
+              "cycle": 45002,
+              "specimen": "DEM_02"
+            },
+            {
+              "arms": {
+                "fixed": {
+                  "common_attaining_offset_mm": "6980427324913/10000000000000",
+                  "common_miss_mm": "50569/20000",
+                  "independent_attaining_offsets_mm": [
+                    "6980427324913/10000000000000",
+                    "-1",
+                    "-1"
+                  ],
+                  "independent_miss_mm": "50569/20000"
+                },
+                "nominal": {
+                  "common_attaining_offset_mm": "-1",
+                  "common_miss_mm": "2039/25000",
+                  "independent_attaining_offsets_mm": [
+                    "-1",
+                    "1",
+                    "-1"
+                  ],
+                  "independent_miss_mm": "2039/25000"
+                },
+                "robust": {
+                  "common_attaining_offset_mm": "-1",
+                  "common_miss_mm": "2039/25000",
+                  "independent_attaining_offsets_mm": [
+                    "-1",
+                    "1",
+                    "-1"
+                  ],
+                  "independent_miss_mm": "2039/25000"
+                }
+              },
+              "cycle": 61002,
+              "specimen": "DEM_02"
+            },
+            {
+              "arms": {
+                "fixed": {
+                  "common_attaining_offset_mm": "4296460833793/5000000000000",
+                  "common_miss_mm": "334391/100000",
+                  "independent_attaining_offsets_mm": [
+                    "4296460833793/5000000000000",
+                    "-1",
+                    "-1"
+                  ],
+                  "independent_miss_mm": "334391/100000"
+                },
+                "nominal": {
+                  "common_attaining_offset_mm": "3171988111977/5000000000000",
+                  "common_miss_mm": "2039/6250",
+                  "independent_attaining_offsets_mm": [
+                    "3171988111977/5000000000000",
+                    "1962274122671/2000000000000",
+                    "-1"
+                  ],
+                  "independent_miss_mm": "2039/6250"
+                },
+                "robust": {
+                  "common_attaining_offset_mm": "3171988111977/5000000000000",
+                  "common_miss_mm": "2039/6250",
+                  "independent_attaining_offsets_mm": [
+                    "3171988111977/5000000000000",
+                    "1962274122671/2000000000000",
+                    "-1"
+                  ],
+                  "independent_miss_mm": "2039/6250"
+                }
+              },
+              "cycle": 310002,
+              "specimen": "DEM_02"
+            }
+          ],
+          "target": "one_step",
+          "worst_mm": {
+            "fixed": {
+              "common": "334391/100000",
+              "independent": "334391/100000"
+            },
+            "nominal": {
+              "common": "2039/6250",
+              "independent": "2039/6250"
+            },
+            "robust": {
+              "common": "2039/6250",
+              "independent": "2039/6250"
+            }
+          }
+        }
+      ],
+      "radius_mm": "1"
+    },
+    {
+      "folds": [
+        {
+          "coordinates_mm": {
+            "fixed": [
+              "145/4",
+              "145/2",
+              "435/4"
+            ],
+            "nominal": [
+              "15",
+              "20",
+              "145/2"
+            ],
+            "robust": [
+              "15",
+              "20",
+              "145/2"
+            ]
+          },
+          "donor": "one_step",
+          "robust_donor_fit": {
+            "certificate": {
+              "attaining_layouts": 3,
+              "eligible_layouts": 435,
+              "strictly_better_layouts": 0
+            },
+            "coordinates_mm": [
+              "15",
+              "20",
+              "145/2"
+            ],
+            "donor_mean_mm": "44854500000001/400000000000000",
+            "donor_worst_mm": "24469/100000"
+          },
+          "snapshots": [
+            {
+              "arms": {
+                "fixed": {
+                  "common_attaining_offset_mm": "3050556321879/2000000000000",
+                  "common_miss_mm": "24477/100000",
+                  "independent_attaining_offsets_mm": [
+                    "3050556321879/2000000000000",
+                    "4632527315687/2000000000000",
+                    "-5/2"
+                  ],
+                  "independent_miss_mm": "24477/100000"
+                },
+                "nominal": {
+                  "common_attaining_offset_mm": "-5/2",
+                  "common_miss_mm": "8159/50000",
+                  "independent_attaining_offsets_mm": [
+                    "-5/2",
+                    "-5/2",
+                    "4632527315687/2000000000000"
+                  ],
+                  "independent_miss_mm": "8159/50000"
+                },
+                "robust": {
+                  "common_attaining_offset_mm": "-5/2",
+                  "common_miss_mm": "8159/50000",
+                  "independent_attaining_offsets_mm": [
+                    "-5/2",
+                    "-5/2",
+                    "4632527315687/2000000000000"
+                  ],
+                  "independent_miss_mm": "8159/50000"
+                }
+              },
+              "cycle": 10010,
+              "specimen": "DEM_03"
+            },
+            {
+              "arms": {
+                "fixed": {
+                  "common_attaining_offset_mm": "20959149634463/10000000000000",
+                  "common_miss_mm": "57111/100000",
+                  "independent_attaining_offsets_mm": [
+                    "20959149634463/10000000000000",
+                    "19889794928223/10000000000000",
+                    "-5/2"
+                  ],
+                  "independent_miss_mm": "57111/100000"
+                },
+                "nominal": {
+                  "common_attaining_offset_mm": "-5/2",
+                  "common_miss_mm": "8159/100000",
+                  "independent_attaining_offsets_mm": [
+                    "-5/2",
+                    "-5/2",
+                    "19889794928223/10000000000000"
+                  ],
+                  "independent_miss_mm": "8159/100000"
+                },
+                "robust": {
+                  "common_attaining_offset_mm": "-5/2",
+                  "common_miss_mm": "8159/100000",
+                  "independent_attaining_offsets_mm": [
+                    "-5/2",
+                    "-5/2",
+                    "19889794928223/10000000000000"
+                  ],
+                  "independent_miss_mm": "8159/100000"
+                }
+              },
+              "cycle": 51010,
+              "specimen": "DEM_03"
+            },
+            {
+              "arms": {
+                "fixed": {
+                  "common_attaining_offset_mm": "5/2",
+                  "common_miss_mm": "19905474997838019/8159663952400000",
+                  "independent_attaining_offsets_mm": [
+                    "5/2",
+                    "-5/2",
+                    "-5/2"
+                  ],
+                  "independent_miss_mm": "19905474997838019/8159663952400000"
+                },
+                "nominal": {
+                  "common_attaining_offset_mm": "-5/2",
+                  "common_miss_mm": "51/625",
+                  "independent_attaining_offsets_mm": [
+                    "-5/2",
+                    "-5/2",
+                    "-5/2"
+                  ],
+                  "independent_miss_mm": "51/625"
+                },
+                "robust": {
+                  "common_attaining_offset_mm": "-5/2",
+                  "common_miss_mm": "51/625",
+                  "independent_attaining_offsets_mm": [
+                    "-5/2",
+                    "-5/2",
+                    "-5/2"
+                  ],
+                  "independent_miss_mm": "51/625"
+                }
+              },
+              "cycle": 150010,
+              "specimen": "DEM_03"
+            },
+            {
+              "arms": {
+                "fixed": {
+                  "common_attaining_offset_mm": "4709825181503/2000000000000",
+                  "common_miss_mm": "318307/100000",
+                  "independent_attaining_offsets_mm": [
+                    "4709825181503/2000000000000",
+                    "3144838068851/5000000000000",
+                    "-5/2"
+                  ],
+                  "independent_miss_mm": "318307/100000"
+                },
+                "nominal": {
+                  "common_attaining_offset_mm": "-5/2",
+                  "common_miss_mm": "0",
+                  "independent_attaining_offsets_mm": [
+                    "-5/2",
+                    "24447166225299/10000000000000",
+                    "3144838068851/5000000000000"
+                  ],
+                  "independent_miss_mm": "27092075044727/392390150743750"
+                },
+                "robust": {
+                  "common_attaining_offset_mm": "-5/2",
+                  "common_miss_mm": "0",
+                  "independent_attaining_offsets_mm": [
+                    "-5/2",
+                    "24447166225299/10000000000000",
+                    "3144838068851/5000000000000"
+                  ],
+                  "independent_miss_mm": "27092075044727/392390150743750"
+                }
+              },
+              "cycle": 475010,
+              "specimen": "DEM_03"
+            },
+            {
+              "arms": {
+                "fixed": {
+                  "common_attaining_offset_mm": "10917246704393/5000000000000",
+                  "common_miss_mm": "224399/50000",
+                  "independent_attaining_offsets_mm": [
+                    "10917246704393/5000000000000",
+                    "-5/2",
+                    "-5/2"
+                  ],
+                  "independent_miss_mm": "224399/50000"
+                },
+                "nominal": {
+                  "common_attaining_offset_mm": "11087662536363/5000000000000",
+                  "common_miss_mm": "102/625",
+                  "independent_attaining_offsets_mm": [
+                    "11087662536363/5000000000000",
+                    "5/2",
+                    "-5/2"
+                  ],
+                  "independent_miss_mm": "102/625"
+                },
+                "robust": {
+                  "common_attaining_offset_mm": "11087662536363/5000000000000",
+                  "common_miss_mm": "102/625",
+                  "independent_attaining_offsets_mm": [
+                    "11087662536363/5000000000000",
+                    "5/2",
+                    "-5/2"
+                  ],
+                  "independent_miss_mm": "102/625"
+                }
+              },
+              "cycle": 490366,
+              "specimen": "DEM_03"
+            },
+            {
+              "arms": {
+                "fixed": {
+                  "common_attaining_offset_mm": "253901786239/125000000000",
+                  "common_miss_mm": "187733/50000",
+                  "independent_attaining_offsets_mm": [
+                    "253901786239/125000000000",
+                    "7975062523263/10000000000000",
+                    "-537571501799/250000000000"
+                  ],
+                  "independent_miss_mm": "187733/50000"
+                },
+                "nominal": {
+                  "common_attaining_offset_mm": "4608176671477/2000000000000",
+                  "common_miss_mm": "653/4000",
+                  "independent_attaining_offsets_mm": [
+                    "4608176671477/2000000000000",
+                    "10599243843989/5000000000000",
+                    "7975062523263/10000000000000"
+                  ],
+                  "independent_miss_mm": "653/4000"
+                },
+                "robust": {
+                  "common_attaining_offset_mm": "4608176671477/2000000000000",
+                  "common_miss_mm": "653/4000",
+                  "independent_attaining_offsets_mm": [
+                    "4608176671477/2000000000000",
+                    "10599243843989/5000000000000",
+                    "7975062523263/10000000000000"
+                  ],
+                  "independent_miss_mm": "653/4000"
+                }
+              },
+              "cycle": 550366,
+              "specimen": "DEM_03"
+            },
+            {
+              "arms": {
+                "fixed": {
+                  "common_attaining_offset_mm": "21073522797553/10000000000000",
+                  "common_miss_mm": "3061/3125",
+                  "independent_attaining_offsets_mm": [
+                    "-504721323037/2000000000000",
+                    "21073522797553/10000000000000",
+                    "-430572784207/1000000000000"
+                  ],
+                  "independent_miss_mm": "3061/3125"
+                },
+                "nominal": {
+                  "common_attaining_offset_mm": "21073522797553/10000000000000",
+                  "common_miss_mm": "3061/3125",
+                  "independent_attaining_offsets_mm": [
+                    "1542651386671/625000000000",
+                    "21209983236473/10000000000000",
+                    "21073522797553/10000000000000"
+                  ],
+                  "independent_miss_mm": "3061/3125"
+                },
+                "robust": {
+                  "common_attaining_offset_mm": "21073522797553/10000000000000",
+                  "common_miss_mm": "3061/3125",
+                  "independent_attaining_offsets_mm": [
+                    "1542651386671/625000000000",
+                    "21209983236473/10000000000000",
+                    "21073522797553/10000000000000"
+                  ],
+                  "independent_miss_mm": "3061/3125"
+                }
+              },
+              "cycle": 600366,
+              "specimen": "DEM_03"
+            },
+            {
+              "arms": {
+                "fixed": {
+                  "common_attaining_offset_mm": "200822385111/125000000000",
+                  "common_miss_mm": "16323/50000",
+                  "independent_attaining_offsets_mm": [
+                    "-5/2",
+                    "200822385111/125000000000",
+                    "2328253446133/1000000000000"
+                  ],
+                  "independent_miss_mm": "16323/50000"
+                },
+                "nominal": {
+                  "common_attaining_offset_mm": "200822385111/125000000000",
+                  "common_miss_mm": "16323/50000",
+                  "independent_attaining_offsets_mm": [
+                    "2163888644799/1250000000000",
+                    "21993276541867/10000000000000",
+                    "200822385111/125000000000"
+                  ],
+                  "independent_miss_mm": "16323/50000"
+                },
+                "robust": {
+                  "common_attaining_offset_mm": "200822385111/125000000000",
+                  "common_miss_mm": "16323/50000",
+                  "independent_attaining_offsets_mm": [
+                    "2163888644799/1250000000000",
+                    "21993276541867/10000000000000",
+                    "200822385111/125000000000"
+                  ],
+                  "independent_miss_mm": "16323/50000"
+                }
+              },
+              "cycle": 670366,
+              "specimen": "DEM_03"
+            },
+            {
+              "arms": {
+                "fixed": {
+                  "common_attaining_offset_mm": "-2798094834909/5000000000000",
+                  "common_miss_mm": "24557/100000",
+                  "independent_attaining_offsets_mm": [
+                    "7434239176851/5000000000000",
+                    "-5/2",
+                    "-5/2"
+                  ],
+                  "independent_miss_mm": "32743/100000"
+                },
+                "nominal": {
+                  "common_attaining_offset_mm": "-5/2",
+                  "common_miss_mm": "4311105239419829/16371734418820000",
+                  "independent_attaining_offsets_mm": [
+                    "-5/2",
+                    "-5/2",
+                    "-5/2"
+                  ],
+                  "independent_miss_mm": "4311105239419829/16371734418820000"
+                },
+                "robust": {
+                  "common_attaining_offset_mm": "-5/2",
+                  "common_miss_mm": "4311105239419829/16371734418820000",
+                  "independent_attaining_offsets_mm": [
+                    "-5/2",
+                    "-5/2",
+                    "-5/2"
+                  ],
+                  "independent_miss_mm": "4311105239419829/16371734418820000"
+                }
+              },
+              "cycle": 10005,
+              "specimen": "DEM_04"
+            },
+            {
+              "arms": {
+                "fixed": {
+                  "common_attaining_offset_mm": "22258330836497/10000000000000",
+                  "common_miss_mm": "6549/20000",
+                  "independent_attaining_offsets_mm": [
+                    "22258330836497/10000000000000",
+                    "-5/2",
+                    "-5/2"
+                  ],
+                  "independent_miss_mm": "6549/20000"
+                },
+                "nominal": {
+                  "common_attaining_offset_mm": "-5/2",
+                  "common_miss_mm": "4093/50000",
+                  "independent_attaining_offsets_mm": [
+                    "-5/2",
+                    "-5/2",
+                    "-5/2"
+                  ],
+                  "independent_miss_mm": "4093/50000"
+                },
+                "robust": {
+                  "common_attaining_offset_mm": "-5/2",
+                  "common_miss_mm": "4093/50000",
+                  "independent_attaining_offsets_mm": [
+                    "-5/2",
+                    "-5/2",
+                    "-5/2"
+                  ],
+                  "independent_miss_mm": "4093/50000"
+                }
+              },
+              "cycle": 50005,
+              "specimen": "DEM_04"
+            },
+            {
+              "arms": {
+                "fixed": {
+                  "common_attaining_offset_mm": "23146420366061/10000000000000",
+                  "common_miss_mm": "98253/100000",
+                  "independent_attaining_offsets_mm": [
+                    "23146420366061/10000000000000",
+                    "-5/2",
+                    "-5/2"
+                  ],
+                  "independent_miss_mm": "98253/100000"
+                },
+                "nominal": {
+                  "common_attaining_offset_mm": "-5/2",
+                  "common_miss_mm": "24563/100000",
+                  "independent_attaining_offsets_mm": [
+                    "-5/2",
+                    "-5/2",
+                    "-5/2"
+                  ],
+                  "independent_miss_mm": "24563/100000"
+                },
+                "robust": {
+                  "common_attaining_offset_mm": "-5/2",
+                  "common_miss_mm": "24563/100000",
+                  "independent_attaining_offsets_mm": [
+                    "-5/2",
+                    "-5/2",
+                    "-5/2"
+                  ],
+                  "independent_miss_mm": "24563/100000"
+                }
+              },
+              "cycle": 150005,
+              "specimen": "DEM_04"
+            },
+            {
+              "arms": {
+                "fixed": {
+                  "common_attaining_offset_mm": "23190105506579/10000000000000",
+                  "common_miss_mm": "19653/10000",
+                  "independent_attaining_offsets_mm": [
+                    "23190105506579/10000000000000",
+                    "-1860657234501/2000000000000",
+                    "-5/2"
+                  ],
+                  "independent_miss_mm": "19653/10000"
+                },
+                "nominal": {
+                  "common_attaining_offset_mm": "-5/2",
+                  "common_miss_mm": "0",
+                  "independent_attaining_offsets_mm": [
+                    "-5/2",
+                    "5274059706357/2500000000000",
+                    "-1860657234501/2000000000000"
+                  ],
+                  "independent_miss_mm": "8189/100000"
+                },
+                "robust": {
+                  "common_attaining_offset_mm": "-5/2",
+                  "common_miss_mm": "0",
+                  "independent_attaining_offsets_mm": [
+                    "-5/2",
+                    "5274059706357/2500000000000",
+                    "-1860657234501/2000000000000"
+                  ],
+                  "independent_miss_mm": "8189/100000"
+                }
+              },
+              "cycle": 475005,
+              "specimen": "DEM_04"
+            },
+            {
+              "arms": {
+                "fixed": {
+                  "common_attaining_offset_mm": "5/2",
+                  "common_miss_mm": "12856476059216263/4092977160640000",
+                  "independent_attaining_offsets_mm": [
+                    "5/2",
+                    "-6410987024171/5000000000000",
+                    "-5/2"
+                  ],
+                  "independent_miss_mm": "12856476059216263/4092977160640000"
+                },
+                "nominal": {
+                  "common_attaining_offset_mm": "-5/2",
+                  "common_miss_mm": "0",
+                  "independent_attaining_offsets_mm": [
+                    "-5/2",
+                    "21839362106781/10000000000000",
+                    "-6410987024171/5000000000000"
+                  ],
+                  "independent_miss_mm": "0"
+                },
+                "robust": {
+                  "common_attaining_offset_mm": "-5/2",
+                  "common_miss_mm": "0",
+                  "independent_attaining_offsets_mm": [
+                    "-5/2",
+                    "21839362106781/10000000000000",
+                    "-6410987024171/5000000000000"
+                  ],
+                  "independent_miss_mm": "0"
+                }
+              },
+              "cycle": 490578,
+              "specimen": "DEM_04"
+            },
+            {
+              "arms": {
+                "fixed": {
+                  "common_attaining_offset_mm": "19892895189137/10000000000000",
+                  "common_miss_mm": "327531/100000",
+                  "independent_attaining_offsets_mm": [
+                    "19892895189137/10000000000000",
+                    "-958492970767/500000000000",
+                    "-5/2"
+                  ],
+                  "independent_miss_mm": "327531/100000"
+                },
+                "nominal": {
+                  "common_attaining_offset_mm": "3051307996597/1250000000000",
+                  "common_miss_mm": "4913/20000",
+                  "independent_attaining_offsets_mm": [
+                    "3051307996597/1250000000000",
+                    "10541843363027/5000000000000",
+                    "-958492970767/500000000000"
+                  ],
+                  "independent_miss_mm": "4913/20000"
+                },
+                "robust": {
+                  "common_attaining_offset_mm": "3051307996597/1250000000000",
+                  "common_miss_mm": "4913/20000",
+                  "independent_attaining_offsets_mm": [
+                    "3051307996597/1250000000000",
+                    "10541843363027/5000000000000",
+                    "-958492970767/500000000000"
+                  ],
+                  "independent_miss_mm": "4913/20000"
+                }
+              },
+              "cycle": 550578,
+              "specimen": "DEM_04"
+            },
+            {
+              "arms": {
+                "fixed": {
+                  "common_attaining_offset_mm": "-254969583007/2500000000000",
+                  "common_miss_mm": "49139/20000",
+                  "independent_attaining_offsets_mm": [
+                    "10955809367189/10000000000000",
+                    "-254969583007/2500000000000",
+                    "-38245437451/250000000000"
+                  ],
+                  "independent_miss_mm": "49139/20000"
+                },
+                "nominal": {
+                  "common_attaining_offset_mm": "10583622979981/5000000000000",
+                  "common_miss_mm": "2457/10000",
+                  "independent_attaining_offsets_mm": [
+                    "10583622979981/5000000000000",
+                    "2194413232129/1000000000000",
+                    "-254969583007/2500000000000"
+                  ],
+                  "independent_miss_mm": "2457/10000"
+                },
+                "robust": {
+                  "common_attaining_offset_mm": "10583622979981/5000000000000",
+                  "common_miss_mm": "2457/10000",
+                  "independent_attaining_offsets_mm": [
+                    "10583622979981/5000000000000",
+                    "2194413232129/1000000000000",
+                    "-254969583007/2500000000000"
+                  ],
+                  "independent_miss_mm": "2457/10000"
+                }
+              },
+              "cycle": 600578,
+              "specimen": "DEM_04"
+            },
+            {
+              "arms": {
+                "fixed": {
+                  "common_attaining_offset_mm": "1101288754357/1250000000000",
+                  "common_miss_mm": "819/5000",
+                  "independent_attaining_offsets_mm": [
+                    "2739258196399/2500000000000",
+                    "1101288754357/1250000000000",
+                    "2058632754147/1000000000000"
+                  ],
+                  "independent_miss_mm": "819/5000"
+                },
+                "nominal": {
+                  "common_attaining_offset_mm": "1101288754357/1250000000000",
+                  "common_miss_mm": "819/5000",
+                  "independent_attaining_offsets_mm": [
+                    "-5/2",
+                    "12200906779883/5000000000000",
+                    "1101288754357/1250000000000"
+                  ],
+                  "independent_miss_mm": "819/5000"
+                },
+                "robust": {
+                  "common_attaining_offset_mm": "1101288754357/1250000000000",
+                  "common_miss_mm": "819/5000",
+                  "independent_attaining_offsets_mm": [
+                    "-5/2",
+                    "12200906779883/5000000000000",
+                    "1101288754357/1250000000000"
+                  ],
+                  "independent_miss_mm": "819/5000"
+                }
+              },
+              "cycle": 670578,
+              "specimen": "DEM_04"
+            }
+          ],
+          "target": "two_steps",
+          "worst_mm": {
+            "fixed": {
+              "common": "224399/50000",
+              "independent": "224399/50000"
+            },
+            "nominal": {
+              "common": "3061/3125",
+              "independent": "3061/3125"
+            },
+            "robust": {
+              "common": "3061/3125",
+              "independent": "3061/3125"
+            }
+          }
+        },
+        {
+          "coordinates_mm": {
+            "fixed": [
+              "145/4",
+              "145/2",
+              "435/4"
+            ],
+            "nominal": [
+              "20",
+              "65",
+              "145/2"
+            ],
+            "robust": [
+              "20",
+              "65",
+              "145/2"
+            ]
+          },
+          "donor": "two_steps",
+          "robust_donor_fit": {
+            "certificate": {
+              "attaining_layouts": 3,
+              "eligible_layouts": 435,
+              "strictly_better_layouts": 0
+            },
+            "coordinates_mm": [
+              "20",
+              "65",
+              "145/2"
+            ],
+            "donor_mean_mm": "305511725449482195985872986273/1068742633390050590362740800000",
+            "donor_worst_mm": "363571556799696/509998000808125"
+          },
+          "snapshots": [
+            {
+              "arms": {
+                "fixed": {
+                  "common_attaining_offset_mm": "16702522145291/10000000000000",
+                  "common_miss_mm": "53007/50000",
+                  "independent_attaining_offsets_mm": [
+                    "16702522145291/10000000000000",
+                    "-5/2",
+                    "-5/2"
+                  ],
+                  "independent_miss_mm": "53007/50000"
+                },
+                "nominal": {
+                  "common_attaining_offset_mm": "1987442552177/2500000000000",
+                  "common_miss_mm": "8155000000001/100000000000000",
+                  "independent_attaining_offsets_mm": [
+                    "1987442552177/2500000000000",
+                    "4022414538761/10000000000000",
+                    "-5/2"
+                  ],
+                  "independent_miss_mm": "8155000000001/100000000000000"
+                },
+                "robust": {
+                  "common_attaining_offset_mm": "1987442552177/2500000000000",
+                  "common_miss_mm": "8155000000001/100000000000000",
+                  "independent_attaining_offsets_mm": [
+                    "1987442552177/2500000000000",
+                    "4022414538761/10000000000000",
+                    "-5/2"
+                  ],
+                  "independent_miss_mm": "8155000000001/100000000000000"
+                }
+              },
+              "cycle": 163,
+              "specimen": "DEM_02"
+            },
+            {
+              "arms": {
+                "fixed": {
+                  "common_attaining_offset_mm": "-42503761473/80000000000",
+                  "common_miss_mm": "32619000000001/100000000000000",
+                  "independent_attaining_offsets_mm": [
+                    "-42503761473/80000000000",
+                    "-5/2",
+                    "-5/2"
+                  ],
+                  "independent_miss_mm": "32619000000001/100000000000000"
+                },
+                "nominal": {
+                  "common_attaining_offset_mm": "-5/2",
+                  "common_miss_mm": "16309000000001/100000000000000",
+                  "independent_attaining_offsets_mm": [
+                    "-5/2",
+                    "8104870003221/10000000000000",
+                    "-5/2"
+                  ],
+                  "independent_miss_mm": "16309000000001/100000000000000"
+                },
+                "robust": {
+                  "common_attaining_offset_mm": "-5/2",
+                  "common_miss_mm": "16309000000001/100000000000000",
+                  "independent_attaining_offsets_mm": [
+                    "-5/2",
+                    "8104870003221/10000000000000",
+                    "-5/2"
+                  ],
+                  "independent_miss_mm": "16309000000001/100000000000000"
+                }
+              },
+              "cycle": 452,
+              "specimen": "DEM_02"
+            },
+            {
+              "arms": {
+                "fixed": {
+                  "common_attaining_offset_mm": "-3110298037251/1250000000000",
+                  "common_miss_mm": "4077500000001/10000000000000",
+                  "independent_attaining_offsets_mm": [
+                    "-3110298037251/1250000000000",
+                    "-5/2",
+                    "-5/2"
+                  ],
+                  "independent_miss_mm": "4077500000001/10000000000000"
+                },
+                "nominal": {
+                  "common_attaining_offset_mm": "12845888159951/10000000000000",
+                  "common_miss_mm": "1631/20000",
+                  "independent_attaining_offsets_mm": [
+                    "12845888159951/10000000000000",
+                    "6093603804369/5000000000000",
+                    "-5/2"
+                  ],
+                  "independent_miss_mm": "1631/20000"
+                },
+                "robust": {
+                  "common_attaining_offset_mm": "12845888159951/10000000000000",
+                  "common_miss_mm": "1631/20000",
+                  "independent_attaining_offsets_mm": [
+                    "12845888159951/10000000000000",
+                    "6093603804369/5000000000000",
+                    "-5/2"
+                  ],
+                  "independent_miss_mm": "1631/20000"
+                }
+              },
+              "cycle": 682,
+              "specimen": "DEM_02"
+            },
+            {
+              "arms": {
+                "fixed": {
+                  "common_attaining_offset_mm": "599317861191/5000000000000",
+                  "common_miss_mm": "4587/6250",
+                  "independent_attaining_offsets_mm": [
+                    "599317861191/5000000000000",
+                    "-5/2",
+                    "-5/2"
+                  ],
+                  "independent_miss_mm": "4587/6250"
+                },
+                "nominal": {
+                  "common_attaining_offset_mm": "18545368550669/10000000000000",
+                  "common_miss_mm": "16309/100000",
+                  "independent_attaining_offsets_mm": [
+                    "18545368550669/10000000000000",
+                    "-2890221725693/5000000000000",
+                    "-5/2"
+                  ],
+                  "independent_miss_mm": "16309/100000"
+                },
+                "robust": {
+                  "common_attaining_offset_mm": "18545368550669/10000000000000",
+                  "common_miss_mm": "16309/100000",
+                  "independent_attaining_offsets_mm": [
+                    "18545368550669/10000000000000",
+                    "-2890221725693/5000000000000",
+                    "-5/2"
+                  ],
+                  "independent_miss_mm": "16309/100000"
+                }
+              },
+              "cycle": 932,
+              "specimen": "DEM_02"
+            },
+            {
+              "arms": {
+                "fixed": {
+                  "common_attaining_offset_mm": "16738190672263/10000000000000",
+                  "common_miss_mm": "13049/20000",
+                  "independent_attaining_offsets_mm": [
+                    "16738190672263/10000000000000",
+                    "-5/2",
+                    "-5/2"
+                  ],
+                  "independent_miss_mm": "13049/20000"
+                },
+                "nominal": {
+                  "common_attaining_offset_mm": "-5/2",
+                  "common_miss_mm": "1631/20000",
+                  "independent_attaining_offsets_mm": [
+                    "-5/2",
+                    "-404731424601/5000000000000",
+                    "-5/2"
+                  ],
+                  "independent_miss_mm": "1631/20000"
+                },
+                "robust": {
+                  "common_attaining_offset_mm": "-5/2",
+                  "common_miss_mm": "1631/20000",
+                  "independent_attaining_offsets_mm": [
+                    "-5/2",
+                    "-404731424601/5000000000000",
+                    "-5/2"
+                  ],
+                  "independent_miss_mm": "1631/20000"
+                }
+              },
+              "cycle": 5902,
+              "specimen": "DEM_02"
+            },
+            {
+              "arms": {
+                "fixed": {
+                  "common_attaining_offset_mm": "24125582487329/10000000000000",
+                  "common_miss_mm": "212073/100000",
+                  "independent_attaining_offsets_mm": [
+                    "24125582487329/10000000000000",
+                    "-22711758393269/10000000000000",
+                    "-5/2"
+                  ],
+                  "independent_miss_mm": "212073/100000"
+                },
+                "nominal": {
+                  "common_attaining_offset_mm": "4445691204703/2500000000000",
+                  "common_miss_mm": "2039/25000",
+                  "independent_attaining_offsets_mm": [
+                    "4445691204703/2500000000000",
+                    "2967492387799/1250000000000",
+                    "-22711758393269/10000000000000"
+                  ],
+                  "independent_miss_mm": "2039/25000"
+                },
+                "robust": {
+                  "common_attaining_offset_mm": "4445691204703/2500000000000",
+                  "common_miss_mm": "2039/25000",
+                  "independent_attaining_offsets_mm": [
+                    "4445691204703/2500000000000",
+                    "2967492387799/1250000000000",
+                    "-22711758393269/10000000000000"
+                  ],
+                  "independent_miss_mm": "2039/25000"
+                }
+              },
+              "cycle": 45002,
+              "specimen": "DEM_02"
+            },
+            {
+              "arms": {
+                "fixed": {
+                  "common_attaining_offset_mm": "12462144568801/5000000000000",
+                  "common_miss_mm": "28547/10000",
+                  "independent_attaining_offsets_mm": [
+                    "12462144568801/5000000000000",
+                    "-342607327743/156250000000",
+                    "-5/2"
+                  ],
+                  "independent_miss_mm": "28547/10000"
+                },
+                "nominal": {
+                  "common_attaining_offset_mm": "24298272658611/10000000000000",
+                  "common_miss_mm": "24469/100000",
+                  "independent_attaining_offsets_mm": [
+                    "24298272658611/10000000000000",
+                    "1066036673991/1000000000000",
+                    "-342607327743/156250000000"
+                  ],
+                  "independent_miss_mm": "24469/100000"
+                },
+                "robust": {
+                  "common_attaining_offset_mm": "24298272658611/10000000000000",
+                  "common_miss_mm": "24469/100000",
+                  "independent_attaining_offsets_mm": [
+                    "24298272658611/10000000000000",
+                    "1066036673991/1000000000000",
+                    "-342607327743/156250000000"
+                  ],
+                  "independent_miss_mm": "24469/100000"
+                }
+              },
+              "cycle": 61002,
+              "specimen": "DEM_02"
+            },
+            {
+              "arms": {
+                "fixed": {
+                  "common_attaining_offset_mm": "24904698444183/10000000000000",
+                  "common_miss_mm": "375171/100000",
+                  "independent_attaining_offsets_mm": [
+                    "24904698444183/10000000000000",
+                    "-5/2",
+                    "-5/2"
+                  ],
+                  "independent_miss_mm": "375171/100000"
+                },
+                "nominal": {
+                  "common_attaining_offset_mm": "23471341839381/10000000000000",
+                  "common_miss_mm": "9787/20000",
+                  "independent_attaining_offsets_mm": [
+                    "23471341839381/10000000000000",
+                    "24491969712293/10000000000000",
+                    "-5/2"
+                  ],
+                  "independent_miss_mm": "9787/20000"
+                },
+                "robust": {
+                  "common_attaining_offset_mm": "23471341839381/10000000000000",
+                  "common_miss_mm": "9787/20000",
+                  "independent_attaining_offsets_mm": [
+                    "23471341839381/10000000000000",
+                    "24491969712293/10000000000000",
+                    "-5/2"
+                  ],
+                  "independent_miss_mm": "9787/20000"
+                }
+              },
+              "cycle": 310002,
+              "specimen": "DEM_02"
+            }
+          ],
+          "target": "one_step",
+          "worst_mm": {
+            "fixed": {
+              "common": "375171/100000",
+              "independent": "375171/100000"
+            },
+            "nominal": {
+              "common": "9787/20000",
+              "independent": "9787/20000"
+            },
+            "robust": {
+              "common": "9787/20000",
+              "independent": "9787/20000"
+            }
+          }
+        }
+      ],
+      "radius_mm": "5/2"
+    },
+    {
+      "folds": [
+        {
+          "coordinates_mm": {
+            "fixed": [
+              "145/4",
+              "145/2",
+              "435/4"
+            ],
+            "nominal": [
+              "15",
+              "20",
+              "145/2"
+            ],
+            "robust": [
+              "15",
+              "20",
+              "145/2"
+            ]
+          },
+          "donor": "one_step",
+          "robust_donor_fit": {
+            "certificate": {
+              "attaining_layouts": 1,
+              "eligible_layouts": 435,
+              "strictly_better_layouts": 0
+            },
+            "coordinates_mm": [
+              "15",
+              "20",
+              "145/2"
+            ],
+            "donor_mean_mm": "73426821872527605783000723/326226400578400000000000000",
+            "donor_worst_mm": "48937/100000"
+          },
+          "snapshots": [
+            {
+              "arms": {
+                "fixed": {
+                  "common_attaining_offset_mm": "3050556321879/2000000000000",
+                  "common_miss_mm": "24477/100000",
+                  "independent_attaining_offsets_mm": [
+                    "3050556321879/2000000000000",
+                    "12317705047147/2500000000000",
+                    "-5"
+                  ],
+                  "independent_miss_mm": "24477/100000"
+                },
+                "nominal": {
+                  "common_attaining_offset_mm": "-5",
+                  "common_miss_mm": "13811407318117589/40794036890850000",
+                  "independent_attaining_offsets_mm": [
+                    "-5",
+                    "-5",
+                    "12317705047147/2500000000000"
+                  ],
+                  "independent_miss_mm": "13811407318117589/40794036890850000"
+                },
+                "robust": {
+                  "common_attaining_offset_mm": "-5",
+                  "common_miss_mm": "13811407318117589/40794036890850000",
+                  "independent_attaining_offsets_mm": [
+                    "-5",
+                    "-5",
+                    "12317705047147/2500000000000"
+                  ],
+                  "independent_miss_mm": "13811407318117589/40794036890850000"
+                }
+              },
+              "cycle": 10010,
+              "specimen": "DEM_03"
+            },
+            {
+              "arms": {
+                "fixed": {
+                  "common_attaining_offset_mm": "24349373846563/5000000000000",
+                  "common_miss_mm": "6119/6250",
+                  "independent_attaining_offsets_mm": [
+                    "24349373846563/5000000000000",
+                    "37023076082103/10000000000000",
+                    "-5"
+                  ],
+                  "independent_miss_mm": "6119/6250"
+                },
+                "nominal": {
+                  "common_attaining_offset_mm": "-5",
+                  "common_miss_mm": "16317/100000",
+                  "independent_attaining_offsets_mm": [
+                    "-5",
+                    "-5",
+                    "37023076082103/10000000000000"
+                  ],
+                  "independent_miss_mm": "16317/100000"
+                },
+                "robust": {
+                  "common_attaining_offset_mm": "-5",
+                  "common_miss_mm": "16317/100000",
+                  "independent_attaining_offsets_mm": [
+                    "-5",
+                    "-5",
+                    "37023076082103/10000000000000"
+                  ],
+                  "independent_miss_mm": "16317/100000"
+                }
+              },
+              "cycle": 51010,
+              "specimen": "DEM_03"
+            },
+            {
+              "arms": {
+                "fixed": {
+                  "common_attaining_offset_mm": "47931096805709/10000000000000",
+                  "common_miss_mm": "77517/25000",
+                  "independent_attaining_offsets_mm": [
+                    "47931096805709/10000000000000",
+                    "-22242013184929/5000000000000",
+                    "-5"
+                  ],
+                  "independent_miss_mm": "77517/25000"
+                },
+                "nominal": {
+                  "common_attaining_offset_mm": "-5",
+                  "common_miss_mm": "51/625",
+                  "independent_attaining_offsets_mm": [
+                    "-5",
+                    "21986976088377/5000000000000",
+                    "-22242013184929/5000000000000"
+                  ],
+                  "independent_miss_mm": "24479/100000"
+                },
+                "robust": {
+                  "common_attaining_offset_mm": "-5",
+                  "common_miss_mm": "51/625",
+                  "independent_attaining_offsets_mm": [
+                    "-5",
+                    "21986976088377/5000000000000",
+                    "-22242013184929/5000000000000"
+                  ],
+                  "independent_miss_mm": "24479/100000"
+                }
+              },
+              "cycle": 150010,
+              "specimen": "DEM_03"
+            },
+            {
+              "arms": {
+                "fixed": {
+                  "common_attaining_offset_mm": "24425221413729/5000000000000",
+                  "common_miss_mm": "383601/100000",
+                  "independent_attaining_offsets_mm": [
+                    "24425221413729/5000000000000",
+                    "3144838068851/5000000000000",
+                    "-5"
+                  ],
+                  "independent_miss_mm": "383601/100000"
+                },
+                "nominal": {
+                  "common_attaining_offset_mm": "7054186715013/2000000000000",
+                  "common_miss_mm": "4081/50000",
+                  "independent_attaining_offsets_mm": [
+                    "-5",
+                    "24874241572621/5000000000000",
+                    "3144838068851/5000000000000"
+                  ],
+                  "independent_miss_mm": "12243/50000"
+                },
+                "robust": {
+                  "common_attaining_offset_mm": "7054186715013/2000000000000",
+                  "common_miss_mm": "4081/50000",
+                  "independent_attaining_offsets_mm": [
+                    "-5",
+                    "24874241572621/5000000000000",
+                    "3144838068851/5000000000000"
+                  ],
+                  "independent_miss_mm": "12243/50000"
+                }
+              },
+              "cycle": 475010,
+              "specimen": "DEM_03"
+            },
+            {
+              "arms": {
+                "fixed": {
+                  "common_attaining_offset_mm": "9426078849771/2000000000000",
+                  "common_miss_mm": "248879/50000",
+                  "independent_attaining_offsets_mm": [
+                    "9426078849771/2000000000000",
+                    "-24677324264889/5000000000000",
+                    "-5"
+                  ],
+                  "independent_miss_mm": "248879/50000"
+                },
+                "nominal": {
+                  "common_attaining_offset_mm": "49103219515379/10000000000000",
+                  "common_miss_mm": "51/125",
+                  "independent_attaining_offsets_mm": [
+                    "49103219515379/10000000000000",
+                    "46431033990347/10000000000000",
+                    "-24677324264889/5000000000000"
+                  ],
+                  "independent_miss_mm": "51/125"
+                },
+                "robust": {
+                  "common_attaining_offset_mm": "49103219515379/10000000000000",
+                  "common_miss_mm": "51/125",
+                  "independent_attaining_offsets_mm": [
+                    "49103219515379/10000000000000",
+                    "46431033990347/10000000000000",
+                    "-24677324264889/5000000000000"
+                  ],
+                  "independent_miss_mm": "51/125"
+                }
+              },
+              "cycle": 490366,
+              "specimen": "DEM_03"
+            },
+            {
+              "arms": {
+                "fixed": {
+                  "common_attaining_offset_mm": "29290679299739/10000000000000",
+                  "common_miss_mm": "95907/25000",
+                  "independent_attaining_offsets_mm": [
+                    "29290679299739/10000000000000",
+                    "110258385953/40000000000",
+                    "-537571501799/250000000000"
+                  ],
+                  "independent_miss_mm": "95907/25000"
+                },
+                "nominal": {
+                  "common_attaining_offset_mm": "48344031395493/10000000000000",
+                  "common_miss_mm": "32649/100000",
+                  "independent_attaining_offsets_mm": [
+                    "48344031395493/10000000000000",
+                    "9626819377967/2000000000000",
+                    "110258385953/40000000000"
+                  ],
+                  "independent_miss_mm": "32649/100000"
+                },
+                "robust": {
+                  "common_attaining_offset_mm": "48344031395493/10000000000000",
+                  "common_miss_mm": "32649/100000",
+                  "independent_attaining_offsets_mm": [
+                    "48344031395493/10000000000000",
+                    "9626819377967/2000000000000",
+                    "110258385953/40000000000"
+                  ],
+                  "independent_miss_mm": "32649/100000"
+                }
+              },
+              "cycle": 550366,
+              "specimen": "DEM_03"
+            },
+            {
+              "arms": {
+                "fixed": {
+                  "common_attaining_offset_mm": "12002632956587/2500000000000",
+                  "common_miss_mm": "122441/100000",
+                  "independent_attaining_offsets_mm": [
+                    "-504721323037/2000000000000",
+                    "12002632956587/2500000000000",
+                    "1294818659511/500000000000"
+                  ],
+                  "independent_miss_mm": "122441/100000"
+                },
+                "nominal": {
+                  "common_attaining_offset_mm": "12002632956587/2500000000000",
+                  "common_miss_mm": "122441/100000",
+                  "independent_attaining_offsets_mm": [
+                    "45905520209423/10000000000000",
+                    "48146992265269/10000000000000",
+                    "12002632956587/2500000000000"
+                  ],
+                  "independent_miss_mm": "122441/100000"
+                },
+                "robust": {
+                  "common_attaining_offset_mm": "12002632956587/2500000000000",
+                  "common_miss_mm": "122441/100000",
+                  "independent_attaining_offsets_mm": [
+                    "45905520209423/10000000000000",
+                    "48146992265269/10000000000000",
+                    "12002632956587/2500000000000"
+                  ],
+                  "independent_miss_mm": "122441/100000"
+                }
+              },
+              "cycle": 600366,
+              "specimen": "DEM_03"
+            },
+            {
+              "arms": {
+                "fixed": {
+                  "common_attaining_offset_mm": "24355930444283/5000000000000",
+                  "common_miss_mm": "57131/100000",
+                  "independent_attaining_offsets_mm": [
+                    "-3994817555397/1250000000000",
+                    "24355930444283/5000000000000",
+                    "1214580969327/250000000000"
+                  ],
+                  "independent_miss_mm": "57131/100000"
+                },
+                "nominal": {
+                  "common_attaining_offset_mm": "24355930444283/5000000000000",
+                  "common_miss_mm": "57131/100000",
+                  "independent_attaining_offsets_mm": [
+                    "5",
+                    "62178045137/12500000000",
+                    "24355930444283/5000000000000"
+                  ],
+                  "independent_miss_mm": "57131/100000"
+                },
+                "robust": {
+                  "common_attaining_offset_mm": "24355930444283/5000000000000",
+                  "common_miss_mm": "57131/100000",
+                  "independent_attaining_offsets_mm": [
+                    "5",
+                    "62178045137/12500000000",
+                    "24355930444283/5000000000000"
+                  ],
+                  "independent_miss_mm": "57131/100000"
+                }
+              },
+              "cycle": 670366,
+              "specimen": "DEM_03"
+            },
+            {
+              "arms": {
+                "fixed": {
+                  "common_attaining_offset_mm": "-2798094834909/5000000000000",
+                  "common_miss_mm": "24557/100000",
+                  "independent_attaining_offsets_mm": [
+                    "42700426865689/10000000000000",
+                    "-5",
+                    "-5"
+                  ],
+                  "independent_miss_mm": "40929/100000"
+                },
+                "nominal": {
+                  "common_attaining_offset_mm": "-5",
+                  "common_miss_mm": "9823/20000",
+                  "independent_attaining_offsets_mm": [
+                    "-5",
+                    "-5",
+                    "-5"
+                  ],
+                  "independent_miss_mm": "9823/20000"
+                },
+                "robust": {
+                  "common_attaining_offset_mm": "-5",
+                  "common_miss_mm": "9823/20000",
+                  "independent_attaining_offsets_mm": [
+                    "-5",
+                    "-5",
+                    "-5"
+                  ],
+                  "independent_miss_mm": "9823/20000"
+                }
+              },
+              "cycle": 10005,
+              "specimen": "DEM_04"
+            },
+            {
+              "arms": {
+                "fixed": {
+                  "common_attaining_offset_mm": "22258330836497/10000000000000",
+                  "common_miss_mm": "6549/20000",
+                  "independent_attaining_offsets_mm": [
+                    "24227321361619/5000000000000",
+                    "-11792607482649/2500000000000",
+                    "-5"
+                  ],
+                  "independent_miss_mm": "40931/100000"
+                },
+                "nominal": {
+                  "common_attaining_offset_mm": "-5",
+                  "common_miss_mm": "4093/25000",
+                  "independent_attaining_offsets_mm": [
+                    "-5",
+                    "-5",
+                    "-11792607482649/2500000000000"
+                  ],
+                  "independent_miss_mm": "4093/25000"
+                },
+                "robust": {
+                  "common_attaining_offset_mm": "-5",
+                  "common_miss_mm": "4093/25000",
+                  "independent_attaining_offsets_mm": [
+                    "-5",
+                    "-5",
+                    "-11792607482649/2500000000000"
+                  ],
+                  "independent_miss_mm": "4093/25000"
+                }
+              },
+              "cycle": 50005,
+              "specimen": "DEM_04"
+            },
+            {
+              "arms": {
+                "fixed": {
+                  "common_attaining_offset_mm": "8886951559207/2000000000000",
+                  "common_miss_mm": "114629/100000",
+                  "independent_attaining_offsets_mm": [
+                    "8886951559207/2000000000000",
+                    "-5",
+                    "-5"
+                  ],
+                  "independent_miss_mm": "114629/100000"
+                },
+                "nominal": {
+                  "common_attaining_offset_mm": "-5",
+                  "common_miss_mm": "40939/100000",
+                  "independent_attaining_offsets_mm": [
+                    "-5",
+                    "-5",
+                    "-5"
+                  ],
+                  "independent_miss_mm": "40939/100000"
+                },
+                "robust": {
+                  "common_attaining_offset_mm": "-5",
+                  "common_miss_mm": "40939/100000",
+                  "independent_attaining_offsets_mm": [
+                    "-5",
+                    "-5",
+                    "-5"
+                  ],
+                  "independent_miss_mm": "40939/100000"
+                }
+              },
+              "cycle": 150005,
+              "specimen": "DEM_04"
+            },
+            {
+              "arms": {
+                "fixed": {
+                  "common_attaining_offset_mm": "194927138352787701993773/40943747930575000000000",
+                  "common_miss_mm": "399913384845027209/163774991722300000",
+                  "independent_attaining_offsets_mm": [
+                    "74619303539/15625000000",
+                    "-1860657234501/2000000000000",
+                    "-5"
+                  ],
+                  "independent_miss_mm": "245663/100000"
+                },
+                "nominal": {
+                  "common_attaining_offset_mm": "-5",
+                  "common_miss_mm": "0",
+                  "independent_attaining_offsets_mm": [
+                    "-5",
+                    "713476368497/156250000000",
+                    "-1860657234501/2000000000000"
+                  ],
+                  "independent_miss_mm": "8189/50000"
+                },
+                "robust": {
+                  "common_attaining_offset_mm": "-5",
+                  "common_miss_mm": "0",
+                  "independent_attaining_offsets_mm": [
+                    "-5",
+                    "713476368497/156250000000",
+                    "-1860657234501/2000000000000"
+                  ],
+                  "independent_miss_mm": "8189/50000"
+                }
+              },
+              "cycle": 475005,
+              "specimen": "DEM_04"
+            },
+            {
+              "arms": {
+                "fixed": {
+                  "common_attaining_offset_mm": "3272534267004616287059151/818595432129500000000000",
+                  "common_miss_mm": "285919644503518887/81859543212950000",
+                  "independent_attaining_offsets_mm": [
+                    "12108726732107/2500000000000",
+                    "-6410987024171/5000000000000",
+                    "-5"
+                  ],
+                  "independent_miss_mm": "23023/6250"
+                },
+                "nominal": {
+                  "common_attaining_offset_mm": "34183972228877/10000000000000",
+                  "common_miss_mm": "4093/50000",
+                  "independent_attaining_offsets_mm": [
+                    "-5",
+                    "21561421671059/5000000000000",
+                    "-6410987024171/5000000000000"
+                  ],
+                  "independent_miss_mm": "12279/50000"
+                },
+                "robust": {
+                  "common_attaining_offset_mm": "34183972228877/10000000000000",
+                  "common_miss_mm": "4093/50000",
+                  "independent_attaining_offsets_mm": [
+                    "-5",
+                    "21561421671059/5000000000000",
+                    "-6410987024171/5000000000000"
+                  ],
+                  "independent_miss_mm": "12279/50000"
+                }
+              },
+              "cycle": 490578,
+              "specimen": "DEM_04"
+            },
+            {
+              "arms": {
+                "fixed": {
+                  "common_attaining_offset_mm": "6762595833637/2000000000000",
+                  "common_miss_mm": "85977/25000",
+                  "independent_attaining_offsets_mm": [
+                    "4445774926981/1000000000000",
+                    "-958492970767/500000000000",
+                    "-968133447751/200000000000"
+                  ],
+                  "independent_miss_mm": "11003/3125"
+                },
+                "nominal": {
+                  "common_attaining_offset_mm": "12448536630701/2500000000000",
+                  "common_miss_mm": "40941/100000",
+                  "independent_attaining_offsets_mm": [
+                    "12448536630701/2500000000000",
+                    "23643098872719/5000000000000",
+                    "-958492970767/500000000000"
+                  ],
+                  "independent_miss_mm": "40941/100000"
+                },
+                "robust": {
+                  "common_attaining_offset_mm": "12448536630701/2500000000000",
+                  "common_miss_mm": "40941/100000",
+                  "independent_attaining_offsets_mm": [
+                    "12448536630701/2500000000000",
+                    "23643098872719/5000000000000",
+                    "-958492970767/500000000000"
+                  ],
+                  "independent_miss_mm": "40941/100000"
+                }
+              },
+              "cycle": 550578,
+              "specimen": "DEM_04"
+            },
+            {
+              "arms": {
+                "fixed": {
+                  "common_attaining_offset_mm": "-254969583007/2500000000000",
+                  "common_miss_mm": "49139/20000",
+                  "independent_attaining_offsets_mm": [
+                    "6833862532227/2500000000000",
+                    "-254969583007/2500000000000",
+                    "-38245437451/250000000000"
+                  ],
+                  "independent_miss_mm": "49139/20000"
+                },
+                "nominal": {
+                  "common_attaining_offset_mm": "689042859787/156250000000",
+                  "common_miss_mm": "819/2000",
+                  "independent_attaining_offsets_mm": [
+                    "689042859787/156250000000",
+                    "22847305712891/5000000000000",
+                    "-254969583007/2500000000000"
+                  ],
+                  "independent_miss_mm": "819/2000"
+                },
+                "robust": {
+                  "common_attaining_offset_mm": "689042859787/156250000000",
+                  "common_miss_mm": "819/2000",
+                  "independent_attaining_offsets_mm": [
+                    "689042859787/156250000000",
+                    "22847305712891/5000000000000",
+                    "-254969583007/2500000000000"
+                  ],
+                  "independent_miss_mm": "819/2000"
+                }
+              },
+              "cycle": 600578,
+              "specimen": "DEM_04"
+            },
+            {
+              "arms": {
+                "fixed": {
+                  "common_attaining_offset_mm": "1101288754357/1250000000000",
+                  "common_miss_mm": "819/5000",
+                  "independent_attaining_offsets_mm": [
+                    "2739258196399/2500000000000",
+                    "1101288754357/1250000000000",
+                    "3205211363577/1000000000000"
+                  ],
+                  "independent_miss_mm": "819/5000"
+                },
+                "nominal": {
+                  "common_attaining_offset_mm": "1101288754357/1250000000000",
+                  "common_miss_mm": "819/5000",
+                  "independent_attaining_offsets_mm": [
+                    "-5",
+                    "23257200513667/5000000000000",
+                    "1101288754357/1250000000000"
+                  ],
+                  "independent_miss_mm": "819/5000"
+                },
+                "robust": {
+                  "common_attaining_offset_mm": "1101288754357/1250000000000",
+                  "common_miss_mm": "819/5000",
+                  "independent_attaining_offsets_mm": [
+                    "-5",
+                    "23257200513667/5000000000000",
+                    "1101288754357/1250000000000"
+                  ],
+                  "independent_miss_mm": "819/5000"
+                }
+              },
+              "cycle": 670578,
+              "specimen": "DEM_04"
+            }
+          ],
+          "target": "two_steps",
+          "worst_mm": {
+            "fixed": {
+              "common": "248879/50000",
+              "independent": "248879/50000"
+            },
+            "nominal": {
+              "common": "122441/100000",
+              "independent": "122441/100000"
+            },
+            "robust": {
+              "common": "122441/100000",
+              "independent": "122441/100000"
+            }
+          }
+        },
+        {
+          "coordinates_mm": {
+            "fixed": [
+              "145/4",
+              "145/2",
+              "435/4"
+            ],
+            "nominal": [
+              "20",
+              "65",
+              "145/2"
+            ],
+            "robust": [
+              "15",
+              "65",
+              "145/2"
+            ]
+          },
+          "donor": "two_steps",
+          "robust_donor_fit": {
+            "certificate": {
+              "attaining_layouts": 3,
+              "eligible_layouts": 435,
+              "strictly_better_layouts": 0
+            },
+            "coordinates_mm": [
+              "15",
+              "65",
+              "145/2"
+            ],
+            "donor_mean_mm": "1020342514874386755181091249/2009594704290657949656320000",
+            "donor_worst_mm": "43013367002736719/40929336047060000"
+          },
+          "snapshots": [
+            {
+              "arms": {
+                "fixed": {
+                  "common_attaining_offset_mm": "5",
+                  "common_miss_mm": "90138320637570717385323/69819288950000000000000",
+                  "independent_attaining_offsets_mm": [
+                    "5",
+                    "-5",
+                    "-5"
+                  ],
+                  "independent_miss_mm": "90138320637570717385323/69819288950000000000000"
+                },
+                "nominal": {
+                  "common_attaining_offset_mm": "4255678455833/1250000000000",
+                  "common_miss_mm": "1631/10000",
+                  "independent_attaining_offsets_mm": [
+                    "4255678455833/1250000000000",
+                    "4022414538761/10000000000000",
+                    "-5"
+                  ],
+                  "independent_miss_mm": "1631/10000"
+                },
+                "robust": {
+                  "common_attaining_offset_mm": "-5",
+                  "common_miss_mm": "1631/5000",
+                  "independent_attaining_offsets_mm": [
+                    "-5",
+                    "4022414538761/10000000000000",
+                    "-5"
+                  ],
+                  "independent_miss_mm": "1631/5000"
+                }
+              },
+              "cycle": 163,
+              "specimen": "DEM_02"
+            },
+            {
+              "arms": {
+                "fixed": {
+                  "common_attaining_offset_mm": "-42503761473/80000000000",
+                  "common_miss_mm": "32619000000001/100000000000000",
+                  "independent_attaining_offsets_mm": [
+                    "-42503761473/80000000000",
+                    "-5",
+                    "-5"
+                  ],
+                  "independent_miss_mm": "32619000000001/100000000000000"
+                },
+                "nominal": {
+                  "common_attaining_offset_mm": "-5",
+                  "common_miss_mm": "24464000000001/100000000000000",
+                  "independent_attaining_offsets_mm": [
+                    "-5",
+                    "8104870003221/10000000000000",
+                    "-5"
+                  ],
+                  "independent_miss_mm": "24464000000001/100000000000000"
+                },
+                "robust": {
+                  "common_attaining_offset_mm": "-5",
+                  "common_miss_mm": "40774000000001/100000000000000",
+                  "independent_attaining_offsets_mm": [
+                    "-5",
+                    "8104870003221/10000000000000",
+                    "-5"
+                  ],
+                  "independent_miss_mm": "40774000000001/100000000000000"
+                }
+              },
+              "cycle": 452,
+              "specimen": "DEM_02"
+            },
+            {
+              "arms": {
+                "fixed": {
+                  "common_attaining_offset_mm": "48512749550251/10000000000000",
+                  "common_miss_mm": "5708500000001/10000000000000",
+                  "independent_attaining_offsets_mm": [
+                    "48512749550251/10000000000000",
+                    "-5",
+                    "-5"
+                  ],
+                  "independent_miss_mm": "5708500000001/10000000000000"
+                },
+                "nominal": {
+                  "common_attaining_offset_mm": "12845888159951/10000000000000",
+                  "common_miss_mm": "1631/20000",
+                  "independent_attaining_offsets_mm": [
+                    "12845888159951/10000000000000",
+                    "6093603804369/5000000000000",
+                    "-5"
+                  ],
+                  "independent_miss_mm": "1631/20000"
+                },
+                "robust": {
+                  "common_attaining_offset_mm": "-5",
+                  "common_miss_mm": "1631/20000",
+                  "independent_attaining_offsets_mm": [
+                    "-5",
+                    "6093603804369/5000000000000",
+                    "-5"
+                  ],
+                  "independent_miss_mm": "1631/20000"
+                }
+              },
+              "cycle": 682,
+              "specimen": "DEM_02"
+            },
+            {
+              "arms": {
+                "fixed": {
+                  "common_attaining_offset_mm": "14462270343883/5000000000000",
+                  "common_miss_mm": "81547/100000",
+                  "independent_attaining_offsets_mm": [
+                    "14462270343883/5000000000000",
+                    "-5",
+                    "-5"
+                  ],
+                  "independent_miss_mm": "81547/100000"
+                },
+                "nominal": {
+                  "common_attaining_offset_mm": "21504701171827/5000000000000",
+                  "common_miss_mm": "1529/6250",
+                  "independent_attaining_offsets_mm": [
+                    "21504701171827/5000000000000",
+                    "-2890221725693/5000000000000",
+                    "-5"
+                  ],
+                  "independent_miss_mm": "1529/6250"
+                },
+                "robust": {
+                  "common_attaining_offset_mm": "-5",
+                  "common_miss_mm": "20387/50000",
+                  "independent_attaining_offsets_mm": [
+                    "-5",
+                    "-2890221725693/5000000000000",
+                    "-5"
+                  ],
+                  "independent_miss_mm": "20387/50000"
+                }
+              },
+              "cycle": 932,
+              "specimen": "DEM_02"
+            },
+            {
+              "arms": {
+                "fixed": {
+                  "common_attaining_offset_mm": "5",
+                  "common_miss_mm": "195947804217733/203891500361500",
+                  "independent_attaining_offsets_mm": [
+                    "5",
+                    "-5",
+                    "-5"
+                  ],
+                  "independent_miss_mm": "195947804217733/203891500361500"
+                },
+                "nominal": {
+                  "common_attaining_offset_mm": "-5",
+                  "common_miss_mm": "3587050687701157/40778300072300000",
+                  "independent_attaining_offsets_mm": [
+                    "-5",
+                    "-404731424601/5000000000000",
+                    "-5"
+                  ],
+                  "independent_miss_mm": "3587050687701157/40778300072300000"
+                },
+                "robust": {
+                  "common_attaining_offset_mm": "-5",
+                  "common_miss_mm": "57089/100000",
+                  "independent_attaining_offsets_mm": [
+                    "-5",
+                    "-404731424601/5000000000000",
+                    "-5"
+                  ],
+                  "independent_miss_mm": "57089/100000"
+                }
+              },
+              "cycle": 5902,
+              "specimen": "DEM_02"
+            },
+            {
+              "arms": {
+                "fixed": {
+                  "common_attaining_offset_mm": "23889945138319/5000000000000",
+                  "common_miss_mm": "261013/100000",
+                  "independent_attaining_offsets_mm": [
+                    "23889945138319/5000000000000",
+                    "-22711758393269/10000000000000",
+                    "-5"
+                  ],
+                  "independent_miss_mm": "261013/100000"
+                },
+                "nominal": {
+                  "common_attaining_offset_mm": "21534202089899/5000000000000",
+                  "common_miss_mm": "24469/100000",
+                  "independent_attaining_offsets_mm": [
+                    "21534202089899/5000000000000",
+                    "3434359431829/1000000000000",
+                    "-22711758393269/10000000000000"
+                  ],
+                  "independent_miss_mm": "24469/100000"
+                },
+                "robust": {
+                  "common_attaining_offset_mm": "-5",
+                  "common_miss_mm": "40783/100000",
+                  "independent_attaining_offsets_mm": [
+                    "-5",
+                    "3434359431829/1000000000000",
+                    "-22711758393269/10000000000000"
+                  ],
+                  "independent_miss_mm": "40783/100000"
+                }
+              },
+              "cycle": 45002,
+              "specimen": "DEM_02"
+            },
+            {
+              "arms": {
+                "fixed": {
+                  "common_attaining_offset_mm": "5",
+                  "common_miss_mm": "13552503743742967/4078150411975000",
+                  "independent_attaining_offsets_mm": [
+                    "5",
+                    "-342607327743/156250000000",
+                    "-5"
+                  ],
+                  "independent_miss_mm": "13552503743742967/4078150411975000"
+                },
+                "nominal": {
+                  "common_attaining_offset_mm": "1852811395331/400000000000",
+                  "common_miss_mm": "48937/100000",
+                  "independent_attaining_offsets_mm": [
+                    "1852811395331/400000000000",
+                    "26972968387809/10000000000000",
+                    "-342607327743/156250000000"
+                  ],
+                  "independent_miss_mm": "48937/100000"
+                },
+                "robust": {
+                  "common_attaining_offset_mm": "-5",
+                  "common_miss_mm": "21272561469962509/40781504119750000",
+                  "independent_attaining_offsets_mm": [
+                    "-5",
+                    "26972968387809/10000000000000",
+                    "-342607327743/156250000000"
+                  ],
+                  "independent_miss_mm": "21272561469962509/40781504119750000"
+                }
+              },
+              "cycle": 61002,
+              "specimen": "DEM_02"
+            },
+            {
+              "arms": {
+                "fixed": {
+                  "common_attaining_offset_mm": "24686181804539/5000000000000",
+                  "common_miss_mm": "216131/50000",
+                  "independent_attaining_offsets_mm": [
+                    "24686181804539/5000000000000",
+                    "-834516616807/250000000000",
+                    "-5"
+                  ],
+                  "independent_miss_mm": "216131/50000"
+                },
+                "nominal": {
+                  "common_attaining_offset_mm": "45492240487787/10000000000000",
+                  "common_miss_mm": "73403/100000",
+                  "independent_attaining_offsets_mm": [
+                    "45492240487787/10000000000000",
+                    "1040483383193/250000000000",
+                    "-834516616807/250000000000"
+                  ],
+                  "independent_miss_mm": "73403/100000"
+                },
+                "robust": {
+                  "common_attaining_offset_mm": "-5",
+                  "common_miss_mm": "6117/25000",
+                  "independent_attaining_offsets_mm": [
+                    "-5",
+                    "1040483383193/250000000000",
+                    "-834516616807/250000000000"
+                  ],
+                  "independent_miss_mm": "6117/25000"
+                }
+              },
+              "cycle": 310002,
+              "specimen": "DEM_02"
+            }
+          ],
+          "target": "one_step",
+          "worst_mm": {
+            "fixed": {
+              "common": "216131/50000",
+              "independent": "216131/50000"
+            },
+            "nominal": {
+              "common": "73403/100000",
+              "independent": "73403/100000"
+            },
+            "robust": {
+              "common": "57089/100000",
+              "independent": "57089/100000"
+            }
+          }
+        }
+      ],
+      "radius_mm": "5"
+    }
+  ],
+  "snapshots": 24,
+  "source_rows_per_radius": 43640,
+  "version": "ae05/crack-front-placement/1.0.0"
+}
