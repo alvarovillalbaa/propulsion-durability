@@ -1,0 +1,11 @@
+{
+  "version": "ae05/delamination-donor-corners/1.0.0",
+  "question": "Can changing the donor readings and refitting reverse the advantage of the high-cycle transfer clock within the published Figure 14a reading boxes?",
+  "parent_owner_receipt_sha256": "4bf669913113ea568aa620d73de8e766531972fb3815b59e04621cc5e04c8bcc",
+  "parent_study": "ae05/delamination-history-clock/1.0.0",
+  "parent_source": "Jensen et al. (2021), Figure 14a, DOI 10.1016/j.compositesb.2021.109296",
+  "design": "Keep the two cross-schedule folds, the high-cycle grid, the five donor horizon candidates and the nonnegative fit from the parent. Give each nonzero donor ordinate either endpoint of its inherited reading box, leaving the origin at zero. Refit and reselect the horizon in each corner using donors alone. Enumerate 128 corners for the 200-cycle donor and 16384 for the two 100-cycle donors. Preserve a single value for each shared ordinate.",
+  "scoring": "Use exposure-clock minus block-clock increment MAE. Count the signs and find exact extrema on the target centre readings for all donor corners. Then find the exact extrema across the same finite donors and all simultaneous target readings within their boxes. Per-increment marginal ranges bound the latter. Open the exact joint target solver whenever the marginal bound might beat the best feasible extremum. Preserve attained donor and target witnesses for both ends.",
+  "verification": "Check all candidate normal equation complementarity and reconstruct active fits at donor centre and retained extremal corners using the frozen parent fitter. Check the two known centre-donor fits and their joint target ranges. Check exact rational shortlist certificates and both target recurrences via the frozen joint solver.",
+  "limits": "The donor endpoints form a finite exhaustive screen. Fitting and horizon selection can vary in the interiors, so a negative upper bound at the tested donor corners alone does not prove robustness for every donor reading. A positive attained contrast is a counterexample for the full boxes. The figures describe three specimens from one published programme. No raw measurement, new experiment, mechanism identification or operating claim."
+}

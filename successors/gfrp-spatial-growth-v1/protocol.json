@@ -1,0 +1,10 @@
+{
+  "study": "gfrp-spatial-growth-v1",
+  "parent_receipt_sha256": "802646fc5a7673ad91d4ee2c0809f16ce85ba6bbed009947611c2f521c0f8218",
+  "domain": "Use each demonstrator's common recorded transverse span within the nominal 150 mm plate for all four of its inherited checkpoints.",
+  "regions": "Split at the inherited 50 and 100 mm nominal strip edges. Use a width-weighted average across the two outer regions when comparing with the strip.",
+  "coupon_width_ticks_per_mm": 1000000000,
+  "coupon_comparison": "Use only the parent's three intervals that admit the reported 310 J/m² reference, then classify transverse widths in the strip with endpoints of the coupon band included.",
+  "offset_sensitivity": "Freely signed uniform axial offsets bounded symmetrically per image, shared whenever the same middle image occurs in both secants.",
+  "scope": "Retrospective piecewise-linear full-front comparison on the frozen 40 N m cohort. Source outcomes and prior center comparisons were available before registration."
+}

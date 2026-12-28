@@ -1,0 +1,119 @@
+{
+  "study": "ae05/crack-front-affine-lateral/1.0.0",
+  "status": "PASS",
+  "freeze_sha256": "0e1c63baecfd9adcecd79e6c48a8cf133c590d4c81957283c8cdc142cf40547d",
+  "source": {
+    "dataset": "https://data.mendeley.com/datasets/vbs8kbv9wt/2",
+    "doi": "10.17632/vbs8kbv9wt.2",
+    "parent_receipt_sha256": "4e064c301356dd9db9c3902e1aafca5afa0e16ad430a27b06ff6601fb566b4d4",
+    "specimen": "DEM_02, nominal 50 N m",
+    "archived_profiles": 8
+  },
+  "primary": {
+    "lateral_caps_mm": [
+      2,
+      10
+    ],
+    "absolute_transverse_radius_mm": 5,
+    "absolute_equivalent_axial_bow_cap_mm": 4,
+    "required_axial_drift_brackets_equivalent_bow_mm_per_100000_cycles": {
+      "2": {
+        "decreasing": [
+          "256084911077859010073930264238479/5228533125000000000000000000000",
+          "16962749852263564560404156106577/326783320312500000000000000000"
+        ],
+        "increasing": [
+          "218913152460608895284609297/4218750000000000000000000",
+          "54770594481119020390976543/1054687500000000000000000"
+        ]
+      },
+      "10": {
+        "decreasing": [
+          "13677046844700416449396501753501/326783320312500000000000000000",
+          "16932264972380766233255718606577/326783320312500000000000000000"
+        ],
+        "increasing": [
+          "218913152460608895284609297/4218750000000000000000000",
+          "54770594481119020390976543/1054687500000000000000000"
+        ]
+      }
+    },
+    "full_10_mm_both_directions_enclosure_rounded_outward": [
+      41.8535,
+      51.815
+    ],
+    "target_width": 0.05,
+    "within_tolerance": 2,
+    "decreasing_arms_at_split_cap": 2,
+    "split_cap_per_arm": 512
+  },
+  "checks": {
+    "capture_python": "3.12.14",
+    "focused_tests_per_python": 4,
+    "focused_runtimes": [
+      "3.11.16",
+      "3.12.14"
+    ],
+    "projection_rectangles_cross_checked": 4094,
+    "independent_coordinate_rows": 14592,
+    "cover_cells": 1292,
+    "checked_cycles": 10272,
+    "isolated_stage": {
+      "audit_runtime": "3.12.14",
+      "byte_identical_replay": true,
+      "denial_probes": [
+        "socket creation",
+        "DNS",
+        "original workspace read",
+        "file write",
+        "directory creation"
+      ],
+      "duplicated_payload_bytes": 0,
+      "file_count": 128,
+      "gitless": true,
+      "independent_audit": true,
+      "logical_bytes": 5078557,
+      "method": "Same-volume hard links under a write-denying Python audit hook",
+      "replay_runtime": "3.11.16",
+      "source_and_staged_sha256_verified": true,
+      "status": "PASS",
+      "tamper_refusals": [
+        "wrong freeze pin",
+        "wrong study pin",
+        "missing rectangle",
+        "impossible affine trajectory"
+      ]
+    },
+    "native_unit_tests": 17,
+    "native_pilot_forecasts_replayed": 840,
+    "native_main_forecasts_replayed": 5040,
+    "native_policy_v2_slots_replayed": 1296,
+    "native_decimal_intervals": 100467,
+    "native_analysis_and_contract_reproduction": "PASS",
+    "native_fnd01_envelopes": 15,
+    "native_fnd01_linked_bundle": "PASS",
+    "native_fnd01_tamper_refusals": 3,
+    "native_gitless_head_stage": {
+      "head": "0d177538b7027904483652828a24673a4a2aed21",
+      "files_verified_against_git_blob": 84,
+      "temporary_hardlinks": 83,
+      "materialized_head_readme_bytes": 2637,
+      "successful_commands": 11,
+      "socket_creation_refused": true,
+      "python": "3.12.14"
+    },
+    "storage_guard_free_GiB_rounded": 4,
+    "reserve_GiB": 30,
+    "fresh_installation": false,
+    "git_diff_check": "PASS"
+  },
+  "files_sha256": {
+    "successors/crack-front-affine-lateral-v1/freeze.json": "0e1c63baecfd9adcecd79e6c48a8cf133c590d4c81957283c8cdc142cf40547d",
+    "successors/crack-front-affine-lateral-v1/results/first-attempt.json": "6a3edaef661fa125babcbf132f77e2a9b2a893ec3b50eccd0686b04c534fefab",
+    "successors/crack-front-affine-lateral-v1/results/study.json": "99df565cc9888f4126879fd955c1c0ebf49d1b6d2897a03d431b1dd59337773f",
+    "successors/crack-front-affine-lateral-v1/results/audit.json": "6c1e909a32cd5685cf62c352675dd316c0fe1ab689302a5f3a070ae7957a6542",
+    "successors/crack-front-affine-lateral-v1/results/export-manifest.json": "86bcf558b9d1e5ee5374438bf3aaf8622d23e0238334b87dd9df24f734f7d5e7",
+    "docs/results/2026/11-27/crack-front-affine-lateral-findings.md": "f745481bdbe5499acf41ec0956b94a1fb671df0725da156502c19f3d14630dbc"
+  },
+  "evidence_boundary": "Conditional registration sensitivity on the archived GFRP benchmark. Two numerical decreasing-direction brackets remain wide. Actual image motion, continuous growth and transfer to a propulsion component require independent evidence."
+}

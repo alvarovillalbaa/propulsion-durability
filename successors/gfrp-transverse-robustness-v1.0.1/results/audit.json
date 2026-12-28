@@ -1,0 +1,14 @@
+{
+  "coupon_cases": 66,
+  "coupon_pair_cells": 60060,
+  "coupon_rows": 70519,
+  "frames": 5,
+  "profile_rows": 9093,
+  "separate_energy_checks": 66,
+  "shared_and_individual_minima_or_exclusions": 198,
+  "shift_models": 11,
+  "status": "PASS",
+  "study_sha256": "9588e2d55ff2af6ff7cc531fbce7d3edb1f639b53e4647b8b0b5566f38b0eefa",
+  "transverse_event_coordinates": 61482,
+  "transverse_extrema": 66
+}

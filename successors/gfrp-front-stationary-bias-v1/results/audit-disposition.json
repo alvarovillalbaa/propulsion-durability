@@ -1,0 +1,9 @@
+{
+  "status": "audit_rejected_before_numeric_checks",
+  "freeze_sha256": "22e596d9e3fb80f86a2d24968d669976df7e0c8efc6e46ccbb6c3167eea8f906",
+  "study_sha256": "dff0ec8ae64bcea416dceac1fdf4b5c8bcc4f2d30e6e73f0119744f0b573e24e",
+  "gitless_verifier_exit_code": 1,
+  "error": "decimal.InvalidOperation [decimal.ConversionSyntax]",
+  "cause": "The audit routed the general benchmark plan to the independent archive reader. That plan includes specimens outside DEM_03 and DEM_04 with a different archived row format.",
+  "successor": "gfrp-front-stationary-bias-v1.1"
+}

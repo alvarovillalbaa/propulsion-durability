@@ -1,0 +1,16 @@
+{
+  "version": "ae05/crack-front-sparse-forecast/1.0.0",
+  "question": "Does the benefit of transferring an archived local crack advance survive sparse observations of the current target front?",
+  "forecast_freeze_sha256": "82cfc736981f5091c87aab54de8584bfebc9eeeb104610dc5a4ef5a2b3def18d",
+  "forecast_result_sha256": "4eb1117d1d2a318bd723b15d2e65665d860a597a312a31df14d512778ea82587",
+  "dataset_doi": "10.17632/vbs8kbv9wt.2",
+  "probe_fractions": ["1/4", "1/2", "3/4"],
+  "axial_error_radius_mm": "1/4",
+  "layouts": ["center_shift", "three_linear", "three_corrected", "full_previous"],
+  "admission": "Use the same 14 next-checkpoint cases in the two directions between DEM_03 and DEM_04, the same query cycle labels, boundaries, case phases and complete archived donor. Bind the frozen forecasts, published coordinate bodies and front ordering through producer hashes. The sparse forecast receives current target readings at the specified fixed sites, never the full target current or future profile. The full previous-profile control is separately scored.",
+  "reconstruction": "Center shift translates the donor's current full profile to the target center. Three linear linearly interpolates the three target readings with constant continuation from the outer probes to the ends of the observed span. Three corrected adds a residual field to the donor's current full profile, using the same interpolation and clamping on the three target-minus-donor reading differences.",
+  "paired_forecasts": "On each reconstruction add the donor's local nonnegative advance or the same advance distributed uniformly at its width mean. Both forecasts share the same starting estimate and width-mean advance. Use the nominal fixed advance without target-phase rescaling.",
+  "scores": "Compare current reconstruction error, next-profile width-mean absolute error, maximum profile error, and signed leading extension error on the same 145 mm observed span. Report seven cases per direction and differences by phase. Reconcile the full previous-profile pair with the accepted predecessor.",
+  "robustness": "Perturb each available sparse axial reading by at most 0.25 mm, independently across sites and cases. Use the same perturbation in both arms of a comparison. The interpolation weights are nonnegative and sum to one. At each transverse location the resulting common error lies in [-r,r]. For fixed residuals a and b, |a+e|-|b+e| is monotone in e with direction given by a-b. Integrate the pointwise extrema over the continuous affine curves to enclose the spatial-minus-uniform width MAE for every admissible set of probe errors. This enclosure allows extra freedom across locations, so intervals crossing zero leave the ranking unresolved. Audit a deterministic subset of segments with an independent branch-root integral.",
+  "scope": "One archived pair of nominal-repeat GFRP wind-energy test specimens, with published checkpoint labels known in advance. Source coordinates are processed optical traces. The imposed probe error is a sensitivity, and the perturbation model holds transverse positions, donor traces and scoring references fixed. No sensor accuracy, field deployment, fatigue life or transfer to other material is established."
+}

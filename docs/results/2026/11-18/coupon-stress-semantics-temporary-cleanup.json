@@ -1,0 +1,52 @@
+{
+  "removed_owned_regenerable_files": [
+    {
+      "bytes": 63427,
+      "name": "source.txt",
+      "sha256": "d2a1fa1ed9470a33b90c4f192457c2a2e955fae3ce54709661a943bfdf58964b"
+    },
+    {
+      "bytes": 565567,
+      "name": "page-10.png",
+      "sha256": "6f4fc6036d4b3e238b75442240c7a5d96b62fe149d894f4276f0d4c00a3cabab"
+    },
+    {
+      "bytes": 416631,
+      "name": "page-11.png",
+      "sha256": "a1276411f3caa5df9e5837ac62b98ae7aeb8bbdff3b41b6e28d76542a12efa49"
+    },
+    {
+      "bytes": 140431,
+      "name": "page-12.png",
+      "sha256": "b2b59937d2613c20a911535023c6ff0cfb153d4359d3d6c375b2d365ceb37458"
+    },
+    {
+      "bytes": 432600,
+      "name": "page-14.png",
+      "sha256": "1e39354aa1a129f3568a2e6d64a0988efe4b8aa5411dcb131151dbde8c8de9a5"
+    },
+    {
+      "bytes": 424410,
+      "name": "page-15.png",
+      "sha256": "9a47691691361eda1987cf14666915788eb43ad1a78326c1622352c1c937b589"
+    }
+  ],
+  "render_argv_template": [
+    "pdftoppm",
+    "-f",
+    "PAGE",
+    "-l",
+    "PAGE",
+    "-scale-to",
+    "1600",
+    "-singlefile",
+    "-png",
+    "CANONICAL_PDF",
+    "OWNED_OUTPUT_PREFIX"
+  ],
+  "render_command_metadata_clarification": "Frozen source-review narrative joins-scale-to1600;actual command used separate-scale-to and1600 argv entries as recorded here. No PDF,geometry,numeric source or scientific output changed.",
+  "source_pdf_retained_sha256": "9a74878a508f5431e855b6b024417ab4d04b2a43fc0135ca0384302bfd715545",
+  "status": "PASS",
+  "temporary_directory_removed": true,
+  "total_removed_bytes": 2043066
+}

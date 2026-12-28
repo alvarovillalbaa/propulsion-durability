@@ -1,0 +1,12 @@
+{
+  "before_first_extraction": true,
+  "files_sha256": {
+    "README.md": "c51436be92be0fa3dafbad2d12451fb3acb3d2efc04b52a928a658f78f17bc71",
+    "independent.py": "a65a965ddb3682c7b940c3c6ac7cde5db1ffbe37e91f6ee4acb6b494b36cba41",
+    "protocol.json": "82b84508511195297eabc819cc19c067ce30a9671b8a8c55176714761d4bcfb2",
+    "study.py": "ff64d441f0d123f31ffe3525d14eca19c9c8fbeb16264a661b9e5db034ae7272",
+    "tests/test_study.py": "987ea43b0a2cf448d9af4e946804c2902dec9fedcb40c5144d9c860be12d359c"
+  },
+  "recorded_at": "2026-11-25T06:51:41.647658+00:00",
+  "version": "ae05/repeated-upstep/1.0.0"
+}

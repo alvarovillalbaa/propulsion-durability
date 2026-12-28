@@ -1,0 +1,526 @@
+{
+  "consumer_freeze_sha256": "0635bf1015e7079cdc32b47f5a102424f82699a420845ab54febd39b10f5dcd8",
+  "evidence_class": "authored_software_sensitivity",
+  "fixture_invariants": {
+    "bottom_surface_crosses_zero": true,
+    "constant_has_zero_variation": true,
+    "expected_full_cycle_counts": true,
+    "nested_added_half_range": true,
+    "phase_histogram_invariant": true,
+    "plateau_histogram_invariant": true,
+    "repeated_duration_doubles": true,
+    "repeated_histogram_doubles": true,
+    "same_fixed_configuration_and_point": true,
+    "simple_nested_equal_duration": true,
+    "simple_nested_equal_scale_integral": true,
+    "simple_nested_equal_stress_extrema": true
+  },
+  "handoff_manifest_locator": "../propulsion-architectures/successors/blade-stress-history-v1/results/handoff/manifest.json",
+  "handoff_manifest_sha256": "67ec4b9c4d5c6ff07221118db2ef584fa22598c5fbbfdd4e26c4ab72ed9c6dcf",
+  "interpretation": "Equal nominal peaks do not determine closed-block cycle exposure; no damage, life, empirical accuracy or dynamics claim.",
+  "new_measurements": 0,
+  "physical_Miner_damage": null,
+  "physical_validation": false,
+  "qualified_fatigue_curve": null,
+  "remaining_life": null,
+  "schema_version": "closed-blade-cycle-diagnostic/1.0.0",
+  "slots": [
+    {
+      "history_id": "constant",
+      "request_locator": "matrix.json#/0",
+      "request_sha256": "52efed74850806428041516b0374439470cb54d3ab5071cf39c884fdccf87a40",
+      "result": {
+        "calculation_sha256": "4adb5507702a08f7669ca24c794b25a9d99e1682bc8b4ab0b4cd7238e9fee2ab",
+        "component_id": "authored-blade-A",
+        "configuration_sha256": "2e7b9344b94a2f80d6c30437450e1a000a78b3b078b8ca4b4ac41460d36d5a1d",
+        "cycle_exposure": {
+          "boundary_policy": "explicit closed periodic block; no forced closure or residual half-cycles",
+          "cycle_order": "algorithm reduction order, not a damage-event chronology",
+          "cycles": [],
+          "cyclic_reversal_indices": [],
+          "filtering_or_binning": "none",
+          "full_cycle_count": 0,
+          "half_cycle_count": 0,
+          "total_variation_Pa": 0.0,
+          "twice_counted_range_sum_Pa": 0.0
+        },
+        "exchange_pin": {
+          "component_id": "authored-blade-A",
+          "configuration_sha256": "2e7b9344b94a2f80d6c30437450e1a000a78b3b078b8ca4b4ac41460d36d5a1d",
+          "history_id": "constant",
+          "material_point_sha256": "dd5e267cc305cb72bd1af35084cc8f5ff72696c4ce7873e2ff9cb2de3fa34a8f",
+          "payload_bytes": 13534,
+          "payload_sha256": "9d137c6ace32387d8e892473e31db4261289070e726f79567f721328efb15d9d",
+          "producer_version": "nominal-blade-stress-history/1.0.0",
+          "source_sha256": {
+            "successors/blade-stress-history-v1/src/blade_stress_history.py": "328a4a06aecc0146d8f251e43c6c2c3a43ca1dfd07089ea03045064739c05675",
+            "successors/nasa6061-reference-v1/parameters.json": "0e523cabe19f9cbf2a11ab87769b0e610bf633a41410127f5fc1f9ac05f699ef",
+            "successors/nasa6061-reference-v1/src/nasa6061_reference.py": "6a80927a7b519aaa6f7127ea5210cc160b451ffc23b4740e651f357742192d51",
+            "successors/propeller-material-v1/src/propeller_materials.py": "3f0134d78908d0456b065743def6ec03094d85979dc7ff99769a6a593cc37de9",
+            "successors/spanwise-blade-v1/src/spanwise_blade.py": "e2e80f65eff60f1245895fb49c6ebb19618f0592e2c1696732ade6288f2ed7fb"
+          }
+        },
+        "history_id": "constant",
+        "implementation_sha256": "872c15bcd01bcbe7bbc3b9c007a8063fbadee6bd649a6af0a5c6e6b9cbf06eef",
+        "limits": [
+          "One explicitly closed authored quasi-static fixed-point block; no forced closure, filtering or RPM-derived cycles.",
+          "Ranges and signed means are nominal scalar exposure, not local notch stress, damage or fatigue life.",
+          "Binary64 serialization/counting establishes neither physical resolution nor a noise threshold.",
+          "Caller source/data pins bind a calculation; they do not authenticate provenance declarations or validate dynamics."
+        ],
+        "maintenance_authority": "none",
+        "material_point": {
+          "chord_m": 0.04,
+          "interface_index": 1,
+          "material_id": "nasa6061-partial",
+          "point_id": "midspan-fixed-surface",
+          "radius_m": 0.275,
+          "side": "outboard_section_limit",
+          "surface_normalized_y": -1,
+          "thickness_m": 0.006
+        },
+        "new_measurements": 0,
+        "period_s": 40.0,
+        "physical_Miner_damage": null,
+        "physical_validation": false,
+        "qualified_fatigue_curve": null,
+        "remaining_life": null,
+        "schema_version": "closed-blade-cycle-exposure/1.0.0",
+        "status": "closed_block_exposure_counted"
+      },
+      "status": "counted"
+    },
+    {
+      "history_id": "simple",
+      "request_locator": "matrix.json#/1",
+      "request_sha256": "16b057523f3aa1ec6c528cb19452137f080aff3593b31ec872290ec4cdb90799",
+      "result": {
+        "calculation_sha256": "5fcc70106f6a4761dd6fb2a76ab8bfa354204ba81116e3f86c27afec94de197a",
+        "component_id": "authored-blade-A",
+        "configuration_sha256": "2e7b9344b94a2f80d6c30437450e1a000a78b3b078b8ca4b4ac41460d36d5a1d",
+        "cycle_exposure": {
+          "boundary_policy": "explicit closed periodic block; no forced closure or residual half-cycles",
+          "cycle_order": "algorithm reduction order, not a damage-event chronology",
+          "cycles": [
+            {
+              "amplitude_Pa": 5859375.0,
+              "count": 1,
+              "mean_stress_Pa": -58919.31642226782,
+              "range_Pa": 11718750.0,
+              "reversal_indices": [
+                0,
+                1
+              ]
+            }
+          ],
+          "cyclic_reversal_indices": [
+            0,
+            1
+          ],
+          "filtering_or_binning": "none",
+          "full_cycle_count": 1,
+          "half_cycle_count": 0,
+          "total_variation_Pa": 23437500.0,
+          "twice_counted_range_sum_Pa": 23437500.0
+        },
+        "exchange_pin": {
+          "component_id": "authored-blade-A",
+          "configuration_sha256": "2e7b9344b94a2f80d6c30437450e1a000a78b3b078b8ca4b4ac41460d36d5a1d",
+          "history_id": "simple",
+          "material_point_sha256": "dd5e267cc305cb72bd1af35084cc8f5ff72696c4ce7873e2ff9cb2de3fa34a8f",
+          "payload_bytes": 13510,
+          "payload_sha256": "842fbe7238095e469960fed63f2c14858dedbd6efd755fef0a00208789235cf8",
+          "producer_version": "nominal-blade-stress-history/1.0.0",
+          "source_sha256": {
+            "successors/blade-stress-history-v1/src/blade_stress_history.py": "328a4a06aecc0146d8f251e43c6c2c3a43ca1dfd07089ea03045064739c05675",
+            "successors/nasa6061-reference-v1/parameters.json": "0e523cabe19f9cbf2a11ab87769b0e610bf633a41410127f5fc1f9ac05f699ef",
+            "successors/nasa6061-reference-v1/src/nasa6061_reference.py": "6a80927a7b519aaa6f7127ea5210cc160b451ffc23b4740e651f357742192d51",
+            "successors/propeller-material-v1/src/propeller_materials.py": "3f0134d78908d0456b065743def6ec03094d85979dc7ff99769a6a593cc37de9",
+            "successors/spanwise-blade-v1/src/spanwise_blade.py": "e2e80f65eff60f1245895fb49c6ebb19618f0592e2c1696732ade6288f2ed7fb"
+          }
+        },
+        "history_id": "simple",
+        "implementation_sha256": "872c15bcd01bcbe7bbc3b9c007a8063fbadee6bd649a6af0a5c6e6b9cbf06eef",
+        "limits": [
+          "One explicitly closed authored quasi-static fixed-point block; no forced closure, filtering or RPM-derived cycles.",
+          "Ranges and signed means are nominal scalar exposure, not local notch stress, damage or fatigue life.",
+          "Binary64 serialization/counting establishes neither physical resolution nor a noise threshold.",
+          "Caller source/data pins bind a calculation; they do not authenticate provenance declarations or validate dynamics."
+        ],
+        "maintenance_authority": "none",
+        "material_point": {
+          "chord_m": 0.04,
+          "interface_index": 1,
+          "material_id": "nasa6061-partial",
+          "point_id": "midspan-fixed-surface",
+          "radius_m": 0.275,
+          "side": "outboard_section_limit",
+          "surface_normalized_y": -1,
+          "thickness_m": 0.006
+        },
+        "new_measurements": 0,
+        "period_s": 40.0,
+        "physical_Miner_damage": null,
+        "physical_validation": false,
+        "qualified_fatigue_curve": null,
+        "remaining_life": null,
+        "schema_version": "closed-blade-cycle-exposure/1.0.0",
+        "status": "closed_block_exposure_counted"
+      },
+      "status": "counted"
+    },
+    {
+      "history_id": "nested",
+      "request_locator": "matrix.json#/2",
+      "request_sha256": "b97137964fde4fcfbc8c07c2a99c0a8f06f76ad09fdafc2d510055c2e3b1c699",
+      "result": {
+        "calculation_sha256": "58a4f8fd2433e953106f8a52f0e5cb441c0c2d1bababda14d909f44565138fe9",
+        "component_id": "authored-blade-A",
+        "configuration_sha256": "2e7b9344b94a2f80d6c30437450e1a000a78b3b078b8ca4b4ac41460d36d5a1d",
+        "cycle_exposure": {
+          "boundary_policy": "explicit closed periodic block; no forced closure or residual half-cycles",
+          "cycle_order": "algorithm reduction order, not a damage-event chronology",
+          "cycles": [
+            {
+              "amplitude_Pa": 2929687.499999999,
+              "count": 1,
+              "mean_stress_Pa": -58919.316422266886,
+              "range_Pa": 5859374.999999998,
+              "reversal_indices": [
+                2,
+                3
+              ]
+            },
+            {
+              "amplitude_Pa": 5859375.0,
+              "count": 1,
+              "mean_stress_Pa": -58919.31642226782,
+              "range_Pa": 11718750.0,
+              "reversal_indices": [
+                0,
+                1
+              ]
+            }
+          ],
+          "cyclic_reversal_indices": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "filtering_or_binning": "none",
+          "full_cycle_count": 2,
+          "half_cycle_count": 0,
+          "total_variation_Pa": 35156250.0,
+          "twice_counted_range_sum_Pa": 35156250.0
+        },
+        "exchange_pin": {
+          "component_id": "authored-blade-A",
+          "configuration_sha256": "2e7b9344b94a2f80d6c30437450e1a000a78b3b078b8ca4b4ac41460d36d5a1d",
+          "history_id": "nested",
+          "material_point_sha256": "dd5e267cc305cb72bd1af35084cc8f5ff72696c4ce7873e2ff9cb2de3fa34a8f",
+          "payload_bytes": 14943,
+          "payload_sha256": "7358a53e6f605aa7f7f7f9ec9c05ce4a159adb7a68d5dbcbb87d5223f8bc2e54",
+          "producer_version": "nominal-blade-stress-history/1.0.0",
+          "source_sha256": {
+            "successors/blade-stress-history-v1/src/blade_stress_history.py": "328a4a06aecc0146d8f251e43c6c2c3a43ca1dfd07089ea03045064739c05675",
+            "successors/nasa6061-reference-v1/parameters.json": "0e523cabe19f9cbf2a11ab87769b0e610bf633a41410127f5fc1f9ac05f699ef",
+            "successors/nasa6061-reference-v1/src/nasa6061_reference.py": "6a80927a7b519aaa6f7127ea5210cc160b451ffc23b4740e651f357742192d51",
+            "successors/propeller-material-v1/src/propeller_materials.py": "3f0134d78908d0456b065743def6ec03094d85979dc7ff99769a6a593cc37de9",
+            "successors/spanwise-blade-v1/src/spanwise_blade.py": "e2e80f65eff60f1245895fb49c6ebb19618f0592e2c1696732ade6288f2ed7fb"
+          }
+        },
+        "history_id": "nested",
+        "implementation_sha256": "872c15bcd01bcbe7bbc3b9c007a8063fbadee6bd649a6af0a5c6e6b9cbf06eef",
+        "limits": [
+          "One explicitly closed authored quasi-static fixed-point block; no forced closure, filtering or RPM-derived cycles.",
+          "Ranges and signed means are nominal scalar exposure, not local notch stress, damage or fatigue life.",
+          "Binary64 serialization/counting establishes neither physical resolution nor a noise threshold.",
+          "Caller source/data pins bind a calculation; they do not authenticate provenance declarations or validate dynamics."
+        ],
+        "maintenance_authority": "none",
+        "material_point": {
+          "chord_m": 0.04,
+          "interface_index": 1,
+          "material_id": "nasa6061-partial",
+          "point_id": "midspan-fixed-surface",
+          "radius_m": 0.275,
+          "side": "outboard_section_limit",
+          "surface_normalized_y": -1,
+          "thickness_m": 0.006
+        },
+        "new_measurements": 0,
+        "period_s": 40.0,
+        "physical_Miner_damage": null,
+        "physical_validation": false,
+        "qualified_fatigue_curve": null,
+        "remaining_life": null,
+        "schema_version": "closed-blade-cycle-exposure/1.0.0",
+        "status": "closed_block_exposure_counted"
+      },
+      "status": "counted"
+    },
+    {
+      "history_id": "plateau",
+      "request_locator": "matrix.json#/3",
+      "request_sha256": "9a3a6c29b3fa6c36ef139271c9bc6d55cdf989fe9dc84e982f3c8833cfad729d",
+      "result": {
+        "calculation_sha256": "1a4f205477dad2bac50b5275e456737abb4d8070f314f1e1dd22785e0ab74592",
+        "component_id": "authored-blade-A",
+        "configuration_sha256": "2e7b9344b94a2f80d6c30437450e1a000a78b3b078b8ca4b4ac41460d36d5a1d",
+        "cycle_exposure": {
+          "boundary_policy": "explicit closed periodic block; no forced closure or residual half-cycles",
+          "cycle_order": "algorithm reduction order, not a damage-event chronology",
+          "cycles": [
+            {
+              "amplitude_Pa": 2929687.499999999,
+              "count": 1,
+              "mean_stress_Pa": -58919.316422266886,
+              "range_Pa": 5859374.999999998,
+              "reversal_indices": [
+                4,
+                6
+              ]
+            },
+            {
+              "amplitude_Pa": 5859375.0,
+              "count": 1,
+              "mean_stress_Pa": -58919.31642226782,
+              "range_Pa": 11718750.0,
+              "reversal_indices": [
+                0,
+                2
+              ]
+            }
+          ],
+          "cyclic_reversal_indices": [
+            0,
+            2,
+            4,
+            6
+          ],
+          "filtering_or_binning": "none",
+          "full_cycle_count": 2,
+          "half_cycle_count": 0,
+          "total_variation_Pa": 35156250.0,
+          "twice_counted_range_sum_Pa": 35156250.0
+        },
+        "exchange_pin": {
+          "component_id": "authored-blade-A",
+          "configuration_sha256": "2e7b9344b94a2f80d6c30437450e1a000a78b3b078b8ca4b4ac41460d36d5a1d",
+          "history_id": "plateau",
+          "material_point_sha256": "dd5e267cc305cb72bd1af35084cc8f5ff72696c4ce7873e2ff9cb2de3fa34a8f",
+          "payload_bytes": 18473,
+          "payload_sha256": "a943edb7416ef16558a9f924d19fbb3dcfda763a726700b1e70a3a25c69a8b73",
+          "producer_version": "nominal-blade-stress-history/1.0.0",
+          "source_sha256": {
+            "successors/blade-stress-history-v1/src/blade_stress_history.py": "328a4a06aecc0146d8f251e43c6c2c3a43ca1dfd07089ea03045064739c05675",
+            "successors/nasa6061-reference-v1/parameters.json": "0e523cabe19f9cbf2a11ab87769b0e610bf633a41410127f5fc1f9ac05f699ef",
+            "successors/nasa6061-reference-v1/src/nasa6061_reference.py": "6a80927a7b519aaa6f7127ea5210cc160b451ffc23b4740e651f357742192d51",
+            "successors/propeller-material-v1/src/propeller_materials.py": "3f0134d78908d0456b065743def6ec03094d85979dc7ff99769a6a593cc37de9",
+            "successors/spanwise-blade-v1/src/spanwise_blade.py": "e2e80f65eff60f1245895fb49c6ebb19618f0592e2c1696732ade6288f2ed7fb"
+          }
+        },
+        "history_id": "plateau",
+        "implementation_sha256": "872c15bcd01bcbe7bbc3b9c007a8063fbadee6bd649a6af0a5c6e6b9cbf06eef",
+        "limits": [
+          "One explicitly closed authored quasi-static fixed-point block; no forced closure, filtering or RPM-derived cycles.",
+          "Ranges and signed means are nominal scalar exposure, not local notch stress, damage or fatigue life.",
+          "Binary64 serialization/counting establishes neither physical resolution nor a noise threshold.",
+          "Caller source/data pins bind a calculation; they do not authenticate provenance declarations or validate dynamics."
+        ],
+        "maintenance_authority": "none",
+        "material_point": {
+          "chord_m": 0.04,
+          "interface_index": 1,
+          "material_id": "nasa6061-partial",
+          "point_id": "midspan-fixed-surface",
+          "radius_m": 0.275,
+          "side": "outboard_section_limit",
+          "surface_normalized_y": -1,
+          "thickness_m": 0.006
+        },
+        "new_measurements": 0,
+        "period_s": 40.0,
+        "physical_Miner_damage": null,
+        "physical_validation": false,
+        "qualified_fatigue_curve": null,
+        "remaining_life": null,
+        "schema_version": "closed-blade-cycle-exposure/1.0.0",
+        "status": "closed_block_exposure_counted"
+      },
+      "status": "counted"
+    },
+    {
+      "history_id": "repeated",
+      "request_locator": "matrix.json#/4",
+      "request_sha256": "c231438c89b7933cd4d5283d61f518a9a99d4fa442d41c624a319e81f4c6a701",
+      "result": {
+        "calculation_sha256": "c3ef2ea67a092b39953a11e4e6ea5b9b689c1cae4137b969459b412d9bb5c5e5",
+        "component_id": "authored-blade-A",
+        "configuration_sha256": "2e7b9344b94a2f80d6c30437450e1a000a78b3b078b8ca4b4ac41460d36d5a1d",
+        "cycle_exposure": {
+          "boundary_policy": "explicit closed periodic block; no forced closure or residual half-cycles",
+          "cycle_order": "algorithm reduction order, not a damage-event chronology",
+          "cycles": [
+            {
+              "amplitude_Pa": 5859375.0,
+              "count": 1,
+              "mean_stress_Pa": -58919.31642226782,
+              "range_Pa": 11718750.0,
+              "reversal_indices": [
+                0,
+                1
+              ]
+            },
+            {
+              "amplitude_Pa": 5859375.0,
+              "count": 1,
+              "mean_stress_Pa": -58919.31642226782,
+              "range_Pa": 11718750.0,
+              "reversal_indices": [
+                2,
+                3
+              ]
+            }
+          ],
+          "cyclic_reversal_indices": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "filtering_or_binning": "none",
+          "full_cycle_count": 2,
+          "half_cycle_count": 0,
+          "total_variation_Pa": 46875000.0,
+          "twice_counted_range_sum_Pa": 46875000.0
+        },
+        "exchange_pin": {
+          "component_id": "authored-blade-A",
+          "configuration_sha256": "2e7b9344b94a2f80d6c30437450e1a000a78b3b078b8ca4b4ac41460d36d5a1d",
+          "history_id": "repeated",
+          "material_point_sha256": "dd5e267cc305cb72bd1af35084cc8f5ff72696c4ce7873e2ff9cb2de3fa34a8f",
+          "payload_bytes": 14913,
+          "payload_sha256": "e134f76d787703f00a7769d1e08fb13e0e088199b37cb49fc3f54cc609296c75",
+          "producer_version": "nominal-blade-stress-history/1.0.0",
+          "source_sha256": {
+            "successors/blade-stress-history-v1/src/blade_stress_history.py": "328a4a06aecc0146d8f251e43c6c2c3a43ca1dfd07089ea03045064739c05675",
+            "successors/nasa6061-reference-v1/parameters.json": "0e523cabe19f9cbf2a11ab87769b0e610bf633a41410127f5fc1f9ac05f699ef",
+            "successors/nasa6061-reference-v1/src/nasa6061_reference.py": "6a80927a7b519aaa6f7127ea5210cc160b451ffc23b4740e651f357742192d51",
+            "successors/propeller-material-v1/src/propeller_materials.py": "3f0134d78908d0456b065743def6ec03094d85979dc7ff99769a6a593cc37de9",
+            "successors/spanwise-blade-v1/src/spanwise_blade.py": "e2e80f65eff60f1245895fb49c6ebb19618f0592e2c1696732ade6288f2ed7fb"
+          }
+        },
+        "history_id": "repeated",
+        "implementation_sha256": "872c15bcd01bcbe7bbc3b9c007a8063fbadee6bd649a6af0a5c6e6b9cbf06eef",
+        "limits": [
+          "One explicitly closed authored quasi-static fixed-point block; no forced closure, filtering or RPM-derived cycles.",
+          "Ranges and signed means are nominal scalar exposure, not local notch stress, damage or fatigue life.",
+          "Binary64 serialization/counting establishes neither physical resolution nor a noise threshold.",
+          "Caller source/data pins bind a calculation; they do not authenticate provenance declarations or validate dynamics."
+        ],
+        "maintenance_authority": "none",
+        "material_point": {
+          "chord_m": 0.04,
+          "interface_index": 1,
+          "material_id": "nasa6061-partial",
+          "point_id": "midspan-fixed-surface",
+          "radius_m": 0.275,
+          "side": "outboard_section_limit",
+          "surface_normalized_y": -1,
+          "thickness_m": 0.006
+        },
+        "new_measurements": 0,
+        "period_s": 80.0,
+        "physical_Miner_damage": null,
+        "physical_validation": false,
+        "qualified_fatigue_curve": null,
+        "remaining_life": null,
+        "schema_version": "closed-blade-cycle-exposure/1.0.0",
+        "status": "closed_block_exposure_counted"
+      },
+      "status": "counted"
+    },
+    {
+      "history_id": "phase",
+      "request_locator": "matrix.json#/5",
+      "request_sha256": "76f7a168e842c1370a98dc087bf4b6f499e0dab89515371a3db867abc1b856dc",
+      "result": {
+        "calculation_sha256": "3a72fb7fc980a0a34b69fc3140f161a3fa7942cfbfb241ab787b510f0a9f8792",
+        "component_id": "authored-blade-A",
+        "configuration_sha256": "2e7b9344b94a2f80d6c30437450e1a000a78b3b078b8ca4b4ac41460d36d5a1d",
+        "cycle_exposure": {
+          "boundary_policy": "explicit closed periodic block; no forced closure or residual half-cycles",
+          "cycle_order": "algorithm reduction order, not a damage-event chronology",
+          "cycles": [
+            {
+              "amplitude_Pa": 5859375.0,
+              "count": 1,
+              "mean_stress_Pa": -58919.31642226782,
+              "range_Pa": 11718750.0,
+              "reversal_indices": [
+                3,
+                1
+              ]
+            }
+          ],
+          "cyclic_reversal_indices": [
+            1,
+            3
+          ],
+          "filtering_or_binning": "none",
+          "full_cycle_count": 1,
+          "half_cycle_count": 0,
+          "total_variation_Pa": 23437500.0,
+          "twice_counted_range_sum_Pa": 23437500.0
+        },
+        "exchange_pin": {
+          "component_id": "authored-blade-A",
+          "configuration_sha256": "2e7b9344b94a2f80d6c30437450e1a000a78b3b078b8ca4b4ac41460d36d5a1d",
+          "history_id": "phase",
+          "material_point_sha256": "dd5e267cc305cb72bd1af35084cc8f5ff72696c4ce7873e2ff9cb2de3fa34a8f",
+          "payload_bytes": 14932,
+          "payload_sha256": "f1b318c863192e4b22d1518d85f6a2b9836b0c50e109cde5b7ecd002fb0fa741",
+          "producer_version": "nominal-blade-stress-history/1.0.0",
+          "source_sha256": {
+            "successors/blade-stress-history-v1/src/blade_stress_history.py": "328a4a06aecc0146d8f251e43c6c2c3a43ca1dfd07089ea03045064739c05675",
+            "successors/nasa6061-reference-v1/parameters.json": "0e523cabe19f9cbf2a11ab87769b0e610bf633a41410127f5fc1f9ac05f699ef",
+            "successors/nasa6061-reference-v1/src/nasa6061_reference.py": "6a80927a7b519aaa6f7127ea5210cc160b451ffc23b4740e651f357742192d51",
+            "successors/propeller-material-v1/src/propeller_materials.py": "3f0134d78908d0456b065743def6ec03094d85979dc7ff99769a6a593cc37de9",
+            "successors/spanwise-blade-v1/src/spanwise_blade.py": "e2e80f65eff60f1245895fb49c6ebb19618f0592e2c1696732ade6288f2ed7fb"
+          }
+        },
+        "history_id": "phase",
+        "implementation_sha256": "872c15bcd01bcbe7bbc3b9c007a8063fbadee6bd649a6af0a5c6e6b9cbf06eef",
+        "limits": [
+          "One explicitly closed authored quasi-static fixed-point block; no forced closure, filtering or RPM-derived cycles.",
+          "Ranges and signed means are nominal scalar exposure, not local notch stress, damage or fatigue life.",
+          "Binary64 serialization/counting establishes neither physical resolution nor a noise threshold.",
+          "Caller source/data pins bind a calculation; they do not authenticate provenance declarations or validate dynamics."
+        ],
+        "maintenance_authority": "none",
+        "material_point": {
+          "chord_m": 0.04,
+          "interface_index": 1,
+          "material_id": "nasa6061-partial",
+          "point_id": "midspan-fixed-surface",
+          "radius_m": 0.275,
+          "side": "outboard_section_limit",
+          "surface_normalized_y": -1,
+          "thickness_m": 0.006
+        },
+        "new_measurements": 0,
+        "period_s": 40.0,
+        "physical_Miner_damage": null,
+        "physical_validation": false,
+        "qualified_fatigue_curve": null,
+        "remaining_life": null,
+        "schema_version": "closed-blade-cycle-exposure/1.0.0",
+        "status": "closed_block_exposure_counted"
+      },
+      "status": "counted"
+    }
+  ],
+  "status": "authored_invariants_satisfied"
+}

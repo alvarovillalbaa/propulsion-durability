@@ -1,0 +1,72 @@
+{
+  "study": "ae05/gfrp-axial-frame-drive/1.0.0",
+  "status": "PASS",
+  "freeze_sha256": "facb660a9a5007f4bfcfe497dcd856229eb71f085ccb47d536ab21ae117e9275",
+  "source": {
+    "dataset": "https://data.mendeley.com/datasets/vbs8kbv9wt/2",
+    "dataset_doi": "10.17632/vbs8kbv9wt.2",
+    "article_doi": "10.1016/j.compositesb.2023.110529",
+    "license": "CC BY 4.0",
+    "parent_receipt": "docs/results/2026/11-27/gfrp-strip-drive-verification.json",
+    "parent_receipt_sha256": "310e21ffc591a7043bbbedce510a8392769857f09268951dcc8ddbac2bc4e667",
+    "specimen": "DEM_04",
+    "cycles": [10005, 50005, 150005],
+    "strip_mm": [50, 100]
+  },
+  "primary": {
+    "minimum_axial_offset_radius_mm": "87430993785439/100000000000000",
+    "same_minimum_when_all_frames_strictly_before_edge": true,
+    "energy_J_m2": "455/2",
+    "minimum_clearance_at_optimum_mm": "15650924122411257284562771/16375644176900000000000000",
+    "inherited_rate_optimum": {
+      "rate_mm_per_cycle": "176118015147387/1000000000000000000",
+      "energy_J_m2": "615/2",
+      "radius_unrestricted_mm": "1232826106031709/100000000000000",
+      "radius_infimum_strict_before_edge_mm": "201216448603794467125572631/8187822088450000000000000",
+      "strict_radius_infimum_attained": false
+    }
+  },
+  "checks": {
+    "focused_unit_tests": {"3.11.16": 4, "3.12.14": 4},
+    "affine_fixtures_per_runtime": 120,
+    "capture_python": "3.12.14",
+    "native_unit_tests": 17,
+    "native_replay": "Pilot, main, policy v2, analysis and contract export reproduced on Python 3.12.14.",
+    "native_decimal_intervals": 100467,
+    "native_contract_validation": {"envelopes": 15, "linked_bundle": "PASS", "tamper_rejections": 3, "fresh_installation": false},
+    "independent_graph_audit": {
+      "status": "PASS",
+      "coupon_medians_checked": 135,
+      "coupon_pair_cells_per_model": 1300,
+      "coupon_rows_checked": 70519,
+      "front_rows_checked": 5493,
+      "merged_strip_knots_checked": 2448,
+      "global_limits_checked": 2,
+      "inherited_drift_limits_checked": 2
+    },
+    "isolated_source_replay": {
+      "status": "PASS",
+      "gitless": true,
+      "source_and_staged_hashes_verified": true,
+      "byte_identical_replay_python": "3.11.16",
+      "independent_audit_python": "3.12.14",
+      "parent_manifest_sha256": "53ea6747acd49ab6236b7d166b4eb0872a8fb009c01efd4ef8b738724af299a8",
+      "files": 126,
+      "logical_bytes": 9496237,
+      "duplicated_payload_bytes": 0,
+      "wrong_pin_refusals": 2,
+      "denial_probes": ["socket", "DNS", "original source read", "file write", "directory creation"],
+      "temporary_stage_removed": true,
+      "first_stage_failure": "The inherited export list omitted the corrected parent's own audit file. The successful stage includes the closure of both the parent export manifest and its verification receipt. All frozen bytes and outcomes remained unchanged."
+    },
+    "git_diff_check": "PASS"
+  },
+  "evidence_boundary": "Retrospective axial registration sensitivity with transverse coordinates fixed. The bounds do not estimate actual registration error, local energy release, reinforcement causality, fatigue life or operational limits.",
+  "files_sha256": {
+    "successors/gfrp-axial-frame-drive-v1/freeze.json": "facb660a9a5007f4bfcfe497dcd856229eb71f085ccb47d536ab21ae117e9275",
+    "successors/gfrp-axial-frame-drive-v1/results/audit.json": "ab92c4f0b35bf92bf346622120f26b423b53156130c91c07e9459703cb4195f9",
+    "successors/gfrp-axial-frame-drive-v1/results/first-attempt.json": "eb04d2c9b763d3f3535cea27c264f2744efa9ee7c8eb67a3ca14af6a404e401f",
+    "successors/gfrp-axial-frame-drive-v1/results/study.json": "b15e422fe9e0d1d48eb7030eea68f182b51d8ffc631001988d2108482481b0d4",
+    "docs/results/2026/11-28/gfrp-axial-frame-drive-findings.md": "a59119cd12c145084cd2bb071189c0b5c03636d26c0c40c3d99938605a1b94cb"
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "affine_pieces_checked": 87088,
+  "coupon_strips_checked": 3,
+  "offset_thresholds_checked": 16,
+  "profile_rows_checked": 14524,
+  "profiles_checked": 8,
+  "spatial_regions_checked": 40,
+  "status": "PASS",
+  "study_sha256": "7e6201c999ac056d7ee6f170e22c1d7252bd1331c0d59d4ee1382e11a9f5ba28"
+}

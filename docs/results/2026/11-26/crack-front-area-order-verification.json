@@ -1,0 +1,64 @@
+{
+  "study": "ae05/crack-front-area-order/1.0.0",
+  "status": "PASS",
+  "source": {
+    "dataset_doi": "10.17632/vbs8kbv9wt.2",
+    "placement_receipt_sha256": "2d58cf13349ca986fe0643d940d8711bb0ba7b01682563369218f08cbdc847ad",
+    "order_receipt_sha256": "3bd363f4e892aa24e54af4543232037ed0af6839efe6825a65c8c2596036482f",
+    "source_rows": 43640,
+    "adjacent_roles": 13,
+    "first_to_last_roles": 3,
+    "roles_with_profile_outside_donor_tube": 5
+  },
+  "primary": {
+    "criterion_met": true,
+    "fold": "40_to_50_Nm",
+    "transverse_radius_mm": 5,
+    "axial_reading_radius_mm": 0.25,
+    "shared": {"covered": 70, "admitted": 70, "mean_lower_lift_mm2_rounded": 75.132181,
+      "positive_total_only": 10, "positive_pointwise_order": 53},
+    "known_positions": {"covered": 350, "admitted": 350, "mean_lower_lift_mm2_rounded": 68.551848,
+      "positive_total_only": 50, "positive_pointwise_order": 216}
+  },
+  "all_registered_arms": {
+    "known_positions": {"admitted": 2432, "covered": 2432, "strict_lower_lifts": 1534},
+    "shared": {"admitted": 512, "covered": 512, "strict_lower_lifts": 362}
+  },
+  "checks": {
+    "first_capture_python": "3.12.14",
+    "placement_parity": true,
+    "independent_audit": {"status": "PASS", "archive_pairs": 16, "injection_records": 2432,
+      "continuous_witness_controls": 64, "shared_interior_shift_checks": 1440},
+    "focused_method_tests_per_interpreter": 4,
+    "native_unit_tests": 17,
+    "native_forecast_slots_replayed_pilot_main": [840, 5040],
+    "native_policy_v2_slots_replayed": 1296,
+    "native_analysis_parity": ["pilot", "main", "policy_v2"],
+    "native_decimal_intervals": 100467,
+    "native_gitless_commands_passed": 9,
+    "native_gitless_socket_refused": true,
+    "native_fnd01_envelopes": 15,
+    "native_fnd01_linked_bundle": "PASS",
+    "native_fnd01_negative_controls_refused": 3,
+    "git_diff_check": "PASS",
+    "separate_gitless_successor_tree": {
+      "python": "3.11.16",
+      "read_only_hardlinked_source_files": 98,
+      "logical_source_bytes": 2753442,
+      "source_manifest_sha256": "fd28ff05210bee224bd574e552484a366ba0974bca0ed9601fe8840897ba9baf",
+      "source_hash_readback": "PASS",
+      "exact_replay": "PASS",
+      "independent_audit": "PASS",
+      "runtime_guards": ["socket creation denied", "DNS lookup denied", "file writes denied", "original workspace path denied"],
+      "negative_cases_rejected": ["wrong pin", "changed method", "changed placement result", "changed publisher front", "changed first-attempt marker", "inflated nominal lower end"],
+      "fresh_installation": false
+    }
+  },
+  "files_sha256": {
+    "successors/crack-front-area-order-v1/freeze.json": "1f1ea4b45cc156e49df616fd7afb9c3e23aa372b62e9e9a43e669ddf47f8c503",
+    "successors/crack-front-area-order-v1/results/first-attempt.json": "d092fda121ef84582fb33bb76c9c81891a43c33caeafe97db4c5981b74a31c47",
+    "successors/crack-front-area-order-v1/results/study.json": "7116adaed635de1cb6b3191049554a48e44777672dc7bd24426c4b567d722f1c",
+    "docs/results/2026/11-26/crack-front-area-order-findings.md": "19b48273a4f8b97c070800f5b0c66faaab6f10a156bd8f994eecf0344c9ddf61"
+  },
+  "scope": "Conditional sharp optical projected area bounds over known positions or shared transverse shift. The study reuses known source ordering and assumes bounded metrology. Unknown independently moving frames, measured calibration, between-checkpoint behavior and physical inspection authority remain open."
+}

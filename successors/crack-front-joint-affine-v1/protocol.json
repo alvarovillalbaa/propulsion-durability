@@ -1,0 +1,12 @@
+{
+  "study": "ae05/crack-front-joint-affine/1.0.0",
+  "parent_receipt_sha256": "09db67566b2bd345219ed690e97aecd6f1d8c2f167c5e67028ba29d8d35dcb8a",
+  "specimen": "DEM_02",
+  "arms": {
+    "0": ["shared"],
+    "2": ["increasing", "decreasing"],
+    "10": ["increasing", "decreasing"]
+  },
+  "design": "Compute the exact change in measured contrast over each pair of neighboring archived images when their lateral shifts follow the same affine path. Use the resulting pair extrema to bound required axial drift for every possible valley pivot. Evaluate literal axial histories at both extrema of every pair and at the inherited feasible path. Retain any gap between the global lower bound and the best witness.",
+  "scope": "Successor and post-outcome tightening of AE-05 crack-front-affine-lateral on the same eight images. Preserve its per-image displacement limit, equivalent bow cap, image cycles, and contrast. Include the shared-shift reference as the zero-travel arm. A coincident enclosure is an exact conditional minimum for these data and model."
+}

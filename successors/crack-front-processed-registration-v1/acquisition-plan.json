@@ -1,0 +1,14 @@
+{
+  "version": "ae05/crack-front-processed-registration-intake/1.0.0",
+  "dataset": "https://data.mendeley.com/datasets/vbs8kbv9wt/2",
+  "doi": "10.17632/vbs8kbv9wt.2",
+  "license": "CC BY 4.0",
+  "article": "https://doi.org/10.1016/j.compositesb.2023.110529",
+  "publisher_folder": "Appendix B / Crack front pictures / DEM_02",
+  "listing_url": "https://data.mendeley.com/public-api/datasets/vbs8kbv9wt/files?folder_id=41008c56-50e0-426f-b423-2c60492d8f40&version=2",
+  "cycles": [163, 452, 682, 932, 5902, 45002, 61002, 310002],
+  "expected_filename_template": "CrackfrontImage{cycle:06d}.png",
+  "maximum_listing_bytes": 262144,
+  "maximum_total_image_bytes": 11000000,
+  "verification": "Use one bounded filename roster. Verify each publisher byte length, content type and SHA-256. Preserve the listing and exact original PNGs."
+}

@@ -1,0 +1,13 @@
+{
+  "study": "ae05/gfrp-shifted-scale/1.0.0",
+  "parent_receipt_sha256": "1010311d665f4585f9eb739783f3082dba2e3d7d6a272058bcba05d015c1b38f",
+  "primary": "Refine the full independent translation box for DEM_02 cycles 163 to 452. Keep the inherited connected coupon rate projection, two independent axial scale factors, affine terms and 25 micrometers of reading allowance per frame.",
+  "pair_cycles": [163, 452],
+  "maximum_additional_rectangle_splits": 160,
+  "target_bracket_width": "1/10000",
+  "initial_partition": "Use the audited parent cover and its center probes. Keep the smallest attained radius over all parent and new exact probes.",
+  "refinement": "Bisect the rectangle with the smallest certified lower bound, breaking ties by binary path. Continue alternating coordinates on the parent dyadic tree. On each child, test its own exact center certificate and the winning parent certificate. Continue with the parent certificate if the center cannot be certified.",
+  "secondary": "Raise the lower bound for the simultaneous five-frame fit using the first pair. Retain the parent nominal upper witness for the joint fit.",
+  "stopping": "Stop at the target width or the split ceiling. Report the exact final enclosure and whether the target was reached.",
+  "scope": "Secondary analysis of the same public experimental data. Reading error and transverse shift are authored allowances. The study is about scale required in this model, with no new camera measurement or empirical validation."
+}

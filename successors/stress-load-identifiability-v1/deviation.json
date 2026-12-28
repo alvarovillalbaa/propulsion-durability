@@ -1,0 +1,10 @@
+{
+  "schema_version": "stress-load-identifiability-deviation/1.0.0",
+  "relationship": "Additive exact nominal mechanics and inverse-observation study;parent coordinates,regressions and criterion outcomes immutable",
+  "new_source_review": "One assessor viewed complete PDFpages10,11,12,14,15 and extracted relevant sections;nominalFigure3 dimensions admitted,not new laboratory measurements",
+  "changed_question": "Nominal force predictions and relative observation accuracy needed to distinguish declared stress/area hypotheses",
+  "retained_unknowns": "Table2 force/stress conversion,actual coupon dimensions/load logs,source mean-label verification,two missing outcomes,physical transfer",
+  "counterfactuals": "Maximum/amplitude stress labels,grip-area normalization and authored1%area/half-token rounding are diagnostic assumptions,not source claims",
+  "no_new_fatigue_inference": true,
+  "failure_policy": "Freeze before force/discrimination outcomes;retain first results and use successor version for corrections"
+}

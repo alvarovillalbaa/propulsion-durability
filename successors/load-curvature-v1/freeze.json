@@ -1,0 +1,20 @@
+{
+  "before_first_complete_matrix": true,
+  "external_preregistration": false,
+  "files_sha256": {
+    "README.md": "e55c9b130660113853a8232f25bf4da061e8b2a3757a368d2ed9f30606582866",
+    "audit.py": "b020e4ea6e614d2a6da4c4e3f0ec4f75cb2fff9ae26be9d092785f43066d9b4d",
+    "benchmark.py": "c1205e37c5a32797f232cfe918ee195718c3bbd0a9e19002935050b6181bb898",
+    "benchmark_audit.py": "3f9fffcbaddba6aa559bd086892694e664327e5abe9ddabf504eb34fea9f48d6",
+    "protocol.json": "8fd91c16423a303bc1f90d2d9ad29bc200963d3c9ba3ddfa71dc7f6c94a20da8",
+    "record.py": "36e9c55c6cc461d8efdf3358ec5d47c6ace1b3ddd3959c16c249d2e4d6c61731",
+    "reference.md": "cfe6d0f73f732ec846cabaaffcbb09fa1d419d217364bd43f164f32985d14487",
+    "run.py": "d6e6636252ee98c73c8c14e06522685f1525fec48463bbf396f05ab0f2700d5c",
+    "source-binding.json": "a9d4c0797359da070fe6d20a8425a513be633c56cabff280c709b50a97dc4a06",
+    "study.py": "9b70db646f1ee1611449a23c47cef38f3deb3a0834c720f920b598d7f95f3997",
+    "tests/unit/test_curvature.py": "4d6dca91da2b66194f4514e9ef04b9dcdef71e1e2d7fa6d4e2992240abe08b59"
+  },
+  "recorded_at": "2026-11-24T21:10:25.128463+00:00",
+  "source_outcomes_already_exposed": true,
+  "version": "ae05/load-curvature/1.0.0"
+}

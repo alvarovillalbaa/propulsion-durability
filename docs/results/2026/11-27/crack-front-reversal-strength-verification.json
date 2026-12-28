@@ -1,0 +1,63 @@
+{
+  "study": "ae05/crack-front-reversal-strength/1.0.0",
+  "status": "PASS",
+  "source": {
+    "dataset": "https://data.mendeley.com/datasets/vbs8kbv9wt/2",
+    "licence": "CC BY 4.0",
+    "curvature_receipt_sha256": "41fb74dca83fdebbbc383443c454c503d5275e308adcd21bf8186766f3773e81",
+    "curvature_study_sha256": "2ff6250919f95a3c3cfa4011208f5b0672add23973bd5ed9ec9d8d95479b1f02",
+    "frozen_upstream_owner_inputs_verified": 48,
+    "profiles": 24,
+    "coordinate_rows_in_inherited_projection": 43640
+  },
+  "primary": {
+    "equivalent_axial_bow_mm": 4,
+    "independent_transverse_shift_radius_mm": 5,
+    "interior_span_mm": 135,
+    "widening_mm2_per_mm_bow_per_image": 33.75,
+    "rounded_sharp_amount_mm2": {"DEM_02": 0, "DEM_03": 37.581, "DEM_04": 36.922},
+    "rounded_sharp_rate_mm2_per_100000_cycles": {"DEM_02": 0, "DEM_03": 24.246, "DEM_04": 20.912},
+    "rounded_first_zero_bow_mm": {"DEM_02": 0, "DEM_03": 5.670254, "DEM_04": 5.440576}
+  },
+  "checks": {
+    "capture_python": "3.12.14",
+    "focused_unit_tests_passed_per_runtime": 3,
+    "focused_unit_test_runtimes": ["3.11.16", "3.12.14"],
+    "verified_envelopes": 12,
+    "exact_knot_checks": 5603,
+    "attaining_histories": 60,
+    "exact_pivot_bounds": 480,
+    "parent_zero_crossings": 12,
+    "native_unit_tests": 17,
+    "native_pilot_replay": {"forecasts": 840, "policy_slots": 216},
+    "native_main_replay": {"forecasts": 5040, "policy_slots": 1296},
+    "native_policy_v2_replay": 1296,
+    "native_analyses_and_contract_export": "PASS",
+    "native_independent_decimal_intervals": 100467,
+    "native_fnd01_envelopes": 15,
+    "native_fnd01_linked_bundle": "PASS",
+    "native_fnd01_tamper_refusals": 3,
+    "native_fnd01_environment": "Existing compatible interpreter and dependencies. No installation.",
+    "native_gitless_archive_commands_passed": 9,
+    "native_gitless_archive_socket_probe_refused": true,
+    "study_gitless": {
+      "manifest_files": 68,
+      "logical_bytes": 2042289,
+      "byte_identical_replay_python": "3.11.16",
+      "independent_audit_python": "3.12.14",
+      "denial_probes": 5,
+      "tamper_refusals": 5,
+      "harness_retry": "An initial staging check selected the wrong archived profile suffix. The complete rerun used the pinned publisher TXT profile and verified both source and staged digests."
+    },
+    "git_diff_check": "PASS"
+  },
+  "files_sha256": {
+    "successors/crack-front-reversal-strength-v1/freeze.json": "24ec30759d7d60766b05415c4cdaab50ef320e48e51456be0986650206071625",
+    "successors/crack-front-reversal-strength-v1/results/first-attempt.json": "9a12a51765776f762359b891fdcf067c471a5ccee38f7b5221252ea6dad600b1",
+    "successors/crack-front-reversal-strength-v1/results/study.json": "dc53ce409b3d84f75073ff7d0ef9f9c04e50308aa4fa1197fc6cfbe0980c66cb",
+    "successors/crack-front-reversal-strength-v1/results/audit.json": "664b1ced3ed0727c912b1bb3f91f7a868c80bd9180dc000505d3548fac33c8c7",
+    "successors/crack-front-reversal-strength-v1/results/export-manifest.json": "3daa56de98327ad01b110610948d1c5ec48e90ff7e1b504d7ed23f43d283ad6d",
+    "docs/results/2026/11-27/crack-front-reversal-strength-findings.md": "4cfbf3c858ed7f2ad9eca2f56518ffc380c59e6443f86782b43cd5b23dfa8997"
+  },
+  "scope": "Projected delamination growth contrast at sparse archived checkpoints. Independent per-image contrast bounds inherit the parent translation and bow model. No camera calibration, crack speed between images, isolated torque effect, life estimate or component qualification."
+}

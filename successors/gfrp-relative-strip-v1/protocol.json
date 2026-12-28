@@ -1,0 +1,11 @@
+{
+  "study": "ae05/gfrp-relative-strip/1.0.0",
+  "common_scale_receipt_sha256": "d63d008c3d2a31e2026a8876bc71a0dd1e4f7db1be9b81d84c862505fafe72b9",
+  "target_radius_bracket_width": "1/10000",
+  "maximum_relative_shift_splits": 256,
+  "primary": "Use the intersection of the first frame's translated comparison strips as a fixed substrip. Project the entire independent transverse shift box onto late minus early shift. Use exact piecewise-linear contrast envelopes on that continuous relative-shift interval to bound the minimum common axial scale deviation.",
+  "certificate": "Use the anchored triplet from the inherited attaining pair throughout the projected domain. At each dyadic subinterval also construct the optimal strip triplet at its midpoint. Minimize the maximum of these two exact contrasts on the whole subinterval. Retain every midpoint and a disjoint cover.",
+  "stopping": "Split the lowest-bound interval until the proven lower radius equals the archived five-frame upper witness or the exact projected lower equals a sampled projected upper, up to 256 splits. Independently report the 0.01 percentage-point width test for both full-strip problems.",
+  "upper_witnesses": "Keep the inherited admissible pair and five-frame upper certificates on the original 50–100 mm strip. Audit the full attaining five-frame witness at its archived shifts. Do not treat a projected midpoint as a feasible five-frame fit.",
+  "scope": "Reused published DEM_02 frames and inherited coupon rate support. Same registration box, affine nuisance terms and reading allowance. The projected comparison bounds the stated geometric model; no new images, calibration or fatigue validation."
+}

@@ -1,0 +1,12 @@
+{
+  "before_first_calculation": true,
+  "files_sha256": {
+    "README.md": "5181a1dbe807f522200a2e7dd94a6036abafb25a03fb0580ee79e052c56db5d1",
+    "independent.py": "35305e6a89576b5b65a3e872d9f0f1f42e56f3c9f1e5f68cbf87e3ff2ebd6bc7",
+    "protocol.json": "ebf7179397a5ca1e2416bdfb75deb5629bc56de9fa343196827f6bf58a2e5142",
+    "run.py": "dff3e4945c41a4bb7a9cdf661d67908771576f0f1fe8f58c91a1d2de9cd1cecf",
+    "tests/test_transfer.py": "b4fe7de2f3259e8578f8d196798e78c5ebb60fca299a7d8e6033316f94afa1f0"
+  },
+  "recorded_at": "2026-11-25T04:06:51.389811+00:00",
+  "version": "ae05/block-transient-transfer/1.0.0"
+}

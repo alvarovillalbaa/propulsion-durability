@@ -1,0 +1,23 @@
+{
+  "artifact_envelopes": 1,
+  "artifact_sha256": "d95a2d0062e2367be1c680bef6349721ef956df6a8ee32a3af0100f06721afc1",
+  "existing_validator_read_only": true,
+  "fresh_installation": false,
+  "payload_domain_semantics": "Independent checker and frozen study, not generic FND schema",
+  "payload_integrity": "PASS",
+  "status": "PASS",
+  "tamper_rejections": [
+    {
+      "probe": "wrong_digest",
+      "rejected": true
+    },
+    {
+      "probe": "traversal",
+      "rejected": true
+    },
+    {
+      "probe": "missing_file",
+      "rejected": true
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "status": "FAILED_BEFORE_FIRST_NUMERICAL_OUTCOME",
+  "freeze_sha256": "6c399d74703ccc01af622eefd168e7bdbda0868825634729f5b1625014848eb3",
+  "first_attempt_sha256": "30184e1d329baf2d0f9c7ba9686a8bac947347b9ac52af6e98818eeb31a62375",
+  "interpreter": "3.12.14",
+  "exception": "UnboundLocalError: cannot access local variable 'error' where it is not associated with a value",
+  "failure_location": "run_scale.py:86, building the first nominal program",
+  "cause": "The exception handler's local name shadowed the enclosed reading allowance.",
+  "outcome_recorded": false,
+  "successor": "ae05/gfrp-axial-scale/1.0.1"
+}

@@ -1,0 +1,19 @@
+{
+  "version": "ae05/crack-front-forecast/1.0.0",
+  "question": "With a previous full profile in the target and an archived nominal repeat, does transferring the donor's spatial advance improve the next-checkpoint forecast over transferring the same average advance uniformly?",
+  "benchmark_freeze_sha256": "e19e410aa3163df333b3cfe05c2d859da1113412e87bb4d28617311884ee7b83",
+  "benchmark_result_sha256": "8fe423eca49ebf43fb95fcc463b88c257fe89bd2913d76d3956ff7b2c1883b3b",
+  "order_freeze_sha256": "36a38942f1238eb4b90f0bdafc784cdb8eee24f8a9320396a832039e2826a10f",
+  "order_result_sha256": "7557fc00dc43969454a75ae983a7d43f4f99210ca95e33a58b139e8bc8f9ebcf",
+  "dataset_doi": "10.17632/vbs8kbv9wt.2",
+  "transverse_span_mm": [0, 145],
+  "repeat_pair": ["DEM_03", "DEM_04"],
+  "lower_load_checkpoints": 4,
+  "maximum_checkpoint_cycle_offset": 1005,
+  "area_ticks_per_square_mm": 1000000000,
+  "primary": "Across seven next-checkpoint forecasts in each of the two directions, compare width-MAE from transferred local advances with width-MAE from transferred uniform advances. Assess whether the local arm has a strictly better pooled score in both directions. Both make the same width-mean prediction.",
+  "secondary": "Compare persistence, a uniform and a spatial donor with the same within-phase past-only calibration, and the target-only secant on the common 12-case subset. Preserve each load phase and its transition, signed leading-front error, maximum absolute profile error and maximum pointwise underprediction.",
+  "admission": "Use eight published ordinal checkpoints per repeat. Match these by ordinal index. Condition on the target query cycle and the separate donor's archived full history. Before a prediction, admit only target observations at or before the origin. Never use the target midpoint or any part of its new profile to forecast it.",
+  "verification": "Verify all acquisition hashes and independent readings, phase/cycle identity, known archive monotonicity, predicted no-retreat and equal spatial/uniform width mean. Recompute every absolute integral from the independent interpolator and zero-crossing audit. Preserve interval-overlap cases and the secant's unsupported first forecasts.",
+  "limits": "Processed optical fronts on the common camera span and known retrospective checkpoint labels in the two nominal repeat demonstrators. No field component life, physical sensor tolerance, other laminate generalization, or forecast between unqueried checkpoints."
+}

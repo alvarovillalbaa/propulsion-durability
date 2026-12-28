@@ -1,0 +1,16 @@
+{
+  "version": "ae05/crack-front-registration/1.0.0",
+  "dataset_doi": "10.17632/vbs8kbv9wt.2",
+  "parent_receipt_sha256": "98fce8ec23a96c59869bfe1a996cad4f98c61dfd09210b02d7c5fef29916816f",
+  "question": "How much does a shared axial registration offset and transverse tilt tighten the peak-advance interval from two three-reading GFRP snapshots?",
+  "transverse_span_mm": "145",
+  "absolute_probe_error_mm": "1/4",
+  "offset_mm": "1/10",
+  "edge_to_edge_tilt_mm": "1/5",
+  "local_error_mm": "1/20",
+  "cohort": "Use the directional predecessor's pinned fits, probe locations, exact nominal readings and archived peak values. Pair adjacent checkpoints in each reserved specimen in its original order. No new fit or assumptions about monotone front growth. Retain all seven 40-to-50 Nm pairs and both three-pair 40 Nm repeat directions. These roles reuse three specimens and are not independent trials.",
+  "arms": "Compare independent ±0.25 mm per reading, affine registration free to change per image, shared additive offset with free tilt, and shared offset and tilt. Let the reading be true extension plus b + a*(x/W - 1/2) + local error. Use the stated systematic and residual bounds in every affine arm. Within each frame, repeated readings share b and a. The pointwise affine marginal bound is never larger than 0.25 mm. Comparing affine arms isolates temporal sharing on identical marginal bounds.",
+  "primary": "For nominal archived readings at 50 Nm, require all seven peak changes included and narrower intervals under shared offset and tilt than under affine registration free per image. Count strictly positive lower ends in every arm. Record nominal contradictions, both-full-front membership and archived peak-change misses for all pairs.",
+  "proof": "Feasible tilt follows from eliminating the common offset using all pairwise directed slope and tube inequalities. Per gap, maximize the minimum of affine probe ceilings and optionally subtract the maximum linear reading of the other frame. The main evaluator eliminates x analytically then intersects lines in tilt. Independently clip the (tilt, position) rectangle for each candidate active ceiling and optimize over the resulting vertices. For fixed calibration, lower and upper peak certificates are conditional infimum and supremum over continuous fronts in the donor-fit tube.",
+  "limits": "Error levels and temporal sharing are modeled. The archive provides processed optical fronts and no registration calibration. The result does not establish growth between checkpoints, detection probability, fatigue life, or component inspection authority."
+}

@@ -1,0 +1,1 @@
+{"certified_training_optima":64,"counts":{"absent_blocks":6,"observed_blocks":46,"queries_beyond_training_span":300,"score_roles":83655,"scored_coordinates":16731,"source_rows":16777},"freeze_sha256":"d9748809b6f124109b185783170ba28b95a28c963d5fc3ee21d23d1f9e391249","independently_parsed_source_fields":100662,"status":"PASS"}

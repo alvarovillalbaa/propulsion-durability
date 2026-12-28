@@ -1,0 +1,32 @@
+{
+  "status": "PASS",
+  "version": "ae05/delamination-donor-box/1.0.0",
+  "classification": "uniformly_lower",
+  "owner_head": "0d177538b7027904483652828a24673a4a2aed21",
+  "freeze_sha256": "1cd5b15bc891c7dff5e68120e090d82b916f009f49bd932ef93de2728db1a98a",
+  "study_sha256": "e912640ea5a370b808d1cae9985a059feda754b86578c3bed845e88b3a3cddd8",
+  "maximum_difference_bound_mm": [
+    "-53340713024174148515915735047/4029487729938647977214451924540",
+    "-96897965772047581389798262439/677215870911304415586126000000000"
+  ],
+  "terminal_donor_subboxes": 39,
+  "above_threshold_leaves": 0,
+  "candidate_horizon_bounds": 114,
+  "joint_target_bounds_verified_with_backward_recurrence": 27,
+  "original_corner_fits_reproduced": 128,
+  "pairwise_terminal_vertex_fit_checks": 5376,
+  "longest_vs_800_terminal_vertex_fit_checks": 4992,
+  "byte_identical_replays": ["Python 3.11", "Python 3.12.14"],
+  "gitless_offline_successor_replay": {
+    "exact_files": 14,
+    "bytes": 78756,
+    "socket_and_dns_probes_denied": 2,
+    "study_sha256": "e912640ea5a370b808d1cae9985a059feda754b86578c3bed845e88b3a3cddd8"
+  },
+  "native_commands_passed": 11,
+  "native_unit_tests_passed": 17,
+  "focused_unit_tests_passed": 4,
+  "fnd01": {"envelopes": 15, "linked_bundle": "PASS", "tamper_rejections": 3},
+  "git_diff_check": "PASS",
+  "evidence_scope": "Continuous donor and target reading boxes for the CM-200 to CM-100-a transfer under the inherited fit and selection rule. Empirical transfer to new specimens and operating conditions remains unverified."
+}

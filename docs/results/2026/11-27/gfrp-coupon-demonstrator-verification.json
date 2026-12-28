@@ -1,0 +1,158 @@
+{
+  "study": "gfrp-coupon-demonstrator-v1",
+  "status": "PASS",
+  "freeze_sha256": "9b8002b99a4c5bf6bf8bc7dc12a03e5d31137d3e3b12d6ec244af80356cb45e0",
+  "upstream_receipts": {
+    "gfrp-coupon-transfer-v1.0.1": {
+      "path": "docs/results/2026/11-27/gfrp-coupon-transfer-verification.json",
+      "sha256": "a485b8b6277611dd091f7052e6fec63b3c7bb0b22b72b76a4d1a619c1397de9f"
+    },
+    "benchmark-crack-front-v1": {
+      "path": "docs/results/2026/11-25/benchmark-crack-front-verification.json",
+      "sha256": "18d39de27fe6f825e3be83b4613ef47a3800f3f9e8ae8df4b0f713a81e555c63"
+    }
+  },
+  "paper": {
+    "doi": "10.1016/j.compositesb.2023.110529",
+    "url": "https://vbn.aau.dk/ws/files/536328951/1_s2.0_S135983682300032X_main.pdf",
+    "license": "CC BY 4.0",
+    "geometry": "Figure 5",
+    "initial_blocks": "Table 5",
+    "unreinforced_drive": "Equation 2 and Section 5.3",
+    "sha256": "faf75f1e4a8ca39c8dba9b3a7aa3c1f9bde886f28c4726a6125cf02e1592710f"
+  },
+  "primary": {
+    "reported_drive_J_m2": "310",
+    "reported_rate_span_mm_per_cycle": [
+      "2273/10000000",
+      "869/2000000"
+    ],
+    "reported_constant_drive_intervals": [
+      {
+        "specimen": "DEM_03",
+        "cycles": [
+          10010,
+          51010
+        ],
+        "center_growth_mm": "106062044735263/10000000000000",
+        "coupon_growth_mm": [
+          "93193/10000",
+          "35629/2000"
+        ],
+        "minimum_endpoint_halfwidth_mm": 0.0
+      },
+      {
+        "specimen": "DEM_04",
+        "cycles": [
+          10005,
+          50005
+        ],
+        "center_growth_mm": "458457493785439/50000000000000",
+        "coupon_growth_mm": [
+          "2273/250",
+          "869/50"
+        ],
+        "minimum_endpoint_halfwidth_mm": 0.0
+      },
+      {
+        "specimen": "DEM_04",
+        "cycles": [
+          50005,
+          150005
+        ],
+        "center_growth_mm": "58982084852613/10000000000000",
+        "coupon_growth_mm": [
+          "2273/100",
+          "869/20"
+        ],
+        "minimum_endpoint_halfwidth_mm": "168317915147387/20000000000000"
+      }
+    ],
+    "DEM_04_cycle_150005_strip_margin_to_nominal_edge_mm": "66676783989010740048059/818782208845000000000000",
+    "symmetric_product_sensitivity_J_m2": "354304000000000000/1119485592063479",
+    "sensitivity_has_five_coupon_rate_span": false,
+    "sensitivity_ineligible_coupons": {
+      "E 04": {
+        "eligible": false,
+        "energy_support_J_m2": [
+          "38415321/500000",
+          "312535503/1000000"
+        ],
+        "median_rate_mm_per_cycle": "3487/10000000",
+        "rows_in_window": 8
+      },
+      "F 17": {
+        "eligible": false,
+        "energy_support_J_m2": [
+          "28417179/200000",
+          "425117077/1000000"
+        ],
+        "median_rate_mm_per_cycle": "2361/5000000",
+        "rows_in_window": 3
+      }
+    },
+    "last_interval_rates_below_all_27_shared_bin_centers_mm_per_cycle": {
+      "DEM_03": "4517670161983/1625000000000000000",
+      "DEM_04": "12308571079153/3250000000000000000"
+    }
+  },
+  "checks": {
+    "capture_python": "3.12.14",
+    "focused_tests_per_runtime": 4,
+    "focused_runtimes": [
+      "3.11.16",
+      "3.12.14"
+    ],
+    "independent_audit": {
+      "coupon_rows_checked": 70519,
+      "front_rows_checked": 14524,
+      "intervals_with_constant_drive_comparison": 3,
+      "inverse_secants_checked": 6,
+      "status": "PASS",
+      "study_sha256": "ce2bd98f128c9a68867acea5f6511d8f47a8a9792aac938670ff96a98bd92648"
+    },
+    "isolated_stage": {
+      "audit_runtime": "3.12.14",
+      "byte_identical_replay": true,
+      "denial_probes": [
+        "socket creation",
+        "DNS",
+        "original workspace read",
+        "file write",
+        "directory creation"
+      ],
+      "duplicated_payload_bytes": 0,
+      "file_count": 78,
+      "gitless": true,
+      "independent_audit": true,
+      "logical_bytes": 9328514,
+      "method": "Same-volume hard links under a write-denying Python audit hook",
+      "replay_runtime": "3.11.16",
+      "source_and_staged_sha256_verified": true,
+      "status": "PASS",
+      "tamper_refusals": [
+        "wrong freeze pin",
+        "wrong study pin",
+        "false observed center",
+        "invented compatible drive",
+        "false coupon eligibility"
+      ]
+    },
+    "native_unit_tests": 17,
+    "native_head_gitless_source_export": "PASS",
+    "native_replay_analysis_and_decimal_verification": "PASS",
+    "native_fnd01_envelopes": 15,
+    "native_fnd01_tamper_rejections": 3,
+    "git_diff_check": "PASS"
+  },
+  "evidence_boundary": "Retrospective comparison in one archived mode-I GFRP benchmark. Nominal geometry and sparsely recorded endpoints leave crack motion between checkpoints, local drive and independent-lot transfer unresolved.",
+  "files_sha256": {
+    "successors/gfrp-coupon-demonstrator-v1/freeze.json": "9b8002b99a4c5bf6bf8bc7dc12a03e5d31137d3e3b12d6ec244af80356cb45e0",
+    "successors/gfrp-coupon-demonstrator-v1/source/carreras-et-al-2023.pdf": "faf75f1e4a8ca39c8dba9b3a7aa3c1f9bde886f28c4726a6125cf02e1592710f",
+    "successors/gfrp-coupon-demonstrator-v1/results/first-attempt.json": "7ecd8fdedcc976f7d1a776272297ffe0e50d163aecdc5753e0edc64fb378160d",
+    "successors/gfrp-coupon-demonstrator-v1/results/study.json": "ce2bd98f128c9a68867acea5f6511d8f47a8a9792aac938670ff96a98bd92648",
+    "successors/gfrp-coupon-demonstrator-v1/results/audit.json": "d75045510d3a71d4b69464fd594ebd5cf9803e8a3f524c1320a6a51597d52c37",
+    "successors/gfrp-coupon-demonstrator-v1/results/export-manifest.json": "27ccb8827668cedfe05c52cb669084af815f41c20026d6f57eff86f5ba2f91fb",
+    "docs/results/2026/11-27/gfrp-coupon-demonstrator-findings.md": "66a03af29cd1642f9f8c14b0bc4e32176c5ca4ef7e3a781b936d695f9cbcefb3"
+  }
+}

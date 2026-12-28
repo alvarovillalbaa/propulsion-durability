@@ -1,0 +1,45 @@
+{
+  "version": "ae05/crack-front-sparse-forecast/1.0.0",
+  "status": "PASS",
+  "artifacts_sha256": {
+    "successors/crack-front-sparse-forecast-v1/freeze.json": "9e9e103787d7e977af54715cd5b8ea8424ffe90c280927439072ed8dacd60465",
+    "successors/crack-front-sparse-forecast-v1/results/first-attempt.json": "bb56301bf8d93a47aa5ce50fdf0d6abc31d45ba7928ee57ffb302d10038c6d90",
+    "successors/crack-front-sparse-forecast-v1/results/study.json": "15acd2a674a37332cfa2e869c6793f7a9d911d00c7fc2452b5a0c1329d3dbc4f",
+    "successors/crack-front-forecast-v1/freeze.json": "82cfc736981f5091c87aab54de8584bfebc9eeeb104610dc5a4ef5a2b3def18d",
+    "successors/crack-front-forecast-v1/results/study.json": "4eb1117d1d2a318bd723b15d2e65665d860a597a312a31df14d512778ea82587"
+  },
+  "checks": {
+    "publisher_coordinate_rows_decoded_twice": 43640,
+    "target_query_checkpoints": 14,
+    "independent_nominal_profile_scores": 168,
+    "full_profile_forecasts_reconciled_with_predecessor": 28,
+    "sparse_contrast_enclosures": 42,
+    "independent_exact_robust_branch_integrals": 3240,
+    "independent_probe_error_corners_inside_bound": 252,
+    "independent_float_score_absolute_tolerance_mm": 5e-10,
+    "three_site_correction_certified_local_advantage": {
+      "pooled_directions": 2,
+      "individual_forecasts": 11
+    },
+    "observed_corner_reversals_with_three_reading_interpolation": {
+      "DEM_03_to_DEM_04": 2
+    },
+    "focused_unit_tests": 3,
+    "native_unit_tests": 17,
+    "native_replays_and_analysis": ["pilot", "main", "policy v2"],
+    "native_decimal_intervals": 100467,
+    "native_head_gitless_source_export": "PASS",
+    "native_fnd01_existing_environment": {"envelopes": 15, "linked_bundle": "PASS", "tamper_rejections": 3},
+    "native_fnd01_environment_recovery": "Default Python lacked jsonschema. A separately inspected dependency lacked Draft202012Validator. An existing compatible interpreter completed validation without installation.",
+    "successor_isolated_replay": {
+      "files": 50,
+      "bytes": 1899835,
+      "capture_python": "3.12",
+      "replay_python": "3.11",
+      "denied_socket_and_dns_probes": 2,
+      "byte_identical_result": true,
+      "refused": ["wrong freeze pin", "repeat capture", "changed parent study", "changed first-attempt record", "changed publisher coordinates"]
+    }
+  },
+  "scope": "Two nominal wind-energy GFRP repeats, 14 archive-specified checkpoint forecasts and modeled axial-error sensitivity at fixed reading locations. Physical sensor accuracy, prospective query timing, new specimens and service limits remain unverified."
+}

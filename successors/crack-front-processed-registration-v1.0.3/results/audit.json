@@ -1,0 +1,10 @@
+{
+  "common_orientation": [
+    "reverse_negative"
+  ],
+  "literal_coordinate_rows": 14592,
+  "orientation_comparisons": 32,
+  "status": "PASS",
+  "study_sha256": "c5c315693e7b7f7ea34d1f7064b80798161c9815f6ce1fb5249cb548124255c8",
+  "texture_support_ranges_checked": 80
+}

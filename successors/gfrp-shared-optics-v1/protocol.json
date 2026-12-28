@@ -1,0 +1,15 @@
+{
+  "study": "ae05/gfrp-shared-optics/1.0.0",
+  "joint_receipt_sha256": "b536628176719d6390613ad927ff7dc895830fe25578194f6423d59f9397c6e9",
+  "coarse_intervals": 16,
+  "local_steps_mm": ["1/2", "1", "2"],
+  "shift_selection_intervals": 16,
+  "maximum_shift_graph_nodes": 4096,
+  "cap_search_ceiling_per_mm2": "1/20",
+  "cap_bisections": 12,
+  "primary": "At nominal axial scale all five DEM_02 frames share one axial distortion as a function of original image transverse position. Each frame retains its own affine axial terms and independent lateral shift. Bound the third-derivative cap below which the observations are incompatible.",
+  "contrast": "On the inherited fixed substrip select the strongest registered three-point and four-point support at each uniformly spaced relative shift, including zero. Three-point contrast capacity is proportional to absolute relative shift. Four-point capacity uses the lesser of twice the Peano-kernel mass and absolute relative shift times its total variation. Both signs are checked continuously on the full relative-shift interval.",
+  "coupling": "Intersect each pair's exact closed relative-shift intervals, then test whether the same five absolute shifts can satisfy all ten unions. Use difference constraints on interval hulls and split disjunctions when needed. Test the earlier independent-distortion upper cap and bisect the bracket between exclusion and a passing set of necessary checks. A passing set is an outer necessary relaxation, not an attaining shared warp.",
+  "control": "For every pair with equal shifts at the earlier attaining five-frame witness, compute the full-strip optimal affine width. Shared distortion cancels there for every possible third-derivative cap.",
+  "scope": "The reused DEM_02 strip, coupon rate band and reading allowance are fixed. The resulting necessary bounds concern one stationary distortion and independent affine terms. No measured optical calibration, common-warp attaining witness, physical growth validation or certification follows."
+}

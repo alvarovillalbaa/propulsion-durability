@@ -1,0 +1,49 @@
+{
+  "study": "ae05/crack-front-joint-prefix/1.0.0",
+  "status": "PASS",
+  "dataset_doi": "10.17632/vbs8kbv9wt.2",
+  "pair_receipt_sha256": "fcba2d8297d9121c2d16e35ffbda0f865073be65afd1306b54819b1f9c700f4c",
+  "freeze_sha256": "885f643c9d8a6b2ad541c1d81a6f84a75ae8e6f2d0473952f51e4d5407d9b00c",
+  "artifact": {
+    "path": "successors/crack-front-joint-prefix-v1/results/prefix-bounds.json",
+    "sha256": "099746db3fb1b1b58e5da244ed46c61d9562041bc6a912941633b244e68bf102"
+  },
+  "files_sha256": {
+    "successors/crack-front-joint-prefix-v1/freeze.json": "885f643c9d8a6b2ad541c1d81a6f84a75ae8e6f2d0473952f51e4d5407d9b00c",
+    "successors/crack-front-joint-prefix-v1/results/first-attempt.json": "b138bfefe4b21022d1e87df83c0180f68d5864a1cebd2be34a3ce24baf0da2cf"
+  },
+  "findings": {
+    "path": "docs/results/2026/11-26/crack-front-joint-prefix-findings.md",
+    "sha256": "d84ee15f3202efbf6520c273b80f1162c60a2a8264c6315ecf5aa9faa9c6f304"
+  },
+  "primary": {
+    "compatible_rate_retreat_prefix_cases": 301,
+    "empty_shift_support_cases": 42,
+    "strict_tightenings_from_intermediate_geometry": 0,
+    "complete_nominal_reference_area_coverage": 49
+  },
+  "checks": {
+    "capture_python": "3.12.14",
+    "producer_audit_hull_checks": 686,
+    "zero_drift_endpoint_parity_with_existing_shared_bounds": true,
+    "nonzero_drift_hulls_inside_continuous_bounded_drift_controls": true,
+    "focused_units_per_interpreter": 4,
+    "native_units": 17,
+    "native_gitless_commands_passed": 9,
+    "native_analysis_and_export": "PASS",
+    "native_fnd01_envelopes": 15,
+    "native_fnd01_tamper_rejections": 3,
+    "native_fnd01_validator_python": "3.11.8",
+    "source_archive": {
+      "python": "3.11.16",
+      "files": 140,
+      "logical_bytes": 4010574,
+      "manifest_sha256": "8c568bde02b431a50117cf02664034da890ed7144c6c861de3d8ca3ccf165b5a",
+      "exact_replay_and_independent_audit": true,
+      "source_and_staged_digests_match": true,
+      "network_and_mutation_denial_probes": 5,
+      "tamper_refusals": ["wrong freeze pin", "changed parent hull", "false lower endpoint"]
+    }
+  },
+  "scope": "Exact projected-area bounds for a finite set of linear drift rates and a continuously variable common offset inside the fixed box. No raw readings or archived reference areas are included in the export. The inference uses one photographed specimen with frozen optical and temporal constraints."
+}

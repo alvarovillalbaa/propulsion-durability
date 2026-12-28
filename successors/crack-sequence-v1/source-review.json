@@ -1,0 +1,18 @@
+{
+  "accessed_at": "2026-11-19",
+  "read_scope": "Normalized primary publisher search excerpts only;full-page opens timed out or were inaccessible. No complete handbook,raw source byte or experimental data acquisition is claimed.",
+  "sources": [
+    {"url": "https://afgrow.net/applications/DTDHandbook/sections/page2_2_5.aspx", "scope": "Crack-intensity range,constant-amplitude context,threshold and fracture regimes"},
+    {"url": "https://afgrow.net/applications/DTDHandbook/sections/page2_4_5.aspx", "scope": "Damage integration explicitly accounts for prior-load interaction and retardation"}
+  ],
+  "failed_open_urls": [
+    "https://afgrow.net/applications/DTDHandbook/sections/page2_2_5.aspx",
+    "https://www.afgrow.net/applications/DTDHandbook/sections/page2_2_5.aspx",
+    "https://afgrow.net/applications/DTDHandbook/sections/page5_1_2.aspx"
+  ],
+  "full_pages_read": false,
+  "published_numerical_parameters_imported": false,
+  "physical_coefficients_fitted": false,
+  "physical_crack_observations": 0,
+  "source_role": "Context and limitations;all benchmark equations and sorting argument are derived explicitly. No claim to reproduce AFGROW or a physical fatigue model."
+}

@@ -1,0 +1,26 @@
+{
+  "version": "ae05/block-transient-transfer/1.0.0",
+  "question": "Does a rate change with time since the first observed row of each nominal-load block improve crack-coordinate prediction on the other glass/epoxy specimen?",
+  "registration": "Exploratory cross-specimen transfer on two previously exposed repetitions. Exact design frozen before fitting or scoring its forecasts.",
+  "dataset": "10.17632/gj69dy4pcp.1",
+  "source_files_sha256": {
+    "successors/delamination-block-v1/block_records.py": "52395b7b2b6f0d8c0bd51a73e22f2adbbf799bb58e7ac3b55b3827851a335a65",
+    "successors/delamination-block-v1/block_model.py": "1d3883c7467d14b596a8894689e956399ee3f979d8bfd86c3f7190fd1a66a354",
+    "successors/delamination-block-v1/block_audit.py": "52521352a7240c6244e0fc5713bd49b590d23c86e32ec62bb2abe3822ba5b08f",
+    "successors/delamination-block-v1/block_totals.py": "5705f8ec33a5ab08b119860aa4f6603e8949c42cb944a3845170130b0d25fd09",
+    "successors/delamination-block-v1/source/ExpDataT11B05DEM01.txt": "595eec2656309361bd31dbb4adf0ad4250bcd11db3961e66cde63cb074572426",
+    "successors/delamination-block-v1/source/ExpDataT12B02DEM02.txt": "b24cac23521de8b69010e8e8a827f5f8f7d051aa119ccc0f71f03e1f327ef994",
+    "successors/load-rate-law-v1/results/study.json": "3b6b1ac2629990729ccb6c1460e18ea3f7bd3fbf1e5a1d53c2aa4f6138234a4d"
+  },
+  "records": ["ExpDataT11B05DEM01.txt", "ExpDataT12B02DEM02.txt"],
+  "source_rows": 16777,
+  "observed_blocks": 46,
+  "absent_blocks": 6,
+  "primary_breakpoint_cycles": 200,
+  "sensitivity_breakpoint_cycles": [100, 1000],
+  "breakpoint_basis": "The 200-cycle contrast is much shorter than the prior 2000-cycle retrospective rate window and lies within most nominal-load strata. The 100 and 1000 cycle cards are fixed sensitivities. None is an inferred physical transition time.",
+  "models": "Persistence; a single nonnegative rate per nominal load; and a continuous two-piece increment per nominal load with two nonnegative rates. Fit by exact squared error of observed coordinate increments, weighting each source block equally within a load. Use the single rate for both phases when training does not identify both rates.",
+  "information": "Train on one other specimen. Each test block receives only its first coordinate and cycle, current nominal load, and the queried elapsed cycle count. No test coordinate after the anchor enters its predictions. Published centered rates and ratios stay outside the fits. Absences and the stopped record have no imputed targets.",
+  "scoring": "Score every later literal observation within each observed block. Primary metric is the unweighted mean of per-block MAE, separately for both transfer directions. Agreement requires improvement in both directions at the 200-cycle breakpoint. Also report row-weighted MAE, maximum absolute error, per-block wins and elapsed queries beyond training span at the same load.",
+  "limits": "Recorded coordinate forecasts after a block-start anchor, using the recorded nominal-load label. Two specimens from the same experimental design. Relative block age can reflect multiple effects, and no physical mechanism or switch timing is identified. No alloy, life, qualified part or maintenance extrapolation."
+}

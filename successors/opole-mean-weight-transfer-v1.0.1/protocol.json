@@ -1,0 +1,6 @@
+{
+  "study": "ae05/opole-mean-weight-transfer/1.0.1",
+  "parent_receipt_sha256": "ea20049d8311e59b2a332aa79dc285440d850b814a1e7d0c44302944d6ba68ab",
+  "first_freeze_sha256": "315a62f688a6ffd1a2d66ebe7e23d67453e0db3434259b1c928396efbcb798b6",
+  "deviation": "Encode fitted mean weights, interval endpoints and the amplitude-only factors as exact rational strings at the result boundary. Reuse the frozen original calculations, study inputs and independent audit. Preserve the empty first capture and its failure evidence."
+}

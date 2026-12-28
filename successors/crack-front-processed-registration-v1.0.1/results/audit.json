@@ -1,0 +1,9 @@
+{
+  "image_count": 8,
+  "integer_scores_compared": 98000,
+  "nonempty_texture_cases": 37,
+  "red_rows": 14592,
+  "status": "PASS",
+  "study_sha256": "f601b6b65d2aaeb0adc8a821f3039dbc0754d06df6f983b800deafb0a66f0fa8",
+  "texture_cases": 80
+}

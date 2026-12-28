@@ -1,0 +1,64 @@
+{
+  "additional_reading_error_audit": {
+    "contrast_event_values": 3708,
+    "intervals_excluded": 3,
+    "intervals_tested": 3,
+    "result_sha256": "173b4aaf533235f2f9f70646bff8d64ac247c6dcb2843ade4b3df326ecb0bf17",
+    "shift_rectangles": 8,
+    "status": "PASS",
+    "byte_identical_audit_and_replay_python3_11": true
+  },
+  "audit": {
+    "contrast_event_values": 15272,
+    "nominal_intervals": 7,
+    "nominal_union_knots": 8588,
+    "shift_rectangles": 252,
+    "status": "PASS",
+    "study_sha256": "06fc7fa457451fb405f9fd5dfc4fced2fa8b4b01ac47a802c3fd498a5833c163"
+  },
+  "files_sha256": {
+    "docs/results/2026/11-28/gfrp-load-transfer-verification.json": "da2b1379d4b14b1642bc1523fce4318444f5ea529e6cb95d8e7d104120bd3274",
+    "successors/gfrp-affine-registration-v1/README.md": "6c1e4ae0083bd0c162f9f3960eba20e71a0652f2d476131b289f49baeb2bb10f",
+    "successors/gfrp-affine-registration-v1/audit.py": "ccf609646cdd5168593b13f8a610f1b0e17437a84370dd73b538f60efb98e1b4",
+    "successors/gfrp-affine-registration-v1/freeze.json": "bcc59fd2a64a7b6062c3060fa005d1c9760749fb78842747b1b212efb3688906",
+    "successors/gfrp-affine-registration-v1/protocol.json": "534000aa8d101a224db2be9b7a33f94e58c9f2841991ea07c89a170d39b92d47",
+    "successors/gfrp-affine-registration-v1/reading-noise/README.md": "4e7678cf8651dfacdbc90c0a97a0ddd2eae8cd669c182c209883c7d733654ea5",
+    "successors/gfrp-affine-registration-v1/reading-noise/audit.json": "e7b3445f776ba8f17db0df2f1ab5c107d68bf7df04a0de63cafaf93ce6cb08a5",
+    "successors/gfrp-affine-registration-v1/reading-noise/first-attempt.json": "f5e4377be7f79d0502995070cd2a121d6447b8b4b409823fcf1d09196982b770",
+    "successors/gfrp-affine-registration-v1/reading-noise/freeze.json": "8ddc0037b2293cdfe466bc0080fafc5121911f3d62485423d1cf110750762c2f",
+    "successors/gfrp-affine-registration-v1/reading-noise/noise.py": "5103237fe6b0ae492486c21f0f9f2d5077bbacc048733bd2c9499f441ef2d2b3",
+    "successors/gfrp-affine-registration-v1/reading-noise/result.json": "173b4aaf533235f2f9f70646bff8d64ac247c6dcb2843ade4b3df326ecb0bf17",
+    "successors/gfrp-affine-registration-v1/results/audit.json": "2ad72c660eafce7ec128391c48292e48f171fcb755a65795871109a9dde17fe0",
+    "successors/gfrp-affine-registration-v1/results/export-manifest.json": "f7a6197558b6309d34bcce142fc48aeb63ae9b50450b1d7bc4dddf2c07311851",
+    "successors/gfrp-affine-registration-v1/results/first-attempt.json": "08c9b316f3e8e31301ba57fff1adb59bc6c541927e6041e5a5e5e5b6fd86e493",
+    "successors/gfrp-affine-registration-v1/results/study.json": "06fc7fa457451fb405f9fd5dfc4fced2fa8b4b01ac47a802c3fd498a5833c163",
+    "successors/gfrp-affine-registration-v1/study.py": "d9083075a3158ad98d1bd122237f74d200191dae2455a451d109dc38e9251720",
+    "successors/gfrp-affine-registration-v1/tests/test_width.py": "3009ace6a57858d8cd45ab212373651f2aecf0289e9a04c1c1e5d2b61f5d8c1b",
+    "successors/gfrp-affine-registration-v1/width.py": "d855f218c4250d35b62dfa14a3848c7face09f96cd7603c25ea0867c412c6ec5"
+  },
+  "isolated_primary_replay": {
+    "copied_payload_bytes": 0,
+    "files": 181,
+    "logical_bytes": 10671377,
+    "probes_per_process": 5,
+    "python": "Python 3.11.16",
+    "status": "PASS"
+  },
+  "native_gates": {
+    "FND01_validator": "PENDING: jsonschema is unavailable in the current compatible runtimes.",
+    "head_gitless_export": "PASS",
+    "pilot_and_main_exact_replay": "PASS",
+    "policy_analysis_and_native_handoff_reproduction": "PASS",
+    "storage_preflight_GiB": {
+      "available": 2.3,
+      "required_including_reserve": 34
+    },
+    "successor_unit_tests_each_runtime": 2,
+    "unit_tests": 17,
+    "verification": "PASS"
+  },
+  "python_native": "Python 3.12.14",
+  "scope": "Exact analysis of published projected crack fronts, the recorded coupon rate width and authored registration sensitivities.",
+  "status": "PASS",
+  "study": "ae05/gfrp-affine-registration/1.0.0"
+}

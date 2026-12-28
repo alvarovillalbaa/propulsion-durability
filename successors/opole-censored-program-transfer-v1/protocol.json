@@ -1,0 +1,14 @@
+{
+  "study": "ae05/opole-censored-program-transfer/1.0.0",
+  "parent_receipt_sha256": "9dabe41424cd67983dea74009935d31692006e390b6a8ff8f0e1f77494883f4b",
+  "expected_families": {"7075-T651": 12, "S355": 11},
+  "nominal_combined_shear_fractions": ["1/3", "1/2"],
+  "nominal_mean_to_amplitude": ["0", "1/3", "1"],
+  "fraction_assignment_tolerance": "1/100",
+  "orders": ["component_amplitudes", "both_means"],
+  "training_arms": ["runouts_retained", "events_at_retained_factor", "events_with_refitted_factor"],
+  "grouping": "Within each material, leave out every test in one nominal loading programme. Assign using axial-zero convention, loading mode, closest nominal shear fraction for combined loads, and closest mean-to-amplitude fraction. Determine assignments from stress coordinates alone.",
+  "primary": "Describe sharp forecasts from comparable training stresses and the cost of retaining or discarding training runouts. Keep one-sided or unconstrained forecasts explicit. Score recorded held-out failure cycles against the predicted interval and censoring compatibility at the observed stop separately. Also report the least widening of the held-out discrepancy factor for simultaneous consistency with the frozen training boxes.",
+  "controls": "Every worksheet test appears in exactly one held-out programme. Never impute a failure from a stop. Independently reparse the workbook, reassemble folds using the registered tolerance, verify each directional bound, and compute the joint held-out factor using pairwise interval feasibility.",
+  "scope": "Retrospective leave-programme-out analysis on the same workbook and a partial order in nominal stresses. Raw interval coverage is descriptive, with no known sampling exchangeability or component-life, survival-probability, or service transfer claim."
+}

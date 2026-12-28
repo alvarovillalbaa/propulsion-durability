@@ -1,0 +1,12 @@
+{
+  "before_first_calculation": true,
+  "files_sha256": {
+    "README.md": "7f5beed851f5ee05be89081576c35f489f2179fdf695de0cfdd3294cccfb861d",
+    "checks.py": "24d982558cf8ccaec6e1f2992cec9c996efc4b705c3c2a3e87ad0a68418f2a8b",
+    "fronts.py": "044d1ebd7daaf0a1f8d2fcb7aab8898d4b943171138c6012c4a39166c18bb7e5",
+    "protocol.json": "337a0f05dc92ac723132dce07888e9936e99aa498898b589617e09084ff82930",
+    "run.py": "b7eace8ed41e687bf6f9c4140ab14d1f1feea29fd59db9ad5c0914dddce70e84",
+    "tests/test_fronts.py": "daf1006a32bc6da55a517a478b63386d3e6da6c52046b81e8181d1281be95595"
+  },
+  "version": "ae05/benchmark-crack-front/1.0.0"
+}

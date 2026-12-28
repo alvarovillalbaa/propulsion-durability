@@ -1,0 +1,70 @@
+{
+  "study": "ae05/crack-front-area-drift/1.0.0",
+  "status": "PASS",
+  "source": {
+    "dataset_doi": "10.17632/vbs8kbv9wt.2",
+    "ordered_area_receipt_sha256": "7e6c183e1a6aedb88a55fe67e069d3790f96ac973e4ef7a35efd628fa67db066",
+    "source_rows": 43640,
+    "adjacent_roles": 13,
+    "first_to_last_roles": 3,
+    "axial_reading_radius_mm": 0.25
+  },
+  "primary": {
+    "criterion_met": true,
+    "fold": "40_to_50_Nm",
+    "transverse_radius_per_image_mm": 5,
+    "bounded_drift_mm": 2.5,
+    "independent": {"covered": 350, "admitted": 350, "positive_total_only": 50, "positive_ordered": 153,
+      "mean_lower_lift_mm2_rounded": 53.578559},
+    "bounded_drift": {"covered": 182, "admitted": 182, "positive_total_only": 26, "positive_ordered": 108,
+      "mean_lower_lift_mm2_rounded": 71.549917},
+    "shared": {"covered": 70, "admitted": 70, "positive_total_only": 10, "positive_ordered": 53,
+      "mean_lower_lift_mm2_rounded": 75.132181},
+    "equal_shift_match": {"injected_cases": 70, "positive_independent": 30, "positive_bounded_drift": 42,
+      "positive_shared": 53, "mean_shared_minus_independent_lower_mm2_rounded": 26.391213}
+  },
+  "all_registered_arms": {
+    "admitted_and_covered": {"independent": 2432, "bounded_drift": 1280, "shared": 512},
+    "strict_lower_lifts": {"independent": 1263, "bounded_drift": 820, "shared": 362},
+    "stationary_lowers": 0,
+    "limiting_shift_extrema": 0,
+    "strictly_smaller_upper": 0
+  },
+  "checks": {
+    "first_capture_python": "3.12.14",
+    "uncoupled_placement_and_shared_order_parity": "PASS",
+    "independent_audit": {"status": "PASS", "injections": 2432, "extremizing_shift_witnesses": 8448,
+      "sampled_shifts_in_nominal_groups": 1216},
+    "focused_method_tests_per_interpreter": 5,
+    "native_unit_tests": 17,
+    "native_forecast_slots_replayed_pilot_main": [840, 5040],
+    "native_policy_v2_slots_replayed": 1296,
+    "native_analysis_parity": ["pilot", "main", "policy_v2"],
+    "native_decimal_intervals": 100467,
+    "native_gitless_commands_passed": 9,
+    "native_gitless_socket_refused": true,
+    "native_fnd01_envelopes": 15,
+    "native_fnd01_linked_bundle": "PASS",
+    "native_fnd01_negative_controls_refused": 3,
+    "git_diff_check": "PASS",
+    "separate_gitless_successor_tree": {
+      "python": "3.11.16",
+      "read_only_hardlinked_source_files": 110,
+      "logical_source_bytes": 3182639,
+      "source_manifest_sha256": "9447954d33ef9a6a20d8436d58d3ca74573a4dd92d8e9ed2a196117ec5c57fb7",
+      "source_hash_readback": "PASS",
+      "exact_replay": "PASS",
+      "independent_audit": "PASS",
+      "runtime_guards": ["socket creation denied", "DNS lookup denied", "file writes denied", "original workspace path denied"],
+      "negative_cases_rejected": ["wrong pin", "changed method", "changed order result", "changed publisher profile", "changed first-attempt marker", "inflated nominal lower end"],
+      "fresh_installation": false
+    }
+  },
+  "files_sha256": {
+    "successors/crack-front-area-drift-v1/freeze.json": "7d03715d888d881313e92b03f5af4efe94ffc2841f2c03db9877b00777d450d9",
+    "successors/crack-front-area-drift-v1/results/first-attempt.json": "b4bf26a2036115c63c35830eefdc9987f9585d9888ceec1e38da5dd0f7e63703",
+    "successors/crack-front-area-drift-v1/results/study.json": "77a7720c9761792844dd9cac8abfcd84d79c2bd8ff7090f0e1a8ef03922470e9",
+    "docs/results/2026/11-26/crack-front-area-drift-findings.md": "e287742c46aba58942ddb5d0b620affab16f19abefe251ec213e3b0f2cc7111a"
+  },
+  "scope": "Exact projected area-change hulls conditional on the observed checkpoint order, donor tube and bounded whole-image translations. Local placement errors, calibrated metrology, between-checkpoint behavior and physical inspection thresholds remain unverified."
+}

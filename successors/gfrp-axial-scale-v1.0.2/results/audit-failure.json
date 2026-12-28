@@ -1,0 +1,9 @@
+{
+  "status": "AUDIT_REFUSED_PROBE_IDENTIFIER",
+  "study_sha256": "945ed6a2b2547309a4b50531295cdf1d4b1da37d5fcf7af5bbe781a3a428a34e",
+  "exception": "ValueError: valid source-frame probe",
+  "location": "audit_scale.py:30, independent source-frame key validation",
+  "cause": "Slash separates translated frame coordinates and also occurs inside Fraction strings, so splitting the field on slash loses coordinate boundaries.",
+  "numerical_capture_preserved": true,
+  "successor": "ae05/gfrp-axial-scale-audit/1.0.3"
+}

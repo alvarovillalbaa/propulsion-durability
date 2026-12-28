@@ -1,0 +1,18 @@
+{
+  "status": "FAILED_EDGE_CERTIFICATE",
+  "phase": "first isolated independent audit",
+  "study_sha256": "e9c20cbe36d16164c54e4046a867a2cf771dfe171cf09c6a41e91ec6bfb6db04",
+  "freeze_sha256": "995cf5f21cd96c416c73571a7d682edd4b588e940df6347be12df7d0e2153115",
+  "first_attempt_sha256": "aa1b6245a02752373ed510d1ca6bb535de0c661db88d094e3ca54fe7085bbc9e",
+  "exit_code": 1,
+  "error": "ValueError: literal remaining edge clearance",
+  "first_refused_case": {
+    "transverse_radius_mm": "5",
+    "shift_model": "common_within_specimen",
+    "coupon_selection": "all",
+    "coordinate_scope": "individual_minimum",
+    "specimen": "DEM_04"
+  },
+  "negative_clearance_cards_in_raw_capture": 36,
+  "reason": "The inherited radius inequalities omit the path of length zero. When a translated image has signed clearance c below zero, the closed constraint requires radius at least -c even before comparing frames."
+}

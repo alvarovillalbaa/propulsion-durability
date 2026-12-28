@@ -1,0 +1,9 @@
+{
+  "study": "ae05/gfrp-front-affine-witness/1.0.0",
+  "front_shape_receipt_sha256": "1491da060cd755018ee73422912029f53d159eb611d21eea66a936f4d869e7a6",
+  "tested_lower_radius_px": "3/4",
+  "witness_pitch": "Midpoint of each inherited nominal-width pitch interval",
+  "witness_scope": "Preserve the transverse coordinates of all raw correspondences; use the nine pairs with disjoint interpolation supports for the twenty non-central probes in both frames",
+  "witness_rule": "Split each sampled residual to a best nominal affine line equally between frames at both adjacent vertices, then invert the homographies and re-anchor each realized profile at its centre",
+  "lineage": "Exploratory midpoint geometry identified disjoint supports and a viable radius. The sealed study checks all 36 map pairs at the lower probe and audits the exact raw-coordinate witness at all 102 knots."
+}

@@ -1,0 +1,10 @@
+{
+  "study": "ae05/gfrp-exported-grid/1.0.0",
+  "parent_receipt_sha256": "fd3f7758ee8faac082e12b46ed5dadd5078c2854a58fbc2be76198b614730eff",
+  "higher_load_pair": [6, 15],
+  "uniform_reference_mm": "1/40",
+  "edge_bow_bound_mm": "4",
+  "axial_lattice_max_residual_in_pitch": "1/5000",
+  "transverse_lattice_max_residual_in_pitch": "1/1000000000",
+  "reference_reading_fraction": "1/2"
+}

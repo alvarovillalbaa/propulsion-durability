@@ -1,0 +1,59 @@
+{
+  "schema_version": "ae05/crack-front-peak-bounds-verification/v1",
+  "study": "ae05/crack-front-peak-bounds/1.0.0",
+  "status": "PASS",
+  "source": {
+    "doi": "10.17632/vbs8kbv9wt.2",
+    "license": "CC BY 4.0",
+    "benchmark_receipt_sha256": "18d39de27fe6f825e3be83b4613ef47a3800f3f9e8ae8df4b0f713a81e555c63"
+  },
+  "freeze_sha256": "aaf71b9f80cd31cc4668b03ba442003c0a5dd04dfa95d2c1e6e5ecc992aab090",
+  "counts": {
+    "source_bodies": 24,
+    "source_rows": 43640,
+    "cropped_segments": 42618,
+    "heldout_roles": 16,
+    "scored_roles": 128,
+    "independently_checked_error_corners": 1024
+  },
+  "independent_audit": {
+    "status": "PASS",
+    "fixed_zone_maxima_checked": 15,
+    "score_rows_checked": 128,
+    "independent_source_rows": 43640,
+    "primary_slope_cap": "13645000000/13643912441"
+  },
+  "gitless_successor": {
+    "files": 45,
+    "bytes": 1839041,
+    "capture_python": "3.12.14",
+    "replay_python": "3.11.16",
+    "byte_identical": true,
+    "network_probes_denied": 2,
+    "focused_tests_per_interpreter": 4
+  },
+  "native": {
+    "unit_tests": 17,
+    "pilot_forecasts": 840,
+    "main_forecasts": 5040,
+    "pilot_policies": 216,
+    "main_policies": 1296,
+    "gitless_source_verification_commands_passed": 9,
+    "gitless_socket_probe_denied": 1,
+    "native_fnd01_envelopes": 15,
+    "linked_bundle": "PASS",
+    "native_contract_tamper_rejections": 3
+  },
+  "integrity": {
+    "externally_checked_frozen_files": 6,
+    "wrong_pin_or_duplicate_capture_refusals": 2,
+    "owner_git_diff_check": "PASS"
+  },
+  "scope": "Sharp bounds under donor-trained slope caps and a modeled axial reading allowance on known transverse locations. Three archived wind-energy GFRP specimens. Transfer varied by specimen. Physical sensor and service-limit calibration remain unverified.",
+  "sha256": {
+    "successors/crack-front-peak-bounds-v1/freeze.json": "aaf71b9f80cd31cc4668b03ba442003c0a5dd04dfa95d2c1e6e5ecc992aab090",
+    "successors/crack-front-peak-bounds-v1/results/study.json": "3ebcff8c95125a6ef87b01b7d22ede7721c5bd92bc40a6869167572c9f2dae7d",
+    "successors/crack-front-peak-bounds-v1/results/first-attempt.json": "5bbe1898961eee3f209dc422480da32873d3dc832f2c836e82a6c97dd7870ebc",
+    "docs/results/2026/11-25/crack-front-peak-bounds-findings.md": "05f5547bbc11cbec0a0889c41deeb289b5ca0e9ebd565ea3f9b1c16587172b2b"
+  }
+}

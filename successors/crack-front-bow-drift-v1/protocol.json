@@ -1,0 +1,11 @@
+{
+  "study": "ae05/crack-front-bow-drift/1.0.0",
+  "strength_receipt_sha256": "4b3c94b561cbf38ceec2b350d53d44d198efe7af73923a812e47aaef4c34e978",
+  "absolute_bow_limit_mm": "4",
+  "cycle_scale": 100000,
+  "maximum_drift_mm_per_cycle_scale": ["0", "1/4", "1/2", "1", "2", "4", "8", "independent"],
+  "inverse_rate_limit_mm2_per_cycle_scale": ["20", "30", "40", "50"],
+  "primary": "Use 4 mm of absolute equivalent bow and the inherited independent ±5 mm transverse shift arm. Find the smallest attainable ordered reversal rate at each fixed maximum camera drift. Find the smallest maximum drift admitting a history whose ordered rate is at or below each registered inverse rate limit. Zero drift is common bow. Independent bow is the exact parent control.",
+  "controls": "Retain the zero-transverse-shift arm, both 40 N m repeats, and the 50 N m comparator. Show feasibility by all corrected contrasts and signed bow contributions. Retain one graph cycle proving the nonzero lower bound or all-parameter infeasibility for each pivot. Infeasible inverse problems use a null minimum.",
+  "scope": "Post-outcome refinement of uncertainty support for the same 24 archived GFRP images. Equivalent axial bow is a marginal projected camera-error sensitivity. Adjacent drift and its scale are modeled, without camera calibration or a new material experiment."
+}

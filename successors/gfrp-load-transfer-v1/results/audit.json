@@ -1,0 +1,14 @@
+{
+  "counts": {
+    "coupon_rows": 70519,
+    "energy_cells_checked": 38968,
+    "optima_checked": 540,
+    "target_interval_extrema": 42,
+    "transverse_event_coordinates": 15428,
+    "transverse_extrema": 18
+  },
+  "freeze_sha256": "2143bfe56dc1eb26a65c60999d9c8ede08508cfb8365e2ae06bd1109673d5f80",
+  "status": "PASS",
+  "study": "ae05/gfrp-load-transfer/1.0.0",
+  "study_sha256": "7780a01db10e134a8f21942a7321a0916779cea5cdd78b80ac7b1aee9b93aff1"
+}

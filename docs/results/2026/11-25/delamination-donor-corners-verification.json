@@ -1,0 +1,68 @@
+{
+  "status": "PASS",
+  "design_freeze_sha256": "88379abab027746f51ed268de58a9278c66e953da12aa36c8110af5088394ccf",
+  "execution_freeze_sha256": "0e3f3f3ea9cfb69a05c35c45d710efb42c8dcc1cf5498c6edc68821616de48ce",
+  "parent_owner_receipt_sha256": "4bf669913113ea568aa620d73de8e766531972fb3815b59e04621cc5e04c8bcc",
+  "study_sha256": "a6be0329986c5d097bbc1cf5480a379d12100bbf4e04ce4e5705e26bcb66bdbf",
+  "donor_corners": 16512,
+  "audit": {
+    "centre_donor_fits_reproduced": 2,
+    "centre_target_ranges_reproduced": 3,
+    "checked_fits": 82560,
+    "extremal_donor_corners_reopened_in_parent_solver": 5
+  },
+  "native_commands_passed": 13,
+  "base_export": {
+    "rev": "0d177538b7027904483652828a24673a4a2aed21",
+    "checks": 10,
+    "gitless": true
+  },
+  "files_sha256": {
+    "docs/results/2026/11-25/delamination-donor-corners-findings.md": "7adb053d9f690ebff1150ea72dd2897e702dacd19c1f5e161f0a3028cd992304",
+    "successors/delamination-donor-corners-v1/README.md": "8e50f4ee279ad657eab7b5b1b0b84b6dc74da773bc50a25c04402f50a11de7fe",
+    "successors/delamination-donor-corners-v1/freeze.json": "88379abab027746f51ed268de58a9278c66e953da12aa36c8110af5088394ccf",
+    "successors/delamination-donor-corners-v1/protocol.json": "f7f515eb4924b49619a9c5e251d9769ef4b2d89e837077347509fd16f900d321",
+    "successors/delamination-donor-corners-v1/results/first-attempt.json": "a9b957c685e1aab2ad5288a2259222572548fe00946aee1cfef9ab17538893ea",
+    "successors/delamination-donor-corners-v1/results/reference-interruption.json": "d56aa3326a6e5d69cc2f15a9daf7f914c2e323696ae5a302917e6c982ccfed2a",
+    "successors/delamination-donor-corners-v1/run.py": "83a1c1af70657933b7abfd1f1510be6030d1023c5a3c235278c48392fbffe7ee",
+    "successors/delamination-donor-corners-v1/screen.py": "002987d9924220448820f3875b77b0b24e36a42b7a850e3ad3c2ce586f842a15",
+    "successors/delamination-donor-corners-v1/tests/test_screen.py": "9b2f574735114d0cd1f02e409fd532d19aa4b91258ab3336102ae9daf3a81fc2",
+    "successors/delamination-donor-corners-v1/verify_integer.py": "9999ae3433ea9d306069a83027357393dd132002a09d9c65d613db1d935cd14a",
+    "successors/delamination-donor-corners-v1.0.1/README.md": "35263cfdfd91c8867722ef5a9ca25ac688bb071eaf73db7ad69cae49a8f8b35c",
+    "successors/delamination-donor-corners-v1.0.1/freeze.json": "0e3f3f3ea9cfb69a05c35c45d710efb42c8dcc1cf5498c6edc68821616de48ce",
+    "successors/delamination-donor-corners-v1.0.1/protocol.json": "ebacc17de1a485432f591852df1d91c46fd10fcc4f925d19f48d203cbdad33d7",
+    "successors/delamination-donor-corners-v1.0.1/replay.py": "798e668deb608d8cd9ac04dffcb1c8e5472dda9a139e31069c4d4e995227084a",
+    "successors/delamination-donor-corners-v1.0.1/results/study.json": "a6be0329986c5d097bbc1cf5480a379d12100bbf4e04ce4e5705e26bcb66bdbf"
+  },
+  "verification": {
+    "both_integer_runtimes": {
+      "status": "PASS",
+      "python311_python312_byte_identical_sha256": "a6be0329986c5d097bbc1cf5480a379d12100bbf4e04ce4e5705e26bcb66bdbf"
+    },
+    "portable_integer": {
+      "status": "PASS",
+      "result_sha256": "a6be0329986c5d097bbc1cf5480a379d12100bbf4e04ce4e5705e26bcb66bdbf",
+      "freeze_sha256": "88379abab027746f51ed268de58a9278c66e953da12aa36c8110af5088394ccf",
+      "gitless": true,
+      "network_denial_checked": true,
+      "renderer_free": true,
+      "files": 29,
+      "total_bytes": 6642585
+    },
+    "exact_fraction_witnesses": {
+      "status": "PASS",
+      "fraction_recomputed_witnesses": 6,
+      "integer_result_sha256": "a6be0329986c5d097bbc1cf5480a379d12100bbf4e04ce4e5705e26bcb66bdbf"
+    },
+    "canonical_capture": {
+      "status": "PASS",
+      "execution_freeze_sha256": "0e3f3f3ea9cfb69a05c35c45d710efb42c8dcc1cf5498c6edc68821616de48ce",
+      "study_sha256": "a6be0329986c5d097bbc1cf5480a379d12100bbf4e04ce4e5705e26bcb66bdbf"
+    },
+    "workspace_unit_tests": 18,
+    "successor_unit_tests_per_runtime": 3,
+    "git_diff_check": "PASS",
+    "source_whitespace_and_links": "PASS"
+  },
+  "evidence_scope": "Exact donor corner scan and joint target boxes, on three published figure traces. Positive witnesses apply within the full reading boxes. A negative corner range leaves donor interior sensitivity open."
+}

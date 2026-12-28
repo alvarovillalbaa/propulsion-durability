@@ -1,0 +1,14 @@
+{
+  "study": "ae05/gfrp-common-scale-shifts/1.0.1",
+  "first_failure_sha256": "da67d46d57998d23de9367a70d6eda5807ca8eec9f339e138130a6d5bf563ca0",
+  "shifted_scale_receipt_sha256": "f2bf933507341c46555007a07e35bf85095e69056a6a242e8640d874e1927b8b",
+  "specimen": "DEM_02",
+  "decisive_pair_cycles": [163, 452],
+  "whole_sequence_cycles": [163, 452, 682, 932, 5902],
+  "maximum_additional_rectangles_splits": 640,
+  "target_radius_bracket_width": "1/1000",
+  "primary": "Constrain the two first-frame scale factors to a shared positive value. Retain independent continuous transverse shifts from -5 to +5 mm, affine offsets and tilts, and 25 micrometers reading allowance. Compute the global minimum radius enclosure via exact convex hulls and translating three-point certificates.",
+  "secondary": "Apply the pair exclusion to all five frames with one common magnification. Compare the inherited nominal joint witness with two joint probes at the best pair shifts and remaining shifts either all zero or all equal to the second frame's shift. Retain numerical proposal refusals.",
+  "certificates": "Take the inherited shift partition, test each center plus nominal and the inherited best independent-scale location. Bisect the weakest continuous certificate, alternating transverse axes. Compare the rectangle center and the inherited winning probe, testing fixed and single-frame-attached three-point support.",
+  "scope": "The data and coupon rate band are inherited. Common axial magnification and independent translation are authored calibration assumptions. This is a geometric feasibility comparison, with no measured calibration or physical validation."
+}

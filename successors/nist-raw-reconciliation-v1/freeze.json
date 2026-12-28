@@ -1,0 +1,20 @@
+{
+  "before_new_direct_HTTP_source_GETs": true,
+  "files_sha256": {
+    "README.md": "4676f3ad8e502675ad78a93038f68e70eb61edb089ad5bd67f6e23addf81bb47",
+    "audit.py": "b300bf47eb1b0af68d03fe162d9534b1d708c71416435d566705f8e4ac60e8ad",
+    "protocol.json": "86357ff44defcb915cbab35825ead67967d4a2d0c577ea1c1481ba085c16df21",
+    "reconcile.py": "74905f94c20c69fdc07bf8c03b0a329c9defd65e273efca0064938e1ddf34ab7",
+    "record.py": "3d221d696aa8ca034305a011159af98a666aa6ee8d5c59b4d98f9f307ce64914",
+    "reference.md": "e8bbc7a1231c189d408bfa5ceeefdf91e50264de8b44d2a65c8238d7dfdd6da0",
+    "requests.json": "6779591d4a2142f37da3d1957aec1e94b6b55d387951d51f40efc33951598c06",
+    "source-binding.json": "fa84751b238f1cf88b6cb73bd8726ec9a8b182379b28ca18927da825affab0fd",
+    "source-review.json": "bb8a4033e3b38a5fc13772f30b7cdea29e7835fad45353f5e4b3b275f63adf98",
+    "study.py": "bc074831e14f50216ff2f935d898c379c53bef85d332129807865f0ad7247a95",
+    "tests/test_reconcile.py": "c382ccc7a67e7d35261b0f4c907dd076136e06b22c9895e31a81f9efd4ab35ae",
+    "transfer.py": "ae21945722ea03328151377ba0436cc571b6be99a46b703eb45d66d7b63b4dd8"
+  },
+  "prior_numeric_values_and_normalized_web_context_exposed": true,
+  "recorded_at": "2026-11-19T05:50:14.083282+00:00",
+  "version": "ae05/nist-raw-reconciliation/1.0.0"
+}

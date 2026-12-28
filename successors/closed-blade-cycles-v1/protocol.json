@@ -1,0 +1,38 @@
+{
+  "authored_matrix_sha256": "a13f117406715fda37edc28238a4d7429b4f8f5e7113659058904e168186ae7a",
+  "case_ids": [
+    "constant",
+    "simple",
+    "nested",
+    "plateau",
+    "repeated",
+    "phase"
+  ],
+  "evidence_class": "authored_software_sensitivity",
+  "expected_full_cycle_counts": {
+    "constant": 0,
+    "nested": 2,
+    "phase": 1,
+    "plateau": 2,
+    "repeated": 2,
+    "simple": 1
+  },
+  "noise_filter": null,
+  "numeric_consistency_relative_tolerance": 2e-12,
+  "physical_Miner_damage": null,
+  "physical_validation": false,
+  "producer_source_sha256": "328a4a06aecc0146d8f251e43c6c2c3a43ca1dfd07089ea03045064739c05675",
+  "qualified_fatigue_curve": null,
+  "registration": "Source and full authored matrix hashes frozen in both owners before any first main handoff. Every slot/error retained.",
+  "remaining_life": null,
+  "request_sha256": {
+    "constant": "52efed74850806428041516b0374439470cb54d3ab5071cf39c884fdccf87a40",
+    "nested": "b97137964fde4fcfbc8c07c2a99c0a8f06f76ad09fdafc2d510055c2e3b1c699",
+    "phase": "76f7a168e842c1370a98dc087bf4b6f499e0dab89515371a3db867abc1b856dc",
+    "plateau": "9a3a6c29b3fa6c36ef139271c9bc6d55cdf989fe9dc84e982f3c8833cfad729d",
+    "repeated": "c231438c89b7933cd4d5283d61f518a9a99d4fa442d41c624a319e81f4c6a701",
+    "simple": "16b057523f3aa1ec6c528cb19452137f080aff3593b31ec872290ec4cdb90799"
+  },
+  "source_data": "Explicit registered AE03 handoff JSON only; no AE03 code import.",
+  "study_id": "AE05-closed-blade-cycle-exposure-v1"
+}

@@ -1,0 +1,52 @@
+{
+  "audit_runtime": "3.12.14",
+  "byte_identical_replay": true,
+  "denial_probes": [
+    "socket creation",
+    "DNS",
+    "original workspace read",
+    "file write",
+    "directory creation"
+  ],
+  "duplicated_payload_bytes": 0,
+  "file_count": 23,
+  "files_sha256": {
+    "docs/results/2026/11-27/crack-front-lateral-speed-verification.json": "52e5f1ac6e7c1d5cf2b51cb931cfad70d3b9487a9a503fc335ebfc2e74e6f4cb",
+    "successors/crack-front-raw-registration-v1/README.md": "130598ee203a7beb4121ad1aa890ebfbc72b5c957655088220a2f2ebcfecf8eb",
+    "successors/crack-front-raw-registration-v1/acquisition-plan.json": "18ee281c0df8edaa5ca3ae27ca5e14cff3d8de52e2276a024664d483dd4c3323",
+    "successors/crack-front-raw-registration-v1/acquisition.json": "dbd0e515c6cec99ecc2d85469bf1cfae7b7bc8a917046af3a04aaa2b0a1cd4f4",
+    "successors/crack-front-raw-registration-v1/audit_raw.py": "0bb0046c4d77c05a2eeb051a081cc914af9061bee3c350dfff341b761d836381",
+    "successors/crack-front-raw-registration-v1/freeze.json": "0ad78cf0c113be29a0599688e880d85bb2ec5d9583aebbb8fa48464fd2e918d7",
+    "successors/crack-front-raw-registration-v1/gray_png.py": "a4c4ff77ceeac6423509ab4017d84f3190e85ed68d046ff51dd1f3d7a6e2a1e6",
+    "successors/crack-front-raw-registration-v1/markers.py": "11c5102503b8a3a317dc78dfa8851cb4e2029b37ba21a78b9894e794b4de970a",
+    "successors/crack-front-raw-registration-v1/protocol.json": "e7b51515b4cdbdbc09973c85264453fcb67bfe065e6b4eac6702242561e52543",
+    "successors/crack-front-raw-registration-v1/results/first-attempt.json": "9d94709010f96ae104441c7e3e70f1417aa739b2c0936042a67d2df653da2d2a",
+    "successors/crack-front-raw-registration-v1/results/study.json": "ef2ee0a11a4e45005f628f7e72d2d409b43a8089c74b0309a2d08f183ccf2dcd",
+    "successors/crack-front-raw-registration-v1/run_raw.py": "6f9ca16988351d373496b7a7ee7686beedebde48dcac65bc814f47d9d036d433",
+    "successors/crack-front-raw-registration-v1/source/0000000_REF.png": "82986e4c4843a350c184be54be76c7523934c2dd793f1117ca4ae683b9d22d68",
+    "successors/crack-front-raw-registration-v1/source/0000163.png": "ff6166a48667f6be47778a8b33109a4017a06ce06ce0a3a171add268e0739c5b",
+    "successors/crack-front-raw-registration-v1/source/0000452.png": "8d9d3e82308c1a569f9c9fc82412e427d1a7086d99d0696b7b0453a3297fbc45",
+    "successors/crack-front-raw-registration-v1/source/0000682.png": "e1a47ea20645e62c06fb17f1235aa02d4e9daf5a0af674e20bbb1fe73124e399",
+    "successors/crack-front-raw-registration-v1/source/0000932.png": "25f7a068ee2538520cfe5a0a110affc846ab022ca947d70e82ccb4a2c6863a37",
+    "successors/crack-front-raw-registration-v1/source/0005902.png": "8d77d12bd80736e33eab65fcb73dfffaad0fb8ff878c4a996e8171062ce23fd8",
+    "successors/crack-front-raw-registration-v1/source/0045002.png": "f3434ffba15f8be9f4fe7a3a3f0a0d5670eda19b3cc588d14b484f6638c3ae2e",
+    "successors/crack-front-raw-registration-v1/source/0061002.png": "bff70c2abab8add347f7a1f3f0757a645e16c877a6f0be0ff29db3bd93c79a8a",
+    "successors/crack-front-raw-registration-v1/source/0310002.png": "7e101a10cf01ccb543d02ba2454b654662e8464c440cb7548e7b8e7cdfcafbde",
+    "successors/crack-front-raw-registration-v1/source/listing.json": "ed91d54b795fc797985b0b2c45eacc5c0c930f1573de04bed905e7a1d8de6a84",
+    "successors/crack-front-raw-registration-v1/tests/test_raw.py": "55e81c3b1db09f1c83ffb1aef1a9cb746baf6502b19e263fe0a5b53a40198f77"
+  },
+  "gitless": true,
+  "independent_audit": true,
+  "logical_bytes": 19956617,
+  "method": "Same-volume hard links under a write-denying Python audit hook",
+  "replay_runtime": "3.11.16",
+  "source_and_staged_sha256_verified": true,
+  "status": "PASS",
+  "tamper_refusals": [
+    "wrong freeze pin",
+    "wrong study pin",
+    "invented centroid",
+    "false heldout error",
+    "invalid affine fit"
+  ]
+}

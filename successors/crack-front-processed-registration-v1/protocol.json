@@ -1,0 +1,18 @@
+{
+  "study": "crack-front-processed-registration-v1",
+  "acquisition_sha256": "92e2046a314c16f5dabec8743470fa00f5f3e7742b8c4607809df075d4740aff",
+  "raw_receipt_sha256": "0ff8a2a6d8c40d3257e14d83e553becd117aaf83a4bab66850868fed52e125f1",
+  "coordinate_acquisition_sha256": "903ad5b452416f24cde7fe3603e959f68ea7af9dad8aa826b1885221cacb4bcf",
+  "modeled_threshold_receipt_sha256": "52e5f1ac6e7c1d5cf2b51cb931cfad70d3b9487a9a503fc335ebfc2e74e6f4cb",
+  "cycles": [163, 452, 682, 932, 5902, 45002, 61002, 310002],
+  "image_width_height": [1141, 1824],
+  "critical_pair": [682, 932],
+  "texture_columns_px": [96, 288, 480, 655],
+  "texture_rows_px": [180, 500, 840, 1180, 1520],
+  "sample_step_px": 4,
+  "sample_radius_px": 16,
+  "sample_offsets_xy_px": [[0, 0], [2, 2]],
+  "search_radius_xy_px": [12, 24],
+  "minimum_positive_correlation_squared": "9/10",
+  "near_best_correlation_squared_gap": "1/50"
+}

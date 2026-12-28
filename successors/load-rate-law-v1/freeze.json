@@ -1,0 +1,20 @@
+{
+  "all_prior_results_exposed": true,
+  "before_first_complete_law_matrix": true,
+  "external_preregistration": false,
+  "files_sha256": {
+    "README.md": "4ca8a41e1f5889a27670ec2ec591194495d2a4da39258a6b14599b84ed1e1443",
+    "audit.py": "11ad991f771a95fa0a20266455d1d6db81ae681b02e7ac24746df923c2c94e88",
+    "kernel.py": "cd265aaee1a98ac9c5fc76f77134120f901b8fd9c424b4c709878ffa189ef841",
+    "protocol.json": "49c449f4361da2f513168dda5625610e1dfba9a659ac0e51cffb63b09d4a55ef",
+    "record.py": "24201785a8249586de6eb738ef84c5b02ac5f6db45e4edeba4bf85f4ac92952e",
+    "reference.md": "f1a5b857f47276d07f5efbee522545aed4521596af7b880f8809837f1884fc2d",
+    "source-binding.json": "57e5daea3204eb783ebcb72093aa63f36339bfe015a4070b0217281645cbad1a",
+    "source-review.md": "f80950e764bff832f4dfc96e27861e5813e5be14f8dc44bea1a421e185cb208f",
+    "sources.py": "53c7019b5312051d66bbd031d3474f8e2d3a92a4064c03eb0a2c5642aeb66ac2",
+    "study.py": "4c66b472e15ec1e7e1967841537e319586493cb667940cad7edb60e2b5334c8b",
+    "tests/unit/test_laws.py": "7283a2c21401ba26b6202f1ebc24b881d732441258cdde2a939de4cbd9a61572"
+  },
+  "recorded_at": "2026-11-20T22:50:53.729493+00:00",
+  "version": "ae05/load-rate-law/1.0.0"
+}

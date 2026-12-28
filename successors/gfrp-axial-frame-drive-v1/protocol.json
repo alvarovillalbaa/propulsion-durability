@@ -1,0 +1,9 @@
+{
+  "study": "ae05/gfrp-axial-frame-drive/1.0.0",
+  "parent_receipt_sha256": "310e21ffc591a7043bbbedce510a8392769857f09268951dcc8ddbac2bc4e667",
+  "scope": "DEM_04 at the three inherited pre-edge frames on the nominal 50–100 mm strip. The same middle frame contributes to both intervals. Preserve every source front and the five-coupon measured energy grid from the parent. Fix transverse registration and use a uniform axial offset per frame.",
+  "primary": "Find the exact smallest common absolute per-frame offset bound that lets a single measured coupon energy coordinate cover both whole-strip rates. Compare permitting all axial positions with requiring the corrected fronts to stay strictly before the nominal reinforcement edge. Report infima, attainment, exact offsets, corrected rate ranges and edge clearances.",
+  "secondary": "For the parent's minimum constant rate correction at its recorded energy, report the least absolute frame-offset bound, both with and without the same edge guard. This is a comparison at the parent's chosen optimum.",
+  "audit": "Reread all five coupon tapes and the three selected CSV fronts. Independently check the retained lower bound using difference-constraint cycles over every adjacent energy interval and every ordered pair of coupon curves. Check closed and strict edge feasibility at the retained boundary and validate the frame witnesses.",
+  "evidence": "Retrospective registration sensitivity on the original GFRP plates. The inferred energy coordinate and offsets are model compatibility quantities. Local driving force, actual registration errors, fatigue life and causal effects remain unresolved."
+}

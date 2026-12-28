@@ -1,0 +1,61 @@
+{
+  "commands": [
+    {
+      "command": [
+        "-m",
+        "unittest",
+        "discover",
+        "-s",
+        "successors/causal-observation-v2/tests"
+      ],
+      "exit_code": 0,
+      "expected_exit_code": 0,
+      "stderr_tail": "............\n----------------------------------------------------------------------\nRan 12 tests in 0.130s\n\nOK\n"
+    },
+    {
+      "command": [
+        "successors/causal-observation-v2/diagnose.py",
+        "--check"
+      ],
+      "diagnostic_slots": 40,
+      "exit_code": 0,
+      "expected_exit_code": 0,
+      "successor_status_counts": {
+        "abstain": 35,
+        "predicted": 5
+      }
+    },
+    {
+      "command": [
+        "-c",
+        "import socket; socket.socket()"
+      ],
+      "exit_code": 1,
+      "expected_exit_code": 1,
+      "stderr_tail": "Traceback (most recent call last):\n  File \"<string>\", line 1, in <module>\n  File \"/var/folders/km/3jyzf1ld1qldxnwks1mv2skr0000gn/T/ae05-observation-v2-8yb1xy69/block/sitecustomize.py\", line 3, in __init__\n    def __init__(self,*a,**k): raise RuntimeError('AE05-v2 network disabled')\n                               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nRuntimeError: AE05-v2 network disabled\n"
+    }
+  ],
+  "copied_files": 12,
+  "fresh_installation": false,
+  "gitless": true,
+  "network": "socket subclass and DNS denied",
+  "python": "3.12.14 (main, Aug 12 2026, 13:57:54) [Clang 21.0.0 (clang-2100.1.1.101)]",
+  "scope": "New causal observation successor, its tests and diagnostic; not a re-export of all old studies",
+  "source_bytes": 137498,
+  "source_sha256": {
+    "examples/model.json": "0a19fb35f1e574356bc714abc7c4c53ae3a0c341613d8ee213694f28165f053d",
+    "src/propulsion_durability/__init__.py": "eb5eab28c454d6d3fcab9de17c677d3ef16855789a454cbf06c89e3fbac9af36",
+    "src/propulsion_durability/__main__.py": "f465073f7350c6e14dd6946ceaf83782eb329606e67570df48e04f6f6a9a6fca",
+    "src/propulsion_durability/data.py": "bb86952142f7eaee0aca3b0d221a3f1d5ec631b5ed525f2ccdde6b5cca48b662",
+    "src/propulsion_durability/models.py": "d57a8b3c9574369e6ea5282c8810ca01ad9288f7c7ea2c4b4f0f15427df2410f",
+    "src/propulsion_durability/policy.py": "a2d1729b54b03f82bb6c8b0aa76678be5b65c8142b42755dbd7be2e320afa5ed",
+    "successors/causal-observation-v2/causal_observation.py": "10e02f23eaeed8d9b394e76ed37e4b5dda7b3cfbb904b7250b8e1a78f497497f",
+    "successors/causal-observation-v2/check_source_export.py": "4db2616e562c4d5d38e7c6d9e2693b3783baf1b7ba52a583091f581f9691c0b6",
+    "successors/causal-observation-v2/diagnose.py": "c2069c3418f8dcfc42286c65cca20630d1d8e30e1c4876e6048350d11173b72c",
+    "successors/causal-observation-v2/protocol.json": "72b6d62c5d9349bca3b45b873e0cad9835c902a92cd6c0b1382b70ffa314bf5d",
+    "successors/causal-observation-v2/results/diagnostic.json": "5c04751431852920e307b50c9b7c26b20016822fc76c8df73725538af4991ee3",
+    "successors/causal-observation-v2/tests/test_causal_observation.py": "5de1d43e178cc022f68752ab8994c5c783cae729e198bcded55f1f3c9986a7ce"
+  },
+  "status": "PASS",
+  "temporary_resources_removed": true
+}

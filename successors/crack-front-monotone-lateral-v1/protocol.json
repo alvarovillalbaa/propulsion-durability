@@ -1,0 +1,9 @@
+{
+  "study": "ae05/crack-front-monotone-lateral/1.0.0",
+  "parent_receipt_sha256": "0807ec7a0035640e6bec5661ffe61a478521d175a5fc431ce7b65dfe6563b3cd",
+  "specimen": "DEM_02",
+  "travel_caps_mm": ["2", "10"],
+  "directions": ["increasing", "decreasing"],
+  "local_rate_multiples": ["2", "10", "100", "unbounded"],
+  "scope": "Relax the same archived affinely registered contrast study to monotone lateral paths with the same 2 mm or 10 mm total travel cap. Compare three local rate budgets relative to cap divided by full observed cycle range, plus unrestricted monotone timing. Bound every pivot using all pairs whose two images are on the same side of that pivot. Test full constant-then-linear-then-constant paths attaining each pair extremum, plus the prior affine witness. Preserve any unresolved enclosure. Interpret rates as per fatigue cycle in the modeled registration coordinates."
+}

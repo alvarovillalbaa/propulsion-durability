@@ -1,0 +1,10 @@
+{
+  "event_coordinates_checked": 254961,
+  "literal_profiles_checked": 8,
+  "literal_rows_checked": 14524,
+  "minima_and_axial_witnesses_checked": 50,
+  "registration_radii_checked": 26,
+  "status": "PASS",
+  "study_sha256": "bf7bbffe4c915391d1f1a39e7da9aa0b3809cbdb8bd44171a49d0520f5917c4f",
+  "transverse_crossings_checked": 4
+}

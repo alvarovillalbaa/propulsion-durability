@@ -1,0 +1,19 @@
+{
+  "version": "ae05/crack-front-probes/1.0.0",
+  "parent": "benchmark-crack-front-v1",
+  "parent_freeze_sha256": "e19e410aa3163df333b3cfe05c2d859da1113412e87bb4d28617311884ee7b83",
+  "dataset_doi": "10.17632/vbs8kbv9wt.2",
+  "source_row_count": 43640,
+  "span_mm": [0, 145],
+  "candidate_grid_step_mm": 5,
+  "fixed_three_mm": ["145/4", "145/2", "435/4"],
+  "load_schedule_groups": {
+    "one_step": ["DEM_02"],
+    "two_steps": ["DEM_03", "DEM_04"]
+  },
+  "primary": "Compare each held-out group's largest leading-extension miss for the donor-fitted three-site layout with a required center reading against the fixed three sites. Improvement in both directions requires a strict decrease in both held-out maxima.",
+  "secondary": "Score a free three-site donor fit and one center measurement on the same target snapshots. Retain donor-maximum exceedances, median and mean misses, matched win/tie/loss counts, extrema and whole-archive retrospective optima for both layout families.",
+  "tie_break": "Minimize the exact maximum snapshot miss, then the exact sum of misses, then lexicographic transverse coordinates.",
+  "registration": "New spatial design comparisons on a previously analyzed archive. Register the search and grouped split before any layout optimization. The prior fixed and center aggregate errors were already known.",
+  "scope": "Processed optical coordinates in the common camera span. Point readings are evaluated from the piecewise-affine fronts. No sensor noise, placement error, load effect isolation, field deployment or new specimen evidence is assumed."
+}

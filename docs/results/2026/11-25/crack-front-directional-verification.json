@@ -1,0 +1,63 @@
+{
+  "schema_version": "ae05/crack-front-directional-verification/v1",
+  "study": "ae05/crack-front-directional/1.0.0",
+  "status": "PASS",
+  "primary_criterion_met": true,
+  "source": {
+    "doi": "10.17632/vbs8kbv9wt.2",
+    "license": "CC BY 4.0",
+    "symmetric_receipt_sha256": "80960868a2891b1a999b84a71f83ed2dfe8955c2eb993baf667e5731ca4c7c05",
+    "archived_specimens": 3,
+    "reserved_profile_roles": 16
+  },
+  "capture": {
+    "python": "3.12.14",
+    "freeze_sha256": "13f6c484a25ec7cc115d1d38c4e3f34f850c10e895ecf87918f1b64d191d256f",
+    "frozen_files": 6
+  },
+  "counts": {
+    "source_rows": 43640,
+    "source_bodies": 24,
+    "verified_frontier_knots": 566,
+    "diameter_candidates": 556,
+    "scored_roles": 32,
+    "independent_corners": 256
+  },
+  "independent_exact_checks": {
+    "donor_diameters_rebuilt_from_adjacent_integer_differences": 16,
+    "heldout_diameters_rebuilt_from_adjacent_integer_differences": 16,
+    "all_candidate_widths_checked": 556,
+    "optimal_layouts_checked": 3
+  },
+  "isolated_replay": {
+    "python": "3.11.16",
+    "gitless_files": 71,
+    "gitless_bytes": 2101696,
+    "refused_socket_and_dns_probes": 2,
+    "byte_identical_result": true,
+    "focused_tests_per_interpreter": 3,
+    "rejections": [
+      "wrong freeze pin",
+      "repeat capture",
+      "altered publisher bytes"
+    ]
+  },
+  "native": {
+    "python": "3.12.14",
+    "unit_tests": 17,
+    "gitless_verification_commands": 9,
+    "expected_socket_refusal": 1,
+    "fnd01_envelopes": 15,
+    "linked_bundle": "PASS",
+    "contract_tamper_rejections": 3
+  },
+  "workspace_tests": 18,
+  "git_diff_check": "PASS",
+  "artifacts_sha256": {
+    "successors/crack-front-directional-v1/freeze.json": "13f6c484a25ec7cc115d1d38c4e3f34f850c10e895ecf87918f1b64d191d256f",
+    "successors/crack-front-directional-v1/results/first-attempt.json": "4b38de1bf7b9b76571fec4fc03e4ebba4dc5575544ec85464bb5160c11edddf2",
+    "successors/crack-front-directional-v1/results/study.json": "32ed8341b953eb7794cf58ba5fabc3c7aef3e25987219ddb3d136ee813cfaf87",
+    "docs/results/2026/11-25/crack-front-directional-findings.md": "fd6b4c08ea73d64aafdf20c22b95b59e19b8c51fab052c85a160d167ae6e2ef2"
+  },
+  "scope": "Exact conditional minimax width within a directed tube class. Archive transfer on processed GFRP demonstrators. Reading and placement metrology, independent specimens, and hardware applicability remain unverified."
+}

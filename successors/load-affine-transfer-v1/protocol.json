@@ -1,0 +1,22 @@
+{
+  "version": "ae05/load-affine-transfer/1.0.0",
+  "question": "Can a nonnegative common multiplier and a common signed rate offset account for the remaining cross-specimen fit penalties?",
+  "registration": "Exploratory follow-up after exposure to the shared and multiplicative fits. Freeze before the new affine fit matrix.",
+  "source_files_sha256": {
+    "successors/load-scale-v1/freeze.json": "41b4e3f611b841c1c5b091b0fb270fe2354d09d3c3d7759145835e14c89687ab",
+    "successors/load-scale-v1/protocol.json": "f38ffd3002fd89c3dfa4312370e89b5883ba069c9b5ffc10b42a0f7fc6adefa5",
+    "successors/load-scale-v1/results/study.json": "9a2f736225b67851a584e96c06e776586efcde23f521bc6eaf033e76ff5e474f",
+    "successors/load-scale-v1/results/audit.json": "a594fcf739050f47aa7e6b883420b164459ca70f02028befbbd43def01a3c131",
+    "docs/results/2026/11-25/load-scale-verification.json": "f0f45facf4fb421b37145aa5ef5b879ac49ea53cad599d11dc9bba0a84837b4d"
+  },
+  "source_decisions": 40,
+  "basis_attempts": [
+    ["float", "1e-10", false], ["float", "1e-11", false], ["float", "1e-9", false],
+    ["float", "1e-10", true], ["float", "1e-11", true], ["float", "1e-9", true],
+    ["decimal", "1e-35", false], ["decimal", "1e-35", true]
+  ],
+  "max_pivots": 6500,
+  "max_constraints": 2100,
+  "max_variables": 67,
+  "scope": "Compare one affine transform of any independently training-optimal rate vector against the accepted optimal transfer multiplier and the independent target optimum. Keep all 40 roles, including both directions, all margin values and all shape families. The transform admits a zero multiplier as the load-independent limit. The target record informs all alignment and affine parameters."
+}

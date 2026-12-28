@@ -1,0 +1,23 @@
+{
+  "schema_version": "0.1.0",
+  "artifact_id": "ae05-closed-blade-cycles-v1-diagnostic",
+  "project_id": "AE-05",
+  "artifact_type": "AuthoredClosedBlockNominalStressCycleExposure",
+  "producer_version": "closed-blade-cycle-exposure/1.0.0",
+  "payload_path": "successors/closed-blade-cycles-v1/results/diagnostic.json",
+  "payload_sha256": "40c63a5732281d1308837cd66d8419037b994402f9d9679d1e57bc7a76cae50f",
+  "payload_schema": "urn:ae05:closed-blade-cycle-diagnostic:1.0.0",
+  "evidence_class": "synthetic_fixture",
+  "units": {"time": "s", "normal_stress": "Pa", "range": "Pa", "amplitude": "Pa", "mean_stress": "Pa", "cycle_count": "dimensionless"},
+  "provenance": {
+    "created_at": "2026-11-16T22:27:11Z",
+    "producer_revision": "sha256:872c15bcd01bcbe7bbc3b9c007a8063fbadee6bd649a6af0a5c6e6b9cbf06eef",
+    "parent_artifact_ids": ["ae03-blade-stress-history-v1-handoff"],
+    "source_refs": ["successors/closed-blade-cycles-v1/freeze.json", "successors/closed-blade-cycles-v1/protocol.json", "https://ntrs.nasa.gov/citations/19900006978"]
+  },
+  "limitations": [
+    "Post-capture interchange metadata for6 authored explicitly closed quasi-static stress blocks, not measured data or empirical fatigue validation.",
+    "Range/mean full-cycle exposure only; no forced closure, binning, noise threshold or cycles inferred from RPM. Binary64 output precision is not physical resolution.",
+    "Qualified fatigue curve, physical Miner damage and remaining life remain null. No local notch/multiaxial stress, dynamic validation, material qualification or maintenance authority."
+  ]
+}

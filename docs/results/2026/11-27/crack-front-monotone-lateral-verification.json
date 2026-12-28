@@ -1,0 +1,179 @@
+{
+  "study": "ae05/crack-front-monotone-lateral/1.0.0",
+  "status": "PASS",
+  "freeze_sha256": "d917b30c9fad51c5e5602319357f622befff3400f0a1b7d41101c2d799fa6f26",
+  "source": {
+    "dataset": "https://data.mendeley.com/datasets/vbs8kbv9wt/2",
+    "doi": "10.17632/vbs8kbv9wt.2",
+    "specimen": "DEM_02, nominal 50 N m",
+    "parent_receipt": "docs/results/2026/11-27/crack-front-joint-affine-verification.json",
+    "parent_receipt_sha256": "0807ec7a0035640e6bec5661ffe61a478521d175a5fc431ce7b65dfe6563b3cd"
+  },
+  "primary": {
+    "minimum_axial_drift_enclosures_equivalent_bow_mm_per_100000_cycles": {
+      "10": {
+        "decreasing": {
+          "10": [
+            "16103631848435442408919781106577/326783320312500000000000000000",
+            "16103631848435442408919781106577/326783320312500000000000000000"
+          ],
+          "100": [
+            "15558456475231304874324236996497/580948125000000000000000000000",
+            "15558456475231304874324236996497/580948125000000000000000000000"
+          ],
+          "2": [
+            "16796779348435437408919781106577/326783320312500000000000000000",
+            "16796779348435437408919781106577/326783320312500000000000000000"
+          ],
+          "unbounded": [
+            "0",
+            "0"
+          ]
+        },
+        "increasing": {
+          "10": [
+            "54770594481119020390976543/1054687500000000000000000",
+            "54770594481119020390976543/1054687500000000000000000"
+          ],
+          "100": [
+            "54770594481119020390976543/1054687500000000000000000",
+            "54770594481119020390976543/1054687500000000000000000"
+          ],
+          "2": [
+            "54770594481119020390976543/1054687500000000000000000",
+            "54770594481119020390976543/1054687500000000000000000"
+          ],
+          "unbounded": [
+            "1141856039715809590029176723/31050000000000000000000000",
+            "1141856039715809590029176723/31050000000000000000000000"
+          ]
+        }
+      },
+      "2": {
+        "decreasing": {
+          "10": [
+            "16796779348435437408919781106577/326783320312500000000000000000",
+            "16796779348435437408919781106577/326783320312500000000000000000"
+          ],
+          "100": [
+            "2054551851676914250893413990539575261771930000283/44035355283493175406618750000000000000000000000",
+            "2054551851676914250893413990539575261771930000283/44035355283493175406618750000000000000000000000"
+          ],
+          "2": [
+            "16935408848435436408919781106577/326783320312500000000000000000",
+            "16935408848435436408919781106577/326783320312500000000000000000"
+          ],
+          "unbounded": [
+            "0",
+            "0"
+          ]
+        },
+        "increasing": {
+          "10": [
+            "54770594481119020390976543/1054687500000000000000000",
+            "54770594481119020390976543/1054687500000000000000000"
+          ],
+          "100": [
+            "54770594481119020390976543/1054687500000000000000000",
+            "54770594481119020390976543/1054687500000000000000000"
+          ],
+          "2": [
+            "54770594481119020390976543/1054687500000000000000000",
+            "54770594481119020390976543/1054687500000000000000000"
+          ],
+          "unbounded": [
+            "54770594481119020390976543/1054687500000000000000000",
+            "54770594481119020390976543/1054687500000000000000000"
+          ]
+        }
+      }
+    },
+    "exact_arms": 16,
+    "absolute_lateral_shift_limit_mm": 5,
+    "absolute_equivalent_axial_bow_limit_mm": 4,
+    "zero_drift_decreasing_2_mm_witness": {
+      "transition_cycles": [
+        682,
+        932
+      ],
+      "lateral_shifts_mm": [
+        "5",
+        "5",
+        "5",
+        "3",
+        "3",
+        "3",
+        "3",
+        "3"
+      ],
+      "local_lateral_mm_per_100_cycles": "4/5"
+    }
+  },
+  "checks": {
+    "archived_profiles": 8,
+    "literal_coordinate_rows": 14592,
+    "independent_full_pair_ranges": 448,
+    "verified_pivot_floors": 128,
+    "literal_path_witnesses": 16,
+    "focused_tests_per_runtime": 4,
+    "focused_runtimes": [
+      "3.11.16",
+      "3.12.14"
+    ],
+    "capture_runtime": "3.12.14",
+    "isolated_stage": {
+      "audit_runtime": "3.12.14",
+      "byte_identical_replay": true,
+      "denial_probes": [
+        "socket creation",
+        "DNS",
+        "original workspace read",
+        "file write",
+        "directory creation"
+      ],
+      "duplicated_payload_bytes": 0,
+      "file_count": 154,
+      "gitless": true,
+      "independent_audit": true,
+      "logical_bytes": 5367116,
+      "method": "Same-volume hard links under a write-denying Python audit hook",
+      "replay_runtime": "3.11.16",
+      "source_and_staged_sha256_verified": true,
+      "status": "PASS",
+      "tamper_refusals": [
+        "wrong freeze pin",
+        "wrong study pin",
+        "inflated local pair cap",
+        "invented witness shift",
+        "false observed drift bound"
+      ]
+    },
+    "native_unit_tests": 17,
+    "native_forecast_replay": {
+      "pilot": 840,
+      "main": 5040
+    },
+    "native_policy_v2_replay": 1296,
+    "native_decimal_intervals": 100467,
+    "native_analysis_and_contract_exports_reproduced": true,
+    "native_fnd01_envelopes": 15,
+    "native_fnd01_linked_bundle": "PASS",
+    "native_fnd01_tamper_refusals": 3,
+    "historical_native_gitless_revision": "8f78e38952afe0475011b29a52e9e7e212bd3508",
+    "historical_receipt_path": "docs/results/2026/11-05/source-export.json",
+    "baseline_code_unchanged_since_native_gitless_revision": true,
+    "storage_guard_free_GiB_rounded": 3.3,
+    "storage_guard_reserve_GiB": 30,
+    "fresh_installation": false,
+    "git_diff_check": "PASS"
+  },
+  "files_sha256": {
+    "successors/crack-front-monotone-lateral-v1/freeze.json": "d917b30c9fad51c5e5602319357f622befff3400f0a1b7d41101c2d799fa6f26",
+    "successors/crack-front-monotone-lateral-v1/results/first-attempt.json": "aafac8a21b9eb1438f0453c67f7ff554f5f4d855f25031894033088685da40d1",
+    "successors/crack-front-monotone-lateral-v1/results/study.json": "49b793a8349fe298364dd768dae21c97620f3bc8fa05758def9a0d95e4a316fa",
+    "successors/crack-front-monotone-lateral-v1/results/audit.json": "eefafd967e819692c1c4dd0c8614d96b127726a0f2cf00dc7946b62df9476a07",
+    "successors/crack-front-monotone-lateral-v1/results/export-manifest.json": "8caf06e3f09e4fc45ccd56da2148a974abcc073af6136cef3522adba8443743f",
+    "docs/results/2026/11-27/crack-front-monotone-lateral-findings.md": "911eabcab73dc0fd7447419bdf32fd0b9df31e5b97422ca39a90b2e0e4deac6a"
+  },
+  "evidence_boundary": "The exact minima characterize alternative image registration paths on the same eight wind-energy GFRP images. Actual interimage camera motion, crack kinetics and transfer to another specimen remain open."
+}

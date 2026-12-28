@@ -1,0 +1,11 @@
+{
+  "before_first_continuous_certificate": true,
+  "files_sha256": {
+    "README.md": "fc74e95697dbf1c7fbdab1c7fefead3da43c0bcb51ccd0a3ef8556d9c01f8b4c",
+    "cover.py": "a3898f1f01f57cde876870e6406486d520dc98e542bb23245151ca64709d8e76",
+    "protocol.json": "4d18748fd6f40b79bf91b50df2a04f05d6135813277a1d251765f2579cce048c",
+    "run.py": "0e64159b8fea93a707af441a289a4f696dbd8b1f730f807c0f22081760412639",
+    "tests/test_cover.py": "0e239e7d9cde594309735b5300230e8f7bdec14cbe5d9ed6e1596edc96a2de61"
+  },
+  "version": "ae05/delamination-donor-box/1.0.0"
+}

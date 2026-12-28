@@ -1,0 +1,193 @@
+{
+  "schema": "ae05-reported-fatigue-native-baseline/1.0.0",
+  "recorded_at": "2026-11-17T02:16:47.165Z",
+  "scope": "Read-only preservation and required original AE-05 native checks before the reported-coupon descriptive successor. No new fatigue fit, matrix, material-life calibration or source export.",
+  "status": "PASS",
+  "runtime": {
+    "command_alias": "EXISTING_PYTHON",
+    "python": "3.12.14",
+    "implementation": "CPython",
+    "compiler": "Clang 21.0.0 (clang-2100.1.1.101)",
+    "jsonschema": "4.24.0",
+    "referencing": "0.30.2",
+    "environment": "Existing compatible runtime reused read-only; no installation or environment changes.",
+    "bytecode_disabled": true,
+    "pythonpath": "src"
+  },
+  "workspace_inventory": {
+    "path": "docs/results/2026/11-17/workspace-inventory-reported-fatigue-start.json",
+    "sha256": "dfa5eb7ff94dc88daa8a4c19153516955a49222c475da44eb52ccbd7d384be4b",
+    "bytes": 54255,
+    "command": "PYTHONDONTWRITEBYTECODE=1 EXISTING_PYTHON -B scripts/workspace.py inventory --root . --registry research-workspace.json",
+    "exit_code": 0,
+    "stderr": "",
+    "repositories": 24,
+    "consistent": true,
+    "comparison_inventory": "docs/results/2026/11-17/workspace-inventory-gas-thermodynamics-end.json",
+    "head_tree_branch_changes": []
+  },
+  "AE05_git": {
+    "head": "0d177538b7027904483652828a24673a4a2aed21",
+    "tree": "448fc0663c944f5fab2a13b24bb00580cde0641a",
+    "branch": "main",
+    "dirty_at_start": true,
+    "unrelated_dirty_work_preserved": true
+  },
+  "preservation": {
+    "canonical_reference": {
+      "path": "docs/results/2026/11-17/gas-pressure-thermodynamics-verification-v1.0.1.json",
+      "sha256": "b95046e13394c46c80d8ab59e319f5c354039da6cb7e811cb0087e079f388f8c",
+      "checked": 100,
+      "drift": []
+    },
+    "original_freezes": [
+      {
+        "path": "experiments/pilot-freeze.json",
+        "sha256": "b654be9464281009b54d4a69839b570cacb266d60e95d80a3b5b9dfeab5e7aba",
+        "bindings": 12,
+        "drift": []
+      },
+      {
+        "path": "experiments/main-freeze.json",
+        "sha256": "72fee610e4fa99b4e5e042a4194eb30c92d6a59acf1c0f1b40a299f5d126c79e",
+        "bindings": 12,
+        "drift": []
+      },
+      {
+        "path": "experiments/policy-v2-freeze.json",
+        "sha256": "9274cdab526c94dc0e9fdd4edadaecbcf275b9822d97bf5ae9af40d0808b280d",
+        "bindings": 6,
+        "drift": []
+      }
+    ],
+    "original_unique_frozen_files": 20,
+    "checked_native_source_and_evidence_sha256": {
+      "scripts/study.py": "b33d16a7915332140dad0d5e87d0bf4e6e017cdc49643830a417d900468dad55",
+      "scripts/policy_v2.py": "3dc6664fa78006735ae17ee090879d961793d906bb68c6d96cc7b14d34766402",
+      "scripts/analyze.py": "594f46c68fffc917997a0e1ab560e1d97338e0530c4b54e8a3a0817844ccc640",
+      "scripts/analyze_v2.py": "d9ce5608d41a527d9c00dc16d6d25a850d57727c139b8aa52374a76255969a32",
+      "scripts/verify.py": "665a47c1dbe608f78c9e58c099475558ccf6492d69310546383b385b0e36cd5f",
+      "scripts/check_contracts.py": "7b6c16b556869e8d2a563b1c266c09f4819eef4b15b78d3b74daf0b020bd2acd",
+      "data/pilot/histories.json.gz": "dbc444cc62cda3c1b2e820607df948e0ef1192b7921d33f5ca859d55ac2bb4a0",
+      "data/main/histories.json.gz": "68f7fbf15e54315ccb0f54bbc857102402dabc76ac6d2c913010961baf1e6d36",
+      "results/pilot/study.json.gz": "4a926d37f4fcd6d3c71cbf58d3d16f76db55ed2b9314c0bf8fd1a633fa020ed4",
+      "results/main/study.json.gz": "cd8c4c193469acfc3e4ea2c41a82205bcde9d46a2e968c3b4cb960ec7cde4305",
+      "results/main/policy-v2.json.gz": "d603db49d9802abdc9a26627c34902ddec364c0ca7f36cb6e33370c435327ad7",
+      "reports/pilot/analysis.json": "5526f1f267bec3136e2e9a2bdf6545999ff65a984d0c7be0f4fbaeffbc8a4689",
+      "reports/main/analysis.json": "28b2382d6931caa58b0853708940d401501ab5b4a922bcf742fac8ce3ba8d9f2",
+      "reports/main/analysis-v2.json": "f4d5358b74df2d634648f6000b9b957e6df8799e182b72c74f58d8db88e308ba",
+      "docs/sources/zip-digests.json": "094be3455c771a2bfcfd090d8bea3c9a0b00c607bad430813ff5b9c9cf4fc40e"
+    },
+    "FND_validator_sha256": {
+      "src/research_contracts/validator.py": "d4ea2e97d3104d800ae55299f56425086a97dd0418731ed63eeb6645edb7c8be",
+      "src/research_contracts/__init__.py": "bc1a9cf71ab0503b2932fd316280877e982161b54762091266c8cb7a3951a89a"
+    }
+  },
+  "commands": [
+    {
+      "name": "unit",
+      "command": "PYTHONDONTWRITEBYTECODE=1 PYTHONPATH=src EXISTING_PYTHON -B -m unittest discover -s tests/unit",
+      "exit_code": 0,
+      "log_stdout_stderr_combined": ".................\n----------------------------------------------------------------------\nRan 17 tests in 0.571s\n\nOK\n",
+      "log_truncated": false,
+      "status": "PASS"
+    },
+    {
+      "name": "pilot_replay",
+      "command": "PYTHONDONTWRITEBYTECODE=1 PYTHONPATH=src EXISTING_PYTHON -B scripts/study.py replay pilot",
+      "exit_code": 0,
+      "log_stdout_stderr_combined": "replay pilot 840 216\n",
+      "log_truncated": false,
+      "status": "PASS"
+    },
+    {
+      "name": "main_replay",
+      "command": "PYTHONDONTWRITEBYTECODE=1 PYTHONPATH=src EXISTING_PYTHON -B scripts/study.py replay main",
+      "exit_code": 0,
+      "log_stdout_stderr_combined": "replay main 5040 1296\n",
+      "log_truncated": false,
+      "status": "PASS"
+    },
+    {
+      "name": "policy_v2",
+      "command": "PYTHONDONTWRITEBYTECODE=1 PYTHONPATH=src EXISTING_PYTHON -B scripts/policy_v2.py --check",
+      "exit_code": 0,
+      "log_stdout_stderr_combined": "policy-v2 1296 reproduced\n",
+      "log_truncated": false,
+      "status": "PASS"
+    },
+    {
+      "name": "pilot_analysis",
+      "command": "PYTHONDONTWRITEBYTECODE=1 PYTHONPATH=src EXISTING_PYTHON -B scripts/analyze.py pilot --check",
+      "exit_code": 0,
+      "log_stdout_stderr_combined": "analysis pilot reproduced\n",
+      "log_truncated": false,
+      "status": "PASS"
+    },
+    {
+      "name": "main_analysis",
+      "command": "PYTHONDONTWRITEBYTECODE=1 PYTHONPATH=src EXISTING_PYTHON -B scripts/analyze.py main --check",
+      "exit_code": 0,
+      "log_stdout_stderr_combined": "analysis main reproduced\n",
+      "log_truncated": false,
+      "status": "PASS"
+    },
+    {
+      "name": "policy_v2_analysis",
+      "command": "PYTHONDONTWRITEBYTECODE=1 PYTHONPATH=src EXISTING_PYTHON -B scripts/analyze_v2.py --check",
+      "exit_code": 0,
+      "log_stdout_stderr_combined": "analysis-v2 reproduced\n",
+      "log_truncated": false,
+      "status": "PASS"
+    },
+    {
+      "name": "independent_verifier",
+      "command": "PYTHONDONTWRITEBYTECODE=1 PYTHONPATH=src EXISTING_PYTHON -B scripts/verify.py",
+      "exit_code": 0,
+      "log_stdout_stderr_combined": "{\n  \"pilot\": {\n    \"units\": 36,\n    \"forecast_slots\": 840,\n    \"decimal_intervals\": 6393,\n    \"maximum_normalized_residual\": 4.291565952542002e-11,\n    \"status_counts\": {\n      \"predicted\": 240,\n      \"abstain\": 600\n    }\n  },\n  \"main\": {\n    \"units\": 96,\n    \"forecast_slots\": 5040,\n    \"decimal_intervals\": 16314,\n    \"maximum_normalized_residual\": 8.188474784456127e-11,\n    \"status_counts\": {\n      \"predicted\": 1440,\n      \"abstain\": 3600\n    }\n  },\n  \"policy_v2\": {\n    \"policy_slots\": 1296,\n    \"decimal_intervals\": 77760,\n    \"maximum_normalized_residual\": 5.855304233155527e-14,\n    \"maximum_absolute_residual_J\": 8.860665199196124e-10,\n    \"normalizer\": \"maximum gross heat flow per interval, minimum 1 J\",\n    \"cutoff_state_continuity\": \"PASS\"\n  },\n  \"pilot_main_disjoint\": true,\n  \"source_snapshots\": \"digest PASS\",\n  \"provider_calls\": 0,\n  \"spend_EUR\": 0,\n  \"physical_validation\": false\n}\n",
+      "log_truncated": false,
+      "status": "PASS"
+    },
+    {
+      "name": "FND01",
+      "command": "PYTHONDONTWRITEBYTECODE=1 PYTHONPATH=src EXISTING_PYTHON -B scripts/check_contracts.py --contracts-repo ../research-contracts",
+      "exit_code": 0,
+      "log_stdout_stderr_combined": "{\n  \"envelopes\": 15,\n  \"linked_bundle\": \"PASS\",\n  \"tamper_rejections\": 3,\n  \"fresh_installation\": false\n}\n",
+      "log_truncated": false,
+      "status": "PASS"
+    }
+  ],
+  "verification": {
+    "requested_native_commands": 9,
+    "unit_tests": 17,
+    "pilot_forecast_slots": 840,
+    "pilot_policy_slots": 216,
+    "main_forecast_slots": 5040,
+    "main_policy_slots": 1296,
+    "corrected_policy_slots": 1296,
+    "decimal_intervals": 100467,
+    "FND01_envelopes": 15,
+    "FND01_linked_bundle": "PASS",
+    "FND01_tamper_rejections": 3,
+    "git_diff_check": {
+      "exit_code": 0,
+      "log_stdout_stderr_combined": ""
+    }
+  },
+  "retained_failures": [],
+  "inspection_notes": [
+    "An initial read looked for scripts/replay.py and reported no such file; README/current help identified scripts/study.py replay. This inspection miss is retained here; none of the nine requested native commands failed."
+  ],
+  "limits": [
+    "Original synthetic proxy forecasts/policies and their existing numerical/contract invariants only. No physical fatigue law, specimen fracture verification, material allowable, motor/blade life, independent empirical calibration or operational approval.",
+    "No new reported-coupon fit or first successor main matrix was run. Existing failed and superseded original findings remain unchanged.",
+    "No source-export closure/copy, fresh installation, dependency change, build or large artifact was attempted. Parent reports Storage Guard failed at about6.4GiB free against30GiB reserve; not rerun by this bounded read-only task.",
+    "This receipt contains complete bounded native command logs as delivered by the exec tool with stdout/stderr combined. Source-code/environment exports and network-denied fresh-install proof were not attempted.",
+    "Twenty-four heads/HEAD trees/branches were compared to the prior inventory at this start boundary; concurrent other-owner uncommitted additions are not reverted or treated as scientific proof."
+  ],
+  "created_files": [
+    "docs/results/2026/11-17/workspace-inventory-reported-fatigue-start.json",
+    "propulsion-durability/docs/results/2026/11-17/reported-fatigue-native-baseline.json"
+  ],
+  "no_commits_branches_publication": true
+}

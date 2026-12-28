@@ -1,0 +1,20 @@
+{
+  "version": "ae05/crack-front-area-registration/1.0.0",
+  "question": "How much does a shared or slowly drifting image registration tighten projected area change between two crack-front readings?",
+  "dataset_doi": "10.17632/vbs8kbv9wt.2",
+  "area_receipt_sha256": "d1075da4e605aad9cb0886ed190bf3c7c67e8f689e3cfab01dc034f412609c99",
+  "peak_registration_receipt_sha256": "c33586bceb5a5fbefbed467e985f0a4b0e375f3c00515f3d6c427fbb1bd29e3c",
+  "registration": "Archive and earlier single-front area and paired peak results are exposed. Freeze the assessed pairs, affine error laws, extrema search and audit before new paired area scores.",
+  "span_mm": "145",
+  "pointwise_error_mm": "1/4",
+  "shift_mm": "1/10",
+  "edge_to_edge_tilt_mm": "1/5",
+  "local_error_mm": "1/20",
+  "bounded_drift": {"shift_change_mm": "1/20", "tilt_change_mm": "1/10"},
+  "cohort": "Use the fixed three area-optimized sites, donor direction slopes and discrepancy diameters from each frozen area fold. Score every adjacent same-specimen pair and a separate first-to-last pair in each fold. No new fit. Keep the six low-moment adjacent roles even if outside the fitted tube.",
+  "arms": ["pointwise", "affine_free", "shared_shift", "bounded_drift", "shared_shift_and_tilt"],
+  "compare": "Independent pointwise reading errors from the parent. In the affine arms the reading adds b+a*(x/W−1/2) and a local residual. Free b and a may differ across frames. Shared shift sets b equal; shared shift and tilt sets both equal. Bounded drift permits their signed differences in the registered closed intervals. All retain the same marginals.",
+  "exact_area": "For fixed tilt de-trend the directional tube and integrate its exact cone envelopes. The sum for either extreme of paired change is concave, piecewise quadratic in tilt. Search independent optima when feasible and both difference faces when the tilt change is constrained. Retain the maximizing tilts. Validate each through spatial cone intersection and all one-sided feasible directional derivatives.",
+  "primary": "At 50 N m, require narrower nominal intervals for both bounded drift and fully shared registration than free affine registration across all seven adjacent pairs, with all seven archived change values included. Count positive lower bounds, conditional tube members, contradictions and misses. Report first-to-last separately.",
+  "limits": "Projected optical area over the 145 mm span. Registration parameters and local bounds are authored sensitivity values. No measured calibration drift, 3D crack area, component qualification, propagation between frames or fatigue-life claim."
+}

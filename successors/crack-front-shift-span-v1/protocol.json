@@ -1,0 +1,13 @@
+{
+  "study": "ae05/crack-front-shift-span/1.0.0",
+  "parent_receipt_sha256": "6e1718f00d7095144b054967359b7c843d4d36725ffe06662d0e6983bbe835e6",
+  "absolute_transverse_radius_mm": "5",
+  "residual_transverse_radius_mm": ["0", "5/4", "5/2", "5"],
+  "axial_bow_drift_mm_per_100000_cycles": ["0", "2", "independent"],
+  "target_rate_enclosure_mm2_per_100000_cycles": "1/4",
+  "maximum_bisections_per_case": 512,
+  "primary": "For each of the three archived GFRP specimens, bound the minimum ordered outer-to-center growth rate over one common unknown transverse center and the registered per-image residual radii. Keep the archived contrast, the actual image dates, and the parent's 4 mm absolute axial bow cap.",
+  "method": "Partition the transverse center range. For a cell, allow each image's projected shift to vary independently over the union of its shift intervals for centers in that cell. Exact per-pivot positive cycles give a lower rate bound. At any fixed center the image residuals are independent and give a feasible upper bound with a signed bow path. Retain a cover and witnesses until the desired rate width or the split cap.",
+  "controls": "The 5 mm residual radius must reproduce the independent shift parent. Center zero is retained as an initial feasible control. No result may be weaker than the independent-shift parent lower bounds after combining the certified cover. Compare the same 40 and 50 N m laboratory histories without new measurements.",
+  "scope": "Retrospective sensitivity to a common transverse offset plus independent bounded residuals, with separately modeled axial bow drift. The lateral shift span constrains the full image sequence, and has no time-rate meaning. These projected contrasts do not identify measured camera motion or physical crack kinetics."
+}

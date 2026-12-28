@@ -1,0 +1,9 @@
+{
+  "status": "INTERRUPTED",
+  "exit_code": 130,
+  "freeze_sha256": "88379abab027746f51ed268de58a9278c66e953da12aa36c8110af5088394ccf",
+  "first_attempt_sha256": "a9b957c685e1aab2ad5288a2259222572548fe00946aee1cfef9ab17538893ea",
+  "last_observed_operation": "Exact target candidate enumeration was still adding Fractions in the joint solver when the process received KeyboardInterrupt.",
+  "study_result_written": false,
+  "reason": "Stopped after the exact integer recurrence had finished the full registered evaluation in two Python runtimes and in a network-denied export. The fraction path was retained for rechecking all six extremal witnesses. No registered model, donor corner, horizon candidate or target bound was changed."
+}

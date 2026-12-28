@@ -1,0 +1,13 @@
+{
+  "status": "ERROR",
+  "runtime": "Python 3.12.14",
+  "first_freeze_sha256": "82ea1f8cb11f598bcb1a3d8dc31ed2e122244db131bb585afd31cdf2be6a3e29",
+  "exit_code": 1,
+  "trace": [
+    "run_processed.py:109: result = evaluate(*bound, args.freeze_sha256)",
+    "run_processed.py:82: need(scale == overlays[str(b)][\"row_scale_mm\"] and scale > 0, \"shared positive transverse plotting scale\")",
+    "ValueError: shared positive transverse plotting scale"
+  ],
+  "observed_transverse_support_mm": ["148.665921117085", "148.659778682041"],
+  "deviation": "The publisher's per-frame grids are uniform to rounding and differ in span. The successor uses the observed scale of each frame and an explicit common-zero assumption. RGB decoding, red-line comparison, search windows, lattice samples and correlation thresholds retain their first-version settings."
+}

@@ -1,0 +1,10 @@
+{
+  "study": "ae05/opole-optimal-area/1.0.0",
+  "intervals_receipt_sha256": "a18c9add2d779f43d371e038e0d3d771db1a4237751017ada2865053de9356e6",
+  "tail_limits": ["0", "1/200", "1/40"],
+  "question": "How much of the all-optima life envelope comes from zero-area or low-area regions of the optimal axial and shear coefficient set?",
+  "measure": "Uniform area in the original two coefficient coordinates on the exact optimal set in [0,1]^2. If a fold's optimal set has zero area, withhold area-based envelopes for the entire fold. Preserve the prior all-optima envelope as a separate comparator.",
+  "interval": "Use the largest lower anchor with at most the specified mass of strictly smaller lower anchors and the smallest upper anchor with at most that mass of strictly larger upper anchors. Absent anchors are infinite endpoints. Each returned envelope contains the complete single-fit intervals of at least one minus twice the tail limit of the optimum area.",
+  "controls": "Check the complete legacy interval family, use a literal source parser and independent rectangle painting to recover pair masses, and verify exact strict-tail and next-anchor bounds. Use the same programme holdouts and unit identities, score point containment on failures and only upper-endpoint incompatibility on right-censored runouts.",
+  "scope": "A sensitivity to an explicit coefficient measure and parameterization. It provides no distribution for actual failure life, estimation confidence or population coverage."
+}

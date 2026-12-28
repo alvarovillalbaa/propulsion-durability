@@ -1,0 +1,14 @@
+{
+  "version": "ae05/crack-front-discrepancy/1.0.0",
+  "question": "Do three fixed axial readings constrain leading GFRP extension more tightly when the archived front may depart by bounded distance from a smooth trend?",
+  "registration": "The archive, raw-slope interval widths and earlier fit failures are known. Freeze this model, donor optimization and target tests before constructing their results.",
+  "dataset_doi": "10.17632/vbs8kbv9wt.2",
+  "parent_receipt_sha256": "5248b39abad6ef312c138d7ad2274418edb9fd63a2aa2c0a27a8fbf7a4f388a7",
+  "model": "On the common 0 to 145 mm span, an eligible raw piecewise-affine front lies in the uniform tube of radius r around some slope-L Lipschitz function. For each L, fit the smallest common radius required by all processed donor traces. The fit uses all overlaps and signs of position differences. The class admits bounded local discrepancy and does not require the raw derivative to be bounded by L.",
+  "layout": "Use the three inherited equal-third centers. Compare the raw-slope model at its fixed donor maximum to the tube model. At the archived checkpoints, use realized probes from the target front only after fitting. Retain the same donor windows and target roles from the parent.",
+  "fit": "Minimize the exact worst-case no-reading-error width 2r+L*(145/6) over the continuous range from zero to the raw donor slope cap. The measured axial error adds the same 2e to every width. Use supporting-line intersections and opposing subgradients. Use at most 64 evaluations inside the bracket; preserve any attained upper bound and supporting-line lower bound if exact closure does not occur.",
+  "axial_error_radii_mm": ["0", "1/4"],
+  "primary": "At e=0.25 mm for the 40 to 50 N m transfer, report fitted slope, tube radius, sharp worst-case width versus the raw slope, attained target interval widths and peak inclusion for every allowed reading perturbation. Report whole-front membership separately using the smallest target radius required at the fixed fitted slope. Record violations and the worst undercoverage.",
+  "secondary": "Keep the two reciprocal low-moment transfer checks and both axial error radii. Verify finite perturbation corners by a separate envelope intersection method. Retain every contradictory sparse set and the maximum extra discrepancy required by the withheld fronts at the fixed slope as a retrospective diagnostic.",
+  "limits": "Reused processed optical measurements from three wind-energy demonstrators. No physical characterization of sensor error, response between measurement checkpoints, service limits, application to propulsion hardware or probability guarantee."
+}

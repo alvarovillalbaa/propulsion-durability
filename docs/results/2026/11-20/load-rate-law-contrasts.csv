@@ -1,0 +1,10 @@
+extra_adjustment_mm,relaxed_case,restricted_case,strict_increase,extra_mm_display_lower,extra_mm_display_upper
+1607093/2584000,ExpDataT11B05DEM01.txt:block_free,ExpDataT11B05DEM01.txt:gamma_shared,True,0.621940,0.621941
+0,ExpDataT11B05DEM01.txt:gamma_shared,ExpDataT11B05DEM01.txt:gamma_ordered,False,0.000000,0.000000
+64804581/711760000,ExpDataT12B02DEM02.txt:block_free,ExpDataT12B02DEM02.txt:gamma_shared,True,0.091048,0.091049
+0,ExpDataT12B02DEM02.txt:gamma_shared,ExpDataT12B02DEM02.txt:gamma_ordered,False,0.000000,0.000000
+1607093/2584000,pooled:block_free,pooled:record_gamma_shared,True,0.621940,0.621941
+0,pooled:record_gamma_shared,pooled:record_gamma_ordered,False,0.000000,0.000000
+0,pooled:record_gamma_shared,pooled:gamma_shared,False,0.000000,0.000000
+0,pooled:record_gamma_ordered,pooled:gamma_ordered,False,0.000000,0.000000
+0,pooled:gamma_shared,pooled:gamma_ordered,False,0.000000,0.000000

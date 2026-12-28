@@ -1,0 +1,21 @@
+{
+  "before_first_complete_matrix": true,
+  "files_sha256": {
+    "README.md": "d531833933e15aa36ac68a26511fd28a3bbb73b89b8bb49486d83271a4a5475e",
+    "protocol.json": "f38ffd3002fd89c3dfa4312370e89b5883ba069c9b5ffc10b42a0f7fc6adefa5",
+    "run.py": "321bbac636ee000ae01e097a72aaa7a3494183ba74266ca35587972880deedef",
+    "scale_audit.py": "89f7e23ab1c8749b861dae5ecef95de848834554c39b5b995417b195668f60d1",
+    "scale_fit.py": "e506c4bd6818a6b91f80d6e3929afc711714f168b50e0fbbab4a830202fd498f",
+    "scale_source.py": "4efc4cc603ee2948dc3b085a23ffd69dee16c1682594641cc256a907b511557c",
+    "tests/test_scale.py": "35a251721053deb114e74aac1a247b0f74c51af9cfb2c3c12fc553d7983de741"
+  },
+  "recorded_at": "2026-11-25T02:04:02.024116+00:00",
+  "source_and_parent_exposed": true,
+  "source_files_sha256": {
+    "successors/load-transfer-v1/freeze.json": "d7680e3ce25b9de4681fec9345f5f08a5b227a0a4b8fddc07adc2473d8ca26af",
+    "successors/load-transfer-v1/protocol.json": "ae2663bc3cad2c1e1a8fe25262910e80142754b7d6d1ca20d9b09e5711835bff",
+    "successors/load-transfer-v1/results/audit.json": "406c3eca481b5ee2d6b288b3cd10d30c54a8e5701346df556118dbdc2fb4840a",
+    "successors/load-transfer-v1/results/study.json": "7c48bfb545aa10e9d8729fdbb8c9e83e939fa04b9a2b4b26153d4628d8f298fb"
+  },
+  "version": "ae05/load-scale/1.0.0"
+}

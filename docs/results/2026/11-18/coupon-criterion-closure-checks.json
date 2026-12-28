@@ -1,0 +1,42 @@
+{
+  "AST_files": 3,
+  "adapter_failures_retained": "coupon-criterion-development-events.json",
+  "current_goal_turn_classification": "PROGRESS",
+  "curve_evaluations": 114,
+  "explicit_prior_binding_navigation_edits": [
+    "README.md"
+  ],
+  "frozen_input_hashes_verified": 22,
+  "git_diff_checks": 24,
+  "goal_status": "active",
+  "head_tree_branch_comparisons": 24,
+  "local_link_targets_before_final_receipt": 132,
+  "new_owner_files_before_final_receipts": 19,
+  "new_scientific_failures": 0,
+  "owner_prior_files": 128,
+  "owner_prior_non_navigation_bytes_and_mtime_unchanged": 127,
+  "prior_raw_binding_count": 2420,
+  "prior_raw_bindings_unchanged": 2419,
+  "recorded_at": "2026-11-18T10:14:38.314693+00:00",
+  "root_tests": {
+    "argv": [
+      "python3",
+      "-B",
+      "-m",
+      "unittest",
+      "discover",
+      "-s",
+      "tests/unit",
+      "-p",
+      "test_workspace.py"
+    ],
+    "returncode": 0,
+    "stderr": "..................\n----------------------------------------------------------------------\nRan 18 tests in 1.019s\n\nOK\n",
+    "stdout": ""
+  },
+  "schema_version": "coupon-criterion-closure-checks/1.0.0",
+  "source_pdf_sha256": "9a74878a508f5431e855b6b024417ab4d04b2a43fc0135ca0384302bfd715545",
+  "status": "PASS",
+  "strict_JSON_files_before_final_receipts": 12,
+  "unique_omission_cases": 19
+}

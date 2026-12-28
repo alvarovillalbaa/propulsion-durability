@@ -1,0 +1,27 @@
+{
+  "scope": "Prefreeze development and source intake; no published-row fit had run at these events",
+  "events": [
+    {
+      "stage": "independent checker authored self-test, first attempt",
+      "command": "PYTHONDONTWRITEBYTECODE=1 python3.12 successors/reported-coupon-fatigue-v1/independent_check.py --self-test",
+      "exit_code": 1,
+      "error": "AssertionError: independent response-direction oracle differs",
+      "cause": "Strict equality compared a theoretical Decimal slope identity against rounded Gaussian elimination arithmetic",
+      "correction_before_freeze": "Use the authored oracle's explicit 1e-70 arithmetic tolerance; independent numerical method unchanged",
+      "old_development_source_revision": "Not captured; error record retained, not a claim of exact replay of the failed source version"
+    },
+    {
+      "stage": "prefreeze source terminology review",
+      "finding": "Table 1 supports 20 listed specimens; no prior plan document was recovered",
+      "correction_before_freeze": "Use listed_count and listed denominator, retaining 18 reported and 2 unknown outcomes"
+    },
+    {
+      "stage": "prefreeze regression-coordinate review",
+      "finding": "Reverse response must match registered normalized log-cycle x, rather than silently use raw ln(cycles)",
+      "correction_before_freeze": "Core reports normalized x response; independent raw-ln(cycles) solution uses an explicit analytic -ln(100000) intercept/prediction shift"
+    }
+  ],
+  "source_transport_and_teardown_evidence": "../../../../successors/reported-coupon-fatigue-v1/source-audit.md",
+  "new_measurements": 0,
+  "physical_validation": false
+}

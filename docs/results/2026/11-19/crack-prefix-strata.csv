@@ -1,0 +1,9 @@
+arm,posthoc_source_mechanism,scheduled,scorable,elapsed_within_10_percent,elapsed_outside_10_percent,total_within_but_elapsed_outside
+constant_surface_rate,CORNER_NO_A_FLAG,66,63,0,63,24
+constant_surface_rate,CORNER_WITH_A_FLAG,27,25,0,25,1
+constant_surface_rate,SURFACE_FIRST,33,31,2,29,24
+constant_surface_rate,NOT_REPORTED,3,0,0,0,0
+constant_log_surface_rate,CORNER_NO_A_FLAG,66,63,44,19,18
+constant_log_surface_rate,CORNER_WITH_A_FLAG,27,25,12,13,6
+constant_log_surface_rate,SURFACE_FIRST,33,31,3,28,25
+constant_log_surface_rate,NOT_REPORTED,3,0,0,0,0

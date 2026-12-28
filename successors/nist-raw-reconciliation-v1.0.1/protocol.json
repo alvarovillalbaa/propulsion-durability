@@ -1,0 +1,18 @@
+{
+  "version": "ae05/nist-raw-reconciliation/1.0.1",
+  "parent_freeze_sha256": "56af2cfc444389105a76a56e6d5ed774d57b8334310dd2a0d87d25e32d23b8e6",
+  "parent_acquisition_sha256": "0b2bbf6d730b9c8e40d55b407c63cf63da22c1507460ba7bb08db5daee6b944a",
+  "question": "The same exposed101-entry source reconciliation,with an explicitly typed view of the otherwise successful official dataHTTPresponse lacking Content-Type",
+  "deviation": "Keep the original first admission/phase refusal and all bytes. Permit only the registered data response when curl0,finalHTTP200,listed official URL,body hash/byte cap and ASCII101-positive-integer NISTdata grammar pass,and Content-Type is absent. Do not assert the source supplied a MIMEtype or accept a conflicting declared type.",
+  "before_corrected_reconciliation_capture": true,
+  "source_values_previously_exposed": true,
+  "unchanged": ["source URLs and bytes", "101-entry count and complete multiset", "old table and statistical outcomes", "primary and independent reconciliation kernels", "physical evidence refusals"],
+  "additional_GETs": 0,
+  "source_body_copies": 0,
+  "maximum_new_evidence_bytes": 8388608,
+  "new_physical_tests": 0,
+  "new_source_observations": 0,
+  "physical_unit_identity_recovered": false,
+  "qualified_material_or_component_life": false,
+  "operating_authority": "none"
+}

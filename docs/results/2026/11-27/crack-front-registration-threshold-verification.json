@@ -1,0 +1,80 @@
+{
+  "study": "ae05/crack-front-registration-threshold/1.0.0",
+  "status": "PASS",
+  "freeze_sha256": "ac557ea7786d1b170d7c8e3680bbb19f632efbf853732528760f271631d77a0e",
+  "source": {
+    "dataset": "https://data.mendeley.com/datasets/vbs8kbv9wt/2",
+    "doi": "10.17632/vbs8kbv9wt.2",
+    "parent_shift_span_receipt_sha256": "1cf1331d40bec597236bad287b1c84c7fbb709680ba7dc94ecc3e3c4cc985e6b",
+    "primary_specimen": "DEM_02, nominal 50 N m",
+    "projected_fronts": 8,
+    "independent_coordinate_rows": 14592
+  },
+  "primary": {
+    "absolute_transverse_radius_mm": 5,
+    "absolute_equivalent_axial_bow_cap_mm": 4,
+    "lateral_residual_thresholds_mm_rounded_outward": {
+      "common_axial_bow": [0.9368, 0.9375],
+      "axial_drift_2": [0.8917, 0.8924],
+      "axial_drift_16": [0.5981, 0.5988],
+      "axial_drift_64": [0, 0],
+      "axial_drift_128": [0, 0],
+      "independent_axial_bow": [0, 0]
+    },
+    "axial_drift_threshold_with_shared_lateral_shift_equivalent_mm_per_100000_cycles_rounded_outward": [51.9303, 51.9310],
+    "nonzero_lower_endpoints_excluded": true,
+    "upper_endpoints_feasible": true,
+    "within_0_001_inverse_brackets": 7,
+    "exact_zero_lateral_thresholds": 3,
+    "full_support_positive_40_Nm_controls": 2
+  },
+  "checks": {
+    "capture_python": "3.12.14",
+    "focused_tests_per_python": 4,
+    "focused_runtimes": ["3.11.16", "3.12.14"],
+    "independent_exclusion_covers": 4,
+    "independent_cover_cells": 162,
+    "strict_positive_cycles": 1296,
+    "feasible_upper_histories": 7,
+    "isolated_read_only_stage": {
+      "files": 115,
+      "logical_bytes": 3053105,
+      "duplicated_accepted_payload_bytes": 0,
+      "method": "Same-volume temporary hard links under a write-denying Python audit hook",
+      "byte_identical_replay_python": "3.11.16",
+      "independent_audit_python": "3.12.14",
+      "denial_probes": 5,
+      "tamper_refusals": 4,
+      "storage_guard_free_GiB_rounded": 4.1,
+      "reserve_GiB": 30
+    },
+    "native_unit_tests": 17,
+    "native_pilot_forecasts_replayed": 840,
+    "native_main_forecasts_replayed": 5040,
+    "native_policy_v2_replay_slots": 1296,
+    "native_analysis_and_contract_reproduction": "PASS",
+    "native_decimal_intervals": 100467,
+    "native_fnd01_envelopes": 15,
+    "native_fnd01_linked_bundle": "PASS",
+    "native_fnd01_tamper_refusals": 3,
+    "native_gitless_head_stage": {
+      "head": "0d177538b7027904483652828a24673a4a2aed21",
+      "files_verified_against_git_blob": 84,
+      "temporary_hardlinks": 83,
+      "head_readme_bytes_materialized": 2637,
+      "successful_commands": 11,
+      "socket_creation_refused": true,
+      "python": "3.12.14"
+    },
+    "git_diff_check": "PASS"
+  },
+  "files_sha256": {
+    "successors/crack-front-registration-threshold-v1/freeze.json": "ac557ea7786d1b170d7c8e3680bbb19f632efbf853732528760f271631d77a0e",
+    "successors/crack-front-registration-threshold-v1/results/first-attempt.json": "d760e8ed8f11612bafd8089ef647c7e120bb34c35517256edc00da380fd482c2",
+    "successors/crack-front-registration-threshold-v1/results/study.json": "d6c3393d4609809c5f7de864a6e7df00dc53d25407604f33f87a4b0d5896cdc6",
+    "successors/crack-front-registration-threshold-v1/results/audit.json": "3354f1201293ce8b52e3721351f2a70101ff02b01baf02ae9a4d19d731b2ba3d",
+    "successors/crack-front-registration-threshold-v1/results/export-manifest.json": "d09c285bdd8f9134acb46f1942339aca3c74ad032a3fdea378c909613024fc10",
+    "docs/results/2026/11-27/crack-front-registration-threshold-findings.md": "ad6489c4880221fb3e8d12c2914ff42eafe6514e246a878ec361621e56351238"
+  },
+  "scope": "Model-conditional inverse thresholds in the archived GFRP geometry. Actual registration error, between-image crack kinetics, transfer to other laminates and any operational application remain unverified."
+}

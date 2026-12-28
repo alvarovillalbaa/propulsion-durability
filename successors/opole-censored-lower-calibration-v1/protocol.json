@@ -1,0 +1,9 @@
+{
+  "study": "ae05/opole-censored-lower-calibration/1.0.0",
+  "directional_receipt_sha256": "e1be085d0c9ceab70267723da8002a6eb06af0cd0fd7d082766b7d0349dd2f44",
+  "question": "How much do observed Opole runouts constrain the expansion used to calibrate the lower life endpoint, and which held-out lower-bound conclusions depend on their unobserved lives?",
+  "roles": "Keep all 23 programme holdouts, both calibration programmes per holdout, training fits and lower anchors from the audited symmetric parent. Reconstruct the endpoint-inclusive failure-only lower baseline from the audited directional result.",
+  "completion_model": "Keep observed lives fixed as exact; each calibrated right-censored life may independently range over the closed interval from its observed stop through arbitrarily large finite lives. Maintain both calibration programmes' support gate; a supported runout supplies a survival inequality.",
+  "comparison": "Find the exact range of the minimum squared expansion over latent-life completions. Record each calibration programme's active rows at both extremes. Project that range onto the held-out lower endpoint. Tabulate conclusions valid for all completions, conclusions that vary, and missing support, separately for failures and runouts. Compare paired outcomes with the failure-only lower endpoint and count added support.",
+  "limits": "Retrospective deterministic censoring sensitivity on one campaign at 20 percent stiffness loss under fixed training fits and anchors. No distributional model, interval coverage probability, cross-lot predictions or physical operating threshold."
+}

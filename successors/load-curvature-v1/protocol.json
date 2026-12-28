@@ -1,0 +1,28 @@
+{
+  "version": "ae05/load-curvature/1.0.0",
+  "margins": ["0", "1/100", "1/10", "1/4", "1/2"],
+  "shapes": ["convex", "concave", "affine"],
+  "source_rows": 16777,
+  "source_numeric_slots": 100662,
+  "observed_blocks": 46,
+  "planned_slots": 52,
+  "basis_attempts": [["float", "1e-10", false], ["float", "1e-11", false], ["float", "1e-9", false], ["float", "1e-10", true], ["float", "1e-11", true], ["decimal", "1e-35", false], ["decimal", "1e-35", true]],
+  "max_pivots": 6000,
+  "max_constraints": 2100,
+  "max_variables": 65,
+  "paris": {
+    "doi": "10.1016/j.ijfatigue.2023.107595",
+    "equation": 11,
+    "coefficient_mm_per_cycle": "727/10000",
+    "exponent": "513/100",
+    "moment_ratio": "1/5",
+    "power_grid_bits": 64
+  },
+  "units": {"coordinate_allowance": "mm", "rate": "mm/(1000 cycle)", "nominal_load": "1", "reported_clock": "cycle", "switch_margin": "1"},
+  "limits": [
+    "Two exposed glass/epoxy records, eight nominal load levels and five fixed reported-clock switch margins.",
+    "Nonnegative ordered rates with a continuous coordinate and one switch per observed gap. Shape constraints cover the sampled load interval.",
+    "Published rounded constant-amplitude parameters are a fixed comparator. The original paper fits those parameters under constant G.",
+    "No measured time correction, nonlinear shape between unobserved loads, fatigue-law calibration, life validation or operating authority."
+  ]
+}

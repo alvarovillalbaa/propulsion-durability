@@ -1,0 +1,36 @@
+{
+  "artifact_id": "AE-05:stress-load-identifiability:independent:19ad08bfd759bdeac5e26dda627a06e6cf79062c5111f74abc7dfa49183e273e",
+  "artifact_type": "NominalCouponForceIndependentAudit",
+  "evidence_class": "derived",
+  "limitations": [
+    "Same18exposed rounded rows;nominal drawing dimensions and authored stress/area/reading-error alternatives,not new machine observations.",
+    "Exact mechanics and sharp finite-hypothesis separation thresholds do not identify source Table2 stress meaning or actual finished coupon metrology.",
+    "Grip-area normalization and1%area/half-token rounding are diagnostics,not claims of NASA processing or measured uncertainty.",
+    "Two missing outcomes,qualified fatigue curve,blade damage/life,physical validation and operating authority remain unresolved."
+  ],
+  "payload_path": "independent.json",
+  "payload_schema": "ae05/stress-load-identifiability/1.0.0",
+  "payload_sha256": "19ad08bfd759bdeac5e26dda627a06e6cf79062c5111f74abc7dfa49183e273e",
+  "producer_version": "ae05/stress-load-identifiability/1.0.0",
+  "project_id": "AE-05",
+  "provenance": {
+    "created_at": "2026-11-18T12:47:27.226388Z",
+    "parent_artifact_ids": [
+      "AE-05:79fe43abe8db9e66483707e712dbcbc643bed7dbbc77f0ce636cc8147926a462"
+    ],
+    "producer_revision": "0d177538b7027904483652828a24673a4a2aed21",
+    "source_refs": [
+      "freeze.json SHA256 19b3e39df9d152a328411e4ff75662e46287564d097e9299f964b6a23d9aee16",
+      "source-contract.json SHA256 10685e4c95eb4861acc7b2a5addbe5960b8f59aa2d035380d935deb3701f754b",
+      "Local NASA-TP-20260001601.pdf SHA256 9a74878a508f5431e855b6b024417ab4d04b2a43fc0135ca0384302bfd715545"
+    ]
+  },
+  "schema_version": "0.1.0",
+  "units": {
+    "alternate_force": "lbf",
+    "drawing_length": "in",
+    "force": "N",
+    "relative_reading_error": "1",
+    "reported_stress": "ksi"
+  }
+}

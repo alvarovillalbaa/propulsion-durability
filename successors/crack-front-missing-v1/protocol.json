@@ -1,0 +1,14 @@
+{
+  "version": "ae05/crack-front-missing/1.0.0",
+  "question": "How many fixed crack-front readings are required to retain the intact three-reading peak-width guarantee if one or two scheduled readings are unavailable?",
+  "dataset_doi": "10.17632/vbs8kbv9wt.2",
+  "directional_receipt_sha256": "98fce8ec23a96c59869bfe1a996cad4f98c61dfd09210b02d7c5fef29916816f",
+  "span_mm": "145",
+  "minimum_transverse_spacing_mm": "5",
+  "axial_error_mm": "1/4",
+  "design_grid": {"1": [3, 4, 5, 6, 7, 8], "2": [5, 6, 7, 8, 9, 10, 11, 12]},
+  "cohort": "Use the same three whole-specimen directional folds, donor-fitted slopes and tube diameters, and reserved fronts. Compare the reference intact three-probe width with every optimized count and the intact-optimal directional layout of the same count exposed to the same missing-reading patterns. No fitting on reserved fronts.",
+  "optimization": "Choose fixed continuous positions once per fold and missing-count design. Enforce ordering, in-span placement and at least 5 mm separation before erasures. Optimize worst-case peak interval width over all survivor sets. Translate a prescribed covering radius into difference constraints on the installed positions. Enumerate simple cycles for the exact lower bound and find a feasible layout at equality. Use the normalized shortest-path potentials as deterministic positions. Check a separate lower bound by chaining the required surviving edge and gap constraints. Score all exact-size omissions; reading loss is known and fewer losses can only improve the geometric maximum.",
+  "primary": "Find the least installed count for each missing count that meets the frozen intact three-reading width in the 40 to 50 N m fold. Counts below the grid leave fewer than three surviving readings, whose intact optimal widths are already larger than the target width. Require peak inclusion for every allowed axial error on each of the eight archived high-moment fronts and every omission of those two chosen layouts. Retain whole-front failures and score each low-moment fold separately.",
+  "limits": "Known missing readings without spurious values, exact transverse positions at least 5 mm apart, independent bounded axial reading errors, and reused continuous donor-fit tubes. Missing readings are enumerated design scenarios. No calibrated failure rate, hardware qualification, life prediction, or new specimen evidence."
+}

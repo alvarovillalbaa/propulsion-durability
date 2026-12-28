@@ -1,0 +1,9 @@
+{
+  "study": "ae05/gfrp-autonomous-front-bow/1.0.0",
+  "parent_receipt_sha256": "0daec50672fecad6692e116e024e227471d2950f96234a89f4ceef3fd8b91406",
+  "translation_benchmarks_mm": ["0", "1/40", "1/20"],
+  "edge_bow_bound_mm": "4",
+  "strict_chain_margin_mm": "1/1000000",
+  "maximum_refinement_steps": 96,
+  "correction": "one static DEM_04 axial correction h*u+q*u^2 in both phases, u=(y-75 mm)/(25 mm)"
+}

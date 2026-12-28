@@ -1,0 +1,88 @@
+{
+  "status": "PASS",
+  "article_doi": "10.1016/j.compositesb.2021.109296",
+  "source_pdf_sha256": "659a9c12c2da8cf179df0f5962b4a843c58c7bcf05d7ff9dbc1e28b0aa5bed68",
+  "freeze_sha256": "8c7181350ea374fdcad6b284d5819cdfa1227e87967f901715f3233b5b19191c",
+  "parent_owner_receipt_sha256": "56a2a1e68bc14b309bc5a688c59c3bd1db98d3252d99ad67411259c3ecfc7cc8",
+  "unique_plotted_traces": 14,
+  "reading_intervals": 96,
+  "minimax_checks": 30,
+  "audited_later_block_bounds_mm": {
+    "CM-100-b": "13553298040103975943593500781/205502979036318460429509587200",
+    "CM-200": "106407681276048011953433632388/2190278204414107486823827950825"
+  },
+  "native_exit_codes": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+  ],
+  "base_export": {
+    "source_revision": "0d177538b7027904483652828a24673a4a2aed21",
+    "commands_checked": 10,
+    "gitless": true
+  },
+  "files_sha256": {
+    "docs/references/sources/Jensen-2021-109296.pdf": "659a9c12c2da8cf179df0f5962b4a843c58c7bcf05d7ff9dbc1e28b0aa5bed68",
+    "docs/results/2026/11-25/repeated-upstep-findings.md": "b32f9adb8ba8814487bb76f5bff12b78c6302b4161c77e3b89c09f6f703c56a6",
+    "successors/repeated-upstep-v1/README.md": "c51436be92be0fa3dafbad2d12451fb3acb3d2efc04b52a928a658f78f17bc71",
+    "successors/repeated-upstep-v1/freeze.json": "8c7181350ea374fdcad6b284d5819cdfa1227e87967f901715f3233b5b19191c",
+    "successors/repeated-upstep-v1/independent.py": "a65a965ddb3682c7b940c3c6ac7cde5db1ffbe37e91f6ee4acb6b494b36cba41",
+    "successors/repeated-upstep-v1/protocol.json": "82b84508511195297eabc819cc19c067ce30a9671b8a8c55176714761d4bcfb2",
+    "successors/repeated-upstep-v1/results/audit.json": "c6b2bfe912f372d5e8d4a379fda25d4d90e0600e9f29c7e90aaa4ec6643ab6f1",
+    "successors/repeated-upstep-v1/results/first-attempt.json": "9a066c69c0bd1d1528fc0292ec4606ec6b87aa1576852999f2ef85604d4bcf1d",
+    "successors/repeated-upstep-v1/results/study.json": "e9472a11a1139a12bbec64f5a39a2265751ef8c57a05eae041bfcb9ad08389e4",
+    "successors/repeated-upstep-v1/results/traces.json": "666a66c8f94017bc9a20b417272937f14193042ee9aaf37f456b2b20fceda011",
+    "successors/repeated-upstep-v1/study.py": "ff64d441f0d123f31ffe3525d14eca19c9c8fbeb16264a661b9e5db034ae7272",
+    "successors/repeated-upstep-v1/tests/test_study.py": "987ea43b0a2cf448d9af4e946804c2902dec9fedcb40c5144d9c860be12d359c"
+  },
+  "renderer": "Poppler pdftocairo 26.04.0",
+  "replays": {
+    "Python 3.11": {
+      "status": "PASS",
+      "scientific_sha256": {
+        "traces": "666a66c8f94017bc9a20b417272937f14193042ee9aaf37f456b2b20fceda011",
+        "study": "e9472a11a1139a12bbec64f5a39a2265751ef8c57a05eae041bfcb9ad08389e4",
+        "audit": "c6b2bfe912f372d5e8d4a379fda25d4d90e0600e9f29c7e90aaa4ec6643ab6f1"
+      }
+    },
+    "Python 3.12": {
+      "status": "PASS",
+      "scientific_sha256": {
+        "traces": "666a66c8f94017bc9a20b417272937f14193042ee9aaf37f456b2b20fceda011",
+        "study": "e9472a11a1139a12bbec64f5a39a2265751ef8c57a05eae041bfcb9ad08389e4",
+        "audit": "c6b2bfe912f372d5e8d4a379fda25d4d90e0600e9f29c7e90aaa4ec6643ab6f1"
+      }
+    },
+    "portable arithmetic audit": {
+      "status": "PASS",
+      "scientific_sha256": {
+        "traces": "666a66c8f94017bc9a20b417272937f14193042ee9aaf37f456b2b20fceda011",
+        "study": "e9472a11a1139a12bbec64f5a39a2265751ef8c57a05eae041bfcb9ad08389e4",
+        "audit": "c6b2bfe912f372d5e8d4a379fda25d4d90e0600e9f29c7e90aaa4ec6643ab6f1"
+      },
+      "gitless": true,
+      "network_denial_checked": true,
+      "renderer_free": true,
+      "files": 12,
+      "total_bytes": 6577491
+    }
+  },
+  "checks": {
+    "successor_unit_tests_per_runtime": 4,
+    "workspace_unit_tests": 18,
+    "git_diff_check": "PASS",
+    "source_whitespace_and_local_links": "PASS",
+    "visual_panel_review": "PASS"
+  },
+  "evidence_scope": "External published figure coordinates and authored reading allowances; within-series worst-error bound for a common prediction. Figure 16a repeats the six CM-200 curves from Figure 12a."
+}

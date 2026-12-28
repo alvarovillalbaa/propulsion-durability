@@ -1,0 +1,20 @@
+{
+  "version": "ae05/switch-margin/1.0.0",
+  "question": "How much exact uniform positional allowance is needed when every observed switch stays away from each gap endpoint by a fixed fractional margin?",
+  "margins": ["1/100", "1/10", "1/4", "1/2"],
+  "expected_cases_per_margin": 4,
+  "discovery_epsilons": ["1e-10", "1e-11", "1e-9"],
+  "maximum_float_pivots": 6000,
+  "maximum_discovery_rows": 2000,
+  "maximum_variables": 64,
+  "source_rows": 16777,
+  "source_numeric_slots": 100662,
+  "observed_blocks": 46,
+  "planned_slots": 52,
+  "absent_slots": 6,
+  "registration": "Local freeze before the full new margin matrix. The source rows, closed optima and strict-gap certificates were exposed.",
+  "primary": "Reuse the closed source hulls solely for proposal discovery. Form trimmed inequalities by affine combinations of opposite bridge rows. Record each floating basis proposal before exact reconstruction. Every accepted role needs exact zero primal-dual gap and full source primal checks. Compose the separately pooled role from its two single-record roles.",
+  "audit": "Lexical source read, opposite-face certificate reconstruction, explicit exact trimmed switch checks and independently transformed dual rows. No new numerical search imported. Exact replay uses captured basis proposals.",
+  "limits": ["Two exposed glass/epoxy repetitions. Every prior observation and censoring role retains its source meaning.", "Continuous real switches within individual source gaps; no duration coupling or measured event times.", "Nonnegative ordered rates at nominal load and same sharing choices. No mechanism, material fatigue law, lifetime prediction, native admission or operation.", "Finite exact margin points and complete-domain lower and upper formulas. Intervening optima remain bounded."],
+  "units": {"coordinate": "mm", "rate": "mm/cycle", "source_time": "cycle", "margin_fraction": "1"}
+}

@@ -1,0 +1,8 @@
+{
+  "study": "ae05/gfrp-transverse-robustness/1.0.1",
+  "original_freeze_sha256": "995cf5f21cd96c416c73571a7d682edd4b588e940df6347be12df7d0e2153115",
+  "original_first_attempt_sha256": "aa1b6245a02752373ed510d1ca6bb535de0c661db88d094e3ca54fe7085bbc9e",
+  "original_study_sha256": "e9c20cbe36d16164c54e4046a867a2cf771dfe171cf09c6a41e91ec6bfb6db04",
+  "deviation": "Add the path-of-length-zero axial bound for each translated frame. Its own signed clearance c and the axial range require R >= -c in the closed problem.",
+  "outcome_scope": "Same 11 geometry panels, 66 coupon cases, translates, rate and edge constraints and acceptance criteria."
+}

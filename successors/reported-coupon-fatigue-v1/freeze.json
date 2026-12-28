@@ -1,0 +1,30 @@
+{
+  "authored_checks_before_freeze": {
+    "authored_core_to_checker_adapter_comparisons": 615,
+    "core_tests_python311": 15,
+    "core_tests_python312": 15,
+    "independent_self_checks_python311": 74,
+    "independent_self_checks_python312": 74
+  },
+  "created_at": "2026-11-17T02:23:35.831324+00:00",
+  "files": {
+    "README.md": "3851eb21bc7bc322eaf4f5845f470bcf36deadaba411f165ae5e9574f4f904c9",
+    "data.json": "4d303cf8df8d97e30a808612da3c301fc327e4e26716597d22e0efb94ccae3b4",
+    "independent_check.py": "31306b91aaa8915eecfbc658def7f214e6264b44d246da004807c3ec3f63d293",
+    "protocol.json": "b46fa550c3caa489e8b7dcca8e1a4eaaf8f7e6860bb2aa105898d70ce18ded96",
+    "reported_fatigue.py": "eb38bace0ac4289aa831dd29598c0577703ba7030749254ba9e1b0a587f5bf28",
+    "source-audit.md": "cd036ea6b680fe0cfca05315b60c09229a9bb3b704e1e61c3f0e572c818d0034",
+    "study.py": "da3f9da25af75c063fd1c1d1eafa8a8d25f2d61135f9c771203595e82ec0b46b",
+    "tests/test_reported_fatigue.py": "28e29935398484bb5ad046d58059ea2c9afaf599550fa6c0872879b4f3d93ef8"
+  },
+  "first_main_result_absent_at_freeze": true,
+  "listed_count": 20,
+  "registration": "After source inspection/transcription and authored-fixture tests; before first 18-row descriptive fit. Exploratory reuse, not independent confirmation.",
+  "reported_count": 18,
+  "schema_version": "reported-coupon-fatigue-freeze/1.0.0",
+  "source_audit": "One visual audit and independent text tuple agreement; reviewed all18 source-order tuples",
+  "source_pdf_retained": false,
+  "source_pdf_sha256": "9a74878a508f5431e855b6b024417ab4d04b2a43fc0135ca0384302bfd715545",
+  "study_id": "AE05-reported-coupon-fatigue-v1",
+  "unknown_unreported_count": 2
+}

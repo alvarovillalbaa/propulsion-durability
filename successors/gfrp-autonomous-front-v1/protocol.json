@@ -1,0 +1,11 @@
+{
+  "study": "ae05/gfrp-autonomous-front/1.0.0",
+  "forecast_receipt_sha256": "d00fa35051cdda3a9290d4182c5f4443eae18a4a7ab26e8e154f94018e18e5e6",
+  "specimens": ["DEM_03", "DEM_04"],
+  "phase_sizes": [4, 4],
+  "strip_mm": [50, 100],
+  "center_mm": 75,
+  "clock_multiplier_intervals": {"equal": ["1", "1"], "scaled": ["1/2", "2"]},
+  "strict_witness_increment_mm": "1/1000000",
+  "question": "How much axial correction is necessary and sufficient for one increasing crack-position travel-time law at each fixed transverse coordinate to account for both archived specimens within each load phase?"
+}

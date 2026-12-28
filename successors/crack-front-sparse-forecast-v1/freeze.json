@@ -1,0 +1,11 @@
+{
+  "before_scoring": true,
+  "files_sha256": {
+    "README.md": "62d03943e185d6da92c983814569d4bdfc1163efd6e4c066d154d8ccb85fc739",
+    "protocol.json": "96d26cee93f80352bfeb519222fa16ba22d15df0ab2e0644db4180b30667a843",
+    "run.py": "adeabb671f4e81c59c09ebfa410692f94b93c56659d9a4ad634632c596992527",
+    "sparse.py": "89fb7927266a4137b564884609649b7fde07ddd9838fc86cc0ee8ea7effae327",
+    "tests/test_sparse.py": "81b442f906d27a3cf39d96f468e5b3cc46621d4472cee4e4b2824ef974533252"
+  },
+  "version": "ae05/crack-front-sparse-forecast/1.0.0"
+}

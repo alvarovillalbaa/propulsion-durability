@@ -1,0 +1,21 @@
+{
+  "study": "gfrp-coupon-demonstrator-v1",
+  "coupon_receipt_sha256": "a485b8b6277611dd091f7052e6fec63b3c7bb0b22b72b76a4d1a619c1397de9f",
+  "front_receipt_sha256": "18d39de27fe6f825e3be83b4613ef47a3800f3f9e8ae8df4b0f713a81e555c63",
+  "paper_sha256": "faf75f1e4a8ca39c8dba9b3a7aa3c1f9bde886f28c4726a6125cf02e1592710f",
+  "paper_source": "https://vbn.aau.dk/ws/files/536328951/1_s2.0_S135983682300032X_main.pdf",
+  "paper_doi": "10.1016/j.compositesb.2023.110529",
+  "specimens": {"DEM_03": [10010, 51010, 150010, 475010], "DEM_04": [10005, 50005, 150005, 475005]},
+  "nominal_moment_Nm": 40,
+  "reported_unreinforced_G_J_m2": 310,
+  "coupon_halfwidth_J_m2": 5,
+  "minimum_near_drive_rows_per_coupon": 5,
+  "reinforcement_front_extension_mm": 25,
+  "reinforcement_transverse_strip_mm": [50, 100],
+  "center_transverse_mm": 75,
+  "plate_width_mm": 150,
+  "arm_thickness_mm": "4.033",
+  "flexural_modulus_MPa": "37204.06",
+  "symmetric_poisson_sensitivity": "0.308",
+  "guard": "Compare a constant unreinforced drive only when both observed fronts stay strictly before the nominal reinforcement edge within its central strip, and all five coupon histories bracket the query with at least five nearby rows each."
+}

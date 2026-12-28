@@ -1,0 +1,70 @@
+{
+  "study": "ae05/crack-front-area-registration/1.0.0",
+  "status": "PASS",
+  "source": {
+    "dataset_doi": "10.17632/vbs8kbv9wt.2",
+    "area_receipt_sha256": "d1075da4e605aad9cb0886ed190bf3c7c67e8f689e3cfab01dc034f412609c99",
+    "peak_registration_receipt_sha256": "c33586bceb5a5fbefbed467e985f0a4b0e375f3c00515f3d6c427fbb1bd29e3c",
+    "specimens": 3,
+    "archive_profiles": 24,
+    "source_rows": 43640,
+    "adjacent_roles": 13,
+    "first_to_last_roles": 3
+  },
+  "primary": {
+    "fold": "40_to_50_Nm",
+    "criterion_met": true,
+    "adjacent_roles": 7,
+    "archived_changes_included_in_every_arm": 7,
+    "mean_widths_mm2_rounded": {
+      "pointwise": 2547.14,
+      "affine_free": 2489.62,
+      "bounded_drift": 2446.12,
+      "shared_shift": 2431.62,
+      "shared_shift_and_tilt": 2431.62
+    },
+    "exact_width_reduction_vs_free_in_each_role_mm2": {
+      "bounded_drift": "87/2",
+      "shared_shift": "58",
+      "shared_shift_and_tilt": "58"
+    },
+    "positive_adjacent_pairs_in_each_arm": 1,
+    "positive_adjacent_pair_cycles": [932, 5902],
+    "first_to_last_observed_change_mm2_rounded": 4900.62,
+    "first_to_last_shared_interval_mm2_rounded": [3732.25, 6052.01]
+  },
+  "retained_low_moment_adjacent_roles_with_at_least_one_front_outside_tube": 4,
+  "checks": {
+    "independent_paired_roles": 16,
+    "independent_rational_extrema": 128,
+    "independent_feasible_direction_checks": 516,
+    "successor_tests_per_interpreter": 3,
+    "native_unit_tests": 17,
+    "native_forecast_slots_replayed_pilot_main": [840, 5040],
+    "native_decimal_intervals": 100467,
+    "native_gitless_commands_passed": 9,
+    "native_gitless_socket_refused": true,
+    "fnd01_envelopes": 15,
+    "fnd01_linked_bundle": "PASS",
+    "fnd01_negative_controls_refused": 3,
+    "git_diff_check": "PASS",
+    "gitless_successor_replay": {
+      "python": "3.11.16",
+      "verified_files": 72,
+      "bytes": 2141029,
+      "commands": 8,
+      "socket_and_dns_denial_probes_per_command": 2,
+      "exact_replay": true,
+      "independent_audit": true,
+      "expected_refusals": ["wrong pin", "changed method", "changed parent result", "changed attempt marker", "changed paired result"],
+      "fresh_installation": false
+    }
+  },
+  "files_sha256": {
+    "successors/crack-front-area-registration-v1/freeze.json": "1deaa7baffb01d984d5ba5f82a62fbe77414d63289b48c4dd830fd0fc46641ac",
+    "successors/crack-front-area-registration-v1/results/first-attempt.json": "d7f5e2cfb682bd05410f75a18ae52631f8027c2654e1dec53e6181dfad5085cc",
+    "successors/crack-front-area-registration-v1/results/study.json": "72ed4fe7a19378b4f772bf5f01cde979d8f92881f6d536a4135330aa45170361",
+    "docs/results/2026/11-26/crack-front-area-registration-findings.md": "397a45973bf186fdb548fa6262da7f34fb2336a0ca9e67fc9cba50f1b4e9bf5c"
+  },
+  "scope": "Conditional projected area-change bounds on an observed GFRP span, with authored affine registration and drift caps. Actual camera error, transverse placement, additional specimens and component qualification remain unverified."
+}

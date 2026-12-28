@@ -1,0 +1,7 @@
+{
+  "study": "ae05/gfrp-autonomous-front-tilt/1.0.1",
+  "prior_freeze_sha256": "477e537657569b7565920b02e468380f53298c2218a5ccbdd85e519445a81fbe",
+  "prior_study_sha256": "0a2f90c7df04c4a50686ec513935f9953fc9f96882002bd557e3ec39e019c71f",
+  "pair_cycle_ids": [[150010, 150005], [490366, 490578]],
+  "deviation": "Post-capture audit-key correction. A two-split case-key reader preserves fractional tilt labels. All original numerical calculations are replayed unchanged. A supplementary order-independent lower certificate is added."
+}

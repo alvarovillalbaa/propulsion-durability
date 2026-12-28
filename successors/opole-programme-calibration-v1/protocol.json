@@ -1,0 +1,10 @@
+{
+  "study": "ae05/opole-programme-calibration/1.0.0",
+  "separate_weight_verification_sha256": "cfa5e2f6d56d4a46e5a80a042d41406d32babf5d773b7b1e02d7185104f62295",
+  "reference_weight": "1/2",
+  "question": "How does symmetric interval inflation calibrated on two complete load programmes transfer to a third withheld programme of the same material?",
+  "roles": "Leave each programme out in full for evaluation. Reserve the next two distinct programme labels in cyclic lexicographic order for calibration. Fit separate axial and shear coefficients on all remaining programmes of that material, retaining training runouts as lower anchors. Prefer the fixed reference pair if optimal and otherwise take the inherited largest-cell minimax midpoint. Neither reserved role supplies weights or life anchors.",
+  "calibration": "Require at least one two-sided observed failure in each calibration programme. Compute each programme's largest required multiplicative expansion on its supported failures and use the larger of the two, applied symmetrically in log life. A missing calibration programme causes abstention. Runouts never supply failure lives or inflation scores.",
+  "comparison": "Score evaluation containment before and after calibration on the same supported failures of calibration-ready folds. Preserve all unsupported failures, unavailable calibration and censored runouts. Report programme counts and multiplicative width inflation along with counts, without claiming a predictive probability.",
+  "scope": "A descriptive split within one Opole campaign at the 20 percent stiffness-loss endpoint. The rotation keeps roles separate per fold. Overlapping training and calibration roles across folds do not supply independent lots."
+}

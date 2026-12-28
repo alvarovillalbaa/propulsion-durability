@@ -1,0 +1,21 @@
+{
+  "all_prior_results_exposed": true,
+  "before_first_complete_continuity_matrix": true,
+  "external_preregistration": false,
+  "files_sha256": {
+    "README.md": "2b85c145c20d6ca292c5fc16201ed4c5938fa8325061bb215a5d1ccc5430b8f8",
+    "audit.py": "1110b49266654794a4e148d153f698787b8aa9ec7e4d34ee629b51d5d4b0464a",
+    "model.py": "e5d917aea858c1610bbc94544e80a198c1408a400f045d97738e14c0fd471a7f",
+    "protocol.json": "6e6565e97d97c13bfb7aacb64f0a43bd268519c68deee7d719095db73d341aaa",
+    "record.py": "c9c85bceefc7884944e50982d2132151838b847efc6f466fe3cec8d6e1342427",
+    "reference.md": "f7b66dc2200084a86b598d08f988c9672326d830bf7cdc38d5778c5fb1542932",
+    "simplex.py": "be2bd8b8f4a28b078ef3341135692d5e887b698cc0a6b8089d8d3a2de5a576e8",
+    "source-binding.json": "07f2fba71a9c382c76cfb80424ca0aace6478ceb2d172d903b0e180d7ba320fa",
+    "source-review.md": "9f4ec1e2dcf43cca8371f5f50b7f8595a364059c91e41e49ec2a64594307248a",
+    "sources.py": "ff952517cf76cb64837910f803bf4abbd85b39e7080fa3bceac077d2c71a5ef3",
+    "study.py": "8b34321b960907beb8b17a74a5ec4d31319aeb167318cf58983e687ef6d601e3",
+    "tests/unit/test_continuity.py": "7b66f1bb563759015afbb433bc436aefd34961490ff3c2c9062c88c533d8cdf5"
+  },
+  "recorded_at": "2026-11-21T01:07:50.865273+00:00",
+  "version": "ae05/continuous-growth/1.0.0"
+}

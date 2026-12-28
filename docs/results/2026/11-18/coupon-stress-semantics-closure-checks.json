@@ -1,0 +1,143 @@
+{
+  "EN02_new_source_still_pending_and_not_retried": true,
+  "all24_git_checks": [
+    {
+      "diff_check_exit": 0,
+      "head_tree_branch_unchanged": true,
+      "id": "FND-01"
+    },
+    {
+      "diff_check_exit": 0,
+      "head_tree_branch_unchanged": true,
+      "id": "FND-02"
+    },
+    {
+      "diff_check_exit": 0,
+      "head_tree_branch_unchanged": true,
+      "id": "EN-01"
+    },
+    {
+      "diff_check_exit": 0,
+      "head_tree_branch_unchanged": true,
+      "id": "EN-02"
+    },
+    {
+      "diff_check_exit": 0,
+      "head_tree_branch_unchanged": true,
+      "id": "EN-03"
+    },
+    {
+      "diff_check_exit": 0,
+      "head_tree_branch_unchanged": true,
+      "id": "EN-04"
+    },
+    {
+      "diff_check_exit": 0,
+      "head_tree_branch_unchanged": true,
+      "id": "EN-05"
+    },
+    {
+      "diff_check_exit": 0,
+      "head_tree_branch_unchanged": true,
+      "id": "AE-01"
+    },
+    {
+      "diff_check_exit": 0,
+      "head_tree_branch_unchanged": true,
+      "id": "AE-02"
+    },
+    {
+      "diff_check_exit": 0,
+      "head_tree_branch_unchanged": true,
+      "id": "AE-03"
+    },
+    {
+      "diff_check_exit": 0,
+      "head_tree_branch_unchanged": true,
+      "id": "AE-04"
+    },
+    {
+      "diff_check_exit": 0,
+      "head_tree_branch_unchanged": true,
+      "id": "AE-05"
+    },
+    {
+      "diff_check_exit": 0,
+      "head_tree_branch_unchanged": true,
+      "id": "AE-06"
+    },
+    {
+      "diff_check_exit": 0,
+      "head_tree_branch_unchanged": true,
+      "id": "AE-07"
+    },
+    {
+      "diff_check_exit": 0,
+      "head_tree_branch_unchanged": true,
+      "id": "AE-08"
+    },
+    {
+      "diff_check_exit": 0,
+      "head_tree_branch_unchanged": true,
+      "id": "AI-01"
+    },
+    {
+      "diff_check_exit": 0,
+      "head_tree_branch_unchanged": true,
+      "id": "AI-02"
+    },
+    {
+      "diff_check_exit": 0,
+      "head_tree_branch_unchanged": true,
+      "id": "AI-03"
+    },
+    {
+      "diff_check_exit": 0,
+      "head_tree_branch_unchanged": true,
+      "id": "AI-04"
+    },
+    {
+      "diff_check_exit": 0,
+      "head_tree_branch_unchanged": true,
+      "id": "AI-05"
+    },
+    {
+      "diff_check_exit": 0,
+      "head_tree_branch_unchanged": true,
+      "id": "LEGACY-CYBER"
+    },
+    {
+      "diff_check_exit": 0,
+      "head_tree_branch_unchanged": true,
+      "id": "LEGACY-LLM"
+    },
+    {
+      "diff_check_exit": 0,
+      "head_tree_branch_unchanged": true,
+      "id": "LEGACY-LOWLEVEL"
+    },
+    {
+      "diff_check_exit": 0,
+      "head_tree_branch_unchanged": true,
+      "id": "LEGACY-FINANCE"
+    }
+  ],
+  "exact_rational_and_CSV_readback_predicates": 6876,
+  "explicit_navigation_edits": [
+    "README.md",
+    "propulsion-durability/README.md",
+    "research-workspace.json"
+  ],
+  "new_stage_AST_parsed_files": 4,
+  "new_stage_strict_JSON_files": 12,
+  "owner_prior_non_navigation_bytes_and_mtime_unchanged": 148,
+  "owner_receipt_then_consistent_inventory": "pending_final_closure",
+  "prior_raw_bindings": 2805,
+  "prior_unchanged_raw_bindings": 2802,
+  "root_unit_check": {
+    "exit_code": 0,
+    "stderr": "..................\n----------------------------------------------------------------------\nRan 18 tests in 1.501s\n\nOK\n",
+    "stdout": ""
+  },
+  "status": "PASS"
+}

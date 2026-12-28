@@ -1,0 +1,7 @@
+{
+  "dataset": "10.17632/gj69dy4pcp.1",
+  "metadata_established": "snapshot-v1is official HTTP200JSON with idgj69dy4pcp,version1,is_confidentialfalse,is_metadata_onlyfalse and CCBY4.0. Snapshot omits files;canonical landing initial state also has no downloaded file rows.",
+  "request": {"id":"files-v1","url":"https://data.mendeley.com/public-api/datasets/gj69dy4pcp/files?folder_id=root&version=1","maximum_bytes":1048576},
+  "policy": "One public curl GET,TLS verified,HTTPS only,no redirects/retries,30smaximum. This is file metadata only;no numerical file is acquired until listing and size/identity are inspected.",
+  "paper_access_note": "Web tool received403on the Aalborg PDF URL. Do not bypass or retry that permission boundary. Scientific context here can use the admitted public dataset description and accessible publisher article;no full-paper reproduction is claimed."
+}

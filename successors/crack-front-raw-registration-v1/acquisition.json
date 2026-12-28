@@ -1,0 +1,55 @@
+{
+  "doi": "10.17632/vbs8kbv9wt.2",
+  "images": {
+    "0000000_REF.png": {
+      "bytes": 2192075,
+      "publisher_file_id": "a8fae505-4d0d-4b85-806a-6e51b6bbfe12",
+      "sha256": "82986e4c4843a350c184be54be76c7523934c2dd793f1117ca4ae683b9d22d68"
+    },
+    "0000163.png": {
+      "bytes": 2193756,
+      "publisher_file_id": "6b369f54-561c-4146-be51-749cfccc41c3",
+      "sha256": "ff6166a48667f6be47778a8b33109a4017a06ce06ce0a3a171add268e0739c5b"
+    },
+    "0000452.png": {
+      "bytes": 2187568,
+      "publisher_file_id": "d4a21a4d-bfdd-4ba7-a39d-fd43039398a0",
+      "sha256": "8d9d3e82308c1a569f9c9fc82412e427d1a7086d99d0696b7b0453a3297fbc45"
+    },
+    "0000682.png": {
+      "bytes": 2192172,
+      "publisher_file_id": "f730b2ea-10a8-486a-95b0-67fc33afe750",
+      "sha256": "e1a47ea20645e62c06fb17f1235aa02d4e9daf5a0af674e20bbb1fe73124e399"
+    },
+    "0000932.png": {
+      "bytes": 2193533,
+      "publisher_file_id": "09a315c4-4138-4481-a2f6-ba56f1e033ec",
+      "sha256": "25f7a068ee2538520cfe5a0a110affc846ab022ca947d70e82ccb4a2c6863a37"
+    },
+    "0005902.png": {
+      "bytes": 2199213,
+      "publisher_file_id": "4de97f2b-cd86-442d-af61-0a4ddb275600",
+      "sha256": "8d77d12bd80736e33eab65fcb73dfffaad0fb8ff878c4a996e8171062ce23fd8"
+    },
+    "0045002.png": {
+      "bytes": 2193236,
+      "publisher_file_id": "964c8cd3-b81b-463b-9d64-b21d19fe4636",
+      "sha256": "f3434ffba15f8be9f4fe7a3a3f0a0d5670eda19b3cc588d14b484f6638c3ae2e"
+    },
+    "0061002.png": {
+      "bytes": 2201910,
+      "publisher_file_id": "e61cdc88-4725-44cc-8b1a-14c8c1dc4968",
+      "sha256": "bff70c2abab8add347f7a1f3f0757a645e16c877a6f0be0ff29db3bd93c79a8a"
+    },
+    "0310002.png": {
+      "bytes": 2202549,
+      "publisher_file_id": "7552ce53-285f-4124-a740-29fed0e598d2",
+      "sha256": "7e101a10cf01ccb543d02ba2454b654662e8464c440cb7548e7b8e7cdfcafbde"
+    }
+  },
+  "listing_sha256": "ed91d54b795fc797985b0b2c45eacc5c0c930f1573de04bed905e7a1d8de6a84",
+  "plan_sha256": "18ee281c0df8edaa5ca3ae27ca5e14cff3d8de52e2276a024664d483dd4c3323",
+  "publisher_verification": "All nine PNG bodies match file list byte lengths and SHA-256.",
+  "status": "PASS",
+  "total_image_bytes": 19756012
+}

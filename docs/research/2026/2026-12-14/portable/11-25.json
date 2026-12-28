@@ -1,0 +1,1260 @@
+[
+  {
+    "source": "docs/results/2026/11-25/block-prefix-update-development.json",
+    "original_sha256": "2408873e2821c092e1b14b8270a8f9b36372912d4341ec2feb2ad4fc7b3f1441",
+    "content": {
+      "checks": [
+        {
+          "command": [
+            "{bin}/python3.11",
+            "-B",
+            "-m",
+            "unittest",
+            "discover",
+            "-s",
+            "{workspace}/propulsion-durability/successors/block-prefix-update-v1/tests"
+          ],
+          "cwd": "propulsion-durability",
+          "returncode": 0,
+          "stderr": "...\n----------------------------------------------------------------------\nRan 3 tests in 0.001s\n\nOK\n",
+          "stdout": ""
+        },
+        {
+          "command": [
+            "{python312}",
+            "-B",
+            "-m",
+            "unittest",
+            "discover",
+            "-s",
+            "{workspace}/propulsion-durability/successors/block-prefix-update-v1/tests"
+          ],
+          "cwd": "propulsion-durability",
+          "returncode": 0,
+          "stderr": "...\n----------------------------------------------------------------------\nRan 3 tests in 0.001s\n\nOK\n",
+          "stdout": ""
+        }
+      ],
+      "status": "PASS"
+    }
+  },
+  {
+    "source": "docs/results/2026/11-25/block-prefix-update-first.json",
+    "original_sha256": "cf44f2d03a3cbae724b26b16c49b636bcc9c577cd0e68903085705599e58cac9",
+    "content": {
+      "checks": [
+        {
+          "command": [
+            "{bin}/python3.11",
+            "-B",
+            "{workspace}/propulsion-durability/successors/block-prefix-update-v1/run.py",
+            "capture",
+            "--freeze-sha256",
+            "85f69262bb97057d7e97aa5d42cf7f5e730ba93150a57319493f51503614c6cb"
+          ],
+          "cwd": "propulsion-durability",
+          "returncode": 0,
+          "stderr": "",
+          "stdout": "{\"status\": \"PASS\", \"counts\": {\"source_rows\": 16777, \"observed_blocks\": 46, \"absent_blocks\": 6, \"cutoff_block_roles\": 138, \"admitted_roles\": 128, \"excluded_roles\": 10, \"cutoff_coordinate_roles\": 47832, \"score_roles\": 286992}, \"scientific_sha256\": {\"study\": \"c4de44ceef941480994e5608eca6e87f87a60cbb3a7ba3bc61413ccfe8877ccf\", \"audit\": \"448f51c2357293975cf369803fa751d7c9b80bc310dc6092d66946879b80a985\"}}\n"
+        }
+      ],
+      "status": "PASS"
+    }
+  },
+  {
+    "source": "docs/results/2026/11-25/block-prefix-update-native.json",
+    "original_sha256": "b710fd90b0977295e8aed5f9551907effddcc854c206826194e3d7a2a07b71cc",
+    "content": {
+      "checks": [
+        {
+          "command": [
+            "{bin}/python3.11",
+            "-B",
+            "-m",
+            "unittest",
+            "discover",
+            "-s",
+            "tests/unit"
+          ],
+          "cwd": "propulsion-durability",
+          "returncode": 0,
+          "stderr": ".................\n----------------------------------------------------------------------\nRan 17 tests in 0.540s\n\nOK\n",
+          "stdout": ""
+        },
+        {
+          "command": [
+            "{python312}",
+            "-B",
+            "-m",
+            "unittest",
+            "discover",
+            "-s",
+            "tests/unit"
+          ],
+          "cwd": "propulsion-durability",
+          "returncode": 0,
+          "stderr": ".................\n----------------------------------------------------------------------\nRan 17 tests in 0.644s\n\nOK\n",
+          "stdout": ""
+        },
+        {
+          "command": [
+            "{python312}",
+            "-B",
+            "scripts/study.py",
+            "replay",
+            "pilot"
+          ],
+          "cwd": "propulsion-durability",
+          "returncode": 0,
+          "stderr": "",
+          "stdout": "replay pilot 840 216\n"
+        },
+        {
+          "command": [
+            "{python312}",
+            "-B",
+            "scripts/study.py",
+            "replay",
+            "main"
+          ],
+          "cwd": "propulsion-durability",
+          "returncode": 0,
+          "stderr": "",
+          "stdout": "replay main 5040 1296\n"
+        },
+        {
+          "command": [
+            "{python312}",
+            "-B",
+            "scripts/policy_v2.py",
+            "--check"
+          ],
+          "cwd": "propulsion-durability",
+          "returncode": 0,
+          "stderr": "",
+          "stdout": "policy-v2 1296 reproduced\n"
+        },
+        {
+          "command": [
+            "{python312}",
+            "-B",
+            "scripts/analyze.py",
+            "pilot",
+            "--check"
+          ],
+          "cwd": "propulsion-durability",
+          "returncode": 0,
+          "stderr": "",
+          "stdout": "analysis pilot reproduced\n"
+        },
+        {
+          "command": [
+            "{python312}",
+            "-B",
+            "scripts/analyze.py",
+            "main",
+            "--check"
+          ],
+          "cwd": "propulsion-durability",
+          "returncode": 0,
+          "stderr": "",
+          "stdout": "analysis main reproduced\n"
+        },
+        {
+          "command": [
+            "{python312}",
+            "-B",
+            "scripts/analyze_v2.py",
+            "--check"
+          ],
+          "cwd": "propulsion-durability",
+          "returncode": 0,
+          "stderr": "",
+          "stdout": "analysis-v2 reproduced\n"
+        },
+        {
+          "command": [
+            "{python312}",
+            "-B",
+            "scripts/export.py",
+            "--check"
+          ],
+          "cwd": "propulsion-durability",
+          "returncode": 0,
+          "stderr": "",
+          "stdout": "FND-01 handoffs reproduced\n"
+        },
+        {
+          "command": [
+            "{python312}",
+            "-B",
+            "scripts/verify.py"
+          ],
+          "cwd": "propulsion-durability",
+          "returncode": 0,
+          "stderr": "",
+          "stdout": "{\n  \"pilot\": {\n    \"units\": 36,\n    \"forecast_slots\": 840,\n    \"decimal_intervals\": 6393,\n    \"maximum_normalized_residual\": 4.291565952542002e-11,\n    \"status_counts\": {\n      \"predicted\": 240,\n      \"abstain\": 600\n    }\n  },\n  \"main\": {\n    \"units\": 96,\n    \"forecast_slots\": 5040,\n    \"decimal_intervals\": 16314,\n    \"maximum_normalized_residual\": 8.188474784456127e-11,\n    \"status_counts\": {\n      \"predicted\": 1440,\n      \"abstain\": 3600\n    }\n  },\n  \"policy_v2\": {\n    \"policy_slots\": 1296,\n    \"decimal_intervals\": 77760,\n    \"maximum_normalized_residual\": 5.855304233155527e-14,\n    \"maximum_absolute_residual_J\": 8.860665199196124e-10,\n    \"normalizer\": \"maximum gross heat flow per interval, minimum 1 J\",\n    \"cutoff_state_continuity\": \"PASS\"\n  },\n  \"pilot_main_disjoint\": true,\n  \"source_snapshots\": \"digest PASS\",\n  \"provider_calls\": 0,\n  \"spend_EUR\": 0,\n  \"physical_validation\": false\n}\n"
+        },
+        {
+          "command": [
+            "{python312}",
+            "-B",
+            "scripts/check_contracts.py",
+            "--contracts-repo",
+            "../research-contracts"
+          ],
+          "cwd": "propulsion-durability",
+          "returncode": 0,
+          "stderr": "",
+          "stdout": "{\n  \"envelopes\": 15,\n  \"linked_bundle\": \"PASS\",\n  \"tamper_rejections\": 3,\n  \"fresh_installation\": false\n}\n"
+        },
+        {
+          "command": [
+            "{python312}",
+            "-B",
+            "successors/closed-blade-cycles-v1/study.py",
+            "check"
+          ],
+          "cwd": "propulsion-durability",
+          "returncode": 0,
+          "stderr": "",
+          "stdout": "{\"slots\": 6, \"status\": \"exact_byte_replay_passed\"}\n"
+        },
+        {
+          "command": [
+            "{python312}",
+            "-B",
+            "successors/nist-fatigue-tail-v1/analysis.py",
+            "--check"
+          ],
+          "cwd": "propulsion-durability",
+          "returncode": 0,
+          "stderr": "",
+          "stdout": "{\"status\": \"PASS\", \"source_entries\": 101, \"distinct_printed_values\": 95, \"reported_maximum_stress_MPa\": 144.7899031565356, \"source_minimum_cycles\": 370000, \"source_maximum_cycles\": 2440000, \"descriptive_AIC_weibull_minus_lognormal\": -9.073196522335518, \"0_1percent_quantile_lognormal_over_weibull\": 1.9506803101585763, \"hypothetical_sample_minimum_coverage_at_0_1percent\": 0.09611264503340466, \"hypothetical_n_for_95percent_0_1percent_tail\": 2995, \"hypothetical_rank_outcomes\": {\"NO_POSITIVE_RANK_SUPPORT\": 6, \"HYPOTHETICAL_RANK_SUPPORTED\": 6}, \"exact_rational_grouped_readback_predicates\": 385, \"new_physical_tests\": 0, \"new_untouched_holdout\": false, \"raw_file_byte_authenticity_verified\": false, \"physical_model_validation\": false, \"qualified_material_or_component_life\": false, \"CSV_field_readbacks\": 746}\n"
+        }
+      ],
+      "status": "PASS"
+    }
+  },
+  {
+    "source": "docs/results/2026/11-25/block-prefix-update-python311.json",
+    "original_sha256": "7fb1664a263de158c70184d558741274720fccf000c15a9dc3542d63b3a175d7",
+    "content": {
+      "checks": [
+        {
+          "command": [
+            "{bin}/python3.11",
+            "-B",
+            "{workspace}/propulsion-durability/successors/block-prefix-update-v1/run.py",
+            "replay",
+            "--freeze-sha256",
+            "85f69262bb97057d7e97aa5d42cf7f5e730ba93150a57319493f51503614c6cb"
+          ],
+          "cwd": "propulsion-durability",
+          "returncode": 0,
+          "stderr": "",
+          "stdout": "{\"status\": \"PASS\", \"counts\": {\"source_rows\": 16777, \"observed_blocks\": 46, \"absent_blocks\": 6, \"cutoff_block_roles\": 138, \"admitted_roles\": 128, \"excluded_roles\": 10, \"cutoff_coordinate_roles\": 47832, \"score_roles\": 286992}, \"scientific_sha256\": {\"study\": \"c4de44ceef941480994e5608eca6e87f87a60cbb3a7ba3bc61413ccfe8877ccf\", \"audit\": \"448f51c2357293975cf369803fa751d7c9b80bc310dc6092d66946879b80a985\"}}\n"
+        }
+      ],
+      "status": "PASS"
+    }
+  },
+  {
+    "source": "docs/results/2026/11-25/block-prefix-update-python312.json",
+    "original_sha256": "1b02b0a22cf8ebdf49e536006859acc2ac3e3b5113cfb0f93c285572e97acec8",
+    "content": {
+      "checks": [
+        {
+          "command": [
+            "{python312}",
+            "-B",
+            "{workspace}/propulsion-durability/successors/block-prefix-update-v1/run.py",
+            "replay",
+            "--freeze-sha256",
+            "85f69262bb97057d7e97aa5d42cf7f5e730ba93150a57319493f51503614c6cb"
+          ],
+          "cwd": "propulsion-durability",
+          "returncode": 0,
+          "stderr": "",
+          "stdout": "{\"status\": \"PASS\", \"counts\": {\"source_rows\": 16777, \"observed_blocks\": 46, \"absent_blocks\": 6, \"cutoff_block_roles\": 138, \"admitted_roles\": 128, \"excluded_roles\": 10, \"cutoff_coordinate_roles\": 47832, \"score_roles\": 286992}, \"scientific_sha256\": {\"study\": \"c4de44ceef941480994e5608eca6e87f87a60cbb3a7ba3bc61413ccfe8877ccf\", \"audit\": \"448f51c2357293975cf369803fa751d7c9b80bc310dc6092d66946879b80a985\"}}\n"
+        }
+      ],
+      "status": "PASS"
+    }
+  },
+  {
+    "source": "docs/results/2026/11-25/block-prefix-update-source-export.json",
+    "original_sha256": "0f8c0e0644b1bcc3d56f029c47f084bb5795287e0bd0e1ee8610f84abf5c344d",
+    "content": {
+      "checks": [
+        {
+          "command": [
+            "{python312}",
+            "-B",
+            "-c",
+            "import json,sys; sys.path.insert(0,'scripts'); from source_export import check; print(json.dumps(check(sys.executable),sort_keys=True))"
+          ],
+          "cwd": "propulsion-durability",
+          "returncode": 0,
+          "stderr": "",
+          "stdout": "['-m', 'unittest', 'discover'] 0\n['-m', 'propulsion_durability', 'predict'] 0\n['-m', 'propulsion_durability', 'envelope'] 0\n['scripts/cross_replay.py'] 0\n['scripts/analyze.py', 'pilot', '--check'] 0\n['scripts/analyze.py', 'main', '--check'] 0\n['scripts/analyze_v2.py', '--check'] 0\n['scripts/export.py', '--check'] 0\n['scripts/verify.py'] 0\n['-c', 'import socket; socket.socket()'] 1\n{\"commands\": [{\"command\": [\"-m\", \"unittest\", \"discover\", \"-s\", \"tests/unit\"], \"exit_code\": 0, \"expected_exit_code\": 0, \"stderr_tail\": \".................\\n----------------------------------------------------------------------\\nRan 17 tests in 0.581s\\n\\nOK\\n\", \"stdout_tail\": \"\"}, {\"command\": [\"-m\", \"propulsion_durability\", \"predict\", \"examples/model.json\", \"examples/observation.json\"], \"exit_code\": 0, \"expected_exit_code\": 0, \"stderr_tail\": \"\", \"stdout_tail\": \"{\\n  \\\"schema\\\": \\\"ae05-health-v1\\\",\\n  \\\"unit_id\\\": \\\"unit-1048\\\",\\n  \\\"cutoff_s\\\": 1800,\\n  \\\"arm\\\": \\\"hybrid\\\",\\n  \\\"status\\\": \\\"predicted\\\",\\n  \\\"reason\\\": null,\\n  \\\"health_definition\\\": \\\"1 minus inferred synthetic proxy; not physical health\\\",\\n  \\\"validity\\\": \\\"toy proxy_wear, load 0.3..1.2, temperature 270..400 K; constant future-duty assumption\\\",\\n  \\\"uncertainty\\\": \\\"validation-unit maximum absolute residual radius; no catastrophic-risk probability\\\",\\n  \\\"rul_s\\\": 11343.276032955326,\\n  \\\"health_proxy\\\": 0.8432824404403415,\\n  \\\"interval_s\\\": [\\n    4172.171447130075,\\n    18514.380618780575\\n  ]\\n}\\n\"}, {\"command\": [\"-m\", \"propulsion_durability\", \"envelope\", \"examples/model.json\", \"examples/observation.json\"], \"exit_code\": 0, \"expected_exit_code\": 0, \"stderr_tail\": \"\", \"stdout_tail\": \"{\\n  \\\"schema\\\": \\\"ae05-envelope-v1\\\",\\n  \\\"model_version\\\": \\\"0.1.0\\\",\\n  \\\"source\\\": \\\"urn:ae05:toy-v1\\\",\\n  \\\"duration_s\\\": 3600,\\n  \\\"evidence\\\": \\\"synthetic_fixture\\\",\\n  \\\"temperature_K\\\": 332.4117742950933,\\n  \\\"degradation_state\\\": 0.8432824404403415,\\n  \\\"requested_load\\\": 0.7493968294646847,\\n  \\\"margin_assumptions\\\": \\\"toy heat 390 K, proxy wear 1; confidence is not physical margin\\\",\\n  \\\"units\\\": {\\n    \\\"max_power_W\\\": \\\"W\\\",\\n    \\\"duration_s\\\": \\\"s\\\",\\n    \\\"temperature_K\\\": \\\"K\\\"\\n  },\\n  \\\"region\\\": \\\"valid\\\",\\n  \\\"max_power_W\\\": 16865.64880880683,\\n  \\\"reason\\\": \\\"conditional toy cap; unknown catastrophic modes unbounded\\\"\\n}\\n\"}, {\"command\": [\"scripts/cross_replay.py\"], \"exit_code\": 0, \"expected_exit_code\": 0, \"stderr_tail\": \"\", \"stdout_tail\": \"{\\n  \\\"pilot\\\": {\\n    \\\"floats\\\": 106592,\\n    \\\"maximum_normalized_difference\\\": 0.0\\n  },\\n  \\\"main\\\": {\\n    \\\"floats\\\": 638037,\\n    \\\"maximum_normalized_difference\\\": 0.0\\n  },\\n  \\\"policy_v2\\\": {\\n    \\\"floats\\\": 711504,\\n    \\\"maximum_normalized_difference\\\": 0.0\\n  }\\n}\\n\"}, {\"command\": [\"scripts/analyze.py\", \"pilot\", \"--check\"], \"exit_code\": 0, \"expected_exit_code\": 0, \"stderr_tail\": \"\", \"stdout_tail\": \"analysis pilot reproduced\\n\"}, {\"command\": [\"scripts/analyze.py\", \"main\", \"--check\"], \"exit_code\": 0, \"expected_exit_code\": 0, \"stderr_tail\": \"\", \"stdout_tail\": \"analysis main reproduced\\n\"}, {\"command\": [\"scripts/analyze_v2.py\", \"--check\"], \"exit_code\": 0, \"expected_exit_code\": 0, \"stderr_tail\": \"\", \"stdout_tail\": \"analysis-v2 reproduced\\n\"}, {\"command\": [\"scripts/export.py\", \"--check\"], \"exit_code\": 0, \"expected_exit_code\": 0, \"stderr_tail\": \"\", \"stdout_tail\": \"FND-01 handoffs reproduced\\n\"}, {\"command\": [\"scripts/verify.py\"], \"exit_code\": 0, \"expected_exit_code\": 0, \"stderr_tail\": \"\", \"stdout_tail\": \"{\\n  \\\"pilot\\\": {\\n    \\\"units\\\": 36,\\n    \\\"forecast_slots\\\": 840,\\n    \\\"decimal_intervals\\\": 6393,\\n    \\\"maximum_normalized_residual\\\": 4.291565952542002e-11,\\n    \\\"status_counts\\\": {\\n      \\\"predicted\\\": 240,\\n      \\\"abstain\\\": 600\\n    }\\n  },\\n  \\\"main\\\": {\\n    \\\"units\\\": 96,\\n    \\\"forecast_slots\\\": 5040,\\n    \\\"decimal_intervals\\\": 16314,\\n    \\\"maximum_normalized_residual\\\": 8.188474784456127e-11,\\n    \\\"status_counts\\\": {\\n      \\\"predicted\\\": 1440,\\n      \\\"abstain\\\": 3600\\n    }\\n  },\\n  \\\"policy_v2\\\": {\\n    \\\"policy_slots\\\": 1296,\\n    \\\"decimal_intervals\\\": 77760,\\n    \\\"maximum_normalized_residual\\\": 5.855304233155527e-14,\\n    \\\"maximum_absolute_residual_J\\\": 8.860665199196124e-10,\\n    \\\"normalizer\\\": \\\"maximum gross heat flow per interval, minimum 1 J\\\",\\n    \\\"cutoff_state_continuity\\\": \\\"PASS\\\"\\n  },\\n  \\\"pilot_main_disjoint\\\": true,\\n  \\\"source_snapshots\\\": \\\"digest PASS\\\",\\n  \\\"provider_calls\\\": 0,\\n  \\\"spend_EUR\\\": 0,\\n  \\\"physical_validation\\\": false\\n}\\n\"}, {\"command\": [\"-c\", \"import socket; socket.socket()\"], \"exit_code\": 1, \"expected_exit_code\": 1, \"stderr_tail\": \"Traceback (most recent call last):\\n  File \\\"<string>\\\", line 1, in <module>\\n  File \\\"{tmp}/ae05-source-s8fv6d6w/block/sitecustomize.py\\\", line 3, in __init__\\n    def __init__(self,*a,**k): raise RuntimeError('AE05 network disabled')\\n                               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\\nRuntimeError: AE05 network disabled\\n\", \"stdout_tail\": \"\"}], \"fresh_installation\": false, \"gitless\": true, \"hosted_CI\": false, \"network\": \"socket subclass plus DNS denial; explicit rejected probe\", \"physical_validation\": false, \"python\": \"Python 3.12.14\", \"source_revision\": \"0d177538b7027904483652828a24673a4a2aed21\", \"status\": \"PASS\", \"temporary_resources\": \"removed on context exit\"}\n"
+        }
+      ],
+      "status": "PASS"
+    }
+  },
+  {
+    "source": "docs/results/2026/11-25/block-prefix-update-study-export.json",
+    "original_sha256": "7d86d89b41d44652a562eb93eb79e045ec7f8d6d80af95c03c6240ddb446a2a2",
+    "content": {
+      "checks": [
+        {
+          "command": [
+            "{python312}",
+            "-B",
+            "{workspace}/docs/results/2026/11-25/block_prefix_update_workspace.py",
+            "portable_check"
+          ],
+          "cwd": "propulsion-durability",
+          "returncode": 0,
+          "stderr": "",
+          "stdout": "{\"status\": \"PASS\", \"gitless\": true, \"network_denial_checked\": true, \"preserved_files\": 23, \"counts\": {\"source_rows\": 16777, \"observed_blocks\": 46, \"absent_blocks\": 6, \"cutoff_block_roles\": 138, \"admitted_roles\": 128, \"excluded_roles\": 10, \"cutoff_coordinate_roles\": 47832, \"score_roles\": 286992}, \"scientific_sha256\": {\"study\": \"c4de44ceef941480994e5608eca6e87f87a60cbb3a7ba3bc61413ccfe8877ccf\", \"audit\": \"448f51c2357293975cf369803fa751d7c9b80bc310dc6092d66946879b80a985\"}}\n"
+        }
+      ],
+      "status": "PASS"
+    }
+  },
+  {
+    "source": "docs/results/2026/11-25/block-transient-transfer-development.json",
+    "original_sha256": "c2dc88d03806de4af331d8219f2dec881cc76a4a6aeceb7ff06e8cb97f818195",
+    "content": {
+      "checks": [
+        {
+          "command": [
+            "{bin}/python3.11",
+            "-B",
+            "-m",
+            "unittest",
+            "discover",
+            "-s",
+            "{workspace}/propulsion-durability/successors/block-transient-transfer-v1/tests"
+          ],
+          "cwd": "propulsion-durability",
+          "returncode": 0,
+          "stderr": "...\n----------------------------------------------------------------------\nRan 3 tests in 0.001s\n\nOK\n",
+          "stdout": ""
+        },
+        {
+          "command": [
+            "{python312}",
+            "-B",
+            "-m",
+            "unittest",
+            "discover",
+            "-s",
+            "{workspace}/propulsion-durability/successors/block-transient-transfer-v1/tests"
+          ],
+          "cwd": "propulsion-durability",
+          "returncode": 0,
+          "stderr": "...\n----------------------------------------------------------------------\nRan 3 tests in 0.001s\n\nOK\n",
+          "stdout": ""
+        }
+      ],
+      "status": "PASS"
+    }
+  },
+  {
+    "source": "docs/results/2026/11-25/block-transient-transfer-first.json",
+    "original_sha256": "9527e87e56873727443ba9131614778fc58559f012c495918be1a83f5b087259",
+    "content": {
+      "checks": [
+        {
+          "command": [
+            "{bin}/python3.11",
+            "-B",
+            "{workspace}/propulsion-durability/successors/block-transient-transfer-v1/run.py",
+            "capture",
+            "--freeze-sha256",
+            "d9748809b6f124109b185783170ba28b95a28c963d5fc3ee21d23d1f9e391249"
+          ],
+          "cwd": "propulsion-durability",
+          "returncode": 0,
+          "stderr": "",
+          "stdout": "{\"counts\": {\"absent_blocks\": 6, \"observed_blocks\": 46, \"queries_beyond_training_span\": 300, \"score_roles\": 83655, \"scored_coordinates\": 16731, \"source_rows\": 16777}, \"scientific_sha256\": {\"audit\": \"6a8d3785cab0bf048f8e6c53d9387ffe51d4873083450e0e0c927d19412fae07\", \"study\": \"04acc4864862a27e79473521b0a58daded7f29b6f0cd67f68c283840a2953b56\"}, \"status\": \"PASS\"}\n"
+        }
+      ],
+      "status": "PASS"
+    }
+  },
+  {
+    "source": "docs/results/2026/11-25/block-transient-transfer-native.json",
+    "original_sha256": "53774945edbc68cb906c26da60e21ce41db8d938ed008ae9ba090186296bfb52",
+    "content": {
+      "checks": [
+        {
+          "command": [
+            "{bin}/python3.11",
+            "-B",
+            "-m",
+            "unittest",
+            "discover",
+            "-s",
+            "tests/unit"
+          ],
+          "cwd": "propulsion-durability",
+          "returncode": 0,
+          "stderr": ".................\n----------------------------------------------------------------------\nRan 17 tests in 1.405s\n\nOK\n",
+          "stdout": ""
+        },
+        {
+          "command": [
+            "{python312}",
+            "-B",
+            "-m",
+            "unittest",
+            "discover",
+            "-s",
+            "tests/unit"
+          ],
+          "cwd": "propulsion-durability",
+          "returncode": 0,
+          "stderr": ".................\n----------------------------------------------------------------------\nRan 17 tests in 1.705s\n\nOK\n",
+          "stdout": ""
+        },
+        {
+          "command": [
+            "{python312}",
+            "-B",
+            "scripts/study.py",
+            "replay",
+            "pilot"
+          ],
+          "cwd": "propulsion-durability",
+          "returncode": 0,
+          "stderr": "",
+          "stdout": "replay pilot 840 216\n"
+        },
+        {
+          "command": [
+            "{python312}",
+            "-B",
+            "scripts/study.py",
+            "replay",
+            "main"
+          ],
+          "cwd": "propulsion-durability",
+          "returncode": 0,
+          "stderr": "",
+          "stdout": "replay main 5040 1296\n"
+        },
+        {
+          "command": [
+            "{python312}",
+            "-B",
+            "scripts/policy_v2.py",
+            "--check"
+          ],
+          "cwd": "propulsion-durability",
+          "returncode": 0,
+          "stderr": "",
+          "stdout": "policy-v2 1296 reproduced\n"
+        },
+        {
+          "command": [
+            "{python312}",
+            "-B",
+            "scripts/analyze.py",
+            "pilot",
+            "--check"
+          ],
+          "cwd": "propulsion-durability",
+          "returncode": 0,
+          "stderr": "",
+          "stdout": "analysis pilot reproduced\n"
+        },
+        {
+          "command": [
+            "{python312}",
+            "-B",
+            "scripts/analyze.py",
+            "main",
+            "--check"
+          ],
+          "cwd": "propulsion-durability",
+          "returncode": 0,
+          "stderr": "",
+          "stdout": "analysis main reproduced\n"
+        },
+        {
+          "command": [
+            "{python312}",
+            "-B",
+            "scripts/analyze_v2.py",
+            "--check"
+          ],
+          "cwd": "propulsion-durability",
+          "returncode": 0,
+          "stderr": "",
+          "stdout": "analysis-v2 reproduced\n"
+        },
+        {
+          "command": [
+            "{python312}",
+            "-B",
+            "scripts/export.py",
+            "--check"
+          ],
+          "cwd": "propulsion-durability",
+          "returncode": 0,
+          "stderr": "",
+          "stdout": "FND-01 handoffs reproduced\n"
+        },
+        {
+          "command": [
+            "{python312}",
+            "-B",
+            "scripts/verify.py"
+          ],
+          "cwd": "propulsion-durability",
+          "returncode": 0,
+          "stderr": "",
+          "stdout": "{\n  \"pilot\": {\n    \"units\": 36,\n    \"forecast_slots\": 840,\n    \"decimal_intervals\": 6393,\n    \"maximum_normalized_residual\": 4.291565952542002e-11,\n    \"status_counts\": {\n      \"predicted\": 240,\n      \"abstain\": 600\n    }\n  },\n  \"main\": {\n    \"units\": 96,\n    \"forecast_slots\": 5040,\n    \"decimal_intervals\": 16314,\n    \"maximum_normalized_residual\": 8.188474784456127e-11,\n    \"status_counts\": {\n      \"predicted\": 1440,\n      \"abstain\": 3600\n    }\n  },\n  \"policy_v2\": {\n    \"policy_slots\": 1296,\n    \"decimal_intervals\": 77760,\n    \"maximum_normalized_residual\": 5.855304233155527e-14,\n    \"maximum_absolute_residual_J\": 8.860665199196124e-10,\n    \"normalizer\": \"maximum gross heat flow per interval, minimum 1 J\",\n    \"cutoff_state_continuity\": \"PASS\"\n  },\n  \"pilot_main_disjoint\": true,\n  \"source_snapshots\": \"digest PASS\",\n  \"provider_calls\": 0,\n  \"spend_EUR\": 0,\n  \"physical_validation\": false\n}\n"
+        },
+        {
+          "command": [
+            "{python312}",
+            "-B",
+            "scripts/check_contracts.py",
+            "--contracts-repo",
+            "../research-contracts"
+          ],
+          "cwd": "propulsion-durability",
+          "returncode": 0,
+          "stderr": "",
+          "stdout": "{\n  \"envelopes\": 15,\n  \"linked_bundle\": \"PASS\",\n  \"tamper_rejections\": 3,\n  \"fresh_installation\": false\n}\n"
+        },
+        {
+          "command": [
+            "{python312}",
+            "-B",
+            "successors/closed-blade-cycles-v1/study.py",
+            "check"
+          ],
+          "cwd": "propulsion-durability",
+          "returncode": 0,
+          "stderr": "",
+          "stdout": "{\"slots\": 6, \"status\": \"exact_byte_replay_passed\"}\n"
+        },
+        {
+          "command": [
+            "{python312}",
+            "-B",
+            "successors/nist-fatigue-tail-v1/analysis.py",
+            "--check"
+          ],
+          "cwd": "propulsion-durability",
+          "returncode": 0,
+          "stderr": "",
+          "stdout": "{\"status\": \"PASS\", \"source_entries\": 101, \"distinct_printed_values\": 95, \"reported_maximum_stress_MPa\": 144.7899031565356, \"source_minimum_cycles\": 370000, \"source_maximum_cycles\": 2440000, \"descriptive_AIC_weibull_minus_lognormal\": -9.073196522335518, \"0_1percent_quantile_lognormal_over_weibull\": 1.9506803101585763, \"hypothetical_sample_minimum_coverage_at_0_1percent\": 0.09611264503340466, \"hypothetical_n_for_95percent_0_1percent_tail\": 2995, \"hypothetical_rank_outcomes\": {\"NO_POSITIVE_RANK_SUPPORT\": 6, \"HYPOTHETICAL_RANK_SUPPORTED\": 6}, \"exact_rational_grouped_readback_predicates\": 385, \"new_physical_tests\": 0, \"new_untouched_holdout\": false, \"raw_file_byte_authenticity_verified\": false, \"physical_model_validation\": false, \"qualified_material_or_component_life\": false, \"CSV_field_readbacks\": 746}\n"
+        }
+      ],
+      "status": "PASS"
+    }
+  },
+  {
+    "source": "docs/results/2026/11-25/block-transient-transfer-python311.json",
+    "original_sha256": "4c4694f695ac903483a36be01db04fd643f7f6a8ff2e6b82f4fd289b1afecd30",
+    "content": {
+      "checks": [
+        {
+          "command": [
+            "{bin}/python3.11",
+            "-B",
+            "{workspace}/propulsion-durability/successors/block-transient-transfer-v1/run.py",
+            "replay",
+            "--freeze-sha256",
+            "d9748809b6f124109b185783170ba28b95a28c963d5fc3ee21d23d1f9e391249"
+          ],
+          "cwd": "propulsion-durability",
+          "returncode": 0,
+          "stderr": "",
+          "stdout": "{\"counts\": {\"absent_blocks\": 6, \"observed_blocks\": 46, \"queries_beyond_training_span\": 300, \"score_roles\": 83655, \"scored_coordinates\": 16731, \"source_rows\": 16777}, \"scientific_sha256\": {\"audit\": \"6a8d3785cab0bf048f8e6c53d9387ffe51d4873083450e0e0c927d19412fae07\", \"study\": \"04acc4864862a27e79473521b0a58daded7f29b6f0cd67f68c283840a2953b56\"}, \"status\": \"PASS\"}\n"
+        }
+      ],
+      "status": "PASS"
+    }
+  },
+  {
+    "source": "docs/results/2026/11-25/block-transient-transfer-python312.json",
+    "original_sha256": "9ada5d0203f064e0f54f82946bf4c7e40cc99bd61edc46782c45d467de67ba6f",
+    "content": {
+      "checks": [
+        {
+          "command": [
+            "{python312}",
+            "-B",
+            "{workspace}/propulsion-durability/successors/block-transient-transfer-v1/run.py",
+            "replay",
+            "--freeze-sha256",
+            "d9748809b6f124109b185783170ba28b95a28c963d5fc3ee21d23d1f9e391249"
+          ],
+          "cwd": "propulsion-durability",
+          "returncode": 0,
+          "stderr": "",
+          "stdout": "{\"counts\": {\"absent_blocks\": 6, \"observed_blocks\": 46, \"queries_beyond_training_span\": 300, \"score_roles\": 83655, \"scored_coordinates\": 16731, \"source_rows\": 16777}, \"scientific_sha256\": {\"audit\": \"6a8d3785cab0bf048f8e6c53d9387ffe51d4873083450e0e0c927d19412fae07\", \"study\": \"04acc4864862a27e79473521b0a58daded7f29b6f0cd67f68c283840a2953b56\"}, \"status\": \"PASS\"}\n"
+        }
+      ],
+      "status": "PASS"
+    }
+  },
+  {
+    "source": "docs/results/2026/11-25/block-transient-transfer-source-export.json",
+    "original_sha256": "589a75be50e2613d75971728e594ad102ba68d32add2ee7796e07a4b7f5d41e0",
+    "content": {
+      "checks": [
+        {
+          "command": [
+            "{python312}",
+            "-B",
+            "-c",
+            "import json,sys; sys.path.insert(0,'scripts'); from source_export import check; print(json.dumps(check(sys.executable),sort_keys=True))"
+          ],
+          "cwd": "propulsion-durability",
+          "returncode": 0,
+          "stderr": "",
+          "stdout": "['-m', 'unittest', 'discover'] 0\n['-m', 'propulsion_durability', 'predict'] 0\n['-m', 'propulsion_durability', 'envelope'] 0\n['scripts/cross_replay.py'] 0\n['scripts/analyze.py', 'pilot', '--check'] 0\n['scripts/analyze.py', 'main', '--check'] 0\n['scripts/analyze_v2.py', '--check'] 0\n['scripts/export.py', '--check'] 0\n['scripts/verify.py'] 0\n['-c', 'import socket; socket.socket()'] 1\n{\"commands\": [{\"command\": [\"-m\", \"unittest\", \"discover\", \"-s\", \"tests/unit\"], \"exit_code\": 0, \"expected_exit_code\": 0, \"stderr_tail\": \".................\\n----------------------------------------------------------------------\\nRan 17 tests in 1.777s\\n\\nOK\\n\", \"stdout_tail\": \"\"}, {\"command\": [\"-m\", \"propulsion_durability\", \"predict\", \"examples/model.json\", \"examples/observation.json\"], \"exit_code\": 0, \"expected_exit_code\": 0, \"stderr_tail\": \"\", \"stdout_tail\": \"{\\n  \\\"schema\\\": \\\"ae05-health-v1\\\",\\n  \\\"unit_id\\\": \\\"unit-1048\\\",\\n  \\\"cutoff_s\\\": 1800,\\n  \\\"arm\\\": \\\"hybrid\\\",\\n  \\\"status\\\": \\\"predicted\\\",\\n  \\\"reason\\\": null,\\n  \\\"health_definition\\\": \\\"1 minus inferred synthetic proxy; not physical health\\\",\\n  \\\"validity\\\": \\\"toy proxy_wear, load 0.3..1.2, temperature 270..400 K; constant future-duty assumption\\\",\\n  \\\"uncertainty\\\": \\\"validation-unit maximum absolute residual radius; no catastrophic-risk probability\\\",\\n  \\\"rul_s\\\": 11343.276032955326,\\n  \\\"health_proxy\\\": 0.8432824404403415,\\n  \\\"interval_s\\\": [\\n    4172.171447130075,\\n    18514.380618780575\\n  ]\\n}\\n\"}, {\"command\": [\"-m\", \"propulsion_durability\", \"envelope\", \"examples/model.json\", \"examples/observation.json\"], \"exit_code\": 0, \"expected_exit_code\": 0, \"stderr_tail\": \"\", \"stdout_tail\": \"{\\n  \\\"schema\\\": \\\"ae05-envelope-v1\\\",\\n  \\\"model_version\\\": \\\"0.1.0\\\",\\n  \\\"source\\\": \\\"urn:ae05:toy-v1\\\",\\n  \\\"duration_s\\\": 3600,\\n  \\\"evidence\\\": \\\"synthetic_fixture\\\",\\n  \\\"temperature_K\\\": 332.4117742950933,\\n  \\\"degradation_state\\\": 0.8432824404403415,\\n  \\\"requested_load\\\": 0.7493968294646847,\\n  \\\"margin_assumptions\\\": \\\"toy heat 390 K, proxy wear 1; confidence is not physical margin\\\",\\n  \\\"units\\\": {\\n    \\\"max_power_W\\\": \\\"W\\\",\\n    \\\"duration_s\\\": \\\"s\\\",\\n    \\\"temperature_K\\\": \\\"K\\\"\\n  },\\n  \\\"region\\\": \\\"valid\\\",\\n  \\\"max_power_W\\\": 16865.64880880683,\\n  \\\"reason\\\": \\\"conditional toy cap; unknown catastrophic modes unbounded\\\"\\n}\\n\"}, {\"command\": [\"scripts/cross_replay.py\"], \"exit_code\": 0, \"expected_exit_code\": 0, \"stderr_tail\": \"\", \"stdout_tail\": \"{\\n  \\\"pilot\\\": {\\n    \\\"floats\\\": 106592,\\n    \\\"maximum_normalized_difference\\\": 0.0\\n  },\\n  \\\"main\\\": {\\n    \\\"floats\\\": 638037,\\n    \\\"maximum_normalized_difference\\\": 0.0\\n  },\\n  \\\"policy_v2\\\": {\\n    \\\"floats\\\": 711504,\\n    \\\"maximum_normalized_difference\\\": 0.0\\n  }\\n}\\n\"}, {\"command\": [\"scripts/analyze.py\", \"pilot\", \"--check\"], \"exit_code\": 0, \"expected_exit_code\": 0, \"stderr_tail\": \"\", \"stdout_tail\": \"analysis pilot reproduced\\n\"}, {\"command\": [\"scripts/analyze.py\", \"main\", \"--check\"], \"exit_code\": 0, \"expected_exit_code\": 0, \"stderr_tail\": \"\", \"stdout_tail\": \"analysis main reproduced\\n\"}, {\"command\": [\"scripts/analyze_v2.py\", \"--check\"], \"exit_code\": 0, \"expected_exit_code\": 0, \"stderr_tail\": \"\", \"stdout_tail\": \"analysis-v2 reproduced\\n\"}, {\"command\": [\"scripts/export.py\", \"--check\"], \"exit_code\": 0, \"expected_exit_code\": 0, \"stderr_tail\": \"\", \"stdout_tail\": \"FND-01 handoffs reproduced\\n\"}, {\"command\": [\"scripts/verify.py\"], \"exit_code\": 0, \"expected_exit_code\": 0, \"stderr_tail\": \"\", \"stdout_tail\": \"{\\n  \\\"pilot\\\": {\\n    \\\"units\\\": 36,\\n    \\\"forecast_slots\\\": 840,\\n    \\\"decimal_intervals\\\": 6393,\\n    \\\"maximum_normalized_residual\\\": 4.291565952542002e-11,\\n    \\\"status_counts\\\": {\\n      \\\"predicted\\\": 240,\\n      \\\"abstain\\\": 600\\n    }\\n  },\\n  \\\"main\\\": {\\n    \\\"units\\\": 96,\\n    \\\"forecast_slots\\\": 5040,\\n    \\\"decimal_intervals\\\": 16314,\\n    \\\"maximum_normalized_residual\\\": 8.188474784456127e-11,\\n    \\\"status_counts\\\": {\\n      \\\"predicted\\\": 1440,\\n      \\\"abstain\\\": 3600\\n    }\\n  },\\n  \\\"policy_v2\\\": {\\n    \\\"policy_slots\\\": 1296,\\n    \\\"decimal_intervals\\\": 77760,\\n    \\\"maximum_normalized_residual\\\": 5.855304233155527e-14,\\n    \\\"maximum_absolute_residual_J\\\": 8.860665199196124e-10,\\n    \\\"normalizer\\\": \\\"maximum gross heat flow per interval, minimum 1 J\\\",\\n    \\\"cutoff_state_continuity\\\": \\\"PASS\\\"\\n  },\\n  \\\"pilot_main_disjoint\\\": true,\\n  \\\"source_snapshots\\\": \\\"digest PASS\\\",\\n  \\\"provider_calls\\\": 0,\\n  \\\"spend_EUR\\\": 0,\\n  \\\"physical_validation\\\": false\\n}\\n\"}, {\"command\": [\"-c\", \"import socket; socket.socket()\"], \"exit_code\": 1, \"expected_exit_code\": 1, \"stderr_tail\": \"Traceback (most recent call last):\\n  File \\\"<string>\\\", line 1, in <module>\\n  File \\\"{tmp}/ae05-source-e5mxg109/block/sitecustomize.py\\\", line 3, in __init__\\n    def __init__(self,*a,**k): raise RuntimeError('AE05 network disabled')\\n                               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\\nRuntimeError: AE05 network disabled\\n\", \"stdout_tail\": \"\"}], \"fresh_installation\": false, \"gitless\": true, \"hosted_CI\": false, \"network\": \"socket subclass plus DNS denial; explicit rejected probe\", \"physical_validation\": false, \"python\": \"Python 3.12.14\", \"source_revision\": \"0d177538b7027904483652828a24673a4a2aed21\", \"status\": \"PASS\", \"temporary_resources\": \"removed on context exit\"}\n"
+        }
+      ],
+      "status": "PASS"
+    }
+  },
+  {
+    "source": "docs/results/2026/11-25/block-transient-transfer-study-export.json",
+    "original_sha256": "546c25ecce5c2bab7ef792f966cabebc46a3d067151205ccf547d14a77b5cdac",
+    "content": {
+      "checks": [
+        {
+          "command": [
+            "{python312}",
+            "-B",
+            "{workspace}/docs/results/2026/11-25/block_transient_transfer_workspace.py",
+            "portable_check"
+          ],
+          "cwd": "propulsion-durability",
+          "returncode": 0,
+          "stderr": "",
+          "stdout": "{\"status\": \"PASS\", \"gitless\": true, \"network_denial_checked\": true, \"preserved_files\": 16, \"counts\": {\"absent_blocks\": 6, \"observed_blocks\": 46, \"queries_beyond_training_span\": 300, \"score_roles\": 83655, \"scored_coordinates\": 16731, \"source_rows\": 16777}, \"scientific_sha256\": {\"audit\": \"6a8d3785cab0bf048f8e6c53d9387ffe51d4873083450e0e0c927d19412fae07\", \"study\": \"04acc4864862a27e79473521b0a58daded7f29b6f0cd67f68c283840a2953b56\"}}\n"
+        }
+      ],
+      "status": "PASS"
+    }
+  },
+  {
+    "source": "docs/results/2026/11-25/load-affine-transfer-development.json",
+    "original_sha256": "fbb3e1087f029ac4bf18cd7ead2ca5f747b33658e79973369afa1d51da760bc7",
+    "content": {
+      "checks": [
+        {
+          "command": [
+            "{bin}/python3.11",
+            "-B",
+            "-m",
+            "unittest",
+            "discover",
+            "-s",
+            "{workspace}/propulsion-durability/successors/load-affine-transfer-v1/tests"
+          ],
+          "cwd": "propulsion-durability",
+          "returncode": 0,
+          "stderr": "...\n----------------------------------------------------------------------\nRan 3 tests in 1.127s\n\nOK\n",
+          "stdout": ""
+        },
+        {
+          "command": [
+            "{python312}",
+            "-B",
+            "-m",
+            "unittest",
+            "discover",
+            "-s",
+            "{workspace}/propulsion-durability/successors/load-affine-transfer-v1/tests"
+          ],
+          "cwd": "propulsion-durability",
+          "returncode": 0,
+          "stderr": "...\n----------------------------------------------------------------------\nRan 3 tests in 0.898s\n\nOK\n",
+          "stdout": ""
+        }
+      ],
+      "status": "PASS"
+    }
+  },
+  {
+    "source": "docs/results/2026/11-25/load-affine-transfer-first.json",
+    "original_sha256": "42a05d0756f3487a4970a3637593b64ec55ee9e5661506285072272f960723ca",
+    "content": {
+      "checks": [
+        {
+          "command": [
+            "{bin}/python3.11",
+            "-B",
+            "{workspace}/propulsion-durability/successors/load-affine-transfer-v1/run.py",
+            "capture",
+            "--freeze-sha256",
+            "8a4809dd71b0bf514382f7b66ae3e36ef042a6c85a6631d291894d1a83a17263"
+          ],
+          "cwd": "propulsion-durability",
+          "returncode": 0,
+          "stderr": "",
+          "stdout": "{\"counts\": {\"basis_attempts\": 111, \"basis_refusals\": 71, \"equal_to_target_own_optimum\": 10, \"improved_over_multiplier\": 40, \"source_roles\": 40, \"zero_factor_optimal_witnesses\": 0}, \"scientific_sha256\": {\"audit\": \"31da7bb90dc0697a1ef33684402be1363acfbac3990fac9c9f86840585f2a7ee\", \"study\": \"11bd0017818441b70a6712c808366440752e1598655bf8d7a80376a927c87eb7\"}, \"status\": \"PASS\"}\n"
+        }
+      ],
+      "status": "PASS"
+    }
+  },
+  {
+    "source": "docs/results/2026/11-25/load-affine-transfer-native.json",
+    "original_sha256": "86aba30325e6cf87f5b75b6b9e466d5bcfb52016fdb62721f3cd6e5bb0693679",
+    "content": {
+      "checks": [
+        {
+          "command": [
+            "{bin}/python3.11",
+            "-B",
+            "-m",
+            "unittest",
+            "discover",
+            "-s",
+            "tests/unit"
+          ],
+          "cwd": "propulsion-durability",
+          "returncode": 0,
+          "stderr": ".................\n----------------------------------------------------------------------\nRan 17 tests in 0.506s\n\nOK\n",
+          "stdout": ""
+        },
+        {
+          "command": [
+            "{python312}",
+            "-B",
+            "-m",
+            "unittest",
+            "discover",
+            "-s",
+            "tests/unit"
+          ],
+          "cwd": "propulsion-durability",
+          "returncode": 0,
+          "stderr": ".................\n----------------------------------------------------------------------\nRan 17 tests in 0.486s\n\nOK\n",
+          "stdout": ""
+        },
+        {
+          "command": [
+            "{python312}",
+            "-B",
+            "scripts/study.py",
+            "replay",
+            "pilot"
+          ],
+          "cwd": "propulsion-durability",
+          "returncode": 0,
+          "stderr": "",
+          "stdout": "replay pilot 840 216\n"
+        },
+        {
+          "command": [
+            "{python312}",
+            "-B",
+            "scripts/study.py",
+            "replay",
+            "main"
+          ],
+          "cwd": "propulsion-durability",
+          "returncode": 0,
+          "stderr": "",
+          "stdout": "replay main 5040 1296\n"
+        },
+        {
+          "command": [
+            "{python312}",
+            "-B",
+            "scripts/policy_v2.py",
+            "--check"
+          ],
+          "cwd": "propulsion-durability",
+          "returncode": 0,
+          "stderr": "",
+          "stdout": "policy-v2 1296 reproduced\n"
+        },
+        {
+          "command": [
+            "{python312}",
+            "-B",
+            "scripts/analyze.py",
+            "pilot",
+            "--check"
+          ],
+          "cwd": "propulsion-durability",
+          "returncode": 0,
+          "stderr": "",
+          "stdout": "analysis pilot reproduced\n"
+        },
+        {
+          "command": [
+            "{python312}",
+            "-B",
+            "scripts/analyze.py",
+            "main",
+            "--check"
+          ],
+          "cwd": "propulsion-durability",
+          "returncode": 0,
+          "stderr": "",
+          "stdout": "analysis main reproduced\n"
+        },
+        {
+          "command": [
+            "{python312}",
+            "-B",
+            "scripts/analyze_v2.py",
+            "--check"
+          ],
+          "cwd": "propulsion-durability",
+          "returncode": 0,
+          "stderr": "",
+          "stdout": "analysis-v2 reproduced\n"
+        },
+        {
+          "command": [
+            "{python312}",
+            "-B",
+            "scripts/export.py",
+            "--check"
+          ],
+          "cwd": "propulsion-durability",
+          "returncode": 0,
+          "stderr": "",
+          "stdout": "FND-01 handoffs reproduced\n"
+        },
+        {
+          "command": [
+            "{python312}",
+            "-B",
+            "scripts/verify.py"
+          ],
+          "cwd": "propulsion-durability",
+          "returncode": 0,
+          "stderr": "",
+          "stdout": "{\n  \"pilot\": {\n    \"units\": 36,\n    \"forecast_slots\": 840,\n    \"decimal_intervals\": 6393,\n    \"maximum_normalized_residual\": 4.291565952542002e-11,\n    \"status_counts\": {\n      \"predicted\": 240,\n      \"abstain\": 600\n    }\n  },\n  \"main\": {\n    \"units\": 96,\n    \"forecast_slots\": 5040,\n    \"decimal_intervals\": 16314,\n    \"maximum_normalized_residual\": 8.188474784456127e-11,\n    \"status_counts\": {\n      \"predicted\": 1440,\n      \"abstain\": 3600\n    }\n  },\n  \"policy_v2\": {\n    \"policy_slots\": 1296,\n    \"decimal_intervals\": 77760,\n    \"maximum_normalized_residual\": 5.855304233155527e-14,\n    \"maximum_absolute_residual_J\": 8.860665199196124e-10,\n    \"normalizer\": \"maximum gross heat flow per interval, minimum 1 J\",\n    \"cutoff_state_continuity\": \"PASS\"\n  },\n  \"pilot_main_disjoint\": true,\n  \"source_snapshots\": \"digest PASS\",\n  \"provider_calls\": 0,\n  \"spend_EUR\": 0,\n  \"physical_validation\": false\n}\n"
+        },
+        {
+          "command": [
+            "{python312}",
+            "-B",
+            "scripts/check_contracts.py",
+            "--contracts-repo",
+            "../research-contracts"
+          ],
+          "cwd": "propulsion-durability",
+          "returncode": 0,
+          "stderr": "",
+          "stdout": "{\n  \"envelopes\": 15,\n  \"linked_bundle\": \"PASS\",\n  \"tamper_rejections\": 3,\n  \"fresh_installation\": false\n}\n"
+        },
+        {
+          "command": [
+            "{python312}",
+            "-B",
+            "successors/closed-blade-cycles-v1/study.py",
+            "check"
+          ],
+          "cwd": "propulsion-durability",
+          "returncode": 0,
+          "stderr": "",
+          "stdout": "{\"slots\": 6, \"status\": \"exact_byte_replay_passed\"}\n"
+        },
+        {
+          "command": [
+            "{python312}",
+            "-B",
+            "successors/nist-fatigue-tail-v1/analysis.py",
+            "--check"
+          ],
+          "cwd": "propulsion-durability",
+          "returncode": 0,
+          "stderr": "",
+          "stdout": "{\"status\": \"PASS\", \"source_entries\": 101, \"distinct_printed_values\": 95, \"reported_maximum_stress_MPa\": 144.7899031565356, \"source_minimum_cycles\": 370000, \"source_maximum_cycles\": 2440000, \"descriptive_AIC_weibull_minus_lognormal\": -9.073196522335518, \"0_1percent_quantile_lognormal_over_weibull\": 1.9506803101585763, \"hypothetical_sample_minimum_coverage_at_0_1percent\": 0.09611264503340466, \"hypothetical_n_for_95percent_0_1percent_tail\": 2995, \"hypothetical_rank_outcomes\": {\"NO_POSITIVE_RANK_SUPPORT\": 6, \"HYPOTHETICAL_RANK_SUPPORTED\": 6}, \"exact_rational_grouped_readback_predicates\": 385, \"new_physical_tests\": 0, \"new_untouched_holdout\": false, \"raw_file_byte_authenticity_verified\": false, \"physical_model_validation\": false, \"qualified_material_or_component_life\": false, \"CSV_field_readbacks\": 746}\n"
+        }
+      ],
+      "status": "PASS"
+    }
+  },
+  {
+    "source": "docs/results/2026/11-25/load-affine-transfer-python311.json",
+    "original_sha256": "133882253d19a56a4cf0df90682a8b32ee7570a632268a7f463f556bc71040de",
+    "content": {
+      "checks": [
+        {
+          "command": [
+            "{bin}/python3.11",
+            "-B",
+            "{workspace}/propulsion-durability/successors/load-affine-transfer-v1/run.py",
+            "replay",
+            "--freeze-sha256",
+            "8a4809dd71b0bf514382f7b66ae3e36ef042a6c85a6631d291894d1a83a17263"
+          ],
+          "cwd": "propulsion-durability",
+          "returncode": 0,
+          "stderr": "",
+          "stdout": "{\"counts\": {\"basis_attempts\": 111, \"basis_refusals\": 71, \"equal_to_target_own_optimum\": 10, \"improved_over_multiplier\": 40, \"source_roles\": 40, \"zero_factor_optimal_witnesses\": 0}, \"scientific_sha256\": {\"audit\": \"31da7bb90dc0697a1ef33684402be1363acfbac3990fac9c9f86840585f2a7ee\", \"study\": \"11bd0017818441b70a6712c808366440752e1598655bf8d7a80376a927c87eb7\"}, \"status\": \"PASS\"}\n"
+        }
+      ],
+      "status": "PASS"
+    }
+  },
+  {
+    "source": "docs/results/2026/11-25/load-affine-transfer-python312.json",
+    "original_sha256": "fe4387357dbc57d86c2f853f283744730fe9367fa84c9be2b9aeace619edb94b",
+    "content": {
+      "checks": [
+        {
+          "command": [
+            "{python312}",
+            "-B",
+            "{workspace}/propulsion-durability/successors/load-affine-transfer-v1/run.py",
+            "replay",
+            "--freeze-sha256",
+            "8a4809dd71b0bf514382f7b66ae3e36ef042a6c85a6631d291894d1a83a17263"
+          ],
+          "cwd": "propulsion-durability",
+          "returncode": 0,
+          "stderr": "",
+          "stdout": "{\"counts\": {\"basis_attempts\": 111, \"basis_refusals\": 71, \"equal_to_target_own_optimum\": 10, \"improved_over_multiplier\": 40, \"source_roles\": 40, \"zero_factor_optimal_witnesses\": 0}, \"scientific_sha256\": {\"audit\": \"31da7bb90dc0697a1ef33684402be1363acfbac3990fac9c9f86840585f2a7ee\", \"study\": \"11bd0017818441b70a6712c808366440752e1598655bf8d7a80376a927c87eb7\"}, \"status\": \"PASS\"}\n"
+        }
+      ],
+      "status": "PASS"
+    }
+  },
+  {
+    "source": "docs/results/2026/11-25/load-affine-transfer-source-export.json",
+    "original_sha256": "a05aeeb4ac5f7924960a8f4c9592b4d4a64bc6fe8ef27fb59588470162696d4f",
+    "content": {
+      "checks": [
+        {
+          "command": [
+            "{python312}",
+            "-B",
+            "-c",
+            "import json,sys; sys.path.insert(0,'scripts'); from source_export import check; print(json.dumps(check(sys.executable),sort_keys=True))"
+          ],
+          "cwd": "propulsion-durability",
+          "returncode": 0,
+          "stderr": "",
+          "stdout": "['-m', 'unittest', 'discover'] 0\n['-m', 'propulsion_durability', 'predict'] 0\n['-m', 'propulsion_durability', 'envelope'] 0\n['scripts/cross_replay.py'] 0\n['scripts/analyze.py', 'pilot', '--check'] 0\n['scripts/analyze.py', 'main', '--check'] 0\n['scripts/analyze_v2.py', '--check'] 0\n['scripts/export.py', '--check'] 0\n['scripts/verify.py'] 0\n['-c', 'import socket; socket.socket()'] 1\n{\"commands\": [{\"command\": [\"-m\", \"unittest\", \"discover\", \"-s\", \"tests/unit\"], \"exit_code\": 0, \"expected_exit_code\": 0, \"stderr_tail\": \".................\\n----------------------------------------------------------------------\\nRan 17 tests in 0.492s\\n\\nOK\\n\", \"stdout_tail\": \"\"}, {\"command\": [\"-m\", \"propulsion_durability\", \"predict\", \"examples/model.json\", \"examples/observation.json\"], \"exit_code\": 0, \"expected_exit_code\": 0, \"stderr_tail\": \"\", \"stdout_tail\": \"{\\n  \\\"schema\\\": \\\"ae05-health-v1\\\",\\n  \\\"unit_id\\\": \\\"unit-1048\\\",\\n  \\\"cutoff_s\\\": 1800,\\n  \\\"arm\\\": \\\"hybrid\\\",\\n  \\\"status\\\": \\\"predicted\\\",\\n  \\\"reason\\\": null,\\n  \\\"health_definition\\\": \\\"1 minus inferred synthetic proxy; not physical health\\\",\\n  \\\"validity\\\": \\\"toy proxy_wear, load 0.3..1.2, temperature 270..400 K; constant future-duty assumption\\\",\\n  \\\"uncertainty\\\": \\\"validation-unit maximum absolute residual radius; no catastrophic-risk probability\\\",\\n  \\\"rul_s\\\": 11343.276032955326,\\n  \\\"health_proxy\\\": 0.8432824404403415,\\n  \\\"interval_s\\\": [\\n    4172.171447130075,\\n    18514.380618780575\\n  ]\\n}\\n\"}, {\"command\": [\"-m\", \"propulsion_durability\", \"envelope\", \"examples/model.json\", \"examples/observation.json\"], \"exit_code\": 0, \"expected_exit_code\": 0, \"stderr_tail\": \"\", \"stdout_tail\": \"{\\n  \\\"schema\\\": \\\"ae05-envelope-v1\\\",\\n  \\\"model_version\\\": \\\"0.1.0\\\",\\n  \\\"source\\\": \\\"urn:ae05:toy-v1\\\",\\n  \\\"duration_s\\\": 3600,\\n  \\\"evidence\\\": \\\"synthetic_fixture\\\",\\n  \\\"temperature_K\\\": 332.4117742950933,\\n  \\\"degradation_state\\\": 0.8432824404403415,\\n  \\\"requested_load\\\": 0.7493968294646847,\\n  \\\"margin_assumptions\\\": \\\"toy heat 390 K, proxy wear 1; confidence is not physical margin\\\",\\n  \\\"units\\\": {\\n    \\\"max_power_W\\\": \\\"W\\\",\\n    \\\"duration_s\\\": \\\"s\\\",\\n    \\\"temperature_K\\\": \\\"K\\\"\\n  },\\n  \\\"region\\\": \\\"valid\\\",\\n  \\\"max_power_W\\\": 16865.64880880683,\\n  \\\"reason\\\": \\\"conditional toy cap; unknown catastrophic modes unbounded\\\"\\n}\\n\"}, {\"command\": [\"scripts/cross_replay.py\"], \"exit_code\": 0, \"expected_exit_code\": 0, \"stderr_tail\": \"\", \"stdout_tail\": \"{\\n  \\\"pilot\\\": {\\n    \\\"floats\\\": 106592,\\n    \\\"maximum_normalized_difference\\\": 0.0\\n  },\\n  \\\"main\\\": {\\n    \\\"floats\\\": 638037,\\n    \\\"maximum_normalized_difference\\\": 0.0\\n  },\\n  \\\"policy_v2\\\": {\\n    \\\"floats\\\": 711504,\\n    \\\"maximum_normalized_difference\\\": 0.0\\n  }\\n}\\n\"}, {\"command\": [\"scripts/analyze.py\", \"pilot\", \"--check\"], \"exit_code\": 0, \"expected_exit_code\": 0, \"stderr_tail\": \"\", \"stdout_tail\": \"analysis pilot reproduced\\n\"}, {\"command\": [\"scripts/analyze.py\", \"main\", \"--check\"], \"exit_code\": 0, \"expected_exit_code\": 0, \"stderr_tail\": \"\", \"stdout_tail\": \"analysis main reproduced\\n\"}, {\"command\": [\"scripts/analyze_v2.py\", \"--check\"], \"exit_code\": 0, \"expected_exit_code\": 0, \"stderr_tail\": \"\", \"stdout_tail\": \"analysis-v2 reproduced\\n\"}, {\"command\": [\"scripts/export.py\", \"--check\"], \"exit_code\": 0, \"expected_exit_code\": 0, \"stderr_tail\": \"\", \"stdout_tail\": \"FND-01 handoffs reproduced\\n\"}, {\"command\": [\"scripts/verify.py\"], \"exit_code\": 0, \"expected_exit_code\": 0, \"stderr_tail\": \"\", \"stdout_tail\": \"{\\n  \\\"pilot\\\": {\\n    \\\"units\\\": 36,\\n    \\\"forecast_slots\\\": 840,\\n    \\\"decimal_intervals\\\": 6393,\\n    \\\"maximum_normalized_residual\\\": 4.291565952542002e-11,\\n    \\\"status_counts\\\": {\\n      \\\"predicted\\\": 240,\\n      \\\"abstain\\\": 600\\n    }\\n  },\\n  \\\"main\\\": {\\n    \\\"units\\\": 96,\\n    \\\"forecast_slots\\\": 5040,\\n    \\\"decimal_intervals\\\": 16314,\\n    \\\"maximum_normalized_residual\\\": 8.188474784456127e-11,\\n    \\\"status_counts\\\": {\\n      \\\"predicted\\\": 1440,\\n      \\\"abstain\\\": 3600\\n    }\\n  },\\n  \\\"policy_v2\\\": {\\n    \\\"policy_slots\\\": 1296,\\n    \\\"decimal_intervals\\\": 77760,\\n    \\\"maximum_normalized_residual\\\": 5.855304233155527e-14,\\n    \\\"maximum_absolute_residual_J\\\": 8.860665199196124e-10,\\n    \\\"normalizer\\\": \\\"maximum gross heat flow per interval, minimum 1 J\\\",\\n    \\\"cutoff_state_continuity\\\": \\\"PASS\\\"\\n  },\\n  \\\"pilot_main_disjoint\\\": true,\\n  \\\"source_snapshots\\\": \\\"digest PASS\\\",\\n  \\\"provider_calls\\\": 0,\\n  \\\"spend_EUR\\\": 0,\\n  \\\"physical_validation\\\": false\\n}\\n\"}, {\"command\": [\"-c\", \"import socket; socket.socket()\"], \"exit_code\": 1, \"expected_exit_code\": 1, \"stderr_tail\": \"Traceback (most recent call last):\\n  File \\\"<string>\\\", line 1, in <module>\\n  File \\\"{tmp}/ae05-source-32rctouw/block/sitecustomize.py\\\", line 3, in __init__\\n    def __init__(self,*a,**k): raise RuntimeError('AE05 network disabled')\\n                               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\\nRuntimeError: AE05 network disabled\\n\", \"stdout_tail\": \"\"}], \"fresh_installation\": false, \"gitless\": true, \"hosted_CI\": false, \"network\": \"socket subclass plus DNS denial; explicit rejected probe\", \"physical_validation\": false, \"python\": \"Python 3.12.14\", \"source_revision\": \"0d177538b7027904483652828a24673a4a2aed21\", \"status\": \"PASS\", \"temporary_resources\": \"removed on context exit\"}\n"
+        }
+      ],
+      "status": "PASS"
+    }
+  },
+  {
+    "source": "docs/results/2026/11-25/load-scale-development.json",
+    "original_sha256": "413b332498a9ed495d9ee687c753ddd81cee4d2be5370155e38a8a64e41d922c",
+    "content": {
+      "checks": [
+        {
+          "command": [
+            "{bin}/python3.11",
+            "-B",
+            "-m",
+            "unittest",
+            "discover",
+            "-s",
+            "{workspace}/propulsion-durability/successors/load-scale-v1/tests"
+          ],
+          "cwd": "propulsion-durability",
+          "returncode": 0,
+          "stderr": "..\n----------------------------------------------------------------------\nRan 2 tests in 3.085s\n\nOK\n",
+          "stdout": ""
+        },
+        {
+          "command": [
+            "{python312}",
+            "-B",
+            "-m",
+            "unittest",
+            "discover",
+            "-s",
+            "{workspace}/propulsion-durability/successors/load-scale-v1/tests"
+          ],
+          "cwd": "propulsion-durability",
+          "returncode": 0,
+          "stderr": "..\n----------------------------------------------------------------------\nRan 2 tests in 2.971s\n\nOK\n",
+          "stdout": ""
+        }
+      ],
+      "status": "PASS"
+    }
+  },
+  {
+    "source": "docs/results/2026/11-25/load-scale-first.json",
+    "original_sha256": "be2eef78d0a14a6635d3feb96ed8a46cae3482dab98adc1204f7f94bf9a3b264",
+    "content": {
+      "checks": [
+        {
+          "command": [
+            "{bin}/python3.11",
+            "-B",
+            "{workspace}/propulsion-durability/successors/load-scale-v1/run.py",
+            "capture",
+            "--freeze-sha256",
+            "41b4e3f611b841c1c5b091b0fb270fe2354d09d3c3d7759145835e14c89687ab"
+          ],
+          "cwd": "propulsion-durability",
+          "returncode": 0,
+          "stderr": "",
+          "stdout": "{\"counts\": {\"basis_attempts\": 92, \"basis_refusals\": 12, \"certified_scale_fits\": 80, \"positive_penalties_after_best_tie_scale\": 40, \"positive_penalties_after_fixed_scale\": 40, \"source_roles\": 40}, \"scientific_sha256\": {\"audit\": \"a594fcf739050f47aa7e6b883420b164459ca70f02028befbbd43def01a3c131\", \"study\": \"9a2f736225b67851a584e96c06e776586efcde23f521bc6eaf033e76ff5e474f\"}, \"status\": \"PASS\"}\n"
+        }
+      ],
+      "status": "PASS"
+    }
+  },
+  {
+    "source": "docs/results/2026/11-25/load-scale-native.json",
+    "original_sha256": "5dc70ee0137d4b17def3c540e3b63778b4204573f0916f45a260a0a559fe5e39",
+    "content": {
+      "checks": [
+        {
+          "command": [
+            "{bin}/python3.11",
+            "-B",
+            "-m",
+            "unittest",
+            "discover",
+            "-s",
+            "tests/unit"
+          ],
+          "cwd": "propulsion-durability",
+          "returncode": 0,
+          "stderr": ".................\n----------------------------------------------------------------------\nRan 17 tests in 1.681s\n\nOK\n",
+          "stdout": ""
+        },
+        {
+          "command": [
+            "{python312}",
+            "-B",
+            "-m",
+            "unittest",
+            "discover",
+            "-s",
+            "tests/unit"
+          ],
+          "cwd": "propulsion-durability",
+          "returncode": 0,
+          "stderr": ".................\n----------------------------------------------------------------------\nRan 17 tests in 1.618s\n\nOK\n",
+          "stdout": ""
+        },
+        {
+          "command": [
+            "{python312}",
+            "-B",
+            "scripts/study.py",
+            "replay",
+            "pilot"
+          ],
+          "cwd": "propulsion-durability",
+          "returncode": 0,
+          "stderr": "",
+          "stdout": "replay pilot 840 216\n"
+        },
+        {
+          "command": [
+            "{python312}",
+            "-B",
+            "scripts/study.py",
+            "replay",
+            "main"
+          ],
+          "cwd": "propulsion-durability",
+          "returncode": 0,
+          "stderr": "",
+          "stdout": "replay main 5040 1296\n"
+        },
+        {
+          "command": [
+            "{python312}",
+            "-B",
+            "scripts/policy_v2.py",
+            "--check"
+          ],
+          "cwd": "propulsion-durability",
+          "returncode": 0,
+          "stderr": "",
+          "stdout": "policy-v2 1296 reproduced\n"
+        },
+        {
+          "command": [
+            "{python312}",
+            "-B",
+            "scripts/analyze.py",
+            "pilot",
+            "--check"
+          ],
+          "cwd": "propulsion-durability",
+          "returncode": 0,
+          "stderr": "",
+          "stdout": "analysis pilot reproduced\n"
+        },
+        {
+          "command": [
+            "{python312}",
+            "-B",
+            "scripts/analyze.py",
+            "main",
+            "--check"
+          ],
+          "cwd": "propulsion-durability",
+          "returncode": 0,
+          "stderr": "",
+          "stdout": "analysis main reproduced\n"
+        },
+        {
+          "command": [
+            "{python312}",
+            "-B",
+            "scripts/analyze_v2.py",
+            "--check"
+          ],
+          "cwd": "propulsion-durability",
+          "returncode": 0,
+          "stderr": "",
+          "stdout": "analysis-v2 reproduced\n"
+        },
+        {
+          "command": [
+            "{python312}",
+            "-B",
+            "scripts/export.py",
+            "--check"
+          ],
+          "cwd": "propulsion-durability",
+          "returncode": 0,
+          "stderr": "",
+          "stdout": "FND-01 handoffs reproduced\n"
+        },
+        {
+          "command": [
+            "{python312}",
+            "-B",
+            "scripts/verify.py"
+          ],
+          "cwd": "propulsion-durability",
+          "returncode": 0,
+          "stderr": "",
+          "stdout": "{\n  \"pilot\": {\n    \"units\": 36,\n    \"forecast_slots\": 840,\n    \"decimal_intervals\": 6393,\n    \"maximum_normalized_residual\": 4.291565952542002e-11,\n    \"status_counts\": {\n      \"predicted\": 240,\n      \"abstain\": 600\n    }\n  },\n  \"main\": {\n    \"units\": 96,\n    \"forecast_slots\": 5040,\n    \"decimal_intervals\": 16314,\n    \"maximum_normalized_residual\": 8.188474784456127e-11,\n    \"status_counts\": {\n      \"predicted\": 1440,\n      \"abstain\": 3600\n    }\n  },\n  \"policy_v2\": {\n    \"policy_slots\": 1296,\n    \"decimal_intervals\": 77760,\n    \"maximum_normalized_residual\": 5.855304233155527e-14,\n    \"maximum_absolute_residual_J\": 8.860665199196124e-10,\n    \"normalizer\": \"maximum gross heat flow per interval, minimum 1 J\",\n    \"cutoff_state_continuity\": \"PASS\"\n  },\n  \"pilot_main_disjoint\": true,\n  \"source_snapshots\": \"digest PASS\",\n  \"provider_calls\": 0,\n  \"spend_EUR\": 0,\n  \"physical_validation\": false\n}\n"
+        },
+        {
+          "command": [
+            "{python312}",
+            "-B",
+            "scripts/check_contracts.py",
+            "--contracts-repo",
+            "../research-contracts"
+          ],
+          "cwd": "propulsion-durability",
+          "returncode": 0,
+          "stderr": "",
+          "stdout": "{\n  \"envelopes\": 15,\n  \"linked_bundle\": \"PASS\",\n  \"tamper_rejections\": 3,\n  \"fresh_installation\": false\n}\n"
+        },
+        {
+          "command": [
+            "{python312}",
+            "-B",
+            "successors/closed-blade-cycles-v1/study.py",
+            "check"
+          ],
+          "cwd": "propulsion-durability",
+          "returncode": 0,
+          "stderr": "",
+          "stdout": "{\"slots\": 6, \"status\": \"exact_byte_replay_passed\"}\n"
+        },
+        {
+          "command": [
+            "{python312}",
+            "-B",
+            "successors/nist-fatigue-tail-v1/analysis.py",
+            "--check"
+          ],
+          "cwd": "propulsion-durability",
+          "returncode": 0,
+          "stderr": "",
+          "stdout": "{\"status\": \"PASS\", \"source_entries\": 101, \"distinct_printed_values\": 95, \"reported_maximum_stress_MPa\": 144.7899031565356, \"source_minimum_cycles\": 370000, \"source_maximum_cycles\": 2440000, \"descriptive_AIC_weibull_minus_lognormal\": -9.073196522335518, \"0_1percent_quantile_lognormal_over_weibull\": 1.9506803101585763, \"hypothetical_sample_minimum_coverage_at_0_1percent\": 0.09611264503340466, \"hypothetical_n_for_95percent_0_1percent_tail\": 2995, \"hypothetical_rank_outcomes\": {\"NO_POSITIVE_RANK_SUPPORT\": 6, \"HYPOTHETICAL_RANK_SUPPORTED\": 6}, \"exact_rational_grouped_readback_predicates\": 385, \"new_physical_tests\": 0, \"new_untouched_holdout\": false, \"raw_file_byte_authenticity_verified\": false, \"physical_model_validation\": false, \"qualified_material_or_component_life\": false, \"CSV_field_readbacks\": 746}\n"
+        }
+      ],
+      "status": "PASS"
+    }
+  },
+  {
+    "source": "docs/results/2026/11-25/load-scale-python311.json",
+    "original_sha256": "40444d88c65177aa3bd328b3a43b1a98f145c26ce28fa454ebab1916090e5c74",
+    "content": {
+      "checks": [
+        {
+          "command": [
+            "{bin}/python3.11",
+            "-B",
+            "{workspace}/propulsion-durability/successors/load-scale-v1/run.py",
+            "replay",
+            "--freeze-sha256",
+            "41b4e3f611b841c1c5b091b0fb270fe2354d09d3c3d7759145835e14c89687ab"
+          ],
+          "cwd": "propulsion-durability",
+          "returncode": 0,
+          "stderr": "",
+          "stdout": "{\"counts\": {\"basis_attempts\": 92, \"basis_refusals\": 12, \"certified_scale_fits\": 80, \"positive_penalties_after_best_tie_scale\": 40, \"positive_penalties_after_fixed_scale\": 40, \"source_roles\": 40}, \"scientific_sha256\": {\"audit\": \"a594fcf739050f47aa7e6b883420b164459ca70f02028befbbd43def01a3c131\", \"study\": \"9a2f736225b67851a584e96c06e776586efcde23f521bc6eaf033e76ff5e474f\"}, \"status\": \"PASS\"}\n"
+        }
+      ],
+      "status": "PASS"
+    }
+  },
+  {
+    "source": "docs/results/2026/11-25/load-scale-python312.json",
+    "original_sha256": "5422690e962a92f147be30c1d10585e0657d1a8f5e6a23f57c444cafc2284189",
+    "content": {
+      "checks": [
+        {
+          "command": [
+            "{python312}",
+            "-B",
+            "{workspace}/propulsion-durability/successors/load-scale-v1/run.py",
+            "replay",
+            "--freeze-sha256",
+            "41b4e3f611b841c1c5b091b0fb270fe2354d09d3c3d7759145835e14c89687ab"
+          ],
+          "cwd": "propulsion-durability",
+          "returncode": 0,
+          "stderr": "",
+          "stdout": "{\"counts\": {\"basis_attempts\": 92, \"basis_refusals\": 12, \"certified_scale_fits\": 80, \"positive_penalties_after_best_tie_scale\": 40, \"positive_penalties_after_fixed_scale\": 40, \"source_roles\": 40}, \"scientific_sha256\": {\"audit\": \"a594fcf739050f47aa7e6b883420b164459ca70f02028befbbd43def01a3c131\", \"study\": \"9a2f736225b67851a584e96c06e776586efcde23f521bc6eaf033e76ff5e474f\"}, \"status\": \"PASS\"}\n"
+        }
+      ],
+      "status": "PASS"
+    }
+  },
+  {
+    "source": "docs/results/2026/11-25/load-scale-source-export.json",
+    "original_sha256": "ce3528fe96105b8ba6df698b95e0a781e01df594bfeafe630773d8adef123d41",
+    "content": {
+      "checks": [
+        {
+          "command": [
+            "{python312}",
+            "-B",
+            "-c",
+            "import json,sys; sys.path.insert(0,'scripts'); from source_export import check; print(json.dumps(check(sys.executable),sort_keys=True))"
+          ],
+          "cwd": "propulsion-durability",
+          "returncode": 0,
+          "stderr": "",
+          "stdout": "['-m', 'unittest', 'discover'] 0\n['-m', 'propulsion_durability', 'predict'] 0\n['-m', 'propulsion_durability', 'envelope'] 0\n['scripts/cross_replay.py'] 0\n['scripts/analyze.py', 'pilot', '--check'] 0\n['scripts/analyze.py', 'main', '--check'] 0\n['scripts/analyze_v2.py', '--check'] 0\n['scripts/export.py', '--check'] 0\n['scripts/verify.py'] 0\n['-c', 'import socket; socket.socket()'] 1\n{\"commands\": [{\"command\": [\"-m\", \"unittest\", \"discover\", \"-s\", \"tests/unit\"], \"exit_code\": 0, \"expected_exit_code\": 0, \"stderr_tail\": \".................\\n----------------------------------------------------------------------\\nRan 17 tests in 1.619s\\n\\nOK\\n\", \"stdout_tail\": \"\"}, {\"command\": [\"-m\", \"propulsion_durability\", \"predict\", \"examples/model.json\", \"examples/observation.json\"], \"exit_code\": 0, \"expected_exit_code\": 0, \"stderr_tail\": \"\", \"stdout_tail\": \"{\\n  \\\"schema\\\": \\\"ae05-health-v1\\\",\\n  \\\"unit_id\\\": \\\"unit-1048\\\",\\n  \\\"cutoff_s\\\": 1800,\\n  \\\"arm\\\": \\\"hybrid\\\",\\n  \\\"status\\\": \\\"predicted\\\",\\n  \\\"reason\\\": null,\\n  \\\"health_definition\\\": \\\"1 minus inferred synthetic proxy; not physical health\\\",\\n  \\\"validity\\\": \\\"toy proxy_wear, load 0.3..1.2, temperature 270..400 K; constant future-duty assumption\\\",\\n  \\\"uncertainty\\\": \\\"validation-unit maximum absolute residual radius; no catastrophic-risk probability\\\",\\n  \\\"rul_s\\\": 11343.276032955326,\\n  \\\"health_proxy\\\": 0.8432824404403415,\\n  \\\"interval_s\\\": [\\n    4172.171447130075,\\n    18514.380618780575\\n  ]\\n}\\n\"}, {\"command\": [\"-m\", \"propulsion_durability\", \"envelope\", \"examples/model.json\", \"examples/observation.json\"], \"exit_code\": 0, \"expected_exit_code\": 0, \"stderr_tail\": \"\", \"stdout_tail\": \"{\\n  \\\"schema\\\": \\\"ae05-envelope-v1\\\",\\n  \\\"model_version\\\": \\\"0.1.0\\\",\\n  \\\"source\\\": \\\"urn:ae05:toy-v1\\\",\\n  \\\"duration_s\\\": 3600,\\n  \\\"evidence\\\": \\\"synthetic_fixture\\\",\\n  \\\"temperature_K\\\": 332.4117742950933,\\n  \\\"degradation_state\\\": 0.8432824404403415,\\n  \\\"requested_load\\\": 0.7493968294646847,\\n  \\\"margin_assumptions\\\": \\\"toy heat 390 K, proxy wear 1; confidence is not physical margin\\\",\\n  \\\"units\\\": {\\n    \\\"max_power_W\\\": \\\"W\\\",\\n    \\\"duration_s\\\": \\\"s\\\",\\n    \\\"temperature_K\\\": \\\"K\\\"\\n  },\\n  \\\"region\\\": \\\"valid\\\",\\n  \\\"max_power_W\\\": 16865.64880880683,\\n  \\\"reason\\\": \\\"conditional toy cap; unknown catastrophic modes unbounded\\\"\\n}\\n\"}, {\"command\": [\"scripts/cross_replay.py\"], \"exit_code\": 0, \"expected_exit_code\": 0, \"stderr_tail\": \"\", \"stdout_tail\": \"{\\n  \\\"pilot\\\": {\\n    \\\"floats\\\": 106592,\\n    \\\"maximum_normalized_difference\\\": 0.0\\n  },\\n  \\\"main\\\": {\\n    \\\"floats\\\": 638037,\\n    \\\"maximum_normalized_difference\\\": 0.0\\n  },\\n  \\\"policy_v2\\\": {\\n    \\\"floats\\\": 711504,\\n    \\\"maximum_normalized_difference\\\": 0.0\\n  }\\n}\\n\"}, {\"command\": [\"scripts/analyze.py\", \"pilot\", \"--check\"], \"exit_code\": 0, \"expected_exit_code\": 0, \"stderr_tail\": \"\", \"stdout_tail\": \"analysis pilot reproduced\\n\"}, {\"command\": [\"scripts/analyze.py\", \"main\", \"--check\"], \"exit_code\": 0, \"expected_exit_code\": 0, \"stderr_tail\": \"\", \"stdout_tail\": \"analysis main reproduced\\n\"}, {\"command\": [\"scripts/analyze_v2.py\", \"--check\"], \"exit_code\": 0, \"expected_exit_code\": 0, \"stderr_tail\": \"\", \"stdout_tail\": \"analysis-v2 reproduced\\n\"}, {\"command\": [\"scripts/export.py\", \"--check\"], \"exit_code\": 0, \"expected_exit_code\": 0, \"stderr_tail\": \"\", \"stdout_tail\": \"FND-01 handoffs reproduced\\n\"}, {\"command\": [\"scripts/verify.py\"], \"exit_code\": 0, \"expected_exit_code\": 0, \"stderr_tail\": \"\", \"stdout_tail\": \"{\\n  \\\"pilot\\\": {\\n    \\\"units\\\": 36,\\n    \\\"forecast_slots\\\": 840,\\n    \\\"decimal_intervals\\\": 6393,\\n    \\\"maximum_normalized_residual\\\": 4.291565952542002e-11,\\n    \\\"status_counts\\\": {\\n      \\\"predicted\\\": 240,\\n      \\\"abstain\\\": 600\\n    }\\n  },\\n  \\\"main\\\": {\\n    \\\"units\\\": 96,\\n    \\\"forecast_slots\\\": 5040,\\n    \\\"decimal_intervals\\\": 16314,\\n    \\\"maximum_normalized_residual\\\": 8.188474784456127e-11,\\n    \\\"status_counts\\\": {\\n      \\\"predicted\\\": 1440,\\n      \\\"abstain\\\": 3600\\n    }\\n  },\\n  \\\"policy_v2\\\": {\\n    \\\"policy_slots\\\": 1296,\\n    \\\"decimal_intervals\\\": 77760,\\n    \\\"maximum_normalized_residual\\\": 5.855304233155527e-14,\\n    \\\"maximum_absolute_residual_J\\\": 8.860665199196124e-10,\\n    \\\"normalizer\\\": \\\"maximum gross heat flow per interval, minimum 1 J\\\",\\n    \\\"cutoff_state_continuity\\\": \\\"PASS\\\"\\n  },\\n  \\\"pilot_main_disjoint\\\": true,\\n  \\\"source_snapshots\\\": \\\"digest PASS\\\",\\n  \\\"provider_calls\\\": 0,\\n  \\\"spend_EUR\\\": 0,\\n  \\\"physical_validation\\\": false\\n}\\n\"}, {\"command\": [\"-c\", \"import socket; socket.socket()\"], \"exit_code\": 1, \"expected_exit_code\": 1, \"stderr_tail\": \"Traceback (most recent call last):\\n  File \\\"<string>\\\", line 1, in <module>\\n  File \\\"{tmp}/ae05-source-1xunpfgl/block/sitecustomize.py\\\", line 3, in __init__\\n    def __init__(self,*a,**k): raise RuntimeError('AE05 network disabled')\\n                               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\\nRuntimeError: AE05 network disabled\\n\", \"stdout_tail\": \"\"}], \"fresh_installation\": false, \"gitless\": true, \"hosted_CI\": false, \"network\": \"socket subclass plus DNS denial; explicit rejected probe\", \"physical_validation\": false, \"python\": \"Python 3.12.14\", \"source_revision\": \"0d177538b7027904483652828a24673a4a2aed21\", \"status\": \"PASS\", \"temporary_resources\": \"removed on context exit\"}\n"
+        }
+      ],
+      "status": "PASS"
+    }
+  }
+]

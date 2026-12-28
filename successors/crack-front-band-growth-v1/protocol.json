@@ -1,0 +1,14 @@
+{
+  "study": "ae05/crack-front-band-growth/1.0.0",
+  "source_freeze_sha256": "e19e410aa3163df333b3cfe05c2d859da1113412e87bb4d28617311884ee7b83",
+  "band_edges_mm": ["5", "155/4", "425/4", "140"],
+  "shift_arms": {
+    "nominal": {"radius_mm": "0", "drift_mm": "0"},
+    "shared": {"radius_mm": "5", "drift_mm": "0"},
+    "bounded_drift": {"radius_mm": "5", "drift_mm": "5/2"},
+    "independent": {"radius_mm": "5", "drift_mm": "10"}
+  },
+  "pairs": "Seven consecutive checkpoint pairs and the first-to-last pair in each of three specimens.",
+  "primary": "Number of consecutive pairs in DEM_02 with strictly more growth in the outer quarters or in the center half at each shift arm. Report DEM_03 and DEM_04 separately and retain all unresolved comparisons.",
+  "axial_registration": "An arbitrary independent affine axial offset on each image cancels exactly in the balanced spatial contrast."
+}

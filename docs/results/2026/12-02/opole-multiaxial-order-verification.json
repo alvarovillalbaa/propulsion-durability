@@ -1,0 +1,40 @@
+{
+  "denial_probes_per_process": 6,
+  "exact_replay": true,
+  "files_sha256": {
+    "successors/opole-multiaxial-order-v1/README.md": "c65c6129b0de77afdaed569f0e2a5a83041e815ecb37f328d83bff173a4422dc",
+    "successors/opole-multiaxial-order-v1/audit.py": "9667b6adb997d3582dd5d35c9a7ddce39f8c2dcd7b327da8dff81f0943bdd75f",
+    "successors/opole-multiaxial-order-v1/freeze.json": "642a02eb92e4c5a349ad83c41668ab7bc5b10a429ab171d0eacfdaf7e55d5244",
+    "successors/opole-multiaxial-order-v1/ordering.py": "daa4c4065b0eadc635b6600a932a17ab9b6de53aa94f44b2e6d4dd34deaa0b92",
+    "successors/opole-multiaxial-order-v1/protocol.json": "ea3d321f42ca3ec71b7cc25e26775453deb210f7de49481aa845bc8473df55e6",
+    "successors/opole-multiaxial-order-v1/results/first-attempt.json": "39b00c72157b0c94f7e3bc8db30503b51c90f3f16521a1b95a0ade288841db99",
+    "successors/opole-multiaxial-order-v1/results/study.json": "e051f22b6c577f5b4b6c70de89d28649ed353882fd791ae5ff91dd50ac49639b",
+    "successors/opole-multiaxial-order-v1/run.py": "71c4ea11f46fe3763362e166bc16ef08138503179abf863f8190cc5976747c03",
+    "successors/opole-multiaxial-order-v1/source/FatigueDataS355_7075T651.xlsx": "d582aca0ec357b5be26274f70aa81a8f04dae99cb279d96fd8a3c1532bf33b4b",
+    "successors/opole-multiaxial-order-v1/workbook.py": "eb99537067e83d6dcee38461857c362437d809062d2b51a612e098eb2bd3f82c"
+  },
+  "freeze_sha256": "642a02eb92e4c5a349ad83c41668ab7bc5b10a429ab171d0eacfdaf7e55d5244",
+  "gitless": true,
+  "independent_audit": {
+    "factor_certificates": 104,
+    "minimax_certificates": 52,
+    "ordered_pair_checks": 116991,
+    "status": "PASS",
+    "study_sha256": "e051f22b6c577f5b4b6c70de89d28649ed353882fd791ae5ff91dd50ac49639b",
+    "workbook_rows": 300
+  },
+  "logical_bytes": 211512,
+  "payload_bytes_copied": 0,
+  "runtimes": {
+    "audit": "Python 3.12.14",
+    "replay": "Python 3.11.16"
+  },
+  "source_files": 10,
+  "status": "PASS",
+  "study_sha256": "e051f22b6c577f5b4b6c70de89d28649ed353882fd791ae5ff91dd50ac49639b",
+  "temporary_export_removed": true,
+  "wrong_pin_controls": {
+    "audit": "study",
+    "replay": "freeze"
+  }
+}

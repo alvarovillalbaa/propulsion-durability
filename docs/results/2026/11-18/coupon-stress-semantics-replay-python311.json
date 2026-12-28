@@ -1,0 +1,39 @@
+{
+  "status": "PASS",
+  "checks": [
+    {
+      "command": [
+        "/opt/homebrew/bin/python3.11",
+        "-B",
+        "successors/stress-load-identifiability-v1/study.py",
+        "replay",
+        "--freeze-sha256",
+        "19b3e39df9d152a328411e4ff75662e46287564d097e9299f964b6a23d9aee16",
+        "--study-sha256",
+        "ba1c70b5b369319ff2c57f20cd51abb3cc84ec3608dc2200dc71beca8dc13d75",
+        "--audit-sha256",
+        "19ad08bfd759bdeac5e26dda627a06e6cf79062c5111f74abc7dfa49183e273e"
+      ],
+      "exit_code": 0,
+      "stdout": "{\"status\": \"PASS\", \"file\": \"study.json\", \"sha256\": \"ba1c70b5b369319ff2c57f20cd51abb3cc84ec3608dc2200dc71beca8dc13d75\"}\n",
+      "stderr": ""
+    },
+    {
+      "command": [
+        "/opt/homebrew/bin/python3.11",
+        "-B",
+        "successors/stress-load-identifiability-v1/study.py",
+        "audit-replay",
+        "--freeze-sha256",
+        "19b3e39df9d152a328411e4ff75662e46287564d097e9299f964b6a23d9aee16",
+        "--study-sha256",
+        "ba1c70b5b369319ff2c57f20cd51abb3cc84ec3608dc2200dc71beca8dc13d75",
+        "--audit-sha256",
+        "19ad08bfd759bdeac5e26dda627a06e6cf79062c5111f74abc7dfa49183e273e"
+      ],
+      "exit_code": 0,
+      "stdout": "{\"status\": \"PASS\", \"file\": \"independent.json\", \"sha256\": \"19ad08bfd759bdeac5e26dda627a06e6cf79062c5111f74abc7dfa49183e273e\"}\n",
+      "stderr": ""
+    }
+  ]
+}

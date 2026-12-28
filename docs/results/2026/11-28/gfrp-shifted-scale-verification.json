@@ -1,0 +1,110 @@
+{
+  "checks": {
+    "native_analysis_checks": [
+      "pilot",
+      "main",
+      "policy_v2"
+    ],
+    "native_decimal_intervals": 100467,
+    "native_fnd01": {
+      "envelopes": 15,
+      "existing_runtime": "Homebrew JupyterLab Python 3.14",
+      "linked_bundle": "PASS",
+      "tamper_rejections": 3
+    },
+    "native_gitless_export_at_head": "PASS",
+    "native_pilot_main_replay_forecasts": [
+      840,
+      5040
+    ],
+    "native_pilot_main_replay_policies": [
+      216,
+      1296
+    ],
+    "native_policy_v2_slots": 1296,
+    "native_unit_tests": 17,
+    "worktree_source_export": {
+      "audit_runtime": "Python 3.12.14",
+      "byte_identical_replay": true,
+      "denial_probes": [
+        "socket creation",
+        "DNS",
+        "original workspace read",
+        "file write",
+        "directory write"
+      ],
+      "first_staging_attempt": "Stopped on an unstaged, hash-bound parent findings document. The corrected export stages the complete parent receipt closure.",
+      "focused_tests_per_runtime": 3,
+      "fresh_installation": false,
+      "gitless": true,
+      "independent_audit": {
+        "center_refusals": 0,
+        "continuous_rectangles_checked": 181,
+        "dual_rows_checked": 1597,
+        "exact_probes_checked": 320,
+        "freeze_sha256": "23f76a4c52db452995013879304312ad05ae4f503a65dbba8c2fee0928cfe732",
+        "primal_strip_knots_checked": 393045,
+        "status": "PASS",
+        "study_sha256": "c644dfd13dca1579baafe980a46a421574e580b7e3a9aec9c7c651106068f6b5",
+        "target_met": false,
+        "weighted_source_events_checked": 13086
+      },
+      "logical_bytes": 11707195,
+      "payload_bytes_copied": 0,
+      "replay_runtime": "Python 3.11.16",
+      "source_and_stage_sha256_verified": true,
+      "status": "PASS",
+      "tamper_refusals": [
+        "wrong freeze pin",
+        "wrong study pin"
+      ],
+      "temporary_tree_removed": true
+    }
+  },
+  "date": "2026-11-28",
+  "evidence_boundary": "Certified enclosure on reused published observations and authored registration allowances. The pair precision target remains unmet. Direct camera calibration, precise joint optimum, new physical experiments and rotating-component transfer remain open.",
+  "files_sha256": {
+    "docs/results/2026/11-28/gfrp-shifted-scale-findings.md": "f3cf94826c295f55b819dc12622585700bd0f88cdc6aa6728846fdb3228f2cba",
+    "successors/gfrp-shifted-scale-v1/README.md": "35ce3a175e1cbe970f946acacc5541e5cbc0208b55cfae311762041ccbda716b",
+    "successors/gfrp-shifted-scale-v1/audit_refinement.py": "990d6b98a2918503e8a24f70ac87039146e40d31ff1ac41b56be1bf960072cb4",
+    "successors/gfrp-shifted-scale-v1/freeze.json": "23f76a4c52db452995013879304312ad05ae4f503a65dbba8c2fee0928cfe732",
+    "successors/gfrp-shifted-scale-v1/protocol.json": "a06ea67a670f9421d741ee37e070a948783a5a0688f595823c3c917842a2d91c",
+    "successors/gfrp-shifted-scale-v1/results/export-manifest.json": "9708aae098278a29ca9effcb55845d18747ee9f14aee7002e2ceda5acaf33dc6",
+    "successors/gfrp-shifted-scale-v1/results/first-attempt.json": "48ac60aa94ae9ded488c539cd4054439056662a609a0a1fa239d63e3e061b0ea",
+    "successors/gfrp-shifted-scale-v1/results/study.json": "c644dfd13dca1579baafe980a46a421574e580b7e3a9aec9c7c651106068f6b5",
+    "successors/gfrp-shifted-scale-v1/run_refinement.py": "2015160a1f6e3af1d8336e1f8c48a1c37a9562b6f1329c6f24ad70e2ac95cd8b",
+    "successors/gfrp-shifted-scale-v1/tests/test_refinement.py": "0e3d841c2b48fe9ac8e7a3f3d0cf0e60eb6bb1d2327685019b8d8f2fe40e55c4"
+  },
+  "parent_receipt": {
+    "path": "docs/results/2026/11-28/gfrp-axial-scale-verification.json",
+    "sha256": "1010311d665f4585f9eb739783f3082dba2e3d7d6a272058bcba05d015c1b38f"
+  },
+  "primary": {
+    "additional_splits": 160,
+    "attaining_independent_transverse_shifts_mm": [
+      "-25/32",
+      "-5/16"
+    ],
+    "cycles": [
+      163,
+      452
+    ],
+    "independent_transverse_radius_mm": "5",
+    "joint": {
+      "lower_radius": "9266451345089799362330000000/19673671982627250321101783471",
+      "upper_radius": "644012809189751909796004373/896389813785760141870404373"
+    },
+    "pair_lower_radius": "9266451345089799362330000000/19673671982627250321101783471",
+    "pair_upper_radius": "993752157879667624457/1416789198571624484675",
+    "reading_allowance_per_frame_mm": "1/40",
+    "registered_target_width": "1/10000",
+    "specimen": "DEM_02",
+    "target_met": false
+  },
+  "source": {
+    "article_doi": "10.1016/j.compositesb.2023.110529",
+    "doi": "10.17632/vbs8kbv9wt.2"
+  },
+  "status": "PASS",
+  "study": "ae05/gfrp-shifted-scale/1.0.0"
+}

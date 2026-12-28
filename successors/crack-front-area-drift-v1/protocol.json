@@ -1,0 +1,12 @@
+{
+  "version": "ae05/crack-front-area-drift/1.0.0",
+  "dataset_doi": "10.17632/vbs8kbv9wt.2",
+  "parent_receipt_sha256": "7e6c183e1a6aedb88a55fe67e069d3790f96ac973e4ef7a35efd628fa67db066",
+  "question": "Does pointwise temporal order retain an area-growth guarantee when the two images can have different unknown transverse translations?",
+  "cohort": "All sixteen adjacent or first-to-last roles, unchanged three-site layouts, donor tubes, source span, four translation radii and 2432 placement injections.",
+  "arms": ["independent", "bounded_drift", "shared"],
+  "geometry": "Each translation is bounded by the registered radius. Relative shift is unrestricted in the independent arm, at most half the radius in the bounded-drift arm, and zero in the shared arm. Compare against the prior nonnegative total-change restriction on the same admitted injections.",
+  "certificate": "Partition relative shift by the signed pointwise compatibility inequalities, retaining separate exact coincidence points and open spans. For fixed relative shift, integrate over either extreme allowed common placement, since the ordered lower bound is concave in common placement and the upper bound convex. Split moving cone arrangements into exact quadratic cells. Check their boundaries and stationary minima and retain separate flags for limiting shifts.",
+  "primary": "At a 5 mm radius on the seven adjacent 50 N m roles, require every admitted archived change to remain covered and a strictly higher mean lower bound with order for the independent and bounded-drift arms. Compare positive lower-end counts, and compare shared and independent on their matched equal-shift injections.",
+  "limits": "Modeled translations, inherited shape tubes and measured checkpoint order. The result concerns projected area over a fixed observed span. Local site-specific motion, actual metrology and physical inspection thresholds remain open."
+}

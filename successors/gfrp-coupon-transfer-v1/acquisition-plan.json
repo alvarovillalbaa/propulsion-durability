@@ -1,0 +1,15 @@
+{
+  "version": "ae05/gfrp-coupon-intake/1.0.0",
+  "dataset": "https://data.mendeley.com/datasets/vbs8kbv9wt/2",
+  "doi": "10.17632/vbs8kbv9wt.2",
+  "article": "https://doi.org/10.1016/j.compositesb.2023.110529",
+  "license": "CC BY 4.0",
+  "listings": {
+    "figure-listing.json": "https://data.mendeley.com/public-api/datasets/vbs8kbv9wt/files?folder_id=fb0469fb-6c1f-45e2-be57-665a52875913&version=2",
+    "data-listing.json": "https://data.mendeley.com/public-api/datasets/vbs8kbv9wt/files?folder_id=79137cd8-4550-4366-aa52-657deb05ddbd&version=2"
+  },
+  "specimens": ["E 01.txt", "E 04.txt", "F 11.txt", "F 16.txt", "F 17.txt"],
+  "publisher_method": ["fig7_dadN_test.m", "importDadNData.m"],
+  "maximum_total_files_bytes": 4000000,
+  "verification": "Admit only these five data files and the two matching author method texts. Require publisher SHA-256 and size for every body. Preserve the source listings and exact bytes. Read the MATLAB files as provenance."
+}

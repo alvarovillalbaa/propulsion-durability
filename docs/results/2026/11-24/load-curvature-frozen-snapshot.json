@@ -1,0 +1,66 @@
+{
+  "development": "01",
+  "files": {
+    "README.md": {
+      "bytes": 1013,
+      "mtime_ns": "1795554608695352386",
+      "sha256": "e55c9b130660113853a8232f25bf4da061e8b2a3757a368d2ed9f30606582866"
+    },
+    "audit.py": {
+      "bytes": 6494,
+      "mtime_ns": "1795554548485701625",
+      "sha256": "b020e4ea6e614d2a6da4c4e3f0ec4f75cb2fff9ae26be9d092785f43066d9b4d"
+    },
+    "benchmark.py": {
+      "bytes": 3576,
+      "mtime_ns": "1795554491589067590",
+      "sha256": "c1205e37c5a32797f232cfe918ee195718c3bbd0a9e19002935050b6181bb898"
+    },
+    "benchmark_audit.py": {
+      "bytes": 3617,
+      "mtime_ns": "1795554548453138397",
+      "sha256": "3f9fffcbaddba6aa559bd086892694e664327e5abe9ddabf504eb34fea9f48d6"
+    },
+    "freeze.json": {
+      "bytes": 1220,
+      "mtime_ns": "1795554625132566186",
+      "sha256": "71bfa350c7ac78d83921d09c73d32c7af2ad1b886e1173412dab15d67d5598a2"
+    },
+    "protocol.json": {
+      "bytes": 1436,
+      "mtime_ns": "1795554442060994127",
+      "sha256": "8fd91c16423a303bc1f90d2d9ad29bc200963d3c9ba3ddfa71dc7f6c94a20da8"
+    },
+    "record.py": {
+      "bytes": 3174,
+      "mtime_ns": "1795554442149523647",
+      "sha256": "36e9c55c6cc461d8efdf3358ec5d47c6ace1b3ddd3959c16c249d2e4d6c61731"
+    },
+    "reference.md": {
+      "bytes": 5519,
+      "mtime_ns": "1795554608767972817",
+      "sha256": "cfe6d0f73f732ec846cabaaffcbb09fa1d419d217364bd43f164f32985d14487"
+    },
+    "run.py": {
+      "bytes": 1761,
+      "mtime_ns": "1795554548515091394",
+      "sha256": "d6e6636252ee98c73c8c14e06522685f1525fec48463bbf396f05ab0f2700d5c"
+    },
+    "source-binding.json": {
+      "bytes": 211614,
+      "mtime_ns": "1795554625126491896",
+      "sha256": "a9d4c0797359da070fe6d20a8425a513be633c56cabff280c709b50a97dc4a06"
+    },
+    "study.py": {
+      "bytes": 4821,
+      "mtime_ns": "1795554442221371651",
+      "sha256": "9b70db646f1ee1611449a23c47cef38f3deb3a0834c720f920b598d7f95f3997"
+    },
+    "tests/unit/test_curvature.py": {
+      "bytes": 3186,
+      "mtime_ns": "1795554609001009231",
+      "sha256": "4d6dca91da2b66194f4514e9ef04b9dcdef71e1e2d7fa6d4e2992240abe08b59"
+    }
+  },
+  "freeze_sha256": "71bfa350c7ac78d83921d09c73d32c7af2ad1b886e1173412dab15d67d5598a2"
+}

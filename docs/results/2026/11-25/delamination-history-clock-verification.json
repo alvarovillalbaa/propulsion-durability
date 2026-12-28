@@ -1,0 +1,113 @@
+{
+  "status": "PASS",
+  "freeze_sha256": "1fe4ef7c9c155aba754cd5464c0792dfcb6061c8286d5ccb205a1ef1348b8508",
+  "source_doi": "10.1016/j.compositesb.2021.109296",
+  "source_sha256": "659a9c12c2da8cf179df0f5962b4a843c58c7bcf05d7ff9dbc1e28b0aa5bed68",
+  "parent_owner_receipt_sha256": "12fb2200bf467b044a66b01f0067b56ac16fb49be7ec73cabfcbb44bc640d7f5",
+  "vector_renderer": "Poppler pdftocairo 26.04.0",
+  "raster_check": {
+    "status": "PASS",
+    "dpi": 360,
+    "cropped_fig_14a_px": {
+      "x": 480,
+      "y": 300,
+      "width": 945,
+      "height": 390
+    },
+    "registered_readings": 21,
+    "exact_colour_pixels_inside_vector_bands": 83
+  },
+  "checked_native_commands": 13,
+  "base_export": {
+    "gitless": true,
+    "revision": "0d177538b7027904483652828a24673a4a2aed21",
+    "checked_commands": 10
+  },
+  "arithmetic_counts": {
+    "figure_intervals": 21,
+    "candidate_fits": 24,
+    "predicted_increments": 105,
+    "joint_extrema": 10
+  },
+  "files_sha256": {
+    "docs/references/sources/Jensen-2021-109296.pdf": "659a9c12c2da8cf179df0f5962b4a843c58c7bcf05d7ff9dbc1e28b0aa5bed68",
+    "docs/results/2026/11-25/delamination-history-clock-findings.md": "43b2e59100a8f68de5049593d7d2dddf1664471a358af08d7bdc501d3359f2c9",
+    "successors/delamination-history-clock-joint-v1/README.md": "ce9918c07dcb3d5c60dbcd91edab10d6d490060ff03b5f7cf2e73fa68dec0496",
+    "successors/delamination-history-clock-joint-v1/joint-results.json": "74f688c43b375172c728cef03087d7cd897c1eab6e248bb3e1aff20f8c03034a",
+    "successors/delamination-history-clock-joint-v1/joint.py": "5c918a9fcb2174a1559db3c58b89e4201994c2162fed5dd5ef7df471206a3a2d",
+    "successors/delamination-history-clock-joint-v1/protocol.json": "76bd4b8c379c6a02c8afcc202f1022ae9c8f19fe7aed7c223d62f1e915fcdf87",
+    "successors/delamination-history-clock-joint-v1/tests/test_joint.py": "bc426274119167f257229b439084204264475ec06a4db22d31a78a637a3042b6",
+    "successors/delamination-history-clock-v1/README.md": "09e81a6e7a597642a8e7bc11c274246b2b5b9f4caf27d5a94d6b920d4a519179",
+    "successors/delamination-history-clock-v1/figure.py": "a599b7c72ad02a4b56fd6008c6622d7cf6237845b8580ae85635acec69e70296",
+    "successors/delamination-history-clock-v1/freeze.json": "1fe4ef7c9c155aba754cd5464c0792dfcb6061c8286d5ccb205a1ef1348b8508",
+    "successors/delamination-history-clock-v1/independent.py": "25b0ae9d0b062b79ddc645a138830ba0eb9e7e9f0f0ea225cd6c13e5f5e36bc0",
+    "successors/delamination-history-clock-v1/protocol.json": "9bdd26f6777050f67d91b5209a7807e718bd12a395bde5dab9c50df2e9996387",
+    "successors/delamination-history-clock-v1/results/audit.json": "145b2826463d30230fd48932be58a70b339519c3a6abbf23206f109f6d800912",
+    "successors/delamination-history-clock-v1/results/first-attempt.json": "0db31f503e754aebb624a17e54e94f98edb416aa619b39de0ab8b7ef26aa12b9",
+    "successors/delamination-history-clock-v1/results/readings.json": "8cf03fdcf37daee17a3ad4143c939d047b7a01a81f21beee21c62e73f14a2349",
+    "successors/delamination-history-clock-v1/results/study.json": "62a227b74959755e6978092a9d6b13436581726222362f224eacb481a4583144",
+    "successors/delamination-history-clock-v1/study.py": "a2436d6ded01653071725b209829e705c35c2c4c63e74cf86d70fcebddb8dfa9",
+    "successors/delamination-history-clock-v1/tests/test_transfer.py": "ff31f8a512485a988a78037f2c088b046e89f03bfa01a170c7f81f9a6c3979ea"
+  },
+  "replays": {
+    "python311": {
+      "parent": {
+        "status": "PASS",
+        "scientific_sha256": {
+          "readings": "8cf03fdcf37daee17a3ad4143c939d047b7a01a81f21beee21c62e73f14a2349",
+          "study": "62a227b74959755e6978092a9d6b13436581726222362f224eacb481a4583144",
+          "audit": "145b2826463d30230fd48932be58a70b339519c3a6abbf23206f109f6d800912"
+        }
+      },
+      "joint": {
+        "status": "PASS",
+        "sha256": "74f688c43b375172c728cef03087d7cd897c1eab6e248bb3e1aff20f8c03034a",
+        "certified_extrema": 10
+      }
+    },
+    "python312": {
+      "parent": {
+        "status": "PASS",
+        "scientific_sha256": {
+          "readings": "8cf03fdcf37daee17a3ad4143c939d047b7a01a81f21beee21c62e73f14a2349",
+          "study": "62a227b74959755e6978092a9d6b13436581726222362f224eacb481a4583144",
+          "audit": "145b2826463d30230fd48932be58a70b339519c3a6abbf23206f109f6d800912"
+        }
+      },
+      "joint": {
+        "status": "PASS",
+        "sha256": "74f688c43b375172c728cef03087d7cd897c1eab6e248bb3e1aff20f8c03034a",
+        "certified_extrema": 10
+      }
+    },
+    "portable_arithmetic": {
+      "status": "PASS",
+      "parent": {
+        "status": "PASS",
+        "scientific_sha256": {
+          "readings": "8cf03fdcf37daee17a3ad4143c939d047b7a01a81f21beee21c62e73f14a2349",
+          "study": "62a227b74959755e6978092a9d6b13436581726222362f224eacb481a4583144",
+          "audit": "145b2826463d30230fd48932be58a70b339519c3a6abbf23206f109f6d800912"
+        }
+      },
+      "joint": {
+        "status": "PASS",
+        "sha256": "74f688c43b375172c728cef03087d7cd897c1eab6e248bb3e1aff20f8c03034a",
+        "certified_extrema": 10
+      },
+      "gitless": true,
+      "network_denial_checked": true,
+      "renderer_free": true,
+      "files": 17,
+      "total_bytes": 6600271
+    }
+  },
+  "checks": {
+    "core_successor_tests_per_runtime": 4,
+    "joint_tests_per_runtime": 2,
+    "workspace_unit_tests": 18,
+    "git_diff_check": "PASS",
+    "source_whitespace_and_relative_links": "PASS"
+  },
+  "evidence_scope": "Fixed-donor cross-schedule evaluation of three published curves. Joint target ordinate boxes define the ranking sensitivity."
+}

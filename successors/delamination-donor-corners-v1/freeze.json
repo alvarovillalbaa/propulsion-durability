@@ -1,0 +1,12 @@
+{
+  "before_first_scan": true,
+  "files_sha256": {
+    "README.md": "8e50f4ee279ad657eab7b5b1b0b84b6dc74da773bc50a25c04402f50a11de7fe",
+    "protocol.json": "f7f515eb4924b49619a9c5e251d9769ef4b2d89e837077347509fd16f900d321",
+    "run.py": "83a1c1af70657933b7abfd1f1510be6030d1023c5a3c235278c48392fbffe7ee",
+    "screen.py": "002987d9924220448820f3875b77b0b24e36a42b7a850e3ad3c2ce586f842a15",
+    "tests/test_screen.py": "9b2f574735114d0cd1f02e409fd532d19aa4b91258ab3336102ae9daf3a81fc2"
+  },
+  "recorded_at": "2026-11-25T07:14:36.903777+00:00",
+  "version": "ae05/delamination-donor-corners/1.0.0"
+}

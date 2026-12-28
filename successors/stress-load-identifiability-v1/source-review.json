@@ -1,0 +1,58 @@
+{
+  "admitted_geometry_tokens": {
+    "context": "Figure3 nominal drawing,not measured coupon metrology",
+    "grip_width_in": "0.5",
+    "minimum_width_in": "0.25",
+    "thickness_in": "0.118"
+  },
+  "assessor": "Current coordinating agent,one visual read;not an independent laboratory audit",
+  "complete_pages_visually_inspected": [
+    10,
+    11,
+    12,
+    14,
+    15
+  ],
+  "extracted_text_sha256": "d2a1fa1ed9470a33b90c4f192457c2a2e955fae3ce54709661a943bfdf58964b",
+  "new_observations": 0,
+  "pages": 29,
+  "rendering_tool": "System Poppler pdftoppm26.04.0,read from its version output",
+  "printed_pages": [
+    3,
+    4,
+    5,
+    7,
+    8
+  ],
+  "recorded_at": "2026-11-18T12:42:46.707271+00:00",
+  "render_command": "pdftoppm -f PAGE -l PAGE -scale-to1600 -singlefile -png canonical_pdf task_owned_prefix",
+  "render_hashes": {
+    "10": {
+      "bytes": 565567,
+      "sha256": "6f4fc6036d4b3e238b75442240c7a5d96b62fe149d894f4276f0d4c00a3cabab"
+    },
+    "11": {
+      "bytes": 416631,
+      "sha256": "a1276411f3caa5df9e5837ac62b98ae7aeb8bbdff3b41b6e28d76542a12efa49"
+    },
+    "12": {
+      "bytes": 140431,
+      "sha256": "b2b59937d2613c20a911535023c6ff0cfb153d4359d3d6c375b2d365ceb37458"
+    },
+    "14": {
+      "bytes": 432600,
+      "sha256": "1e39354aa1a129f3568a2e6d64a0988efe4b8aa5411dcb131151dbde8c8de9a5"
+    },
+    "15": {
+      "bytes": 424410,
+      "sha256": "9a47691691361eda1987cf14666915788eb43ad1a78326c1622352c1c937b589"
+    }
+  },
+  "residual_stress_boundary": "Methods/Figures6-7 concern flow-formedAl-Li2195 and vonMises plots;no measured6061 coupon signed residual offset admitted",
+  "retention": "Canonical PDF retained. Regenerable temporary text/renders removed after exact hashes and final inspection recorded.",
+  "schema_version": "stress-load-source-review/1.0.0",
+  "source_pdf": "docs/references/sources/NASA-TP-20260001601.pdf",
+  "source_pdf_bytes": 1746502,
+  "source_pdf_sha256": "9a74878a508f5431e855b6b024417ab4d04b2a43fc0135ca0384302bfd715545",
+  "stress_context": "Methods/Table1 explicitly mean stress andR0.1;Table2 generic coordinate without specimen force extrema or explicit conversion"
+}

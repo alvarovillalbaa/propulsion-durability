@@ -1,0 +1,18 @@
+{
+  "before_first_complete_new_matrix": true,
+  "external_preregistration": false,
+  "files_sha256": {
+    "audit.py": "fc0628725ba5fa458cd9142474b3c8710dbbbf230021d82279a6e8b5c6aaccbb",
+    "kernel.py": "629a69170da753549d2657de14d37e17f7244aa827377eac224ff38ad7a460bc",
+    "protocol.json": "06159310d56939ce00a1bf265a8eb308fe804270cd27d46c13ecda5ad41dc049",
+    "record.py": "b87fbbdc7b9d78887444c974d0b7a999a4153d98d85fd2af00facba1fe6e2aa3",
+    "reference.md": "4da4a4cfe90e09012316f7792d31b3c8e1ef0ce3887d9ec389259d5f9434302b",
+    "source-binding.json": "15be5e23abb7b7fe2b53fe4702a87e0b31b44d4a4dfee6886c25f72c4a5c5043",
+    "source-review.md": "06068ea6d9d2327cf8d5a036c173257e985f5ec889e16a006ce53bafe684698d",
+    "study.py": "ca58692a7835ef333a9bfcbb5c4931c6174715c4ac04e024b602fc3a418210de",
+    "tests/unit/test_open_gap.py": "891d1da005e31a5a94c4206ce5e7c87b0855b51641921a2c6598d7c039554b3a"
+  },
+  "parent_outcomes_and_first_case_design_pilot_exposed": true,
+  "recorded_at": "2026-11-21T13:52:03.267179+00:00",
+  "version": "ae05/open-gap/1.0.0"
+}

@@ -1,0 +1,10 @@
+{
+  "study": "ae05/opole-censoring-frontier/1.0.0",
+  "order_verification_sha256": "9dabe41424cd67983dea74009935d31692006e390b6a8ff8f0e1f77494883f4b",
+  "orders": ["component_amplitudes", "both_means"],
+  "treatments": ["optional", "mandatory_with_allowance", "mandatory_at_stop"],
+  "factor_anchors": [1, 2, 3],
+  "expected_records": 300,
+  "expected_runouts": 14,
+  "expected_roles": 12
+}

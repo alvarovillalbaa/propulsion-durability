@@ -1,0 +1,109 @@
+{
+  "status": "PASS",
+  "freeze_sha256": "733adcca3f66592d8caba80a54c50d5b43ae50962547f184ac4a4bac07f8c71a",
+  "parent_owner_receipt_sha256": "7f83bc68012b6cb0b8da0f3057a37a344ad5fce9fd0f237b6efebbb142a871b1",
+  "counts": {
+    "absent_blocks": 6,
+    "observed_blocks": 46,
+    "scored_blocks": 44,
+    "scored_coordinates": 15821,
+    "source_rows": 16777
+  },
+  "certified_coefficient_conditions": 180,
+  "checked_signed_prediction_errors": 158210,
+  "native": {
+    "commands_passed": 13,
+    "prior_attempt": "The first invocation omitted the repo PYTHONPATH. Its two unit-test imports failed; the 13 commands passed with the repository source paths configured.",
+    "exit_codes": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "unit_tests_per_native_interpreter": 17
+  },
+  "base_export": {
+    "source_revision": "0d177538b7027904483652828a24673a4a2aed21",
+    "python": "Python 3.12.14",
+    "commands_checked": 10,
+    "gitless": true,
+    "network_denial_checked": true
+  },
+  "files_sha256": {
+    "docs/results/2026/11-25/block-load-memory-findings.md": "b5372c573bb1263d2204d594095b8f1f5409855e0b21115ee16c3145e90c0e6d",
+    "successors/block-load-memory-v1/README.md": "32ebf24ee5cf8d6232a3fb35fb38cbf3b7a650d38a7bbbc23619a74d22582f9f",
+    "successors/block-load-memory-v1/fit.py": "6dea5b4f23df963ff2317b8226abf345b9013bc1478f9271dadbb53e00713d34",
+    "successors/block-load-memory-v1/freeze.json": "733adcca3f66592d8caba80a54c50d5b43ae50962547f184ac4a4bac07f8c71a",
+    "successors/block-load-memory-v1/independent.py": "9f1b2434aa4fae9462c3bacd62a47ce542a068df2c18060351b1b05022b20312",
+    "successors/block-load-memory-v1/protocol.json": "97687287aa59dd9b3ea8bb4a3a2dd40d89414a555d5ba8a25cfa07d1e5488747",
+    "successors/block-load-memory-v1/results/audit.json": "d3c3320249483e1162ebcbfa85c825d1b164f4ae8d62d71bfb0643178db1936c",
+    "successors/block-load-memory-v1/results/first-attempt.json": "e2d95c06003faca3e97cdd4e5bcb36f2c19f9627e095b939941dd9256f033de2",
+    "successors/block-load-memory-v1/results/study.json": "93b348fe5fdffe60688ef597f36417e543ed58fbb6ab4ed6e7ff2b43385e6d7f",
+    "successors/block-load-memory-v1/run.py": "a0bdb79ad40bfae736a8f984087e55efc9eec09d16ace57e4acbd037449aa474",
+    "successors/block-load-memory-v1/tests/test_fit.py": "4f3106178639770f3ee9bd0ce0ea9f01ac0356ced39d686f27143012695801a4"
+  },
+  "replays": {
+    "Python 3.11": {
+      "status": "PASS",
+      "counts": {
+        "source_rows": 16777,
+        "observed_blocks": 46,
+        "absent_blocks": 6,
+        "scored_blocks": 44,
+        "scored_coordinates": 15821
+      },
+      "scientific_sha256": {
+        "study": "93b348fe5fdffe60688ef597f36417e543ed58fbb6ab4ed6e7ff2b43385e6d7f",
+        "audit": "d3c3320249483e1162ebcbfa85c825d1b164f4ae8d62d71bfb0643178db1936c"
+      }
+    },
+    "Python 3.12": {
+      "status": "PASS",
+      "counts": {
+        "source_rows": 16777,
+        "observed_blocks": 46,
+        "absent_blocks": 6,
+        "scored_blocks": 44,
+        "scored_coordinates": 15821
+      },
+      "scientific_sha256": {
+        "study": "93b348fe5fdffe60688ef597f36417e543ed58fbb6ab4ed6e7ff2b43385e6d7f",
+        "audit": "d3c3320249483e1162ebcbfa85c825d1b164f4ae8d62d71bfb0643178db1936c"
+      }
+    },
+    "gitless offline study export": {
+      "status": "PASS",
+      "counts": {
+        "source_rows": 16777,
+        "observed_blocks": 46,
+        "absent_blocks": 6,
+        "scored_blocks": 44,
+        "scored_coordinates": 15821
+      },
+      "scientific_sha256": {
+        "study": "93b348fe5fdffe60688ef597f36417e543ed58fbb6ab4ed6e7ff2b43385e6d7f",
+        "audit": "d3c3320249483e1162ebcbfa85c825d1b164f4ae8d62d71bfb0643178db1936c"
+      },
+      "gitless": true,
+      "network_denial_checked": true,
+      "files": 36,
+      "total_bytes": 1999196
+    }
+  },
+  "checks": {
+    "successor_unit_tests_per_runtime": 4,
+    "workspace_unit_tests": 18,
+    "source_whitespace_and_local_links": "PASS",
+    "git_diff_check": "PASS"
+  },
+  "evidence_scope": "Descriptive cross-specimen coordinate errors on two archived glass/epoxy histories, conditioned on nominal load and recorded query cycles."
+}

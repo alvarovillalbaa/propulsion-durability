@@ -1,0 +1,22 @@
+{
+  "version": "ae05/load-scale/1.0.0",
+  "question": "Can one positive multiplier common to all nominal loads explain the cross-specimen delamination-rate mismatch?",
+  "registration": "Exploratory successor using both previously exposed records. Freeze after seeing unscaled transfer outcomes and before fitting the scalar corrections.",
+  "source_files_sha256": {
+    "successors/load-transfer-v1/freeze.json": "d7680e3ce25b9de4681fec9345f5f08a5b227a0a4b8fddc07adc2473d8ca26af",
+    "successors/load-transfer-v1/protocol.json": "ae2663bc3cad2c1e1a8fe25262910e80142754b7d6d1ca20d9b09e5711835bff",
+    "successors/load-transfer-v1/results/study.json": "7c48bfb545aa10e9d8729fdbb8c9e83e939fa04b9a2b4b26153d4628d8f298fb",
+    "successors/load-transfer-v1/results/audit.json": "406c3eca481b5ee2d6b288b3cd10d30c54a8e5701346df556118dbdc2fb4840a"
+  },
+  "source_decisions": 40,
+  "scale_models": ["frozen_training_rates", "any_training_optimal_rates"],
+  "basis_attempts": [
+    ["float", "1e-10", false], ["float", "1e-11", false], ["float", "1e-9", false],
+    ["float", "1e-10", true], ["float", "1e-11", true], ["float", "1e-9", true],
+    ["decimal", "1e-35", false], ["decimal", "1e-35", true]
+  ],
+  "max_pivots": 6000,
+  "max_constraints": 2100,
+  "max_variables": 66,
+  "scope": "Both transfer directions, the same four rate shapes and the same five switch margins. Use the held-out specimen to select the multiplier and its coordinate and time alignment. Test-only optima are the reference. The entire exercise is retrospective, with no physical law, operating limits or life established."
+}

@@ -1,0 +1,1253 @@
+{
+  "dataset_doi": "10.17632/vbs8kbv9wt.2",
+  "freeze_sha256": "36a38942f1238eb4b90f0bdafc784cdb8eee24f8a9320396a832039e2826a10f",
+  "source_rows": 43640,
+  "specimens": {
+    "DEM_02": {
+      "critical_pair": {
+        "at_transverse_mm": "815501487202879/1000000000000000",
+        "earlier_cycle": 682,
+        "largest_axial_drop_mm": "-5703898177971/10000000000000",
+        "later_cycle": 932,
+        "pairwise_interpolation_knots": 3558,
+        "retreat_width_mm": {
+          "0": [
+            "0",
+            "0"
+          ],
+          "1": [
+            "0",
+            "0"
+          ],
+          "1/10": [
+            "0",
+            "0"
+          ],
+          "1/2": [
+            "0",
+            "0"
+          ],
+          "1/4": [
+            "0",
+            "0"
+          ]
+        }
+      },
+      "cycles": [
+        163,
+        452,
+        682,
+        932,
+        5902,
+        45002,
+        61002,
+        310002
+      ],
+      "local_axial_radius_mm": "0",
+      "local_witness_values_verified": 113776,
+      "pairs": [
+        {
+          "at_transverse_mm": "14576871146983/1250000000000",
+          "earlier_cycle": 163,
+          "largest_axial_drop_mm": "-17329666396767/6250000000000",
+          "later_cycle": 452,
+          "pairwise_interpolation_knots": 3558,
+          "retreat_width_mm": {
+            "0": [
+              "0",
+              "0"
+            ],
+            "1": [
+              "0",
+              "0"
+            ],
+            "1/10": [
+              "0",
+              "0"
+            ],
+            "1/2": [
+              "0",
+              "0"
+            ],
+            "1/4": [
+              "0",
+              "0"
+            ]
+          }
+        },
+        {
+          "at_transverse_mm": "531706969656277/10000000000000",
+          "earlier_cycle": 163,
+          "largest_axial_drop_mm": "-464844266158273/100000000000000",
+          "later_cycle": 682,
+          "pairwise_interpolation_knots": 3558
+        },
+        {
+          "at_transverse_mm": "0",
+          "earlier_cycle": 163,
+          "largest_axial_drop_mm": "-554504247937993/100000000000000",
+          "later_cycle": 932,
+          "pairwise_interpolation_knots": 3558
+        },
+        {
+          "at_transverse_mm": "29197262851757/500000000000",
+          "earlier_cycle": 163,
+          "largest_axial_drop_mm": "-791124301737167/50000000000000",
+          "later_cycle": 5902,
+          "pairwise_interpolation_knots": 3557
+        },
+        {
+          "at_transverse_mm": "733124876147563/10000000000000",
+          "earlier_cycle": 163,
+          "largest_axial_drop_mm": "-1031866800240427/50000000000000",
+          "later_cycle": 45002,
+          "pairwise_interpolation_knots": 3557
+        },
+        {
+          "at_transverse_mm": "157878727499631/2000000000000",
+          "earlier_cycle": 163,
+          "largest_axial_drop_mm": "-141720994718289/6250000000000",
+          "later_cycle": 61002,
+          "pairwise_interpolation_knots": 3557
+        },
+        {
+          "at_transverse_mm": "377979288202887/5000000000000",
+          "earlier_cycle": 163,
+          "largest_axial_drop_mm": "-1435465381386457/50000000000000",
+          "later_cycle": 310002,
+          "pairwise_interpolation_knots": 3557
+        },
+        {
+          "at_transverse_mm": "57533629922163/500000000000",
+          "earlier_cycle": 452,
+          "largest_axial_drop_mm": "-114176603810001/100000000000000",
+          "later_cycle": 682,
+          "pairwise_interpolation_knots": 3558,
+          "retreat_width_mm": {
+            "0": [
+              "0",
+              "0"
+            ],
+            "1": [
+              "0",
+              "0"
+            ],
+            "1/10": [
+              "0",
+              "0"
+            ],
+            "1/2": [
+              "0",
+              "0"
+            ],
+            "1/4": [
+              "0",
+              "0"
+            ]
+          }
+        },
+        {
+          "at_transverse_mm": "0",
+          "earlier_cycle": 452,
+          "largest_axial_drop_mm": "-211991585589721/100000000000000",
+          "later_cycle": 932,
+          "pairwise_interpolation_knots": 3558
+        },
+        {
+          "at_transverse_mm": "477472616340627/5000000000000",
+          "earlier_cycle": 452,
+          "largest_axial_drop_mm": "-1182649941126061/100000000000000",
+          "later_cycle": 5902,
+          "pairwise_interpolation_knots": 3557
+        },
+        {
+          "at_transverse_mm": "702288241606731/10000000000000",
+          "earlier_cycle": 452,
+          "largest_axial_drop_mm": "-1664134938132581/100000000000000",
+          "later_cycle": 45002,
+          "pairwise_interpolation_knots": 3557
+        },
+        {
+          "at_transverse_mm": "388991354388521/5000000000000",
+          "earlier_cycle": 452,
+          "largest_axial_drop_mm": "-1892404253144351/100000000000000",
+          "later_cycle": 61002,
+          "pairwise_interpolation_knots": 3557
+        },
+        {
+          "at_transverse_mm": "740469915691357/10000000000000",
+          "earlier_cycle": 452,
+          "largest_axial_drop_mm": "-2479488100424641/100000000000000",
+          "later_cycle": 310002,
+          "pairwise_interpolation_knots": 3557
+        },
+        {
+          "at_transverse_mm": "815501487202879/1000000000000000",
+          "earlier_cycle": 682,
+          "largest_axial_drop_mm": "-5703898177971/10000000000000",
+          "later_cycle": 932,
+          "pairwise_interpolation_knots": 3558,
+          "retreat_width_mm": {
+            "0": [
+              "0",
+              "0"
+            ],
+            "1": [
+              "0",
+              "0"
+            ],
+            "1/10": [
+              "0",
+              "0"
+            ],
+            "1/2": [
+              "0",
+              "0"
+            ],
+            "1/4": [
+              "0",
+              "0"
+            ]
+          }
+        },
+        {
+          "at_transverse_mm": "224059033608991/2500000000000",
+          "earlier_cycle": 682,
+          "largest_axial_drop_mm": "-51384916865803/5000000000000",
+          "later_cycle": 5902,
+          "pairwise_interpolation_knots": 3557
+        },
+        {
+          "at_transverse_mm": "146464067101637/2000000000000",
+          "earlier_cycle": 682,
+          "largest_axial_drop_mm": "-61346013372903/4000000000000",
+          "later_cycle": 45002,
+          "pairwise_interpolation_knots": 3557
+        },
+        {
+          "at_transverse_mm": "413867004755461/5000000000000",
+          "earlier_cycle": 682,
+          "largest_axial_drop_mm": "-85649382466717/5000000000000",
+          "later_cycle": 61002,
+          "pairwise_interpolation_knots": 3557
+        },
+        {
+          "at_transverse_mm": "152661878404379/2000000000000",
+          "earlier_cycle": 682,
+          "largest_axial_drop_mm": "-233269249661463/10000000000000",
+          "later_cycle": 310002,
+          "pairwise_interpolation_knots": 3557
+        },
+        {
+          "at_transverse_mm": "324595268575399/5000000000000",
+          "earlier_cycle": 932,
+          "largest_axial_drop_mm": "-45270917776817/5000000000000",
+          "later_cycle": 5902,
+          "pairwise_interpolation_knots": 3557,
+          "retreat_width_mm": {
+            "0": [
+              "0",
+              "0"
+            ],
+            "1": [
+              "0",
+              "0"
+            ],
+            "1/10": [
+              "0",
+              "0"
+            ],
+            "1/2": [
+              "0",
+              "0"
+            ],
+            "1/4": [
+              "0",
+              "0"
+            ]
+          }
+        },
+        {
+          "at_transverse_mm": "702288241606731/10000000000000",
+          "earlier_cycle": 932,
+          "largest_axial_drop_mm": "-67714317627143/5000000000000",
+          "later_cycle": 45002,
+          "pairwise_interpolation_knots": 3557
+        },
+        {
+          "at_transverse_mm": "10985517672257/156250000000",
+          "earlier_cycle": 932,
+          "largest_axial_drop_mm": "-159886566755463/10000000000000",
+          "later_cycle": 61002,
+          "pairwise_interpolation_knots": 3557
+        },
+        {
+          "at_transverse_mm": "17290483383193/250000000000",
+          "earlier_cycle": 932,
+          "largest_axial_drop_mm": "-54444862870873/2500000000000",
+          "later_cycle": 310002,
+          "pairwise_interpolation_knots": 3557
+        },
+        {
+          "at_transverse_mm": "355586776630337/5000000000000",
+          "earlier_cycle": 5902,
+          "largest_axial_drop_mm": "-10610024925163/2500000000000",
+          "later_cycle": 45002,
+          "pairwise_interpolation_knots": 3556,
+          "retreat_width_mm": {
+            "0": [
+              "0",
+              "0"
+            ],
+            "1": [
+              "0",
+              "0"
+            ],
+            "1/10": [
+              "0",
+              "0"
+            ],
+            "1/2": [
+              "0",
+              "0"
+            ],
+            "1/4": [
+              "0",
+              "0"
+            ]
+          }
+        },
+        {
+          "at_transverse_mm": "9256674116409/125000000000",
+          "earlier_cycle": 5902,
+          "largest_axial_drop_mm": "-65266931201829/10000000000000",
+          "later_cycle": 61002,
+          "pairwise_interpolation_knots": 3556
+        },
+        {
+          "at_transverse_mm": "9256674116409/125000000000",
+          "earlier_cycle": 5902,
+          "largest_axial_drop_mm": "-61579907964929/5000000000000",
+          "later_cycle": 310002,
+          "pairwise_interpolation_knots": 3556
+        },
+        {
+          "at_transverse_mm": "898008720716841/10000000000000",
+          "earlier_cycle": 45002,
+          "largest_axial_drop_mm": "-4679260763588103158432503/8156657858390000000000000",
+          "later_cycle": 61002,
+          "pairwise_interpolation_knots": 3556,
+          "retreat_width_mm": {
+            "0": [
+              "0",
+              "0"
+            ],
+            "1": [
+              "0",
+              "0"
+            ],
+            "1/10": [
+              "0",
+              "0"
+            ],
+            "1/2": [
+              "0",
+              "0"
+            ],
+            "1/4": [
+              "0",
+              "0"
+            ]
+          }
+        },
+        {
+          "at_transverse_mm": "34355842899507/400000000000",
+          "earlier_cycle": 45002,
+          "largest_axial_drop_mm": "-37912208114603/5000000000000",
+          "later_cycle": 310002,
+          "pairwise_interpolation_knots": 3556
+        },
+        {
+          "at_transverse_mm": "17290483383193/250000000000",
+          "earlier_cycle": 61002,
+          "largest_axial_drop_mm": "-57077284728029/10000000000000",
+          "later_cycle": 310002,
+          "pairwise_interpolation_knots": 3556,
+          "retreat_width_mm": {
+            "0": [
+              "0",
+              "0"
+            ],
+            "1": [
+              "0",
+              "0"
+            ],
+            "1/10": [
+              "0",
+              "0"
+            ],
+            "1/2": [
+              "0",
+              "0"
+            ],
+            "1/4": [
+              "0",
+              "0"
+            ]
+          }
+        }
+      ],
+      "scalar_radii_mm": {
+        "center": "0",
+        "leading": "0",
+        "width_mean": "0"
+      },
+      "translation_critical_chain_cycles": [
+        163
+      ],
+      "translation_offsets_mm": [
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      "translation_radius_mm": "0",
+      "union_knots": 14222
+    },
+    "DEM_03": {
+      "critical_pair": {
+        "at_transverse_mm": "365644838068851/5000000000000",
+        "earlier_cycle": 150010,
+        "largest_axial_drop_mm": "-4517670161983/5000000000000",
+        "later_cycle": 475010,
+        "pairwise_interpolation_knots": 3555,
+        "retreat_width_mm": {
+          "0": [
+            "0",
+            "0"
+          ],
+          "1": [
+            "0",
+            "0"
+          ],
+          "1/10": [
+            "0",
+            "0"
+          ],
+          "1/2": [
+            "0",
+            "0"
+          ],
+          "1/4": [
+            "0",
+            "0"
+          ]
+        }
+      },
+      "cycles": [
+        10010,
+        51010,
+        150010,
+        475010,
+        490366,
+        550366,
+        600366,
+        670366
+      ],
+      "local_axial_radius_mm": "0",
+      "local_witness_values_verified": 113704,
+      "pairs": [
+        {
+          "at_transverse_mm": "545001514799619/10000000000000",
+          "earlier_cycle": 10010,
+          "largest_axial_drop_mm": "-98718944735263/10000000000000",
+          "later_cycle": 51010,
+          "pairwise_interpolation_knots": 3556,
+          "retreat_width_mm": {
+            "0": [
+              "0",
+              "0"
+            ],
+            "1": [
+              "0",
+              "0"
+            ],
+            "1/10": [
+              "0",
+              "0"
+            ],
+            "1/2": [
+              "0",
+              "0"
+            ],
+            "1/4": [
+              "0",
+              "0"
+            ]
+          }
+        },
+        {
+          "at_transverse_mm": "76802836951963/1250000000000",
+          "earlier_cycle": 10010,
+          "largest_axial_drop_mm": "-67730218747229/5000000000000",
+          "later_cycle": 150010,
+          "pairwise_interpolation_knots": 3556
+        },
+        {
+          "at_transverse_mm": "365644838068851/5000000000000",
+          "earlier_cycle": 10010,
+          "largest_axial_drop_mm": "-18775834727303/1250000000000",
+          "later_cycle": 475010,
+          "pairwise_interpolation_knots": 3555
+        },
+        {
+          "at_transverse_mm": "337822675735111/5000000000000",
+          "earlier_cycle": 10010,
+          "largest_axial_drop_mm": "-222779921827029/10000000000000",
+          "later_cycle": 490366,
+          "pairwise_interpolation_knots": 3555
+        },
+        {
+          "at_transverse_mm": "391790679299739/10000000000000",
+          "earlier_cycle": 10010,
+          "largest_axial_drop_mm": "-19592404235031/625000000000",
+          "later_cycle": 550366,
+          "pairwise_interpolation_knots": 3555
+        },
+        {
+          "at_transverse_mm": "71995278676963/2000000000000",
+          "earlier_cycle": 10010,
+          "largest_axial_drop_mm": "-342070139070917/10000000000000",
+          "later_cycle": 600366,
+          "pairwise_interpolation_knots": 3555
+        },
+        {
+          "at_transverse_mm": "116181417065179/1000000000000",
+          "earlier_cycle": 10010,
+          "largest_axial_drop_mm": "-186505160010153/5000000000000",
+          "later_cycle": 670366,
+          "pairwise_interpolation_knots": 3555
+        },
+        {
+          "at_transverse_mm": "340257986815071/5000000000000",
+          "earlier_cycle": 51010,
+          "largest_axial_drop_mm": "-6695518551839/2000000000000",
+          "later_cycle": 150010,
+          "pairwise_interpolation_knots": 3556,
+          "retreat_width_mm": {
+            "0": [
+              "0",
+              "0"
+            ],
+            "1": [
+              "0",
+              "0"
+            ],
+            "1/10": [
+              "0",
+              "0"
+            ],
+            "1/2": [
+              "0",
+              "0"
+            ],
+            "1/4": [
+              "0",
+              "0"
+            ]
+          }
+        },
+        {
+          "at_transverse_mm": "365644838068851/5000000000000",
+          "earlier_cycle": 51010,
+          "largest_axial_drop_mm": "-44144633083161/10000000000000",
+          "later_cycle": 475010,
+          "pairwise_interpolation_knots": 3555
+        },
+        {
+          "at_transverse_mm": "337822675735111/5000000000000",
+          "earlier_cycle": 51010,
+          "largest_axial_drop_mm": "-58766888545883/5000000000000",
+          "later_cycle": 490366,
+          "pairwise_interpolation_knots": 3555
+        },
+        {
+          "at_transverse_mm": "1501864270649/40000000000",
+          "earlier_cycle": 51010,
+          "largest_axial_drop_mm": "-194363423025233/10000000000000",
+          "later_cycle": 550366,
+          "pairwise_interpolation_knots": 3555
+        },
+        {
+          "at_transverse_mm": "71995278676963/2000000000000",
+          "earlier_cycle": 51010,
+          "largest_axial_drop_mm": "-110661347167827/5000000000000",
+          "later_cycle": 600366,
+          "pairwise_interpolation_knots": 3555
+        },
+        {
+          "at_transverse_mm": "41317682444603/1250000000000",
+          "earlier_cycle": 51010,
+          "largest_axial_drop_mm": "-254718675285043/10000000000000",
+          "later_cycle": 670366,
+          "pairwise_interpolation_knots": 3555
+        },
+        {
+          "at_transverse_mm": "365644838068851/5000000000000",
+          "earlier_cycle": 150010,
+          "largest_axial_drop_mm": "-4517670161983/5000000000000",
+          "later_cycle": 475010,
+          "pairwise_interpolation_knots": 3555,
+          "retreat_width_mm": {
+            "0": [
+              "0",
+              "0"
+            ],
+            "1": [
+              "0",
+              "0"
+            ],
+            "1/10": [
+              "0",
+              "0"
+            ],
+            "1/2": [
+              "0",
+              "0"
+            ],
+            "1/4": [
+              "0",
+              "0"
+            ]
+          }
+        },
+        {
+          "at_transverse_mm": "388414477415249/10000000000000",
+          "earlier_cycle": 150010,
+          "largest_axial_drop_mm": "-67738884332571/10000000000000",
+          "later_cycle": 490366,
+          "pairwise_interpolation_knots": 3555
+        },
+        {
+          "at_transverse_mm": "365671300679757/10000000000000",
+          "earlier_cycle": 150010,
+          "largest_axial_drop_mm": "-58818165133019/5000000000000",
+          "later_cycle": 550366,
+          "pairwise_interpolation_knots": 3555
+        },
+        {
+          "at_transverse_mm": "163254600174519/5000000000000",
+          "earlier_cycle": 150010,
+          "largest_axial_drop_mm": "-139700401576459/10000000000000",
+          "later_cycle": 600366,
+          "pairwise_interpolation_knots": 3555
+        },
+        {
+          "at_transverse_mm": "76922302625261/2500000000000",
+          "earlier_cycle": 150010,
+          "largest_axial_drop_mm": "-21330935315731/1250000000000",
+          "later_cycle": 670366,
+          "pairwise_interpolation_knots": 3555
+        },
+        {
+          "at_transverse_mm": "37054186715013/1000000000000",
+          "earlier_cycle": 475010,
+          "largest_axial_drop_mm": "-397431573015213482051961/135999466882000000000000",
+          "later_cycle": 490366,
+          "pairwise_interpolation_knots": 3554,
+          "retreat_width_mm": {
+            "0": [
+              "0",
+              "0"
+            ],
+            "1": [
+              "0",
+              "0"
+            ],
+            "1/10": [
+              "0",
+              "0"
+            ],
+            "1/2": [
+              "0",
+              "0"
+            ],
+            "1/4": [
+              "0",
+              "0"
+            ]
+          }
+        },
+        {
+          "at_transverse_mm": "329757155077281/10000000000000",
+          "earlier_cycle": 475010,
+          "largest_axial_drop_mm": "-9695923742759/1250000000000",
+          "later_cycle": 550366,
+          "pairwise_interpolation_knots": 3554
+        },
+        {
+          "at_transverse_mm": "63179530267539/2000000000000",
+          "earlier_cycle": 475010,
+          "largest_axial_drop_mm": "-98813161252493/10000000000000",
+          "later_cycle": 600366,
+          "pairwise_interpolation_knots": 3554
+        },
+        {
+          "at_transverse_mm": "67536557477351/2500000000000",
+          "earlier_cycle": 475010,
+          "largest_axial_drop_mm": "-64063521100941/5000000000000",
+          "later_cycle": 670366,
+          "pairwise_interpolation_knots": 3554
+        },
+        {
+          "at_transverse_mm": "144717682166341/1000000000000",
+          "earlier_cycle": 490366,
+          "largest_axial_drop_mm": "-40106645933467/10000000000000",
+          "later_cycle": 550366,
+          "pairwise_interpolation_knots": 3554,
+          "retreat_width_mm": {
+            "0": [
+              "0",
+              "0"
+            ],
+            "1": [
+              "0",
+              "0"
+            ],
+            "1/10": [
+              "0",
+              "0"
+            ],
+            "1/2": [
+              "0",
+              "0"
+            ],
+            "1/4": [
+              "0",
+              "0"
+            ]
+          }
+        },
+        {
+          "at_transverse_mm": "134394673172881/1000000000000",
+          "earlier_cycle": 490366,
+          "largest_axial_drop_mm": "-3936494827743/625000000000",
+          "later_cycle": 600366,
+          "pairwise_interpolation_knots": 3554
+        },
+        {
+          "at_transverse_mm": "71698931412511/500000000000",
+          "earlier_cycle": 490366,
+          "largest_axial_drop_mm": "-80872898193277/10000000000000",
+          "later_cycle": 670366,
+          "pairwise_interpolation_knots": 3554
+        },
+        {
+          "at_transverse_mm": "163246116374891/1000000000000000",
+          "earlier_cycle": 550366,
+          "largest_axial_drop_mm": "-17164571310421/10000000000000",
+          "later_cycle": 600366,
+          "pairwise_interpolation_knots": 3554,
+          "retreat_width_mm": {
+            "0": [
+              "0",
+              "0"
+            ],
+            "1": [
+              "0",
+              "0"
+            ],
+            "1/10": [
+              "0",
+              "0"
+            ],
+            "1/2": [
+              "0",
+              "0"
+            ],
+            "1/4": [
+              "0",
+              "0"
+            ]
+          }
+        },
+        {
+          "at_transverse_mm": "16865364397981/125000000000",
+          "earlier_cycle": 550366,
+          "largest_axial_drop_mm": "-3994985225981/1000000000000",
+          "later_cycle": 670366,
+          "pairwise_interpolation_knots": 3554
+        },
+        {
+          "at_transverse_mm": "71698931412511/500000000000",
+          "earlier_cycle": 600366,
+          "largest_axial_drop_mm": "-17071880949389/10000000000000",
+          "later_cycle": 670366,
+          "pairwise_interpolation_knots": 3554,
+          "retreat_width_mm": {
+            "0": [
+              "0",
+              "0"
+            ],
+            "1": [
+              "0",
+              "0"
+            ],
+            "1/10": [
+              "0",
+              "0"
+            ],
+            "1/2": [
+              "0",
+              "0"
+            ],
+            "1/4": [
+              "0",
+              "0"
+            ]
+          }
+        }
+      ],
+      "scalar_radii_mm": {
+        "center": "0",
+        "leading": "0",
+        "width_mean": "0"
+      },
+      "translation_critical_chain_cycles": [
+        10010
+      ],
+      "translation_offsets_mm": [
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      "translation_radius_mm": "0",
+      "union_knots": 14213
+    },
+    "DEM_04": {
+      "critical_pair": {
+        "at_transverse_mm": "0",
+        "earlier_cycle": 550578,
+        "largest_axial_drop_mm": "-11544273016687/10000000000000",
+        "later_cycle": 600578,
+        "pairwise_interpolation_knots": 3542,
+        "retreat_width_mm": {
+          "0": [
+            "0",
+            "0"
+          ],
+          "1": [
+            "0",
+            "0"
+          ],
+          "1/10": [
+            "0",
+            "0"
+          ],
+          "1/2": [
+            "0",
+            "0"
+          ],
+          "1/4": [
+            "0",
+            "0"
+          ]
+        }
+      },
+      "cycles": [
+        10005,
+        50005,
+        150005,
+        475005,
+        490578,
+        550578,
+        600578,
+        670578
+      ],
+      "local_axial_radius_mm": "0",
+      "local_witness_values_verified": 113320,
+      "pairs": [
+        {
+          "at_transverse_mm": "65388450373543/1250000000000",
+          "earlier_cycle": 10005,
+          "largest_axial_drop_mm": "-433899993785439/50000000000000",
+          "later_cycle": 50005,
+          "pairwise_interpolation_knots": 3544,
+          "retreat_width_mm": {
+            "0": [
+              "0",
+              "0"
+            ],
+            "1": [
+              "0",
+              "0"
+            ],
+            "1/10": [
+              "0",
+              "0"
+            ],
+            "1/2": [
+              "0",
+              "0"
+            ],
+            "1/4": [
+              "0",
+              "0"
+            ]
+          }
+        },
+        {
+          "at_transverse_mm": "329559839060169/5000000000000",
+          "earlier_cycle": 10005,
+          "largest_axial_drop_mm": "-93147614756063/6250000000000",
+          "later_cycle": 150005,
+          "pairwise_interpolation_knots": 3543
+        },
+        {
+          "at_transverse_mm": "143139342765499/2000000000000",
+          "earlier_cycle": 10005,
+          "largest_axial_drop_mm": "-814910773444269/50000000000000",
+          "later_cycle": 475005,
+          "pairwise_interpolation_knots": 3543
+        },
+        {
+          "at_transverse_mm": "356089012975829/5000000000000",
+          "earlier_cycle": 10005,
+          "largest_axial_drop_mm": "-525949756807137/25000000000000",
+          "later_cycle": 490578,
+          "pairwise_interpolation_knots": 3544
+        },
+        {
+          "at_transverse_mm": "35291507029233/500000000000",
+          "earlier_cycle": 10005,
+          "largest_axial_drop_mm": "-1502659425425009/50000000000000",
+          "later_cycle": 550578,
+          "pairwise_interpolation_knots": 3543
+        },
+        {
+          "at_transverse_mm": "111327794047947/1000000000000",
+          "earlier_cycle": 10005,
+          "largest_axial_drop_mm": "-416707947627111/12500000000000",
+          "later_cycle": 600578,
+          "pairwise_interpolation_knots": 3543
+        },
+        {
+          "at_transverse_mm": "22822197779829/200000000000",
+          "earlier_cycle": 10005,
+          "largest_axial_drop_mm": "-894844575147477/25000000000000",
+          "later_cycle": 670578,
+          "pairwise_interpolation_knots": 3543
+        },
+        {
+          "at_transverse_mm": "329559839060169/5000000000000",
+          "earlier_cycle": 50005,
+          "largest_axial_drop_mm": "-58981984852613/10000000000000",
+          "later_cycle": 150005,
+          "pairwise_interpolation_knots": 3543,
+          "retreat_width_mm": {
+            "0": [
+              "0",
+              "0"
+            ],
+            "1": [
+              "0",
+              "0"
+            ],
+            "1/10": [
+              "0",
+              "0"
+            ],
+            "1/2": [
+              "0",
+              "0"
+            ],
+            "1/4": [
+              "0",
+              "0"
+            ]
+          }
+        },
+        {
+          "at_transverse_mm": "374116079132509/5000000000000",
+          "earlier_cycle": 50005,
+          "largest_axial_drop_mm": "-35645327965883/5000000000000",
+          "later_cycle": 475005,
+          "pairwise_interpolation_knots": 3543
+        },
+        {
+          "at_transverse_mm": "358562018949757/5000000000000",
+          "earlier_cycle": 50005,
+          "largest_axial_drop_mm": "-119507103965767/10000000000000",
+          "later_cycle": 490578,
+          "pairwise_interpolation_knots": 3544
+        },
+        {
+          "at_transverse_mm": "35291507029233/500000000000",
+          "earlier_cycle": 50005,
+          "largest_axial_drop_mm": "-105238843163957/5000000000000",
+          "later_cycle": 550578,
+          "pairwise_interpolation_knots": 3543
+        },
+        {
+          "at_transverse_mm": "55912753183261/500000000000",
+          "earlier_cycle": 50005,
+          "largest_axial_drop_mm": "-240855659344601/10000000000000",
+          "later_cycle": 600578,
+          "pairwise_interpolation_knots": 3543
+        },
+        {
+          "at_transverse_mm": "28365693964861/250000000000",
+          "earlier_cycle": 50005,
+          "largest_axial_drop_mm": "-265427031301903/10000000000000",
+          "later_cycle": 670578,
+          "pairwise_interpolation_knots": 3543
+        },
+        {
+          "at_transverse_mm": "185249474751213/2500000000000",
+          "earlier_cycle": 150005,
+          "largest_axial_drop_mm": "-12308571079153/10000000000000",
+          "later_cycle": 475005,
+          "pairwise_interpolation_knots": 3542,
+          "retreat_width_mm": {
+            "0": [
+              "0",
+              "0"
+            ],
+            "1": [
+              "0",
+              "0"
+            ],
+            "1/10": [
+              "0",
+              "0"
+            ],
+            "1/2": [
+              "0",
+              "0"
+            ],
+            "1/4": [
+              "0",
+              "0"
+            ]
+          }
+        },
+        {
+          "at_transverse_mm": "185249474751213/2500000000000",
+          "earlier_cycle": 150005,
+          "largest_axial_drop_mm": "-30262459556577/5000000000000",
+          "later_cycle": 490578,
+          "pairwise_interpolation_knots": 3543
+        },
+        {
+          "at_transverse_mm": "79262595833637/2000000000000",
+          "earlier_cycle": 150005,
+          "largest_axial_drop_mm": "-21460313143079775618247469/1637564417690000000000000",
+          "later_cycle": 550578,
+          "pairwise_interpolation_knots": 3542
+        },
+        {
+          "at_transverse_mm": "111927527949131/1000000000000",
+          "earlier_cycle": 150005,
+          "largest_axial_drop_mm": "-37894143622997/2500000000000",
+          "later_cycle": 600578,
+          "pairwise_interpolation_knots": 3542
+        },
+        {
+          "at_transverse_mm": "57478511060929/500000000000",
+          "earlier_cycle": 150005,
+          "largest_axial_drop_mm": "-17532904644929/1000000000000",
+          "later_cycle": 670578,
+          "pairwise_interpolation_knots": 3542
+        },
+        {
+          "at_transverse_mm": "163774991722539/2000000000000000",
+          "earlier_cycle": 475005,
+          "largest_axial_drop_mm": "-26712592422462902464951926347/8185954321283470000000000000",
+          "later_cycle": 490578,
+          "pairwise_interpolation_knots": 3543,
+          "retreat_width_mm": {
+            "0": [
+              "0",
+              "0"
+            ],
+            "1": [
+              "0",
+              "0"
+            ],
+            "1/10": [
+              "0",
+              "0"
+            ],
+            "1/2": [
+              "0",
+              "0"
+            ],
+            "1/4": [
+              "0",
+              "0"
+            ]
+          }
+        },
+        {
+          "at_transverse_mm": "362741011924599/10000000000000",
+          "earlier_cycle": 475005,
+          "largest_axial_drop_mm": "-19237782599037/2500000000000",
+          "later_cycle": 550578,
+          "pairwise_interpolation_knots": 3542
+        },
+        {
+          "at_transverse_mm": "12874397638711/400000000000",
+          "earlier_cycle": 475005,
+          "largest_axial_drop_mm": "-15707165149398687975599571/1637749917226000000000000",
+          "later_cycle": 600578,
+          "pairwise_interpolation_knots": 3542
+        },
+        {
+          "at_transverse_mm": "165434913646251/5000000000000",
+          "earlier_cycle": 475005,
+          "largest_axial_drop_mm": "-116340675370137/10000000000000",
+          "later_cycle": 670578,
+          "pairwise_interpolation_knots": 3542
+        },
+        {
+          "at_transverse_mm": "3839724198827/31250000000",
+          "earlier_cycle": 490578,
+          "largest_axial_drop_mm": "-39410982362147/10000000000000",
+          "later_cycle": 550578,
+          "pairwise_interpolation_knots": 3543,
+          "retreat_width_mm": {
+            "0": [
+              "0",
+              "0"
+            ],
+            "1": [
+              "0",
+              "0"
+            ],
+            "1/10": [
+              "0",
+              "0"
+            ],
+            "1/2": [
+              "0",
+              "0"
+            ],
+            "1/4": [
+              "0",
+              "0"
+            ]
+          }
+        },
+        {
+          "at_transverse_mm": "60739781063923/500000000000",
+          "earlier_cycle": 490578,
+          "largest_axial_drop_mm": "-28343177689417/5000000000000",
+          "later_cycle": 600578,
+          "pairwise_interpolation_knots": 3543
+        },
+        {
+          "at_transverse_mm": "3839724198827/31250000000",
+          "earlier_cycle": 490578,
+          "largest_axial_drop_mm": "-9440715917017/1250000000000",
+          "later_cycle": 670578,
+          "pairwise_interpolation_knots": 3543
+        },
+        {
+          "at_transverse_mm": "0",
+          "earlier_cycle": 550578,
+          "largest_axial_drop_mm": "-11544273016687/10000000000000",
+          "later_cycle": 600578,
+          "pairwise_interpolation_knots": 3542,
+          "retreat_width_mm": {
+            "0": [
+              "0",
+              "0"
+            ],
+            "1": [
+              "0",
+              "0"
+            ],
+            "1/10": [
+              "0",
+              "0"
+            ],
+            "1/2": [
+              "0",
+              "0"
+            ],
+            "1/4": [
+              "0",
+              "0"
+            ]
+          }
+        },
+        {
+          "at_transverse_mm": "163765693871151/1000000000000000",
+          "earlier_cycle": 550578,
+          "largest_axial_drop_mm": "-29563444973989/10000000000000",
+          "later_cycle": 670578,
+          "pairwise_interpolation_knots": 3542
+        },
+        {
+          "at_transverse_mm": "818982038085941/10000000000000000",
+          "earlier_cycle": 600578,
+          "largest_axial_drop_mm": "-9009535978651/5000000000000",
+          "later_cycle": 670578,
+          "pairwise_interpolation_knots": 3542,
+          "retreat_width_mm": {
+            "0": [
+              "0",
+              "0"
+            ],
+            "1": [
+              "0",
+              "0"
+            ],
+            "1/10": [
+              "0",
+              "0"
+            ],
+            "1/2": [
+              "0",
+              "0"
+            ],
+            "1/4": [
+              "0",
+              "0"
+            ]
+          }
+        }
+      ],
+      "scalar_radii_mm": {
+        "center": "0",
+        "leading": "0",
+        "width_mean": "0"
+      },
+      "translation_critical_chain_cycles": [
+        10005
+      ],
+      "translation_offsets_mm": [
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      "translation_radius_mm": "0",
+      "union_knots": 14165
+    }
+  },
+  "version": "ae05/crack-front-order/1.0.0"
+}

@@ -1,0 +1,12 @@
+{
+  "coupon_medians_checked": 135,
+  "coupon_pair_cells_across_donor_arms": 5460,
+  "coupon_rows_checked": 70519,
+  "frames_checked": 5,
+  "front_rows_checked": 9093,
+  "merged_strip_knots_checked": 3676,
+  "minimum_radius_models_checked": 18,
+  "separate_energy_checks": 6,
+  "status": "PASS",
+  "study_sha256": "7016d590c01ddf1e65b6dd7bb8ad0f2ca0af64cc01037e08e4c37afe106e48b6"
+}

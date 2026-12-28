@@ -1,0 +1,9 @@
+{
+  "schema_version": "stress-load-development/1.0.0",
+  "data_tier": "T2 authored mechanics and observation-band fixtures;no source force/discrimination matrix computed before seal",
+  "controls": 12,
+  "python312_first_control_result": "12 PASS",
+  "analytical_controls": ["R0.1 mean/amplitude factors20/11 and20/9", "Nominal gauge area0.0295in2", "Exact lbf/SI conversion", "Mean/amplitude/R identities", "Grip-area factor2", "Known-gauge sharp1/10 limit", "Two-area sharp1/21 limit", "Ambiguous-force witness validity", "Authored errors widen bands", "Zero-error overlap nonidentification", "Common-scale invariance", "Domain refusals"],
+  "source_exposure": "Same published18rounded rows and prior fits exposed;new visual geometry review is not a new specimen observation",
+  "no_outcome_selection": true
+}

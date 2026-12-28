@@ -1,0 +1,63 @@
+{
+  "study": "ae05/crack-front-area-retreat/1.0.0",
+  "status": "PASS",
+  "source": {
+    "dataset_doi": "10.17632/vbs8kbv9wt.2",
+    "drift_receipt_sha256": "8e57ad46dad59b471294f3bba06c7525ce4489ef949a86c16058faa0dbcaac9b",
+    "source_rows": 43640,
+    "adjacent_pairs": 7,
+    "first_to_last_pairs": 1,
+    "moment_Nm": 50,
+    "span_mm": 145,
+    "axial_reading_radius_mm": 0.25,
+    "transverse_translation_radius_mm": 5,
+    "bounded_relative_drift_mm": 2.5
+  },
+  "primary": {
+    "equal_shift_injections": 70,
+    "arrangement_order": ["independent", "bounded_drift", "shared"],
+    "positive_on_equal_shift_injections": {"0_mm": [30, 42, 53], "0.25_mm": [30, 30, 30], "2_mm": [10, 16, 18]},
+    "all_independent_adjacent_injections": 350,
+    "positive_independent_adjacent": {"0_mm": 153, "0.25_mm": 150, "2_mm": 50},
+    "nominal_163_to_452_cycle_brackets_mm": {"bounded_drift": [0.10, 0.11], "shared": [0.14, 0.15]},
+    "first_to_last_positive_at_2_mm_independent": {"count": 50, "out_of": 50, "nominal_lower_mm2_rounded": 3617.260}
+  },
+  "checks": {
+    "first_capture_python": "3.12.14",
+    "zero_allowance_group_digests_match_prior": 8,
+    "coverage_and_nested_hulls": "PASS",
+    "independent_audit": {"injections": 2800, "shift_witnesses": 9692, "nominal_frontiers": 24},
+    "focused_method_tests_per_interpreter": 4,
+    "native_unit_tests": 17,
+    "native_forecast_slots_replayed_pilot_main": [840, 5040],
+    "native_policy_v2_slots_replayed": 1296,
+    "native_analysis_parity": ["pilot", "main", "policy_v2"],
+    "native_decimal_intervals": 100467,
+    "native_gitless_commands_passed": 9,
+    "native_gitless_socket_probe_denied": true,
+    "native_fnd01": {"envelopes": 15, "linked_bundle": "PASS", "tamper_rejections": 3,
+      "validator_revision": "0060f9af3a4158136b546f2b8ca195c49182d498",
+      "existing_environment": {"python": "3.11.8", "jsonschema": "4.19.1", "referencing": "0.30.2"}},
+    "git_diff_check": "PASS",
+    "separate_gitless_source_tree": {
+      "python": "3.11.16",
+      "read_only_hardlinked_files": 121,
+      "logical_source_bytes": 3436709,
+      "source_manifest_sha256": "97fcabe9eae7d95f0b7751f107236e9ceb41b91fd417589851e7beb826f25996",
+      "source_hash_readback": "PASS",
+      "byte_exact_replay": "PASS",
+      "independent_audit": "PASS",
+      "runtime_guards": ["socket creation denied", "DNS lookup denied", "file writes denied", "original workspace path denied"],
+      "negative_controls_rejected": ["wrong pin", "changed method", "changed prior result", "changed publisher front",
+        "changed exclusive declaration", "inflated nominal interval"],
+      "fresh_installation": false
+    }
+  },
+  "files_sha256": {
+    "successors/crack-front-area-retreat-v1/freeze.json": "30da9eb550f52cfd6412fc0f13972afd94fb80cde79456041a486601be5e459e",
+    "successors/crack-front-area-retreat-v1/results/first-attempt.json": "c3ba30bda76007535089443e929f4a4dba28810f5323ef9b5b24cb9928b91958",
+    "successors/crack-front-area-retreat-v1/results/study.json": "5ea57f3cdf5f3957523c24077eef670cf75b256d96b76636ecc4de0421103d37",
+    "docs/results/2026/11-26/crack-front-area-retreat-findings.md": "fa851f730443d7fb5584b35c8697f51aa4a929cb0774276961302c01370be6c8"
+  },
+  "scope": "Exact modeled projected growth hulls under a uniform allowed local retreat at archived checkpoints and bounded camera shifts. The sensitivity does not identify actual retreat, fatigue kinetics or calibrated inspection limits."
+}

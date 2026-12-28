@@ -1,0 +1,12 @@
+{
+  "before_first_score": true,
+  "files_sha256": {
+    "README.md": "4bc67799186eb8d25f8fe7f443d5b352813137eb0c4420b17d42d50477cdd07f",
+    "audit.py": "5cace1d99de9bc1b1a1ffb5da3a0c39e2af76ee81fc3ed383d3060d821da3876",
+    "envelope.py": "d08d14e14b5d69f3868f4dc2b97ba1f2bc6f278b885c581741ecd3206131bc8c",
+    "protocol.json": "a96270d50af643bc915fba5c1aad3d82683c50e49944badc028138a947e381be",
+    "run.py": "98d8fe55e1ade0ec6feee49109e630643d5a3ba27be29711960f99f0eadcccf4",
+    "tests/test_envelope.py": "494e17b86f13c09f92c919aa5d3432dc163103765d2bac677c0e4490e57089d5"
+  },
+  "version": "ae05/crack-front-peak-bounds/1.0.0"
+}

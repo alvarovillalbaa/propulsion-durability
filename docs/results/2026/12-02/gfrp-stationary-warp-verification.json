@@ -1,0 +1,990 @@
+{
+  "byte_identical_replay": true,
+  "denial_probes_per_process": 6,
+  "files_sha256": {
+    "docs/results/2026/11-25/benchmark-crack-front-verification.json": "18d39de27fe6f825e3be83b4613ef47a3800f3f9e8ae8df4b0f713a81e555c63",
+    "docs/results/2026/11-27/gfrp-coupon-demonstrator-findings.md": "66a03af29cd1642f9f8c14b0bc4e32176c5ca4ef7e3a781b936d695f9cbcefb3",
+    "docs/results/2026/11-27/gfrp-coupon-demonstrator-verification.json": "802646fc5a7673ad91d4ee2c0809f16ce85ba6bbed009947611c2f521c0f8218",
+    "docs/results/2026/11-27/gfrp-coupon-transfer-findings.md": "8989734c955ea9ef929ae75afae36d83513ede88bd01bc0228ffd8b91756c14b",
+    "docs/results/2026/11-27/gfrp-coupon-transfer-verification.json": "a485b8b6277611dd091f7052e6fec63b3c7bb0b22b72b76a4d1a619c1397de9f",
+    "docs/results/2026/11-27/gfrp-spatial-growth-findings.md": "95a30520f0622603e274bf434763d684328ac4764147a9eb29d8fc929da09bc1",
+    "docs/results/2026/11-27/gfrp-spatial-growth-verification.json": "e39bd8fb33a5222e92b22a483133173e43ce28856c1e6149bb845f0b08769968",
+    "docs/results/2026/11-27/gfrp-strip-drive-findings.md": "52c5ebe900c71e7b1a73d81d567acc2acee278ef48a2a9977460ce28531237ad",
+    "docs/results/2026/11-27/gfrp-strip-drive-verification.json": "310e21ffc591a7043bbbedce510a8392769857f09268951dcc8ddbac2bc4e667",
+    "docs/results/2026/11-28/gfrp-affine-registration-verification.json": "d11fa74f42088048bd09b92c9680d1994c1357d82abda063193076510ae9c20a",
+    "docs/results/2026/11-28/gfrp-axial-frame-drive-findings.md": "a59119cd12c145084cd2bb071189c0b5c03636d26c0c40c3d99938605a1b94cb",
+    "docs/results/2026/11-28/gfrp-axial-frame-drive-verification.json": "4d6d83537882c6e02ea491d0799ab6f3dda2d2f9d8998eeb45d91fd0239621b5",
+    "docs/results/2026/11-28/gfrp-axial-scale-findings.md": "64aa8ea77e65a31367cd910be79b58d45bcc45e3a35374689d8e71f1ff01a8dd",
+    "docs/results/2026/11-28/gfrp-axial-scale-verification.json": "1010311d665f4585f9eb739783f3082dba2e3d7d6a272058bcba05d015c1b38f",
+    "docs/results/2026/11-28/gfrp-load-transfer-findings.md": "bcaeab2d98d05f58ac687ed97b74fe204342507f28b3a3d75b18ebc66bc6ab21",
+    "docs/results/2026/11-28/gfrp-load-transfer-verification.json": "da2b1379d4b14b1642bc1523fce4318444f5ea529e6cb95d8e7d104120bd3274",
+    "docs/results/2026/11-28/gfrp-shared-drive-findings.md": "af323756a9f5cc15b600162509bc93a874e100ec36f22ca1ae42053e2a5dd0cb",
+    "docs/results/2026/11-28/gfrp-shared-drive-verification.json": "1534f11f7bbcaf7bf4e8e16f0bd7307b558a8d59617b821dcb09e297030fa493",
+    "docs/results/2026/11-28/gfrp-shifted-scale-findings.md": "f3cf94826c295f55b819dc12622585700bd0f88cdc6aa6728846fdb3228f2cba",
+    "docs/results/2026/11-28/gfrp-shifted-scale-verification.json": "f2bf933507341c46555007a07e35bf85095e69056a6a242e8640d874e1927b8b",
+    "docs/results/2026/11-28/gfrp-spatial-drive-span-verification.json": "00c76c3a5bf07832d12ba2c08e7742361535a3339d5e4c11363c8ead7aa8296f",
+    "docs/results/2026/11-28/gfrp-transverse-robustness-findings.md": "bc36def4fdd3a37babaed7321d8cd69d1dac14d8860d891adf15e6db875f84b1",
+    "docs/results/2026/11-28/gfrp-transverse-robustness-verification.json": "5ce40a25ac7db4758d0a8f5caaa362c049990f7c7fe4429a1d1ed2211cb62453",
+    "docs/results/2026/12-02/gfrp-common-scale-shifts-verification.json": "d63d008c3d2a31e2026a8876bc71a0dd1e4f7db1be9b81d84c862505fafe72b9",
+    "docs/results/2026/12-02/gfrp-joint-smooth-registration-verification.json": "b536628176719d6390613ad927ff7dc895830fe25578194f6423d59f9397c6e9",
+    "docs/results/2026/12-02/gfrp-quadratic-registration-verification.json": "c09b9eb31da508c35b26cc86a9769b714fc8036aac32523e1f264753108392a9",
+    "docs/results/2026/12-02/gfrp-relative-strip-verification.json": "5d12095a2c17e3688fe3a8ff800c8e01339a1e03f0a1839f7aefb6de7e6cd8e8",
+    "docs/results/2026/12-02/gfrp-shared-optics-verification.json": "fa55eaf8195f88742fbc39843444413d8d0c8158a5a38a9ade7d6c41feceffbc",
+    "docs/results/2026/12-02/gfrp-smooth-registration-verification.json": "2e9924ceecaae72ddc2fb985ef37652f03b56e883013af22cbc6dd5ff71277b7",
+    "successors/benchmark-crack-front-v1/README.md": "7f5beed851f5ee05be89081576c35f489f2179fdf695de0cfdd3294cccfb861d",
+    "successors/benchmark-crack-front-v1/checks.py": "24d982558cf8ccaec6e1f2992cec9c996efc4b705c3c2a3e87ad0a68418f2a8b",
+    "successors/benchmark-crack-front-v1/freeze.json": "e19e410aa3163df333b3cfe05c2d859da1113412e87bb4d28617311884ee7b83",
+    "successors/benchmark-crack-front-v1/fronts.py": "044d1ebd7daaf0a1f8d2fcb7aab8898d4b943171138c6012c4a39166c18bb7e5",
+    "successors/benchmark-crack-front-v1/protocol.json": "337a0f05dc92ac723132dce07888e9936e99aa498898b589617e09084ff82930",
+    "successors/benchmark-crack-front-v1/results/study.json": "8fe423eca49ebf43fb95fcc463b88c257fe89bd2913d76d3956ff7b2c1883b3b",
+    "successors/benchmark-crack-front-v1/run.py": "b7eace8ed41e687bf6f9c4140ab14d1f1feea29fd59db9ad5c0914dddce70e84",
+    "successors/benchmark-crack-front-v1/source/DEM_02/CrackExtension_Cycle000163.txt": "b7b2e0cf20067cbf7e73ff3f809a9b36558651e20ce0ee4d8249216f5a362538",
+    "successors/benchmark-crack-front-v1/source/DEM_02/CrackExtension_Cycle000452.txt": "1493c2e0a09ce864b90f828f65062a5973ff96ed705252506286c4432d76c2f5",
+    "successors/benchmark-crack-front-v1/source/DEM_02/CrackExtension_Cycle000682.txt": "a7335d24c4e9df9ee4b72f2c6afa9824afe798453300deb344d8ae8cfb4e3d74",
+    "successors/benchmark-crack-front-v1/source/DEM_02/CrackExtension_Cycle000932.txt": "764b4ee2e9bc16916c8095b256a241b09e1fb0fe71abad57370a927073bd9c82",
+    "successors/benchmark-crack-front-v1/source/DEM_02/CrackExtension_Cycle005902.txt": "ff4e3ff2172ef3bef205aea9fb9634232c1077fa14cfd40d98182cd682c9e39d",
+    "successors/benchmark-crack-front-v1/source/DEM_02/CrackExtension_Cycle045002.txt": "1ddb0b9689e1833f5204e10fc74451f2eb99d0aeca44a9709d3f169b20b50f99",
+    "successors/benchmark-crack-front-v1/source/DEM_02/CrackExtension_Cycle061002.txt": "85389277009b7c123968bc5b0f607cb16027f5fa65160ecb276bf8a851a7c64e",
+    "successors/benchmark-crack-front-v1/source/DEM_02/CrackExtension_Cycle310002.txt": "bc0e74b9de5af2a0b622fcfc0a07ff1979a7a3270da96faadb48c52c7cf6adae",
+    "successors/benchmark-crack-front-v1/source/DEM_03/CrackExtension_Cycle0010010.txt": "5ab527e79531ed61468f10f0d71cdc972238f1a3dc66bbc8577ae6008daaa886",
+    "successors/benchmark-crack-front-v1/source/DEM_03/CrackExtension_Cycle0051010.txt": "7aeedde703e72f25cd9591b590544d9a7fa8d31588a2f12fb022b3307134cc8c",
+    "successors/benchmark-crack-front-v1/source/DEM_03/CrackExtension_Cycle0150010.txt": "e6b3530daa877259f7da58a25bcc57c628cda1e5be6c4592a44efc7e0eb4079f",
+    "successors/benchmark-crack-front-v1/source/DEM_03/CrackExtension_Cycle0475010.txt": "253638fc5cc9dda68940f7110ecea70a6eeaa8508cf2c4ff9e75485fd593bae3",
+    "successors/benchmark-crack-front-v1/source/DEM_03/CrackExtension_Cycle0490366.txt": "6b4afde3ff67922861f43a872d705ff16b646ecf3421fa6955aacc4f25550013",
+    "successors/benchmark-crack-front-v1/source/DEM_03/CrackExtension_Cycle0550366.txt": "031f470bd9961ed8630bcf29d33990eb018428c538ec40d5f83254ba098dfceb",
+    "successors/benchmark-crack-front-v1/source/DEM_03/CrackExtension_Cycle0600366.txt": "c13c9aceabb319ac699506bab93cf3b5b29d40496688d47c4c72c131a1c82321",
+    "successors/benchmark-crack-front-v1/source/DEM_03/CrackExtension_Cycle0670366.txt": "a7494383ecb605109e75eacf5f3205011aa6811e7223701e828d5ff7388efa5a",
+    "successors/benchmark-crack-front-v1/source/DEM_04/CrackExtension_Cycle0010005.txt": "9f00abee9f2800b8f4e189eda76da92ae5dff7ee7d7cade7aa0ee3c6736ff83f",
+    "successors/benchmark-crack-front-v1/source/DEM_04/CrackExtension_Cycle0050005.txt": "160f613fd1111f287c4180542f0ad906a933570048ac38e67ec58b26114ac2a4",
+    "successors/benchmark-crack-front-v1/source/DEM_04/CrackExtension_Cycle0150005.txt": "693d5b7009b2d89e1724cc758d4220f74d51ab1f44d1e179f56f7931870c370a",
+    "successors/benchmark-crack-front-v1/source/DEM_04/CrackExtension_Cycle0475005.txt": "3663612b5d737dfe7b34bb7a9e86d5a68576294e2d7dd628d8c20b19256206e9",
+    "successors/benchmark-crack-front-v1/source/DEM_04/CrackExtension_Cycle0490578.txt": "ba63a0d4b5bcf7cd1f1586a28559b69cc42622095501d1faee9010d8492ea168",
+    "successors/benchmark-crack-front-v1/source/DEM_04/CrackExtension_Cycle0550578.txt": "9a7bb0cf0f595ed949a9079286387eef755bcaf46068bcbcd8f86910fc292fb5",
+    "successors/benchmark-crack-front-v1/source/DEM_04/CrackExtension_Cycle0600578.txt": "34ee4b8e8645638a02b8ad781eeb11d1310337aac36f8d85e743e35810ecd359",
+    "successors/benchmark-crack-front-v1/source/DEM_04/CrackExtension_Cycle0670578.txt": "9d52a96f8b9aa37e955772206df9a9b9ca27daa7723cab499433d87266930536",
+    "successors/benchmark-crack-front-v1/source/acquisition.json": "903ad5b452416f24cde7fe3603e959f68ea7af9dad8aa826b1885221cacb4bcf",
+    "successors/benchmark-crack-front-v1/source/dem02.json": "42aa6109f46ec90da1dcf19e102f63de832616bb9d96817ab37061e85f76a15e",
+    "successors/benchmark-crack-front-v1/source/dem03.json": "a9d271be5637d057b7104ddb35ece4b90e69b9b53985e8e65297e80ea4f54fb4",
+    "successors/benchmark-crack-front-v1/source/dem04.json": "e383a0793c3b5ce3918b9b6638530771b1dc27cd033a4500b7ccba3af99c8511",
+    "successors/benchmark-crack-front-v1/source/folders.json": "be6dfe09e210dd396c8a1ee2202b5464e3a901e6d05807dd47fb5894c294c0aa",
+    "successors/benchmark-crack-front-v1/source/snapshot.json": "be92b535f5eb16eb7f6baf2364bef463951f77a03b72c633175d1fa8d1e50751",
+    "successors/benchmark-crack-front-v1/tests/test_fronts.py": "daf1006a32bc6da55a517a478b63386d3e6da6c52046b81e8181d1281be95595",
+    "successors/continuous-growth-v1/model.py": "e5d917aea858c1610bbc94544e80a198c1408a400f045d97738e14c0fd471a7f",
+    "successors/continuous-growth-v1/record.py": "c9c85bceefc7884944e50982d2132151838b847efc6f466fe3cec8d6e1342427",
+    "successors/continuous-growth-v1/simplex.py": "be2bd8b8f4a28b078ef3341135692d5e887b698cc0a6b8089d8d3a2de5a576e8",
+    "successors/gfrp-affine-registration-v1/README.md": "6c1e4ae0083bd0c162f9f3960eba20e71a0652f2d476131b289f49baeb2bb10f",
+    "successors/gfrp-affine-registration-v1/audit.py": "ccf609646cdd5168593b13f8a610f1b0e17437a84370dd73b538f60efb98e1b4",
+    "successors/gfrp-affine-registration-v1/freeze.json": "bcc59fd2a64a7b6062c3060fa005d1c9760749fb78842747b1b212efb3688906",
+    "successors/gfrp-affine-registration-v1/protocol.json": "534000aa8d101a224db2be9b7a33f94e58c9f2841991ea07c89a170d39b92d47",
+    "successors/gfrp-affine-registration-v1/reading-noise/README.md": "4e7678cf8651dfacdbc90c0a97a0ddd2eae8cd669c182c209883c7d733654ea5",
+    "successors/gfrp-affine-registration-v1/reading-noise/audit.json": "e7b3445f776ba8f17db0df2f1ab5c107d68bf7df04a0de63cafaf93ce6cb08a5",
+    "successors/gfrp-affine-registration-v1/reading-noise/first-attempt.json": "f5e4377be7f79d0502995070cd2a121d6447b8b4b409823fcf1d09196982b770",
+    "successors/gfrp-affine-registration-v1/reading-noise/freeze.json": "8ddc0037b2293cdfe466bc0080fafc5121911f3d62485423d1cf110750762c2f",
+    "successors/gfrp-affine-registration-v1/reading-noise/noise.py": "5103237fe6b0ae492486c21f0f9f2d5077bbacc048733bd2c9499f441ef2d2b3",
+    "successors/gfrp-affine-registration-v1/reading-noise/result.json": "173b4aaf533235f2f9f70646bff8d64ac247c6dcb2843ade4b3df326ecb0bf17",
+    "successors/gfrp-affine-registration-v1/results/audit.json": "2ad72c660eafce7ec128391c48292e48f171fcb755a65795871109a9dde17fe0",
+    "successors/gfrp-affine-registration-v1/results/export-manifest.json": "f7a6197558b6309d34bcce142fc48aeb63ae9b50450b1d7bc4dddf2c07311851",
+    "successors/gfrp-affine-registration-v1/results/first-attempt.json": "08c9b316f3e8e31301ba57fff1adb59bc6c541927e6041e5a5e5e5b6fd86e493",
+    "successors/gfrp-affine-registration-v1/results/study.json": "06fc7fa457451fb405f9fd5dfc4fced2fa8b4b01ac47a802c3fd498a5833c163",
+    "successors/gfrp-affine-registration-v1/study.py": "d9083075a3158ad98d1bd122237f74d200191dae2455a451d109dc38e9251720",
+    "successors/gfrp-affine-registration-v1/tests/test_width.py": "3009ace6a57858d8cd45ab212373651f2aecf0289e9a04c1c1e5d2b61f5d8c1b",
+    "successors/gfrp-affine-registration-v1/width.py": "d855f218c4250d35b62dfa14a3848c7face09f96cd7603c25ea0867c412c6ec5",
+    "successors/gfrp-axial-frame-drive-v1/README.md": "9610a58928eca65ac7e117258047d5c35a6d47c3ebf355abcaa42995a9146385",
+    "successors/gfrp-axial-frame-drive-v1/audit_offsets.py": "29399c63a36c20526dda6e8c171e95534cfa0777715d0ec8cad4cb52955ceed6",
+    "successors/gfrp-axial-frame-drive-v1/freeze.json": "facb660a9a5007f4bfcfe497dcd856229eb71f085ccb47d536ab21ae117e9275",
+    "successors/gfrp-axial-frame-drive-v1/offsets.py": "ae207e84fc11b73f8c86891ed0b17b4793fe21b35acd7c4de696beda5639768b",
+    "successors/gfrp-axial-frame-drive-v1/protocol.json": "dd646ef6cb8e78e03283b6d83742471c1992ec6863997703cfa4fe0664df5b7b",
+    "successors/gfrp-axial-frame-drive-v1/results/audit.json": "ab92c4f0b35bf92bf346622120f26b423b53156130c91c07e9459703cb4195f9",
+    "successors/gfrp-axial-frame-drive-v1/results/first-attempt.json": "eb04d2c9b763d3f3535cea27c264f2744efa9ee7c8eb67a3ca14af6a404e401f",
+    "successors/gfrp-axial-frame-drive-v1/results/study.json": "b15e422fe9e0d1d48eb7030eea68f182b51d8ffc631001988d2108482481b0d4",
+    "successors/gfrp-axial-frame-drive-v1/run_offsets.py": "508428b3dfcee685ebf639c46ad1477f961b31b8fe12dc3f63742def91dd3da4",
+    "successors/gfrp-axial-frame-drive-v1/tests/test_offsets.py": "6ef86e111b0350f595770d8406bda49fcdd498f526c33b1b2036adfb468d62ab",
+    "successors/gfrp-axial-scale-v1.0.1/README.md": "bb459167e5e370a5df0f314b5218fbbccf9bdb004c66f49957795a5f322f4f37",
+    "successors/gfrp-axial-scale-v1.0.1/audit_scale.py": "6f5635618ff11fabd347d9a2046a0d9f9b61664522ec07f0edde0bd94391ed6f",
+    "successors/gfrp-axial-scale-v1.0.1/freeze.json": "1a468eb92331e75b4a5d886a704e54eef222138ce2cae09dded2d7c0c0dbb7f6",
+    "successors/gfrp-axial-scale-v1.0.1/protocol.json": "3b35245a6057d09be9444757f8e7a7d3b4e5449913397eab2208e579aa0d2657",
+    "successors/gfrp-axial-scale-v1.0.1/results/failure.json": "674c44d0f5d846160cf6e3c6482efe05cffaea020761a6187462b9aee7593014",
+    "successors/gfrp-axial-scale-v1.0.1/results/first-attempt.json": "74af09b31f8f45816f5bf9b42ae6f7999c142b032807e37772757ad3f6b431b0",
+    "successors/gfrp-axial-scale-v1.0.1/run_scale.py": "b00e33279fea8c8d702f8af22899fa0d6fc4a4aec5e7831be7d48f47f7fede70",
+    "successors/gfrp-axial-scale-v1.0.1/scale.py": "8915bb84200eeb88b8c464f96076862628327f14c5f42a43491c349ecaeb8158",
+    "successors/gfrp-axial-scale-v1.0.1/tests/test_scale.py": "2508b3456ab503760e49109702795d33ac8bbad132020c98d00e8958c9b27149",
+    "successors/gfrp-axial-scale-v1.0.2/README.md": "b52c3c2ef4a8194eafcd9700c9d7a2ca192ad404f83907effa55bac0fdbb633a",
+    "successors/gfrp-axial-scale-v1.0.2/audit_scale.py": "6f5635618ff11fabd347d9a2046a0d9f9b61664522ec07f0edde0bd94391ed6f",
+    "successors/gfrp-axial-scale-v1.0.2/freeze.json": "8041ed0b96eebd0e430a0b6234ad7c0b32f9047215112236b304561caf4e73ff",
+    "successors/gfrp-axial-scale-v1.0.2/protocol.json": "2506ab21eb59a6bb54dee5abd00c02396b0e2054dad6d3b5ff14d6102a2c03a1",
+    "successors/gfrp-axial-scale-v1.0.2/results/audit-failure.json": "0e193adbfd6d35bb516386cb9d8e7707698e3c0f1d3ae6e7bf772589790d4657",
+    "successors/gfrp-axial-scale-v1.0.2/results/first-attempt.json": "12e676fd196357b7f7b968c18e8f6325d6fc60b6802a0b8ccfd21316381dfc23",
+    "successors/gfrp-axial-scale-v1.0.2/results/study.json": "945ed6a2b2547309a4b50531295cdf1d4b1da37d5fcf7af5bbe781a3a428a34e",
+    "successors/gfrp-axial-scale-v1.0.2/run_scale.py": "e50b365c758d36acd848f4515c7c77429b1f344f97022f7b6d8707efce9b2279",
+    "successors/gfrp-axial-scale-v1.0.2/scale.py": "8915bb84200eeb88b8c464f96076862628327f14c5f42a43491c349ecaeb8158",
+    "successors/gfrp-axial-scale-v1.0.2/tests/test_scale.py": "f4aed339f3d8ca3c63e8cee0b661d84caa289eab87e2a39f5c7d090725b2536b",
+    "successors/gfrp-axial-scale-v1.0.3/README.md": "e68a55cf6ff21942cf5ca706384beb66a67116dc2eca2d4443dd6eb71daf4ea9",
+    "successors/gfrp-axial-scale-v1.0.3/freeze.json": "7168b99796386a77682b8d730d5ae9b0b8f7c90e9715b4a95849bf7d71d2e4a2",
+    "successors/gfrp-axial-scale-v1.0.3/protocol.json": "cb58651efc6be006b1b66ef824e2332f2751504167a75a27173eb1408ea4e156",
+    "successors/gfrp-axial-scale-v1.0.3/results/audit.json": "6365b50f5802364c32c0b8fe97a6e10666d4a5bd6d91cb8aa67b978bd0d7c949",
+    "successors/gfrp-axial-scale-v1.0.3/results/export-manifest.json": "51ec500f4bde682164b2444a499e2e06f7bf53d70c29ddba1e9aff25b91535f6",
+    "successors/gfrp-axial-scale-v1.0.3/results/first-attempt.json": "5e18e269060a26069005a815823fabec8e7c24892804dc44f89369b56ba71a08",
+    "successors/gfrp-axial-scale-v1.0.3/run_audit.py": "d1d45ddb5094e859b36af2b5d8bff20a978f8faec33dfbaaa5a5fb8aafc51185",
+    "successors/gfrp-axial-scale-v1.0.3/tests/test_decoder.py": "17855ce709d7d748b642e9a9dade85163b5fd3317e1f80898160f4efed6ea415",
+    "successors/gfrp-axial-scale-v1/README.md": "d292032a37f6ba90e9139f249915e7e2e13ed7c5f4d810dbd779e50e17bab605",
+    "successors/gfrp-axial-scale-v1/audit_scale.py": "6f5635618ff11fabd347d9a2046a0d9f9b61664522ec07f0edde0bd94391ed6f",
+    "successors/gfrp-axial-scale-v1/freeze.json": "6c399d74703ccc01af622eefd168e7bdbda0868825634729f5b1625014848eb3",
+    "successors/gfrp-axial-scale-v1/protocol.json": "65528ee7ce9390c21f49f55e65bf7a854f0fb0e71c272b6bc9d8a270eaa51537",
+    "successors/gfrp-axial-scale-v1/results/failure.json": "0112b795e20fd8e8bf81c4efb5e830034795cdf5d2f9a1f681927f75106bbb1e",
+    "successors/gfrp-axial-scale-v1/results/first-attempt.json": "30184e1d329baf2d0f9c7ba9686a8bac947347b9ac52af6e98818eeb31a62375",
+    "successors/gfrp-axial-scale-v1/run_scale.py": "ea8da3bb025063b90cc6f788af80976fa8289509a57a528401b8095daf3a7e1b",
+    "successors/gfrp-axial-scale-v1/scale.py": "8915bb84200eeb88b8c464f96076862628327f14c5f42a43491c349ecaeb8158",
+    "successors/gfrp-axial-scale-v1/tests/test_scale.py": "888f26de33c370ccf1269cf3bb6fd2b39d7d9fed0017f5edc27af6d2539ad112",
+    "successors/gfrp-common-scale-shifts-v1.0.1/README.md": "7f93a141fd296d24915ecbbe23892c442db924c70e5eb45830abe385e7a3d7f2",
+    "successors/gfrp-common-scale-shifts-v1.0.1/audit_common.py": "bca5fb772fa712488ecf7a0f698e42c0402bf3c26fc0d5ca72e2439e7e84ed16",
+    "successors/gfrp-common-scale-shifts-v1.0.1/freeze.json": "5a31dad05875f4c1f6406b01ff91967a7672e639ed634fdfa76a1b967f03d980",
+    "successors/gfrp-common-scale-shifts-v1.0.1/protocol.json": "d3e6657b6917ab9590ca1c1cdf5ac6e24b21df849259d4ac137469ce8676bc76",
+    "successors/gfrp-common-scale-shifts-v1.0.1/results/first-attempt.json": "9eb828ca3f686ef3039590893da1ab4bdc9a09727a8981588d6f1db82e04d7dc",
+    "successors/gfrp-common-scale-shifts-v1.0.1/results/study.json": "51ca5c49659dcea8ba20a4252f4644ef848eed889838f5cf8699fd481e7e4b51",
+    "successors/gfrp-common-scale-shifts-v1.0.1/run_common.py": "8d075925c6cbaad01a6e113196424fbeef421c9c35eaa37b95089c67964ef461",
+    "successors/gfrp-common-scale-shifts-v1/README.md": "7525f05fa400f028f91489f20ae6133059a5a792b56a128639fd1bba5b4af5ee",
+    "successors/gfrp-common-scale-shifts-v1/audit_common.py": "242df7e43730dd870eb132a86d65d5518c0541bb3131e32443d69addc3d5ce53",
+    "successors/gfrp-common-scale-shifts-v1/freeze.json": "fa4e9ee81938ceed671d5bf23e336156857c891dc2b017e8f66ab02fd768f531",
+    "successors/gfrp-common-scale-shifts-v1/protocol.json": "a19897c2f4d4926ae2bc46ee82c31368dee72bca354af7696b063bf813d0df85",
+    "successors/gfrp-common-scale-shifts-v1/results/failure.json": "da67d46d57998d23de9367a70d6eda5807ca8eec9f339e138130a6d5bf563ca0",
+    "successors/gfrp-common-scale-shifts-v1/results/first-attempt.json": "06d09c11a10b7f02797a2d673206905bafe6623608d668562158988285120dd7",
+    "successors/gfrp-common-scale-shifts-v1/run_common.py": "364a5e8161800243650b990446ee28801eea6f98dffe0e7033690ebab2893008",
+    "successors/gfrp-coupon-demonstrator-v1/README.md": "042034818a85454b178b8f254696ecf7b1e36d891bbf6196b97826bdacd680f3",
+    "successors/gfrp-coupon-demonstrator-v1/audit_bridge.py": "4f02969df7a3cd15a28f89f8feafc0fff0685bb08adcc466b1b9927fa0df72e4",
+    "successors/gfrp-coupon-demonstrator-v1/freeze.json": "9b8002b99a4c5bf6bf8bc7dc12a03e5d31137d3e3b12d6ec244af80356cb45e0",
+    "successors/gfrp-coupon-demonstrator-v1/protocol.json": "fea361830f1a31c6e2b420437f3234bcb036a26be1cc167ffa1debbbc2abd8d9",
+    "successors/gfrp-coupon-demonstrator-v1/results/audit.json": "d75045510d3a71d4b69464fd594ebd5cf9803e8a3f524c1320a6a51597d52c37",
+    "successors/gfrp-coupon-demonstrator-v1/results/export-manifest.json": "27ccb8827668cedfe05c52cb669084af815f41c20026d6f57eff86f5ba2f91fb",
+    "successors/gfrp-coupon-demonstrator-v1/results/first-attempt.json": "7ecd8fdedcc976f7d1a776272297ffe0e50d163aecdc5753e0edc64fb378160d",
+    "successors/gfrp-coupon-demonstrator-v1/results/study.json": "ce2bd98f128c9a68867acea5f6511d8f47a8a9792aac938670ff96a98bd92648",
+    "successors/gfrp-coupon-demonstrator-v1/run_bridge.py": "028134f82248912d9195c4b4e2523d8e1dc1c041a18f1ad5301967ef53d6e2e4",
+    "successors/gfrp-coupon-demonstrator-v1/source/carreras-et-al-2023.pdf": "faf75f1e4a8ca39c8dba9b3a7aa3c1f9bde886f28c4726a6125cf02e1592710f",
+    "successors/gfrp-coupon-demonstrator-v1/tests/test_bridge.py": "e43aac786b2613ec3397e22655fcb2d97fd4356d5b7db4419377a7efe46cdb0b",
+    "successors/gfrp-coupon-demonstrator-v1/transfer.py": "a9eab1ea697a6f883c65f1a8f806e4a4939eb67f390e37d942dd952bf844bf39",
+    "successors/gfrp-coupon-transfer-v1.0.1/freeze.json": "68d590437bc9bd7cf42e44d60b90eb9c7e1308b1ba007632dd0eb2ed37ad1372",
+    "successors/gfrp-coupon-transfer-v1.0.1/protocol.json": "20f97d1d297348a5999274ce20416ff10b1eb01fc4659a457698a2673f980709",
+    "successors/gfrp-coupon-transfer-v1.0.1/results/audit.json": "b7ba0e732a403f5e8edf5d92e804cccd04a70b2a5e3115ca1f197f9925fbfa8a",
+    "successors/gfrp-coupon-transfer-v1.0.1/results/export-manifest.json": "29bd10a87480280f952c7618c1a8bbacc3662e4d5b661a0534ca8c1d5492ac99",
+    "successors/gfrp-coupon-transfer-v1.0.1/results/first-attempt.json": "f32c9ccc8da2bf0c57a1963c453865479411c9dd1463d4b8f533ec8347fa9dc4",
+    "successors/gfrp-coupon-transfer-v1.0.1/results/study.json": "644f7e7d8e8a46212c33e169c2c5df191c570b42596fcad667b9a50887e0b36d",
+    "successors/gfrp-coupon-transfer-v1.0.1/run_cleaned.py": "4396e0d338f2e474f9f45211c42e35d6b5e8aa3c1d85fdc1f0efadd3898ab69b",
+    "successors/gfrp-coupon-transfer-v1/acquisition-plan.json": "9310c16ae5e2f14e7a2a8549a2dd10ca750b59f9f81cd2f91bf1f4ad3f9d572d",
+    "successors/gfrp-coupon-transfer-v1/acquisition.json": "73405c617133d17e7cffcd331c7ff03e1ed4d8d4e7ccadf35fef395b588a06b0",
+    "successors/gfrp-coupon-transfer-v1/audit_coupon.py": "90ce9c234e5aa64cce0eda4cd81f54fbc0dc840b458dbbe79429d5c6a4107189",
+    "successors/gfrp-coupon-transfer-v1/coupon.py": "bb0f25b3bde46f144c5fee2e180db55838230e5e32e28790de2dcf619e67bd01",
+    "successors/gfrp-coupon-transfer-v1/freeze.json": "e47a9391e84fe85f0675a708c7665ffa3d902f841ade6b911c8347f96854d8ed",
+    "successors/gfrp-coupon-transfer-v1/protocol.json": "646c5df90a7d72fe8e857bec2e404e22c2a9bc0a09e4e9d8095584910a721f46",
+    "successors/gfrp-coupon-transfer-v1/results/first-attempt.json": "02f99609ad9dfb88e89ae641f546e6c52d8853fab015876c71e2dbc5b612d541",
+    "successors/gfrp-coupon-transfer-v1/run_coupon.py": "1c03e9450867d185b6fdef0acd908dbda4ddf4865fe71d13255c9f00078ad7ad",
+    "successors/gfrp-coupon-transfer-v1/source/E 01.txt": "5d96492496cd3126df22f79b0a4704f5c1a735974aa9d643de7ae9828c77d942",
+    "successors/gfrp-coupon-transfer-v1/source/E 04.txt": "bbaf6b94bab5eeec075714462bb15ad7f65845c5a24aeb74b52b7689e691ab5f",
+    "successors/gfrp-coupon-transfer-v1/source/F 11.txt": "79d107b7d9434a73cc63cb40ec9fd1a6194a9b563434b604fb6b16fb00a48165",
+    "successors/gfrp-coupon-transfer-v1/source/F 16.txt": "d2f1ab7cd23314f70d164bf77fb27dcf60f162c75e76820db685cf43efd18eaf",
+    "successors/gfrp-coupon-transfer-v1/source/F 17.txt": "daf154f2efddb19c19ecbba628cbb3d28d9a8d85aecc2dbe38f7313b753af2e1",
+    "successors/gfrp-coupon-transfer-v1/source/data-listing.json": "0ad036b7a34f7e63cb6af0669a54ba320704ef71f74cd1f2c900417ed0ab626c",
+    "successors/gfrp-coupon-transfer-v1/source/fig7_dadN_test.m": "aaa20b0c73b631fb6d4bb1f171da90787349d48ba4e1352d14edde93fe9fd246",
+    "successors/gfrp-coupon-transfer-v1/source/figure-listing.json": "0fb3b8a81ca635682864b79f064503fec8d5d4bd4fd05135f1b73f7ffaf0c222",
+    "successors/gfrp-coupon-transfer-v1/source/importDadNData.m": "dd7da883dc8d9fafb0d940d3dec713c945ae2ae9fb204b6ab82e7185b355095f",
+    "successors/gfrp-joint-smooth-registration-v1/README.md": "990ef2ae11fd66061e04593d84781141ce65a411bafe7ff8659cab91d929aa0f",
+    "successors/gfrp-joint-smooth-registration-v1/audit_joint.py": "78804b85641b1be5781e799b02938f41fa54a9aac98a9d6ffb7cee0395911989",
+    "successors/gfrp-joint-smooth-registration-v1/freeze.json": "9119dc0c9c595f912ab26d4503b98c5833708aaf2471a009aeef92373f3a1b3f",
+    "successors/gfrp-joint-smooth-registration-v1/protocol.json": "60e62ee098e5611954001375f7ed213c69681b9dbd32f50f712c99e259480115",
+    "successors/gfrp-joint-smooth-registration-v1/results/first-attempt.json": "31228a54780fa379fdc72e417800d8e0dba92a852b495943caed16f0942b26d3",
+    "successors/gfrp-joint-smooth-registration-v1/results/study.json": "1e4133a389eef79a85bf70d717ba04c55c0cfa5e020fd919b21caf039d8464ad",
+    "successors/gfrp-joint-smooth-registration-v1/run_joint.py": "b26e4a76e2e93fbad1e8a368d5f133eff929145f8c51745ebbcec8287e0b597d",
+    "successors/gfrp-joint-smooth-registration-v1/tests/test_joint.py": "b1cdc755287ee13aafa7996ea5f06322363722758386134f6f43357647782465",
+    "successors/gfrp-load-transfer-v1/README.md": "d14f61e4e1caf2ffc32dd379f0d89700d37482040d2f11d36f540234fc7d624f",
+    "successors/gfrp-load-transfer-v1/audit_transfer.py": "356d2a926d5fc02ad09ac2576bc5f60ff72f83ab301b0ba661ff99f380788149",
+    "successors/gfrp-load-transfer-v1/freeze.json": "2143bfe56dc1eb26a65c60999d9c8ede08508cfb8365e2ae06bd1109673d5f80",
+    "successors/gfrp-load-transfer-v1/protocol.json": "188aa9efab47a924eb24e55ca9d72806d596303edf2df57453b98cb0ecd5cc03",
+    "successors/gfrp-load-transfer-v1/results/audit.json": "aba71a03dbddc269ab645775cd8c7a057a1c324287d34501878b4d21a862909a",
+    "successors/gfrp-load-transfer-v1/results/export-manifest.json": "4b5e052459a50a9b40ba55f5d987123616e180da0847dab673c39b06f8c4d963",
+    "successors/gfrp-load-transfer-v1/results/first-attempt.json": "dbdcc0b9854529450c68b9e7be5e1b4fe46e765368b150f78463ae1860ee6591",
+    "successors/gfrp-load-transfer-v1/results/study.json": "7780a01db10e134a8f21942a7321a0916779cea5cdd78b80ac7b1aee9b93aff1",
+    "successors/gfrp-load-transfer-v1/run_transfer.py": "913567c9f7a0a156e025ce93ee0eea18a4ed17d63608cf43c6aaa1176386a7fd",
+    "successors/gfrp-load-transfer-v1/tests/test_transfer.py": "a60cb51dd846aa580c81d6ba19c4cd17afd2826873600d158acdf3e3c9041efe",
+    "successors/gfrp-quadratic-registration-v1/README.md": "7256496a026d562a3875aea8b4fedf20677262b5c0a418df5bf8c00515364903",
+    "successors/gfrp-quadratic-registration-v1/audit_bow.py": "2dea30f8b608e350a5dfa1f15f8d17bf782ef83e0ef97d3e473499ce687b402f",
+    "successors/gfrp-quadratic-registration-v1/freeze.json": "8de88c44e452c6fad06ad8279d39f4a9744530d2118c22740050c9055a6ab8c5",
+    "successors/gfrp-quadratic-registration-v1/protocol.json": "4e59616a6e435ccf1cd08b3881f4beddaedde7793af538dacaef51fc44be89d2",
+    "successors/gfrp-quadratic-registration-v1/results/first-attempt.json": "08f0a43778cd3d6f1e37059ac801da8b9ddab22ef5062469491339ab561c9a60",
+    "successors/gfrp-quadratic-registration-v1/results/study.json": "ee8b2e298e3f25937c44fd5b39444ffc9f13cdcde49a1eef10f41ad26d2f3b33",
+    "successors/gfrp-quadratic-registration-v1/run_bow.py": "9ab9927c12a9933bbff137dfb1efa7baefe38645db12de72cc0227d374784ca3",
+    "successors/gfrp-relative-strip-v1/README.md": "f6fc77513dbf88f24de0f3cab613a6d9f1f4eb7653cfd94d3a77c2fe84c084a9",
+    "successors/gfrp-relative-strip-v1/audit_relative.py": "0d7148d6ed13d336ae112eebe95b668a949d42c0d9adb7bb7e138fdd026f704e",
+    "successors/gfrp-relative-strip-v1/freeze.json": "d3d62aad60aceae67c7e4b45af311c44e383382dce84e7854191369ed49524c1",
+    "successors/gfrp-relative-strip-v1/protocol.json": "4bea53bce7e833a259d038e52b9e29c27c386b739320fed2584fc283ce05f5fa",
+    "successors/gfrp-relative-strip-v1/results/first-attempt.json": "9b3277b462554c79c47d3157710fd1f77b14bd07739adefc7b392f65b04bad6d",
+    "successors/gfrp-relative-strip-v1/results/study.json": "b95b6b6c08bd14561333e7024a5518dd153ad592ec85eefbd73dd44aaca5232b",
+    "successors/gfrp-relative-strip-v1/run_relative.py": "2906563f1bb16760efed3d2a8d158c73b599cf081986fe489c4eceb9a478069c",
+    "successors/gfrp-shared-drive-v1/README.md": "4dbae000dacfb9c8528ae30fb506a6ae2450840b762e16dff4c47f94e762cf4b",
+    "successors/gfrp-shared-drive-v1/audit_shared.py": "75bae234126f39300b02c2b3f42e661af01ae660e58a340a6c08f3cc15c68ca1",
+    "successors/gfrp-shared-drive-v1/freeze.json": "9bd59516f06ad80f9d2bc1fff956c0993ac6d9bd7b24fbe36161a7cead55671c",
+    "successors/gfrp-shared-drive-v1/protocol.json": "073f6677d9b8ea713e1ddc3a9636b13c81f74ab5a345f28c0e1b506bd0b15db0",
+    "successors/gfrp-shared-drive-v1/results/audit.json": "cb58d162a6a9fc3f8f282acee33de2711997108618dff983e15550f04e121244",
+    "successors/gfrp-shared-drive-v1/results/export-manifest.json": "2307180dcff18a0a480f4feb9e0cb6cbb7dcf087f158456e9e6d4563627375c9",
+    "successors/gfrp-shared-drive-v1/results/first-attempt.json": "2abf17dbc15cbf5630cc3fe34df6acf61bdfbc7e96a3b1ba340a2ded56d5bda7",
+    "successors/gfrp-shared-drive-v1/results/study.json": "7016d590c01ddf1e65b6dd7bb8ad0f2ca0af64cc01037e08e4c37afe106e48b6",
+    "successors/gfrp-shared-drive-v1/run_shared.py": "ae88452e7b625277c33b6dcca2d71765c1e346848b31c31c1b64a37f611f8342",
+    "successors/gfrp-shared-drive-v1/shared.py": "59335abf998fdb8eeb961fbbfd4feeeaf7848938f11f76b0a2c37f7908432a79",
+    "successors/gfrp-shared-drive-v1/tests/test_shared.py": "0bbbc7d5c6636bc03277a15b26f8b2f98c2ab37a2fb9539e071ba35fa946a5b7",
+    "successors/gfrp-shared-optics-v1/README.md": "59abe2054a32f40a90be0c13a4a900e76cc80be1705599bd3f310f8ee3e6278f",
+    "successors/gfrp-shared-optics-v1/audit_shared_optics.py": "655c218bfe2a7be43f1f03ab2e22bea578c53bdea68a8e8a1052c71fc2ed15c0",
+    "successors/gfrp-shared-optics-v1/freeze.json": "b81d0fe6f007a9e4f5ccf28cc3bca74286d7eadbfd0451b27eb9eb60e3f2a8f1",
+    "successors/gfrp-shared-optics-v1/protocol.json": "840276b0af56cb1f5db3b77aac02130237d6434fcd95a3215d1594e5783a80cb",
+    "successors/gfrp-shared-optics-v1/results/first-attempt.json": "2119901036df3d2ce7386a49592873e25705ad056bad3cd535a865268adf1483",
+    "successors/gfrp-shared-optics-v1/results/study.json": "078422716c798a4ae7d8d995c857b1668c72d3f6f350c3d1052d375d2bb90406",
+    "successors/gfrp-shared-optics-v1/run_optics.py": "16839d17d9c9aeec6e1c3692242532e948d88142a24aa199e19cfb7f5b6edd45",
+    "successors/gfrp-shared-optics-v1/tests/test_shared.py": "5304e8acb1660337745d944e6fae8502bdd31b6092e49080876efb54b6f39685",
+    "successors/gfrp-shifted-scale-v1/README.md": "35ce3a175e1cbe970f946acacc5541e5cbc0208b55cfae311762041ccbda716b",
+    "successors/gfrp-shifted-scale-v1/audit_refinement.py": "990d6b98a2918503e8a24f70ac87039146e40d31ff1ac41b56be1bf960072cb4",
+    "successors/gfrp-shifted-scale-v1/freeze.json": "23f76a4c52db452995013879304312ad05ae4f503a65dbba8c2fee0928cfe732",
+    "successors/gfrp-shifted-scale-v1/protocol.json": "a06ea67a670f9421d741ee37e070a948783a5a0688f595823c3c917842a2d91c",
+    "successors/gfrp-shifted-scale-v1/results/export-manifest.json": "9708aae098278a29ca9effcb55845d18747ee9f14aee7002e2ceda5acaf33dc6",
+    "successors/gfrp-shifted-scale-v1/results/first-attempt.json": "48ac60aa94ae9ded488c539cd4054439056662a609a0a1fa239d63e3e061b0ea",
+    "successors/gfrp-shifted-scale-v1/results/study.json": "c644dfd13dca1579baafe980a46a421574e580b7e3a9aec9c7c651106068f6b5",
+    "successors/gfrp-shifted-scale-v1/run_refinement.py": "2015160a1f6e3af1d8336e1f8c48a1c37a9562b6f1329c6f24ad70e2ac95cd8b",
+    "successors/gfrp-shifted-scale-v1/tests/test_refinement.py": "0e3d841c2b48fe9ac8e7a3f3d0cf0e60eb6bb1d2327685019b8d8f2fe40e55c4",
+    "successors/gfrp-slowdown-registration-v1/registration.py": "dbfa62a65332dd46476ee3001f91fe3102d69b85f48c00bac362d8ac59a30a78",
+    "successors/gfrp-smooth-registration-v1/README.md": "dcbac22ed5c32f4ba8b04480d800e0672fcdb532b8467f9ce89bbf07546e035a",
+    "successors/gfrp-smooth-registration-v1/audit_smooth.py": "f42df81c79b84a3a61a3ecd27f3589191e97d85476a6c82eb13881bc4d9e5a4e",
+    "successors/gfrp-smooth-registration-v1/freeze.json": "d96d2eeb84824ca23b7ff7325cca20ab9ac976eccd84008520a303fb2fc3493d",
+    "successors/gfrp-smooth-registration-v1/protocol.json": "2e19fd7770e88de777a491d45cdedd5afa3d2f17d585156bb18f3250381860db",
+    "successors/gfrp-smooth-registration-v1/results/first-attempt.json": "e97fbcd294d32cc1af244f4863617662680323b1962c7761eaf540df74c044d4",
+    "successors/gfrp-smooth-registration-v1/results/study.json": "2a33ab45632acc68d6fc6f386005305e911beedf786a1e5c4478e4e51f97e60d",
+    "successors/gfrp-smooth-registration-v1/run_smooth.py": "69b55b8309af07b9d3b46fc8175632e575fc479895488fb27f97007909bfb54a",
+    "successors/gfrp-smooth-registration-v1/tests/test_smooth.py": "c83498133a68224debe46647b54567c8a624ba6d07d6821df4cfd80eec4c2efe",
+    "successors/gfrp-spatial-drive-span-v1/README.md": "bf6a9b5d93935a357bbbfa396ab828a7ef09247819990a09db5d4feb20056b28",
+    "successors/gfrp-spatial-drive-span-v1/audit_span.py": "29300115c604f6fd36909fa7d52c2a47ac69473af89f8db3d143fa4681ddc313",
+    "successors/gfrp-spatial-drive-span-v1/freeze.json": "fbf874061e39bd3a06a3c20d6e5a59bb737aea32ea65cc8db8459ea22b6afc9c",
+    "successors/gfrp-spatial-drive-span-v1/protocol.json": "5ded7029625d4cfcef89a5317baf9e7f6d09b16b1f2a123d74578b8d65ddd198",
+    "successors/gfrp-spatial-drive-span-v1/results/audit.json": "383eca02d451bf375d43d05fa84cbd64cc71f5882f942c454a3ab585932624b9",
+    "successors/gfrp-spatial-drive-span-v1/results/export-manifest.json": "8884e81fab46f3cd1e428fa88f4c363a03970c85b61d189d0d189211d02284ac",
+    "successors/gfrp-spatial-drive-span-v1/results/first-attempt.json": "53d5f4b23ae7d1aafa701214050e6ccd8b055a84e5a3781dd712e79b5f294733",
+    "successors/gfrp-spatial-drive-span-v1/results/study.json": "6ac1ef41f44a08eed5b67bf331dbfc27e0421c28e7cee43182e0dfd85b85f5e4",
+    "successors/gfrp-spatial-drive-span-v1/run_span.py": "661b7605693641bfa184053fd55ec6e7d912a737b2fb5ca0ae5c839e0ad0ff66",
+    "successors/gfrp-spatial-growth-v1/README.md": "6a8038dc0fb31cd2278beacfd19a6e82f60821cdac572ebbc5c9fc4465913aee",
+    "successors/gfrp-spatial-growth-v1/audit_spatial.py": "189d82cb644f1e3d496ed105ae21dda44bd390fbfe809ae1e6bd571dce8e5a55",
+    "successors/gfrp-spatial-growth-v1/freeze.json": "990c9c3a6962624babdb401f86583e6e0448b8290a0642ee19ebaa8060772b92",
+    "successors/gfrp-spatial-growth-v1/protocol.json": "95b232601c7beb367ddfb3f67fa501d0c83a44f03174ad99b5a75ab72eb51c50",
+    "successors/gfrp-spatial-growth-v1/results/audit.json": "bb016c9bfcfbb700a4a73d5803158a0ddf7851abb6edf0d97c51bd7c157a2b60",
+    "successors/gfrp-spatial-growth-v1/results/export-manifest.json": "5040e3412d1cbd6f03d4b9315399509616f6b76b8c6a1ac8e004c7db2e8d314d",
+    "successors/gfrp-spatial-growth-v1/results/first-attempt.json": "c6a431c6758990b68abfcb370a055ddd300f256245a1fc00ad5b66cda6f10f9d",
+    "successors/gfrp-spatial-growth-v1/results/study.json": "7e6201c999ac056d7ee6f170e22c1d7252bd1331c0d59d4ee1382e11a9f5ba28",
+    "successors/gfrp-spatial-growth-v1/run_spatial.py": "78274585364110210baf0e4b0cc65dfa5789a418fc615c6cea056a3b0c1986b5",
+    "successors/gfrp-spatial-growth-v1/spatial.py": "13d7a14dc8b83ca0c4ca6ce1d7ebc1fd21ee77bed0e4235fb6346a7688007ecc",
+    "successors/gfrp-spatial-growth-v1/tests/test_spatial.py": "0784e40373f0f4a72e19fc553e8b8653cf717c04352a1e336ed7d5ee4413c645",
+    "successors/gfrp-stationary-warp-v1/README.md": "9a1691dbe14bd79879bed07c2b32ee215c26acdd3f3ec3f1e88bdcaea914f367",
+    "successors/gfrp-stationary-warp-v1/audit_stationary_warp.py": "02028c448f1a9ee0a57200ce529555253eea3ee92f33068fb0d026ee0948d636",
+    "successors/gfrp-stationary-warp-v1/freeze.json": "52858c5be3bfdf409c8bdc0db15dcab4f007b483da2bbf5fabc5b2f5c25cb59d",
+    "successors/gfrp-stationary-warp-v1/protocol.json": "e6ba2bcc4cbd0a9a616c25b6115465cd373103371cb753df2bddb613dbcb96ad",
+    "successors/gfrp-stationary-warp-v1/results/first-attempt.json": "d532afb5b759a69dab2c791cf9ba40da7d1cbbd912baa6cbebf2f3cb16daecc3",
+    "successors/gfrp-stationary-warp-v1/results/study.json": "581f445128930a152b35268b5048063decac6fa55f27eeefcadab6052088f2b3",
+    "successors/gfrp-stationary-warp-v1/run_stationary_warp.py": "412238913aa1f61179ef0965e847f5a012aa74eef47be0f3e1655d4c5c316227",
+    "successors/gfrp-stationary-warp-v1/tests/test_stationary_warp.py": "8bb1d0ebaf729c758eda8de2920829db1264c5c9720d20990758926d157c90e0",
+    "successors/gfrp-strip-drive-v1.0.1/README.md": "05ba580d00e37427f5f848168bac62222e80a4882056c3ba00d977f28df2a7bc",
+    "successors/gfrp-strip-drive-v1.0.1/freeze.json": "e6a7895975e642e8af299c0037791b300f8622025100b0dcd92ff315b51633fd",
+    "successors/gfrp-strip-drive-v1.0.1/protocol.json": "3da807068ab013ff53b19dc5a6c07b2af316c723f5367549c53781bec23501f3",
+    "successors/gfrp-strip-drive-v1.0.1/results/audit.json": "4ef63950ce10369df55b5b9bd28e14341dc1669cae03e821b3e9f896e22b729d",
+    "successors/gfrp-strip-drive-v1.0.1/results/export-manifest.json": "53ea6747acd49ab6236b7d166b4eb0872a8fb009c01efd4ef8b738724af299a8",
+    "successors/gfrp-strip-drive-v1.0.1/results/first-attempt.json": "f7b41bd38e4062076e18d3d9b5289c01af42d65219b8930bcd4e6f5bf28c4259",
+    "successors/gfrp-strip-drive-v1.0.1/results/study.json": "3943e03037be94ab988c133893dcbcb2bcf07c6fad1c331c6b1ab2be7ce37d07",
+    "successors/gfrp-strip-drive-v1.0.1/run_corrected.py": "2344123bc705394ddb42428e4a37bb02783c0314154948182b54fd7cf86113e7",
+    "successors/gfrp-strip-drive-v1.0.1/tests/test_presentation.py": "718d3b3a56e455ccff50ffde3255559703de2cd781e479e5ce145df9b1620c71",
+    "successors/gfrp-strip-drive-v1/README.md": "dc9e2f4dc74fcf1cc462cf01d2976437706879ad9558dbd8a3af5771292c4341",
+    "successors/gfrp-strip-drive-v1/audit_drive.py": "65adf055707af627c91e9fa32bca4b0b924427c0ecb702b6b544de09690a7f8e",
+    "successors/gfrp-strip-drive-v1/drive.py": "fd7835a62546c004f03f04964bf80ee4b6874d9d6e1505f477e5df08352f4479",
+    "successors/gfrp-strip-drive-v1/freeze.json": "2b171dbdc2384251f408d120014c3597e4bd399ea9b418c36c5592240f013356",
+    "successors/gfrp-strip-drive-v1/protocol.json": "35bbb801a64e40682887155a3eb807463af8e5467bd194f80d2f2b172e12913a",
+    "successors/gfrp-strip-drive-v1/results/audit-failure.json": "ef982cd856459760c047c66776f895576661c9f00e5fb94993d3d09ceee156c9",
+    "successors/gfrp-strip-drive-v1/results/first-attempt.json": "727882a617c9b7ca10cd1c8901117272456ea5098f037fcf13464eb2947da100",
+    "successors/gfrp-strip-drive-v1/results/study.json": "3feebdeadfad34367a356dd0d123c7d8e5c1cbe8a46064216d50e064e02a1989",
+    "successors/gfrp-strip-drive-v1/run_drive.py": "60b6b6b0a69104f7ec5845b014ae673e95089b1417d42d7ab1b449797fb6d775",
+    "successors/gfrp-strip-drive-v1/tests/test_drive.py": "4e88ae0235f15881130d522061cb83543cb40ab332994a63dbe59fdfa572a32c",
+    "successors/gfrp-transverse-robustness-v1.0.1/README.md": "eff0d12efee37b160cc27adeeee13a48e0f1a5c2692eb601d7d453e96267932d",
+    "successors/gfrp-transverse-robustness-v1.0.1/audit_edge_corrected.py": "12b7bfdafd9ed20f925d27b771fc30d8cd13fe52f7cc57bf437c888707d04d4e",
+    "successors/gfrp-transverse-robustness-v1.0.1/freeze.json": "a113da632dd121516256cafc613bc5408d4ead42d1b85da1a76b223657e5edb3",
+    "successors/gfrp-transverse-robustness-v1.0.1/protocol.json": "40a0240cea585aa4234f8a0456adcfff266b1cec563b426ab72574c05dcf7248",
+    "successors/gfrp-transverse-robustness-v1.0.1/results/audit.json": "c13fb8cf63d07026dcda62cb94f592808314142c4af7f7b26c86f98c11dd6867",
+    "successors/gfrp-transverse-robustness-v1.0.1/results/export-manifest.json": "a4ab950528f9107164516712d02f4704daf4917b5255b29ddd763387a3dbc443",
+    "successors/gfrp-transverse-robustness-v1.0.1/results/first-attempt.json": "bd62fa2fb6b2d77d9ed9f7c04f7679a9546fbb41c52cfd82022c3221d26f0eb6",
+    "successors/gfrp-transverse-robustness-v1.0.1/results/study.json": "9588e2d55ff2af6ff7cc531fbce7d3edb1f639b53e4647b8b0b5566f38b0eefa",
+    "successors/gfrp-transverse-robustness-v1.0.1/run_edge_corrected.py": "b2c553fe72a77c10c8dffd6191bf6c9f72ecb33c2ad26afd4cec68cf2fb1af04",
+    "successors/gfrp-transverse-robustness-v1.0.1/tests/test_edge.py": "45dabe845bbfe939e893de94400495b8d497d220305ab3ff3db73b8f9b09b5bd",
+    "successors/gfrp-transverse-robustness-v1/README.md": "04ce6ae99f2f98a7d16aefd8da91e313d3e5f5dfdb23e4c109043517accd7ba0",
+    "successors/gfrp-transverse-robustness-v1/audit_robust.py": "2134fdee1bb640b45d7915ff16e98e7ad7a8ff53bef5a329dd6023303eaee218",
+    "successors/gfrp-transverse-robustness-v1/freeze.json": "995cf5f21cd96c416c73571a7d682edd4b588e940df6347be12df7d0e2153115",
+    "successors/gfrp-transverse-robustness-v1/protocol.json": "5e272df795abb24811d77ca832c442af71c05056a37813e0ca65c45de07833ef",
+    "successors/gfrp-transverse-robustness-v1/results/audit-failure.json": "7baba2c933b0b30f3b560bf4460ddf0ccf278b64d1c4970a44efc50118aa7ad2",
+    "successors/gfrp-transverse-robustness-v1/results/first-attempt.json": "aa1b6245a02752373ed510d1ca6bb535de0c661db88d094e3ca54fe7085bbc9e",
+    "successors/gfrp-transverse-robustness-v1/results/study.json": "e9c20cbe36d16164c54e4046a867a2cf771dfe171cf09c6a41e91ec6bfb6db04",
+    "successors/gfrp-transverse-robustness-v1/run_robust.py": "a5f5dc9789b4858ac1a8773a7092f45b8b78773669c23c02b37603c93855e03c",
+    "successors/rate-sharing-v1/linear.py": "d57caa9d626a4f9d050e647ea73c9f9ffbfb26f169e13a686dc0aab3100f429b",
+    "tools/check_joint_smooth_blend.py": "3e2932a3318295480a1e9c6cda0607d5ab81a70476448decf0e6f0470c1e9b91",
+    "tools/check_shared_optics_span.py": "01daf209d6f64273b4fd4b6122cbad2b6e75432f969071c486f91c36f5896115",
+    "tools/check_triple_box_registration.py": "4ad5188a3a205577c84f181ccf3198d504393cb31f1031e7b3f1acf02104550b",
+    "tools/verify_common_scale_export.py": "9e925a5fc9c3b3efbac63c40dbf4f03d326d5863175a914b11940370e2d25b7f",
+    "tools/verify_joint_smooth_registration_export.py": "60ec2bb29a85111c04a37f0ee1ed887c9ec32cb35bb54d0fde2622018240efe1",
+    "tools/verify_quadratic_registration_export.py": "656b25e99337df15c98b3ca4ba76643d1ed873d18428764bd9a9035a71090340",
+    "tools/verify_relative_strip_export.py": "67a9319a6f533d658b6b1e73128dbcc46170df9ea88b4e47fc1f15b03ae2e718",
+    "tools/verify_shared_optics_export.py": "209375013295f28331099e3cd1adf42682e19b386112e0cf10c91d37251fecc1",
+    "tools/verify_smooth_registration_export.py": "8d196a1e2a3a499fcf422559f0a334a17ac3ef5a0f616012c0dfbfdcd8a585ad",
+    "tools/verify_stationary_warp_export.py": "0a770b430cd5fee7aa91567277c22f80ef65c5315c6c58b3b742172606852d2c"
+  },
+  "freeze_sha256": "52858c5be3bfdf409c8bdc0db15dcab4f007b483da2bbf5fabc5b2f5c25cb59d",
+  "gitless": true,
+  "independent_audit": {
+    "cubic_pieces_checked": 0,
+    "dual_terms_checked": 224,
+    "outcomes": {
+      "attained": 0,
+      "excluded_spline_family": 9,
+      "unresolved": 0
+    },
+    "status": "PASS",
+    "study_sha256": "581f445128930a152b35268b5048063decac6fa55f27eeefcadab6052088f2b3"
+  },
+  "logical_source_bytes": 13393988,
+  "payload_bytes_copied": 0,
+  "runtimes": {
+    "audit": "Python 3.12.14",
+    "replay": "Python 3.11.16"
+  },
+  "source_files": 328,
+  "status": "PASS",
+  "study_sha256": "581f445128930a152b35268b5048063decac6fa55f27eeefcadab6052088f2b3",
+  "temporary_export_removed": true,
+  "wrong_pin_controls": {
+    "audit": "wrong study pin rejected",
+    "replay": "wrong freeze pin rejected"
+  },
+  "date": "2026-12-02",
+  "study": "gfrp-stationary-warp-v1",
+  "checks": {
+    "focused_tests": {
+      "Python 3.11.16": 2,
+      "Python 3.12.14": 2
+    },
+    "owner_unit_tests": 17,
+    "workspace_unit_tests": 23,
+    "pilot_main_policy_replay": "PASS",
+    "analysis_reproduction": "PASS",
+    "fnd01_envelopes": 15,
+    "fnd01_tamper_rejections": 3,
+    "native_decimal_intervals": 100467
+  },
+  "post_capture_arbitrary_warp_exclusion": {
+    "kernel_subdivision_depth": 8,
+    "phase": "post_capture_arbitrary_warp_exclusion",
+    "status": "PASS",
+    "study_sha256": "581f445128930a152b35268b5048063decac6fa55f27eeefcadab6052088f2b3",
+    "templates": {
+      "near_floor_minimum_span": [
+        {
+          "arbitrary_warp_cap_floor_per_mm2": "6096896386323840962421179251957331265538325867864268755238443792469829544759595784197191260813930364928/132002219463783402797089247699816604096663055595637446523667362633088445432545693427696471897815319571875",
+          "arbitrary_warp_excess_lower_mm": "1848662647474681157450352468478700353172488614174617377611975106313985489964752310236367671210084760012392385585391/17441566935266306172286316747657881466542144158851769526659985038934587177521160709761191116800000000000000000000000",
+          "certified_shift_neighborhood_mm": "39306623262745575998380837442911569996077748948527977239468849977318163235399548035455018546344144972484056552451478844379192136789950729221224981345464333/2673743604343326023532004087450801834762065691424263115585851596352626810206391013634235772376314681538929592806084200460029259755920724278850355200000000000",
+          "excludes_unbounded_warp": false,
+          "kernel_integral_mm3": [
+            "12187537935271095688437173760907367750891533123902144544035370325122980460915515689905351/4108050018916972339658499284685127520871030862754189908178441103453493250752512000000000",
+            "3046895314706184780637822039344816017279122654166130915167369981490961634671630571750413/1027012504729243084914624821171281880217757715688547477044610275863373312688128000000000"
+          ],
+          "kernel_translation_lipschitz_mm2": "425709048758999809725375682423080091821211362464528162939013714313486626675/2775067103766939233708162619258847548755308972470809159240464320131515871",
+          "nonzero_kernel_positions": 24,
+          "observed_lipschitz": "55536052405375553736029016510926399734720026030138163300525354821498278996530410488157345184175197482338767786178371/27766594936484175897601044461574544543115089803816265075263431861053016202430898048781091946156664771530728706152000",
+          "required_contrast_mm": "62020837263222666040254508992078972020856993284752082877995237146706436612544716229219474902485457/452614270042012173718467160897232405125161103718342930973078540592701897070259579762600000000000000",
+          "tested_cap_per_mm2": "12815142857143/1225000000000000"
+        },
+        {
+          "arbitrary_warp_cap_floor_per_mm2": "29462404587969505534785966420743275483653156456450884053441021200734477837617746171975446023899584580284291505558491457218122379601087047480628380548462411776/585316079810228725825778842511751354761108819602064041098343049760111633339524043191612147784340761372778350879594419605022918320501961189729890845988515565625",
+          "arbitrary_warp_excess_lower_mm": "1304996228158813290244451591499555262087038365043136906286455156192388456363408768112292524977613768044905280554039525104144349099791345560889537627089957991913/20090725269463871303913275988302797684349269471246024438043063213043926092888909038641948430002810672985638071529331374590478116043988702903612211200000000000000",
+          "certified_shift_neighborhood_mm": "1206394893783085612146387758880340973075177768732340698581400042705632750005698016259795163849115018722105773988934959079343168528567682480355525828907430594926896449068394535183132195068573957121853/204256360627987929425049895742676778787318171350118097893923163949884537064037646555217973227019028705733855376140250830512467371977283684323474440132640118158315652121886234036218084982784000000000000",
+          "excludes_unbounded_warp": false,
+          "kernel_integral_mm3": [
+            "3649291256401184340636064203287435063801346904190373811786288451263389598226993204066434004385346752979896007054048015567956626172827457580239959/1423415503501730307170861962677381766966395030388396661809423962686304429138521608723079864225978840757114599450551058636974466596339712000000000",
+            "1728614344890620205289093398869399496420348727818552287579866455184756209561575189453376924110589018532527986850628784731867339390584892304856019/674249449027135408659881982320865047510397645973451050330779771798775782223510235710932567264937345621791126055524185670145799966687232000000000"
+          ],
+          "kernel_translation_lipschitz_mm2": "71241442700296186100246595160498684745057591400792144450415228312146390126459997055033876644561721602120170095972989488312002839025/509053052724026551426957355503099596607587944408081768206151948935856018950410464545397709927312913211744284433323523510804581617",
+          "nonzero_kernel_positions": 30,
+          "observed_lipschitz": "188245589073137387102419636093602166884747412046322064037369806524626508265646442102892827466856026582389485577778722122351986447413240369857871998974757090187123218748569/94118126967677556286140520458236717014956359914446143527640479838241561530013309904080094785335248179575344489856074222036040973815485330495741724135574576611602364615400",
+          "required_contrast_mm": "274731488094469333973054360816257078654127944116346337710784262091809807852677415544068998771578835706182866890075180078633072048282163426960340869507757/2128889854162414477021246590964295883639576114150791638484855568466602547209941974072133003870943988480635544621078848795411652039844587421800000000000000",
+          "tested_cap_per_mm2": "1/40"
+        },
+        {
+          "arbitrary_warp_cap_floor_per_mm2": "50337318948487229224942715882843917375818333800774494469143820782559068434098074338961035311572125604156765352123144842878086713165093452778251539231922112933028123446345176394109363423803512267915284037555570256148060321795821411545239708190650557281007063881453830344508943627128260026909801548561670650752942998075038152638115970449059667239560712730705920000000000000000000000000/204026805561477467317739161405754756508756715891679982981681513846862288037799655303429824928533753220236521692466583585449120946915639927397083268689194637203067331789130993489018216706843408314708207312813622106344849261226792190343946076606872672845582985841097351784215985633841867900289890841302921781859059569104159166003325276586481234018244240926293152219463667356737146496679",
+          "arbitrary_warp_excess_lower_mm": "299346383923394824931687997422684417249426622116064961709756693978728396303181088086180528187187502821331131828764864843331746184735294600385432123630026492127213902674320770452075417531191714364444633062742080455135753956731421925108451005299632899964487652973440951660873450637440732368808124644313784725670370411646222360377834427904115438377362886380766047780536332643262853503321/3930798795533490370662676737609491623116427396912263449944161264351553936194720794340997016606806192219105055692259433919231388061976719759421671617764170779947551065608507298497400754173398739916486815238783761392124271706776868435219541374279033417846556102280935310939330468137807025154765569013191848458735441409227753424673509047299924295680000000000000000000000000000000000000000",
+          "certified_shift_neighborhood_mm": "147091300561060616045592069562171471841775725554651291990560245708437294298584171997228829771458700099183987806836039761486039702555906861152614603650243281319449450694026974945294735539520871187795986757936895321142292310548026299203807736078807100127037397785640167294505451655427149133893825928519784713012847644172107221412350007446521826794540657776043494215945118265936765673367068364824988121646268227232821904755117026458029500037462213751432642587408944075354831780220896914901518626711776696527992899813157090855479258676190911948519116381461241693248175024676351816157135570026271877557277132950491764866487494672171902987322785014787286335519542934794039459871494720875955587699583516453453308478145462875218263458134159708161938887568772175100799095202991428418715891621516138513766471359712501/46002174517402554138399816230150388187916353258150323089364987498437209809245839825037264166294411083908128976696044100902888068211491550154989508751373362635607815289861947353698809780410124414920211138783119242061538104253399955603915514013596101521649360058307723576984245792147140321022296640397598303773962714524267447743588522270361710955393614910101200268055882560166374564074863946311886804438061277313270605328592799055716978365959943532134957331779418134718716491474125366675579193395847866714850311831388131205526865078042872946041347782221020372050280044310755132784740262530107249612608497458364352430804173231395507673006746582283133424825895719556437287544836971758036506572824724624217881478339252587488775518861059473954779907929396943550659229932290287012983865344000000000000000000000000000",
+          "excludes_unbounded_warp": false,
+          "kernel_integral_mm3": [
+            "6504804541953441136849553010222765057131649046657241611693917801198225778048388667294163824105260878562885478127962863903611546773775192549779169013777093151539123282304009992736922824637907029722806592156195012112820476525583699964495767708338945456385397826106600629831965524859277878922690441674847176271408060223888682557978572041689354055676869612883619253558358350449/12532260245704525777087811472054191964061630537857466801491869660577566418354094408120571677546456821148313136192683559806785301815595653360139646899354452933443490857905805795223967978393608035406271783331971542564621814475001232699340936131437460949374383290618612937546588177878259178812636384727197462354953453084183778966011641856000000000000000000000000000000000000000",
+            "3252414022439381558816721865566650151189494184086475441818912545183342501764410628335754790007857544828093857788345802832122088251915762774106606441805162736574418138043316692731479383022233524557256006059807611549262687305741200875830941578768284461144847759574792140141278502403594938773960578156277458508721824465641395932265204099345093665132852318170993057017339424009/6266130122852262888543905736027095982030815268928733400745934830288783209177047204060285838773228410574156568096341779903392650907797826680069823449677226466721745428952902897611983989196804017703135891665985771282310907237500616349670468065718730474687191645309306468773294088939129589406318192363598731177476726542091889483005820928000000000000000000000000000000000000000"
+          ],
+          "kernel_translation_lipschitz_mm2": "3278400043208484689157390744603606138492918070726239524761013423615605438268183540108783757470196063924032679813240424617043799891995287699345178378917812539844711480394766513315414208886746779264998025864655570033274836191293992676435144654634961517111393960836045666254903186367629139042761411741064588532695155405398132657560898760157286232706371845753652800062316948021588924037888209313799564033538090973837150322542798787622130436606181227292416481015674777303160489168533750390037125840728278012983369395768229841701031409051163510630445219630524334754553925577876876764140725354634921415925225633580341727246452879770378154210814306073171906665283717130249543119769008169866535024667144986715815254403735273016292937/33087274974197404472361469988744784543375813739930504394109271711496617330821557288278753997471918724695708113375847665974407283561090179424121668928112832052887152092524383051209848926974332348236058112858859945795912649082793860478949894702359598946227790641682655637259927248706585785812698805689725808571855104516675309258959536328049213829341174144313627561067517842212635301977427691625836137488678223184443161139413108298222680961902541416905739875279459982592504725995395543928348515838959167846065998247564226068556574842629607199044268846057091347351147735495640917685842474414170369252753899883776617783658876702197762998681588933478805385492608415462044577253934000804595657251818722269296570724928937500000000",
+          "nonzero_kernel_positions": 37,
+          "observed_lipschitz": "67768213571480058954958837480699149141018729532261807267477648796711202133591436878384307089958635857178529854540012861940579873124152152773667919224666617427048694182987978531607639664273021831935093621780172965349283488907192080766593759647261584320514101033085433347073276416947125777204575383716341723460807817392554268751385768619494752568093272835482322613787782989/33882566402910606340871798364190146954503065541738944600758380815936758464528027332396682350559782046643822453801674710662187724293580949478098861216163901997947302004141352779155608572501253328735492795834890989021801722268202763430162879797466456823683143703595353114313895116965737663457871742853338398832805759718724425842638353429722990216412997476353262190140270400",
+          "required_contrast_mm": "1600180274597397779621846386046216245518313528721316479655705158950776050380009789115938673387277145517882199354907507670023813666187714029256551718137172474321623593849982464920977383416605385714063136976737030542629887955850646068103781006833729975414500677790763548040674324898028692465140074048413297359242216684819480661968103105197260133093538689/12495672847536374316732650558501852744790482193350039958776350861713262990934755943110774410905221914352115172361562836708168627618079884082227298793043043708634538859076523140263241940095897483560202329123127496694324085575030226501526964105857319570689379699328534796839810905894619703784833173793766811557564549157548756359969803642590600000000000000",
+          "tested_cap_per_mm2": "1/10"
+        }
+      ],
+      "reference_minimum_span": [
+        {
+          "arbitrary_warp_cap_floor_per_mm2": "3500796623178764033428216653014140709216626547403849728/79731503521790400073145970190355392543067474467290309375",
+          "arbitrary_warp_excess_lower_mm": "3136037045325544076733504494715450869772887509581630700434073057329/29297319133708521947089304692833928694883942400000000000000000000000",
+          "certified_shift_neighborhood_mm": "400849372301587649655379326796426833955738844097031962612617686402778319439412835836493289551603062136783518425275703048298744313908052813729/23103866065325570568734934458992390379745488120017767674508073817942703903667975002616686071965315693182942786063597240867553280000000000000000",
+          "excludes_unbounded_warp": false,
+          "kernel_integral_mm3": [
+            "375440584055861035042849668712049849157773/117309590858759078473158446022656000000000",
+            "750884102157842372535206563201032129766491/234619181717518156946316892045312000000000"
+          ],
+          "kernel_translation_lipschitz_mm2": "734876307290677065303862089143788524943879982399637476819765625/7087658357985318596405852161030027688984507903098438732561163",
+          "nonzero_kernel_positions": 18,
+          "observed_lipschitz": "90292491003036563928725626075839287319240524699278284851233484356537/45143420004031618100159319427034796256831261945783778825685944709400",
+          "required_contrast_mm": "160253751671391175846628569931677583734891962314019/1140412277443886657523692566728939472700000000000000",
+          "tested_cap_per_mm2": "12815142857143/1225000000000000"
+        },
+        {
+          "arbitrary_warp_cap_floor_per_mm2": "1459608991210592444597885448308613453286007377300242053238518365057431451763823274424644009984/3827900039092797790469202009298849187119865913269229801105082005638621885579439330859713703125",
+          "arbitrary_warp_excess_lower_mm": "10911291921866179998689243184609137788864085835748090465687130519331727236994698329225209339247/117462710559481110307657195851947043528431871957906503476031910120428310790825574400000000000000",
+          "certified_shift_neighborhood_mm": "2558408466337127407873944801861580495174877962370487841493550387757107665776690715539526876724045262762648418943200297148217664147342904501107376671094001979641714039953792270271287093355099733/329912833115965022928414504840865760036951033527580965764262486067970418786846783410918038642738194787001980902921422125009102798402679510740425163790833317997488099008836512587448320000000000000",
+          "excludes_unbounded_warp": false,
+          "kernel_integral_mm3": [
+            "36049466724109010401796717503759462773270299220693841022314120187487565279992151/138276914930407648227282513537682453894754622100989075948241252465508352000000000",
+            "600826373517866634076816100811373105358111865389394694619893764391712047530367/2304615248840127470454708558961374231579243701683151265804020874425139200000000"
+          ],
+          "kernel_translation_lipschitz_mm2": "662302035738253127318107020365767601042555687337159748344113558008423328506983583151423178135753000802670776021972554917388750/4150636841499317205117771624404736291643727943461369169626475038488567747749685845266166589142654722124823258660447500959639",
+          "nonzero_kernel_positions": 23,
+          "observed_lipschitz": "17056301851352524184516430185996510794514825435549191768040396183655689182415508807658219166646173125127/8527584455771385705191076630844918769605164693019789218456420261617157408739902857405060787543817926020",
+          "required_contrast_mm": "11135932855305423313887675844639690042770442026521622110279223366221858610258661456486847/112021170196038351352364726879069369820052978475481513477355871315410910406900000000000000",
+          "tested_cap_per_mm2": "1/40"
+        },
+        {
+          "arbitrary_warp_cap_floor_per_mm2": "119005760359933029684341987585187796509816209265364762929479896902239195201882507365027729261772430888649592864768/311074394322680276218491118755062891890082041230225918520851376006290233698157766343717837838336813785660397240625",
+          "arbitrary_warp_excess_lower_mm": "175796641855330004124985751419363014641616010284684342154789518603220343664133461461311890955877499020167106281411/2395486095419821066861940206108898952984951671721350250160338449235270825134556529718223654069809971200000000000000",
+          "certified_shift_neighborhood_mm": "13038858244302750668892447902502089742659641787678140708240030602570168693881853090861678791746547593065653149243948917015786963426808107360108131765525940542742659239766205359533914436967804958640852024278758592676683545136540210934907/6362983995017765126060432343914569365831105115092098840288634445210866536107560962225885883531141615832249915870044527482780422212656006309335455496445852003389009996446994132837387446713771752136573599501772733524042420322304000000000000",
+          "excludes_unbounded_warp": false,
+          "kernel_integral_mm3": [
+            "8788676129583832215041910988642442392794810036114070487249493206180053093404059181370932091856879621/33839548785035722272548452202236919686033213920660641979725189861798153862138943416672714752000000000",
+            "6591533027003190914941388454585735260859169200490414503485500498652283562341685771827343413549120389/25379661588776791704411339151677689764524910440495481484793892396348615396604207562504536064000000000"
+          ],
+          "kernel_translation_lipschitz_mm2": "907251340650057291358364265329969632381416166786731230255558955570046736349799908613909159482207615269995708660424425273575221820565634663465228669431756458556902796375/5703736440099266604528103579072754419251984808834344811788910015394378670925564797780983484523957765063781862505485969562915734741305729995732262075205527532177624619",
+          "nonzero_kernel_positions": 28,
+          "observed_lipschitz": "1627887448444881768981539621109407643932901932755429815186974953184944222051332895562006862150864286861332535302647855747343399/813889636157849307185628083037929638870675270248750147721581093553434766276253679949548774024278656459786465947005749723607800",
+          "required_contrast_mm": "1815883794554642176579925347674374336392459247823559004661253309665515063505287282791560810268744367807763563/18276108516081398520370027207251731513862241147776414872439105600244680977894260633226193649824600000000000000",
+          "tested_cap_per_mm2": "1/10"
+        }
+      ],
+      "reference_span_times_three": [
+        {
+          "arbitrary_warp_cap_floor_per_mm2": "22177500936481790047434467807452139777972252221689233381061496537454927394051161924468413322904479925059278848/872306162868289147206220761511017835410119948579411296228402008698620177210222749474613868864653526091079804375",
+          "arbitrary_warp_excess_lower_mm": "486056800867951289397673741034354971933475726135272418578419596181980730358408156671457079706261211224633802102718404453421/15727134547548372443591371134812248657083648541021749818309182287301336751248219478176358683194228080640000000000000000000000",
+          "certified_shift_neighborhood_mm": "1438497698148050635102510896317190134939901697049802104617461998561681051733270381743346888818480255093970316580699460648087128382599085243607755017981029997369814905498631872156945118420516046558408848553773666154682592912386857043806441407517096502700298082554569708330605050066833984021203704598736776713/295005771000728899713988346542488860970217421093809708974948658128905934083731340144618732356158998100566848341887583196072889927818948712433636924169049855087354208714056934524094086228367258123419398339770247887121124512652640141606515983669001060442721575374818816045293341708420175421018157875200000000000",
+          "excludes_unbounded_warp": false,
+          "kernel_integral_mm3": [
+            "8303869211480947458101750289811084598410793793571732888726866205163494504167718612729297/4020241999607345134710612675881681990895039732879479326020519472354327909151539200000000",
+            "33215530912207188983911670400774322230206365918857328840149583181841765550093205710958641/16080967998429380538842450703526727963580158931517917304082077889417311636606156800000000"
+          ],
+          "kernel_translation_lipschitz_mm2": "454328629680602468658059422405602058627380473808560582725048111579249670574581679811121884006197346492134127328814395073357708472050651997665907984208779845430107343055494067350186557435238587813035199333958685983392000/4065996947296509145404095247237500149179241162424785305763485779571692782351548965389844327904643491370159381220678072617272233467650964997899376327043719898937858790986811438349717962735848064801175204263036403268517",
+          "nonzero_kernel_positions": 26,
+          "observed_lipschitz": "904371440812849105307391284943861297048399378911607766657029931032396805290355867632953712749396864180032949078027898401/452160291568540315716126193368362156299241664899620579074548453761423019240935161531499544877321056364894921039314648000",
+          "required_contrast_mm": "480079365975273124399216181378765395584360277585395188750191900957276260320443446607145014965217420252748061/9141982042613218728836129984428622963799553885917590807703905254430185518536213889378928736045752000000000000",
+          "tested_cap_per_mm2": "12815142857143/1225000000000000"
+        },
+        {
+          "arbitrary_warp_cap_floor_per_mm2": "4630980640787637339825021186398788289454762433331869848971762550282736576256742876969846439936/152129606777329686771321378091958256125118500613643057621568731570371902541165593265326615546875",
+          "arbitrary_warp_excess_lower_mm": "2207307923611720454778631290932885030204799781308782422486784696062504033940274787564482803371/313235500416558896061648943486090280438864368573848480004552456876726064963518464000000000000000",
+          "certified_shift_neighborhood_mm": "5912646084556683390965815403715675104581404598202400385633233489773988934122136607272616276122380964745376271857418257429020894578687692152549464341357184348565578695782322684632914891496068911239761450007444795441691244436068198825297098409743/9351033940186381316716652101937034525722348465788293674310152358254223893894243867989478647879440862475480077984571307855249717019338043082605746906472909491317229568138467219842075228240256558880374679111652943060856729227057017331712000000000000",
+          "excludes_unbounded_warp": false,
+          "kernel_integral_mm3": [
+            "105344214146566920714078314226709328494842419867382750163449660317782461461899/81339181667381046644954453548855334429892373101958113322204690277990400000000",
+            "140459149247899998481938119515430735195312175020675621156324231598805124469629/108452242223174728859939271398473779239856497469277484429606253703987200000000"
+          ],
+          "kernel_translation_lipschitz_mm2": "105507074653280382825387121919558887425577329749310317582596379967618498590555544565715925259403012134880077932733401808265413010372131278507182534262351701247006065698489896575/738375334495448022796517020565259194787040993382911875916788754473773459918884225810318356041431139169399562648679627658874779065392877569163387583717840933108248585900800578",
+          "nonzero_kernel_positions": 29,
+          "observed_lipschitz": "3049576677186433750468722169333382996170200576488398323498669147450481905171585474365186165786458406515201273/1524715348904435963627054391189718439480641943038406378842929198906534586791953847484063771160184780984096000",
+          "required_contrast_mm": "17665789187574910506534657235713151128596353276565055271040964318400331788088771350745569/448086977600897163479302802304397030504509499417088241583660779299820992894437500000000000",
+          "tested_cap_per_mm2": "1/40"
+        },
+        {
+          "arbitrary_warp_cap_floor_per_mm2": "2106105589980003441046056701005539342625740755733277855782591373563113168028375004920487385181046213964178857393019635499673049001627779207983594888427276566622208/23906572319006643540371239356098864814084336100174581229956459196638046641515798804320835782959546910695811394953801719793908700393653531711759342558608491351140625",
+          "arbitrary_warp_excess_lower_mm": "0",
+          "certified_shift_neighborhood_mm": "0",
+          "excludes_unbounded_warp": false,
+          "kernel_integral_mm3": [
+            "1564434183753860101590932553909992817009449448082838050140563098039861483058307337706546891640055461882278669879419154889955650331316667347/45941088265393431731329739875598029537052967801291884143073719794544732658303551004760412366342054559693407059860916284764975005696000000000",
+            "39111086460338028674737076442643368009148024399738937616897287536905143422680504908269840333068777516549725433611460904193485715065654069/1148527206634835793283243496889950738426324195032297103576842994863618316457588775119010309158551363992335176496522907119124375142400000000"
+          ],
+          "kernel_translation_lipschitz_mm2": "633171060708314303320374446758145772777117091793540031905780400833833807122310986213164138607045872332878877238807086478969169269656977308449823665683607111713239951397275812180602596635209298189771987509830065395862774847165656714882960074079145083978485580231259866537387084461908240152542694881084949325639281675957985842248774955397896821327043066370085425629760369733365807833784449433806451981478062318021800080795024814923743566732287432420599202205424813328803216605120424777165818325500/4231058818172044142972892464697626523850596755520664023969332162399764055403708821899081983725356810629630136849842286912664286503200485162392842518927066856185911003236671048280378681582289706976380584602232900940111844498199972428184977654366938825344269662052198808306463088485188085421405635973158229436522028371858996882301567088402607788199461346964816403310508564327961429256752905506037745948654732969060864745900651377105943981334176359294294471265127889353608961410793484827445412887",
+          "nonzero_kernel_positions": 36,
+          "observed_lipschitz": "113031640463478466140537043166087877296437613708590971174204245561870019827265051449720118859506064242051330039681237993194154465274893902511665048529293412123851877569009/56514458220735069517446460646694196764885007096917035344013326155098668128024658125258172039204240789972921523115347755652478769025583895726596433406287643473203435512000",
+          "required_contrast_mm": "171395311684570592533044978922976834523579163064231596336473907353768975262725830478555288507572120277032784618572561482720788492971010677733039948602480189341/57131748611726383767807845056437049148316572382528208591721291585312045471070591052132475846759652826292529316795052247583929086358687775995273604400000000000000",
+          "tested_cap_per_mm2": "1/10"
+        }
+      ]
+    },
+    "script": "tools/check_stationary_warp_kernel.py",
+    "script_sha256": "502a04fb0307d65ddbc13688b2b5c9ba4d46819d410d756354460f3447e5d35c",
+    "exact_cross_runtime_replay": true
+  },
+  "post_capture_spline_refinement": {
+    "cases": [
+      {
+        "arbitrary_warp": {
+          "arbitrary_warp_cap_floor_per_mm2": "607924237485824878948976582177635945552200509346963626669493523432843488517331449095751301025507583332378164774168052770057033189715813689573376/5796911998130825054055328017084438217242283619002222585659111610818612180783297744589193963367096599293089118494822757803117999755507916795596875",
+          "arbitrary_warp_excess_lower_mm": "56466075345484747086887560938384247655944294893482736207164724701964540878003349273663809377595846806138505849371553979490466428330044020027377/335020131457397942987408618156030638767920145597117528276967179101882360060167404093911139629556064049322187921426221599965816376033280000000000000",
+          "certified_shift_neighborhood_mm": "10471124007391785202369608861251018900347826257786919856571900580666112870692189644671552890928540487933519096034304336907403498799615630914873517509862660255149025334564536615235336169097515295377910104482558792147307001342266729861005582994065917247410630875553519653999684776453742034020493264212024891753184233594834280630683896134023417398880450959060054946367778526222329898432390510887270562133179852651/2120052933607400635700437667625549795426370586800654756085932561337001314443774390978828895505159054385643803320898563301730718919995540469953524632908629106577798466055492120232467158261943005885395666586671079146110779950403189981113806947084775922107229210490392698698005299143011037592240990344345990539719630145551461558282129848620931739195537227740017358236347438751360045109458565879226212971970560000000000",
+          "excludes_unbounded_warp": false,
+          "kernel_integral_mm3": [
+            "6065797301438957576815101593615588792571352559659612678470419152133615665546088891678555267724261916537017059823393477324553016771/175281008064641838031995377538056339845873461253489820753342451563845265301820559677041004946899947618967506325537966102937600000000",
+            "2274688481273244147498699047160393863198401260366353901641071898411901120755454061796437771219899742765458464623198429776116985397/65730378024240689261998266576771127442202547970058682782503419336441974488182709878890376855087480357112814872076737288601600000000"
+          ],
+          "kernel_translation_lipschitz_mm2": "3293946867937600246369272476214566190954128369777309431431793033910855647606108611042778507448095087119652933378583975624279545919912902535407684403965741238960655037145841243055658762931944747347624525300411070086147591460905860246232012303971619860471517441619584012364979675465813562334061210511563797087201643198046869140911871972565400477075/21868743849952809365464326849529372060485621498209457434403531135567158960604431054758244052455275856673803711892427274261232868523261829470489351093534252418603984578495600087364386377854577207105161825429956662233067326279644926402274783552474130378836126669614768157026920456980806170293396450277999037425216304670598155897134013534831862639",
+          "nonzero_kernel_positions": 32,
+          "observed_lipschitz": "57757314287407268252020687428170004658285163196993936526882949484245798285104526509228689805536197501697239310508135909552281364159677177054702884754851812293468/28877951889360227016378027081968033643290751259532850877330234132566319385027472425540572105741471758891115154605310757804888585289957694252916445783375253593375",
+          "required_contrast_mm": "113470186003392748155315356179825612209159176205876178644768208902405622946331516295407039355451500257650143642445238729598398599834069057/31266064327825418453616325369648191004567757758475256709477805890833523723839567140716752417286730103035760621370202076759997855000000000000",
+          "tested_cap_per_mm2": "1/10"
+        },
+        "cap_per_mm2": "1/10",
+        "dual": [
+          [
+            "cap:3",
+            "199419846785956604180826512352178368042052236009170676313456365810936395638948420600383324953628708808192385438200967550339/1671609955450456981964067244892657659968123066458605010541367068899586346643643948336038636654853321256327689414386426000000000"
+          ],
+          [
+            "cap:2",
+            "23095717321511012797730500822769916769643480497633660298925749604351292044041937837269806271760207334309071951090560703/13372879643603655855712537959141261279744984531668840084330936551196690773149151586688309093238826570050621515315091408000000"
+          ],
+          [
+            "0:3:65:1",
+            "5206735946961363224276041801374260235995624515086536189820302848962605114630031481933130099670601966777809146040/835804977725228490982033622446328829984061533229302505270683534449793173321821974168019318327426660628163844707193213"
+          ],
+          [
+            "1:3:55:-1",
+            "225851390208795858471852664781994998458435702245142773939807191611009828738228465535665940235664338516982085037753750/835804977725228490982033622446328829984061533229302505270683534449793173321821974168019318327426660628163844707193213"
+          ],
+          [
+            "1:3:70:1",
+            "793554800805964076790362025707405461609918100703731572286723399815711749111471352960519793060899091879670733407198125/1671609955450456981964067244892657659968123066458605010541367068899586346643643948336038636654853321256327689414386426"
+          ],
+          [
+            "cap:12",
+            "2657334170453778591527005814955635737609913462779923835110684088753723430406369734184616121479184523200436409822445691/334321991090091396392813448978531531993624613291721002108273413779917269328728789667207727330970664251265537882877285200000"
+          ],
+          [
+            "0:2:75:1",
+            "21718691616543140462587894601731596881856074024888604424790486275708175542166493106858388182595811121555564812182/75982270702293499180184874767848075453096503020845682297334866768163015756529270378910847120675150966196713155199383"
+          ],
+          [
+            "0:2:60:-1",
+            "1182521711020147390366880075836157030756166187213145505109931240290832759201778179540580415942929900078877862550000/835804977725228490982033622446328829984061533229302505270683534449793173321821974168019318327426660628163844707193213"
+          ],
+          [
+            "cap:31",
+            "725540118100600075917832824128795295595375523073247597541829800539319081065065757424683522151931261215977585943483341/334321991090091396392813448978531531993624613291721002108273413779917269328728789667207727330970664251265537882877285200000"
+          ],
+          [
+            "2:3:85:-1",
+            "113059387491868853682867743586739700188718525903165311255092680043210509781201513115170427963680636946321101300000/835804977725228490982033622446328829984061533229302505270683534449793173321821974168019318327426660628163844707193213"
+          ],
+          [
+            "0:1:70:-1",
+            "5644074436243928106389256872631926294387948937110119690693990363747442931777038847888671328093608530998972886250000/835804977725228490982033622446328829984061533229302505270683534449793173321821974168019318327426660628163844707193213"
+          ],
+          [
+            "cap:8",
+            "2665837899088998987356272963011152390687841991799965128652014138651774274569455285579630322641985636682351692001239191/334321991090091396392813448978531531993624613291721002108273413779917269328728789667207727330970664251265537882877285200000"
+          ],
+          [
+            "2:3:70:1",
+            "1290304731540717932849305918264820400539827173677640194216158950285284865612832828236128376494171383771857215954230/75982270702293499180184874767848075453096503020845682297334866768163015756529270378910847120675150966196713155199383"
+          ],
+          [
+            "cap:17",
+            "10713797600165191011294572953740385347830106011932579445836160503557042943036024560590140443062068473825503537104538939/3343219910900913963928134489785315319936246132917210021082734137799172693287287896672077273309706642512655378828772852000000"
+          ],
+          [
+            "cap:5",
+            "330453115922989893531478498442727628424306172259144393862499504074637567104889821827486934184320105287789730296456972789/1671609955450456981964067244892657659968123066458605010541367068899586346643643948336038636654853321256327689414386426000000"
+          ],
+          [
+            "0:1:75:1",
+            "202688593467678908122576737999583254505064971647189347914477043207093390113064972312402295527705732936200800000/835804977725228490982033622446328829984061533229302505270683534449793173321821974168019318327426660628163844707193213"
+          ],
+          [
+            "cap:23",
+            "61813033642420967872250745360448662631348763185603171825888847098011163145310606812782267562005261138956535446036476977573/25074149331756854729461008673389864899521845996879075158120506033493795199654659225040579549822799818844915341215796390000000000"
+          ],
+          [
+            "0:1:50:1",
+            "1426872184834390402897546112010511039616098509161875830236863533719108298999384232942886398563653397378108307046250/835804977725228490982033622446328829984061533229302505270683534449793173321821974168019318327426660628163844707193213"
+          ],
+          [
+            "0:1:80:-1",
+            "45108382814813224249431789793773619881787368937005915411720866015889268819412898126528467510533834794187500000/835804977725228490982033622446328829984061533229302505270683534449793173321821974168019318327426660628163844707193213"
+          ],
+          [
+            "2:3:90:-1",
+            "6528198183385359207384659650700498050327835541796178187064665293264125574130903869205924587764704782843987089288272/835804977725228490982033622446328829984061533229302505270683534449793173321821974168019318327426660628163844707193213"
+          ],
+          [
+            "0:1:55:1",
+            "22651099050774909096461749746401740359442775314475136606427769459028251456418069257895413648838256740430423950000/7667935575460811843871868095837879174165702139718371607987922334401772232310293340991002920435106978240035272543057"
+          ],
+          [
+            "cap:35",
+            "644261362828803110017123994730817895180773322054810018725559347214616588628134710775116154930632700484776023800718098434113/4179024888626142454910168112231644149920307666146512526353417672248965866609109870840096591637133303140819223535966065000000000"
+          ],
+          [
+            "cap:27",
+            "2667848622997757494893952537870926518154564235424460623440729633064547002765078511793234470531084870811875675783/534915185744146234228501518365650451189799381266753603373237462047867630925966063467532363729553062802024860612603656320"
+          ],
+          [
+            "0:1:85:1",
+            "27883991901704429255872612150611774630704181487602328760203452955457027576841486494713831997869142960262937500000/835804977725228490982033622446328829984061533229302505270683534449793173321821974168019318327426660628163844707193213"
+          ],
+          [
+            "0:2:95:-1",
+            "102491789063938842900908867390095552251622628381678885788075387573805700629198037084005654274014886860092433627994/835804977725228490982033622446328829984061533229302505270683534449793173321821974168019318327426660628163844707193213"
+          ],
+          [
+            "0:2:65:1",
+            "20003564723814154031638583183379724643572047607342104621573227694662196154675887769095981742347119260216101403960/835804977725228490982033622446328829984061533229302505270683534449793173321821974168019318327426660628163844707193213"
+          ],
+          [
+            "0:1:90:1",
+            "249189861308550135269185614435205363977733162616251141779791954377257338175253527314945438577006543402764417322522/75982270702293499180184874767848075453096503020845682297334866768163015756529270378910847120675150966196713155199383"
+          ],
+          [
+            "cap:36",
+            "469044390653632641536541486796723910885709708245747080763383680586690081543729386362271714466266167790223828103426302281/1337287964360365585571253795914126127974498453166884008433093655119669077314915158668830909323882657005062151531509140800000"
+          ],
+          [
+            "cap:4",
+            "12254207322037550976132767785150897605735430750323703353443499519110040280270157561907864256591639379260193004963629527/41790248886261424549101681122316441499203076661465125263534176722489658666091098708400965916371333031408192235359660650000"
+          ],
+          [
+            "cap:13",
+            "1323566330722815499460799934610123817448986436306917472255812659964260393123256497893961184903289250116435947848619441/334321991090091396392813448978531531993624613291721002108273413779917269328728789667207727330970664251265537882877285200000"
+          ],
+          [
+            "cap:22",
+            "297576646212483205404931139305429304901811228228278344900406504636478820283566405657311547252564351436045638464504542380819/8358049777252284909820336224463288299840615332293025052706835344497931733218219741680193183274266606281638447071932130000000000"
+          ],
+          [
+            "2:3:50:-1",
+            "2788861004848904144605722227570879598932527354673318980369361284332947264309367827367593651211222570023807829298290/835804977725228490982033622446328829984061533229302505270683534449793173321821974168019318327426660628163844707193213"
+          ],
+          [
+            "1:3:90:-1",
+            "339810225205109687504809881188170562628191087555048782204281181097115644179818744142791683212837668558956832986302641/1671609955450456981964067244892657659968123066458605010541367068899586346643643948336038636654853321256327689414386426"
+          ],
+          [
+            "2:3:55:-1",
+            "5789337798800062589816798998478732349152817441795087295292367246635036506232156805588771292962320977017956337450000/835804977725228490982033622446328829984061533229302505270683534449793173321821974168019318327426660628163844707193213"
+          ]
+        ],
+        "independent_dual_terms": 34,
+        "lower_excess_mm": "5596634905559760228307464303691503543334430132717251278996268811301323827411580963071898522853903180347316202298509878414033929238883477639/10224003035198911834332538395874958458493656787021408943999242526302562257695538455014378040452760743692693723188056079100519298585000000000000",
+        "rounds": [
+          {
+            "pivots": 170,
+            "rows": 268
+          }
+        ],
+        "status": "excluded_spline_family"
+      },
+      {
+        "arbitrary_warp": {
+          "arbitrary_warp_cap_floor_per_mm2": "1205903503933420329936815675191271887463050575995862871775085631513120007394253991508670887718214522752204960527027464568989595247954668024364042585787094448416809667271084463182568322408988726496202652681485143341127972608347548263700199530643489765568131796537610100597324566059861805786726400000000000000000000000000/738545057713295263133510790901464421820726922082096021380343898692528050724962307084031379682416367940867437305858935906968519670830107971531919128813061693236021288952671486230171107927606565289311299786577112753876886254747673673346235639813704817303056832232231372952636262973305800488552803956428343851603222992053",
+          "arbitrary_warp_excess_lower_mm": "4085068958020386056613751909863623128031475381901355465719998627359951978852053658950652171190441723067952404802250922368989861320988564125924251214335316100431217380131666366500102181708348340695499310939363460610635004178642519381454562482760254244969470353918209029436662001266141422658352796043571656148396777007947/185299945286319751391708230308932190486779534637323780661315334427353833941002669710618050880777566846402968255036079505960302732837732456375097318153891623959047912987296085222460288194347332763577366187100380619353227528343808661459323523768830399784963776226909019340369559552000000000000000000000000000000000000000000",
+          "certified_shift_neighborhood_mm": "156005396878952242110294102947031706682732374154181753623608149921243769973619474083165887703047485401512083908337538901928440042391592282493860369554638762305920082085465131487896408767319064084216850863398560903706088002676064221788643519822054907203713804621995497070216204285268052571151472599821035279031062112289098636065196973871305842282214245747958194907648664758320308484659344251355933354970745440751210891657008053459780363840521222764280536819500983104433868674756790704563477107722553422209398432016826732318562184314482061257163995174879025148155519682020869263959708199313095840121097891759119824159/602679902800891756255980134455049610495579935918096394796521972085295907262397516258359491731112305749973658828782489958493023170053445148894277058858913048789355078699279626649963944422024840575745525148046916024562984604504486896711000798912718673763559102505297408586962125663554673659529621554542685477840282656941785957205439451235738819975912634602849530758629698659866146914015748878024127213219010089568523841580260809456257298581312339328681843961433547022281605672602176955900923910209108046951588351038851257262312554117677135933837964870026925916708713495374778475271417844498432000000000000000000000000000",
+          "excludes_unbounded_warp": false,
+          "kernel_integral_mm3": [
+            "14490044327994121945471893797376192733940898735870789929505796768632056410760650200639275567887575326363140953890404863002054810246960738228859476012972584637766492044908688515791871093298320488472339579940858301432059077808046966961973382364919343504318076333669938434614934427979573021703898922312452708593/908888325498264450731388105656828773506309863451560107780152503670473843683996236017434714513979813674176624578351582128305597754605803044127878156349219790076605997118964570906651632976530733855147128353190428237337172606769003483942373716156105224563699347762446336000000000000000000000000000000000000000000",
+            "905632999206844811424018033927127297725601916215511244541231739103693391164733153549222834846804065321055891643867217011295866119661713319770551595449929227853983858766786973253567289150917766004852169310136552067279266880220884865978663766703881034936934433989614151191295853862094480956535183267239954951/56805520343641528170711756603551798344144366465722506736259531479404615230249764751089669657123738354636039036146973883019099859662862690257992384771826236879787874819935285681665727061033170865946695522074401764833573287923062717746398357259756576535231209235152896000000000000000000000000000000000000000000"
+          ],
+          "kernel_translation_lipschitz_mm2": "4380600826462818341907809388216702717937146115824842498536819495066797607336604796340562078891386822013120306600375539483821260440776642332491357374210895154343597175855548024721878752385618570837079362059213586830505825336816787642569493545880140494238559895074636695526651322993549762543296401406851070400280137612520973237097587426571592572763010739089001429586397008964328722441730460507118288430310206741607068016040307934030080165232083914040943399288461302052141858750118195498818516789140844291575324331341073658087596980021311/26985151547535705497209213533156796611168227121495824747084344663934642059262945812467181454234399712930149625482614234257054221744481556544959277555052965786097353362426365756361897211529705792127793677892813728753213670790098887394942514512169096164535030942349922286305906540300555621748399686619301566947827328438343277837003629902144822956327619616535404860759712330335430873506879467208239076986303407212258715065551597134295008096685607813332304680983112443438457108637586313811195001502886337688197596500060456000000000000000",
+          "nonzero_kernel_positions": 40,
+          "observed_lipschitz": "79863979275623480798041049657783845250417191932198281934308508730745860310114598826353760466501867886583947280507201203316614183903554152342355949014107479867884411661739431428724410873143240622991868257481693001014057085808370318743000089944197837540164801164401276542898117034020004746104616019641442851/39931054902590847648799654709908067577703049176886514774566412836671231144443723487859299446349197595628403557090546285892497608784899793732164051639301880485981988731224547724574074563607325172785140626899639954751416120977647754784431864584361521092909914579687050751226316516791618530948351348534289000",
+          "required_contrast_mm": "7666927998437374941106260141952971696618719584120832263788131914222208705865567471241448006427857225750001020603354546667668630269080276644160223552621806134648702413375119928884940607763854513144192076883221583945770089520438819018683112657187714675700707731486066822034992002231990851/294526331085077526397241322690538073359774803538837084231877858523295456474626334048299870301528877967839190570570754219627861551980547040899749307877050437862154504437917209025160929670885932864471063911279647540018125420163168369069613653451332091943365377151026756509732500000000000000",
+          "tested_cap_per_mm2": "1/4"
+        },
+        "cap_per_mm2": "1/4",
+        "dual": [
+          [
+            "cap:33",
+            "151354656825562223899867376868172765431224408066732052782855657938871456368573723174431530300015361460690751125195346793508189475024326793371258462228118779215472171927201285894434725618784142612858899326488676884744968252882584406085526569229184316341201963/1479310425615664796112285328217494748545426210044856946256758632276161854954420957059626813987597352985313516566327444870289058845387049225468551686766308252077809240102481397960044975547738824634028529220687545959207637706329758274645790553639494180604979407165440"
+          ],
+          [
+            "cap:2",
+            "7757886154692912166769673532137107857440555833492379449174488210422993270998958777756605654391779850045249859952977935310667901763666287908320657556032863547339402536972606595158107356991487635092187582888192893922224481843509307091242063660771874843230538964809/1155711270012238121962722912669917772301114226597544489263092681465751449183141372702833448427810432019776184817443316304913327222958632207397306005286178321935788468830063592156285137146670956745334788453662145280630966958070123652067023870030854828597640161848000000000"
+          ],
+          [
+            "0:1:287402119425239/5000000000000:-1",
+            "214965006893493087885520250556740338094619280118890443751931007038564563010494585457139982894811431604010871205553996466333437210571076800891175923966634271228120272637476953587220793898967038474667710835422421314776955574616625000000000000000000000000000000/144463908751529765245340364083739721537639278324693061157886585183218931147892671587854181053476304002472023102180414538114165902869829025924663250660772290241973558603757949019535642143333869593166848556707768160078870869758765456508377983753856853574705020231"
+          ],
+          [
+            "2:3:920822494271339/10000000000000:-1",
+            "493395263645464666841207878539465316432435015374894549586148544679803988581469304573354994263274162589625613839947669963261947054084529767015205153680937550695620973383677797970756075618260927770398602208006396784378781831771237660831684514793315600000000000/144463908751529765245340364083739721537639278324693061157886585183218931147892671587854181053476304002472023102180414538114165902869829025924663250660772290241973558603757949019535642143333869593166848556707768160078870869758765456508377983753856853574705020231"
+          ],
+          [
+            "2:3:55:-1",
+            "43452233751179804214545677518784529628544987001793109020965451613480960833085828043570747985123798128171597983339006992172567529442757680929763185560928068631950914064449262456464747571469105163351901870263390814196099421681751859759758786480396274407971737904/18057988593941220655667545510467465192204909790586632644735823147902366393486583948481772631684538000309002887772551817264270737858728628240582906332596536280246694825469743627441955267916733699145856069588471020009858858719845682063547247969232106696838127528875"
+          ],
+          [
+            "cap:28",
+            "2328262137702722775830866576809516885786956854938069952485551263643974832985715697488219426870924709682168452967334390861565024427914184478211019280116078450366997115864604454150105390044395386274015641228399004938052415351376201771414855295588456907997481057/1479310425615664796112285328217494748545426210044856946256758632276161854954420957059626813987597352985313516566327444870289058845387049225468551686766308252077809240102481397960044975547738824634028529220687545959207637706329758274645790553639494180604979407165440"
+          ],
+          [
+            "0:3:75:1",
+            "36385340088997037084617404471425735274347820344272666013610674203972123024117178335623463305775514319988899149053805669987352220684637945803285069203705637705959854467034373531812395158778848331648898475821768663138226161738820310328446982149189270450086244/144463908751529765245340364083739721537639278324693061157886585183218931147892671587854181053476304002472023102180414538114165902869829025924663250660772290241973558603757949019535642143333869593166848556707768160078870869758765456508377983753856853574705020231"
+          ],
+          [
+            "cap:4",
+            "13791101306211380518430189225414726240855433801420833906132113324586820065794140976236736120828791273268302896133043379865894235499553930921450923122465199343681612275717233007565883624346929471193633473572286943137223266852967701207178324468819142774940249482117/14446390875152976524534036408373972153763927832469306115788658518321893114789267158785418105347630400247202310218041453811416590286982902592466325066077229024197355860375794901953564214333386959316684855670776816007887086975876545650837798375385685357470502023100000000"
+          ],
+          [
+            "1:2:65:1",
+            "146141308978955849097997171988839268844378177232012683174561933668315415050479434732190936958494052920492524772776091731487277792352753659327158215501983928142617924821599421367845152662843890900358694550753313269645528908807915783734828474094380048600000/144463908751529765245340364083739721537639278324693061157886585183218931147892671587854181053476304002472023102180414538114165902869829025924663250660772290241973558603757949019535642143333869593166848556707768160078870869758765456508377983753856853574705020231"
+          ],
+          [
+            "cap:37",
+            "131525021724305242679693267072196092347297244347674461492660552983268783975539394399673752755985115373991899810233741582064231848674829064904490035349898894309996633500047608892999395808740361304550718174916625510798578857739626856603118176895404728471466790684790775800174773088533097/2889278175030595304906807281674794430752785566493861223157731703664378622957853431757083621069526080049440462043608290762283318057396580518493265013215445804839471172075158980390712842866677391863336971134155363201577417395175309130167559675077137071494100404620000000000000000000000000000"
+          ],
+          [
+            "cap:7",
+            "1753030544782510186966167765358715406578276751072698767428193642901553496577142412016681486389984940326272234288504645375944152477268328015250543872533127737158990518031726888784727242047658499036634687853279101442097954500026528563430996681364851664025596196739089083/18057988593941220655667545510467465192204909790586632644735823147902366393486583948481772631684538000309002887772551817264270737858728628240582906332596536280246694825469743627441955267916733699145856069588471020009858858719845682063547247969232106696838127528875000000000"
+          ],
+          [
+            "0:2:65:1",
+            "47819630276019293384345546954894784466314636454379955987416615658213293638446520951837111199886514979145358112224386080817080100993054854099600050636648908569892444795209374456782416844526762050830070945093449890039285678750518852863968624471084625000000/144463908751529765245340364083739721537639278324693061157886585183218931147892671587854181053476304002472023102180414538114165902869829025924663250660772290241973558603757949019535642143333869593166848556707768160078870869758765456508377983753856853574705020231"
+          ],
+          [
+            "1:2:70:1",
+            "203276524922073538266985485701322497941817515996105560811501162887094758257097246239952301138974263441442331254372794547861195233277550309287320714949623878266546089446623464824371575133290152862144387077304378562606720945714717608708306966889814173193200000/144463908751529765245340364083739721537639278324693061157886585183218931147892671587854181053476304002472023102180414538114165902869829025924663250660772290241973558603757949019535642143333869593166848556707768160078870869758765456508377983753856853574705020231"
+          ],
+          [
+            "2:3:75:1",
+            "284704165445245270394883017871513858839893310191819832916001763985027528659413789660130992611230179396326301275208648927623809839322935938356123865031736654322314517328530049640590808359932632617993851721217995031867149313180309061682257782488540172905792931/144463908751529765245340364083739721537639278324693061157886585183218931147892671587854181053476304002472023102180414538114165902869829025924663250660772290241973558603757949019535642143333869593166848556707768160078870869758765456508377983753856853574705020231"
+          ],
+          [
+            "2:3:50:-1",
+            "110230089830766303165342827692617293376485960698643426098077584053074645757793324129110387840207569045777592641389461163297798281758646020866531515115743142222691757533321499810857615475991381180889163671783786025827073960790577045946001215410877854457270971/18057988593941220655667545510467465192204909790586632644735823147902366393486583948481772631684538000309002887772551817264270737858728628240582906332596536280246694825469743627441955267916733699145856069588471020009858858719845682063547247969232106696838127528875"
+          ],
+          [
+            "1:2:90:-1",
+            "41349002167559556715864481667840711738780622666012155477484903576332645125631314332344006552053662171625729565519550387745063367301269275739080284799694744636162399390951341135806995779231586783649266147829315193761656261750829710534983137458541423449204375/144463908751529765245340364083739721537639278324693061157886585183218931147892671587854181053476304002472023102180414538114165902869829025924663250660772290241973558603757949019535642143333869593166848556707768160078870869758765456508377983753856853574705020231"
+          ],
+          [
+            "cap:23",
+            "8256717435834951447298658735275854157694533929370827844227561869532207625976820383626071936382607884000867604068812271311225555174199033997518143501695986487625491731225015640887079162164828943531701216811597112027690504077331781932133108560541567831569540092490933609418962105833/7223195437576488262267018204186986076881963916234653057894329259160946557394633579392709052673815200123601155109020726905708295143491451296233162533038614512098677930187897450976782107166693479658342427835388408003943543487938272825418899187692842678735251011550000000000000000000000"
+          ],
+          [
+            "1:2:80:-1",
+            "1283309495721592767280611945659570846736812656515609296834931505910910701036995350850854459168121517347852678788428510533298838470126129757517464276887470086845227882045236091469132017389927453944233937722671414268697393467925003721115518840379322927343750/144463908751529765245340364083739721537639278324693061157886585183218931147892671587854181053476304002472023102180414538114165902869829025924663250660772290241973558603757949019535642143333869593166848556707768160078870869758765456508377983753856853574705020231"
+          ],
+          [
+            "0:2:80:-1",
+            "48384231983648048790101616097562850367501630082022428820961866958211262333765979888391566803383006585046815575443721231937838588573177603633412607871572671974039052053407334338354119246734800053153132080651557574701308257728162856187718007548182677796875000/144463908751529765245340364083739721537639278324693061157886585183218931147892671587854181053476304002472023102180414538114165902869829025924663250660772290241973558603757949019535642143333869593166848556707768160078870869758765456508377983753856853574705020231"
+          ],
+          [
+            "0:2:85:-1",
+            "19413654868434852140963852855166470510371415567162158109938696293521315137685825371835293800746030197808776896859240603913041544710575379869901580228971966019688928626525929255353883886854337642681467634325141886513874044188598110828011003267223947656250/144463908751529765245340364083739721537639278324693061157886585183218931147892671587854181053476304002472023102180414538114165902869829025924663250660772290241973558603757949019535642143333869593166848556707768160078870869758765456508377983753856853574705020231"
+          ],
+          [
+            "1:3:361612210094747/5000000000000:1",
+            "70684097437956854200037715784381847219442349291667991894523555882742871219501934143524695206818643419721223070759182218765944600713651358533739135102107060836612582171391112498097716732074115226537251260463908360268480392469341366129787667526144692771875000000/144463908751529765245340364083739721537639278324693061157886585183218931147892671587854181053476304002472023102180414538114165902869829025924663250660772290241973558603757949019535642143333869593166848556707768160078870869758765456508377983753856853574705020231"
+          ],
+          [
+            "1:2:85:-1",
+            "30858641005879066179753955372657107426718827479927574451975843246052466903364239300228254378787528717451522568573891804532282340397865655693635770460200498895310883759924023123906227132416079577623538247456299775769761781065340393524770857528934003125000/144463908751529765245340364083739721537639278324693061157886585183218931147892671587854181053476304002472023102180414538114165902869829025924663250660772290241973558603757949019535642143333869593166848556707768160078870869758765456508377983753856853574705020231"
+          ],
+          [
+            "cap:32",
+            "8103859465604791746401107357320520670574241190842690566175635105682875291426500543962602155773338343998467400157194497883192057488650610302229925405567609998437032803350853271797386217295485030141477124868377066620767765561410680062193384440981774374864807/1479310425615664796112285328217494748545426210044856946256758632276161854954420957059626813987597352985313516566327444870289058845387049225468551686766308252077809240102481397960044975547738824634028529220687545959207637706329758274645790553639494180604979407165440"
+          ],
+          [
+            "cap:11",
+            "3384800620516544024582539577481570490980007010242539172721923016227824109265317144660090652378047575411402080111128565398860355110383303830845618686360393106098662815310193463277724501346396943227610090179277775514244741822645511829869555324829243052995530471927927/231142254002447624392544582533983554460222845319508897852618536293150289836628274540566689685562086403955236963488663260982665444591726441479461201057235664387157693766012718431257027429334191349066957690732429056126193391614024730413404774006170965719528032369600000000"
+          ],
+          [
+            "1:3:113950485139973/1250000000000:-1",
+            "33919068648782194566116687055178766585131195471336715405754902193061066259206197417043213000470738240919932946196166346316068815193682693067128847664113470085350474883264348253275346594879554846924373429592410536285257810859469126623270723514680017182031250000/144463908751529765245340364083739721537639278324693061157886585183218931147892671587854181053476304002472023102180414538114165902869829025924663250660772290241973558603757949019535642143333869593166848556707768160078870869758765456508377983753856853574705020231"
+          ],
+          [
+            "0:2:90:-1",
+            "13537846585116295828416401720716911202363258572377671175973233958934764097401502134793662758603378928998400901341287756144245949974448203388098145045023712018201788284483220247808307099707796321506094208617731525081320221283050650240488348528970188791406250/144463908751529765245340364083739721537639278324693061157886585183218931147892671587854181053476304002472023102180414538114165902869829025924663250660772290241973558603757949019535642143333869593166848556707768160078870869758765456508377983753856853574705020231"
+          ],
+          [
+            "0:1:50:1",
+            "383430808860243951511140070601981259133517471465166542001610759747467383116458402447854925919704014059793143998025086633289602490076458841860872553450552962854034454465915332666105862805943533379712811293779324271235979615273052513900414156859302445360211/144463908751529765245340364083739721537639278324693061157886585183218931147892671587854181053476304002472023102180414538114165902869829025924663250660772290241973558603757949019535642143333869593166848556707768160078870869758765456508377983753856853574705020231"
+          ],
+          [
+            "cap:19",
+            "2596956354123063886212260812530990238746929578626724966920379011250865510699699018503585957196804905688902094410437693104763710040008461576847010269380623711994816660861823208082675738852661556863219078827824592317014546542863151218219142628715841528357304370911/34671338100367143658881687380097533169033426797926334677892780443972543475494241181085003452834312960593285544523299489147399816688758966221919180158585349658073654064901907764688554114400128702360043653609864358418929008742103709562010716100925644857929204855440000"
+          ],
+          [
+            "0:1:55:1",
+            "86740489250152551839109363602744785760631956880933259504963024616542633468369472765614552996282154051020713165964476347780637667642262855280622032566132310208501115748265859437124511243045535239051663134356680102566252662899465234025159906892642945160319560/144463908751529765245340364083739721537639278324693061157886585183218931147892671587854181053476304002472023102180414538114165902869829025924663250660772290241973558603757949019535642143333869593166848556707768160078870869758765456508377983753856853574705020231"
+          ],
+          [
+            "cap:15",
+            "1868023803969764711332917225196001120011095435193449531801978057782992789794710818638622861912372627153010256326925038974922230102223890305506871653463537327818088347587059320632312832148285535708395390166710363050216613033849978314865165613925242493015043853/34671338100367143658881687380097533169033426797926334677892780443972543475494241181085003452834312960593285544523299489147399816688758966221919180158585349658073654064901907764688554114400128702360043653609864358418929008742103709562010716100925644857929204855440000"
+          ],
+          [
+            "1:3:55:-1",
+            "37053629371935905391582687111390912602903725366121098387619523975239352887833321432522749184130846938616892279470876385331305083483365512745173336945158725606291658179776197986635139700249875005750987787909325474839232291599597831689820302058622632215100197104/144463908751529765245340364083739721537639278324693061157886585183218931147892671587854181053476304002472023102180414538114165902869829025924663250660772290241973558603757949019535642143333869593166848556707768160078870869758765456508377983753856853574705020231"
+          ],
+          [
+            "0:2:145884013978511/2500000000000:-1",
+            "35604633332936323841337138775644552027287871635494210584315167625825764266997804909699374121103143187535331317653672244896635902073704389968814157956970437413939721444312170151571755718922715225149026320417836712072908830789903046875000000000000000000000000/144463908751529765245340364083739721537639278324693061157886585183218931147892671587854181053476304002472023102180414538114165902869829025924663250660772290241973558603757949019535642143333869593166848556707768160078870869758765456508377983753856853574705020231"
+          ],
+          [
+            "0:2:60:1",
+            "122395755942539621358641240636368956434817317043783066589329266450085538994635567013997235810321388728836136810813279672433585332330215679596066808204456088124822507374135179821135439399331893876823544278042249969878440259735346858142396942470527178980171485/144463908751529765245340364083739721537639278324693061157886585183218931147892671587854181053476304002472023102180414538114165902869829025924663250660772290241973558603757949019535642143333869593166848556707768160078870869758765456508377983753856853574705020231"
+          ],
+          [
+            "cap:3",
+            "66472541963450490763866220717521807901446309742550347741062852591618068959499562234947705432167067698454454932867567489820701274673442567022626073698063653979311296484377637862033313280271149336934534885823419343736324502753616220559683297634096220989569398357652461/144463908751529765245340364083739721537639278324693061157886585183218931147892671587854181053476304002472023102180414538114165902869829025924663250660772290241973558603757949019535642143333869593166848556707768160078870869758765456508377983753856853574705020231000000000000"
+          ],
+          [
+            "0:2:70:1",
+            "66558296729236717670252876675423464648885485447443377885399221631823898859920435176761477722203058706904540148947725777000388789488931578885436353842048826689613118859609666757015095767412456669163996142284300758774812408794274177551266152786730308875000000/144463908751529765245340364083739721537639278324693061157886585183218931147892671587854181053476304002472023102180414538114165902869829025924663250660772290241973558603757949019535642143333869593166848556707768160078870869758765456508377983753856853574705020231"
+          ],
+          [
+            "2:3:722663820548157/10000000000000:1",
+            "809406051600552681165054001156174866286137214328557969083914625628624548266272013560466383112922274266651572931388899873767005579269933777023883463218980607890286339813407788261327276650424845315128137320275680747158528311718039966569976098880000000000000000/144463908751529765245340364083739721537639278324693061157886585183218931147892671587854181053476304002472023102180414538114165902869829025924663250660772290241973558603757949019535642143333869593166848556707768160078870869758765456508377983753856853574705020231"
+          ]
+        ],
+        "independent_dual_terms": 36,
+        "lower_excess_mm": "27166476235176243437920029535003652223472490124327026540272923366749955628980950809522584029962514019970500854649941710861447509575845086142797100538268890003070466571715497168435619466008557325908210541243556368150546310478776493286716923145880877442880261077922611827146725964744742984034397942309/1178105324340310105588965290762152293439099214155348336927511434093181825898505336193199481206115511871356762282283016878511446207922188163598997231508201751448618017751668836100643718683543731457884255645118590160072501680652673476278454613805328367773461508604107026038930000000000000000000000000000",
+        "rounds": [
+          {
+            "added_point_rows": [
+              "0:1:143760041757809/2500000000000:-1",
+              "0:1:181854820360387/2500000000000:1",
+              "0:1:22735520787009/312500000000:1",
+              "0:1:287402119425239/5000000000000:-1",
+              "0:1:574922202940857/10000000000000:-1",
+              "0:1:90912737212351/1250000000000:1",
+              "0:2:1167546605189577/20000000000000:-1",
+              "0:2:145884013978511/2500000000000:-1",
+              "0:2:147498837371891/2000000000000:1",
+              "0:2:184416459248847/2500000000000:1",
+              "0:2:368661268361761/5000000000000:1",
+              "0:2:584010549275533/10000000000000:-1",
+              "0:3:143760041757809/2500000000000:-1",
+              "0:3:145348231902731/2000000000000:1",
+              "0:3:1454277824697943/20000000000000:1",
+              "0:3:22735520787009/312500000000:1",
+              "0:3:287124341102023/5000000000000:-1",
+              "0:3:574644424617641/10000000000000:-1",
+              "0:4:115999428709269/1250000000000:-1",
+              "0:4:185466308488727/2000000000000:-1",
+              "0:4:1855326972117787/20000000000000:-1",
+              "1:2:180980278425537/2500000000000:-1",
+              "1:2:1840912501769107/20000000000000:1",
+              "1:2:460287165820137/5000000000000:1",
+              "1:2:723802311712939/10000000000000:-1",
+              "1:2:724039915691357/10000000000000:-1",
+              "1:2:920338170128833/10000000000000:1",
+              "1:3:113950485139973/1250000000000:-1",
+              "1:3:1445888240737651/20000000000000:1",
+              "1:3:182207376150829/2000000000000:-1",
+              "1:3:1822640761873929/20000000000000:-1",
+              "1:3:361612210094747/5000000000000:1",
+              "1:3:722663820548157/10000000000000:1",
+              "1:4:1875564443383/20000000000:-1",
+              "1:4:469257616340627/5000000000000:-1",
+              "1:4:938148727186377/10000000000000:-1",
+              "2:3:144483512928669/2000000000000:1",
+              "2:3:460290166100043/5000000000000:-1",
+              "2:3:722171308738533/10000000000000:1",
+              "2:3:722663820548157/10000000000000:1",
+              "2:3:920338170128833/10000000000000:-1",
+              "2:3:920822494271339/10000000000000:-1",
+              "2:4:1840993505789973/20000000000000:-1",
+              "2:4:46032766783057/500000000000:-1",
+              "2:4:920338170128833/10000000000000:-1",
+              "3:4:125287724192483/2000000000000:-1",
+              "3:4:1253490196103093/20000000000000:-1",
+              "3:4:313525787570339/5000000000000:-1"
+            ],
+            "pivots": 140,
+            "rows": 268
+          },
+          {
+            "pivots": 156,
+            "rows": 316
+          }
+        ],
+        "status": "excluded_spline_family"
+      }
+    ],
+    "knots_mm": [
+      "45",
+      "185/4",
+      "95/2",
+      "195/4",
+      "50",
+      "205/4",
+      "105/2",
+      "215/4",
+      "55",
+      "225/4",
+      "115/2",
+      "235/4",
+      "60",
+      "245/4",
+      "125/2",
+      "255/4",
+      "65",
+      "265/4",
+      "135/2",
+      "275/4",
+      "70",
+      "285/4",
+      "145/2",
+      "295/4",
+      "75",
+      "305/4",
+      "155/2",
+      "315/4",
+      "80",
+      "325/4",
+      "165/2",
+      "335/4",
+      "85",
+      "345/4",
+      "175/2",
+      "355/4",
+      "90",
+      "365/4",
+      "185/2",
+      "375/4",
+      "95",
+      "385/4",
+      "195/2",
+      "395/4",
+      "100",
+      "405/4",
+      "205/2",
+      "415/4",
+      "105"
+    ],
+    "phase": "post_capture_spline_refinement",
+    "shifts_mm": [
+      "-1643/1000",
+      "1643/1000",
+      "-453/1000",
+      "323/200",
+      "1643/1000"
+    ],
+    "spacing_mm": "5/4",
+    "status": "PASS",
+    "study_sha256": "581f445128930a152b35268b5048063decac6fa55f27eeefcadab6052088f2b3",
+    "template": "reference_span_times_three",
+    "script": "tools/check_stationary_warp_refinement.py",
+    "script_sha256": "97d11c7161f40a4ea7251007feb70b6465951620ee0af81c2ff93cac63dab667",
+    "byte_identical_cross_runtime_replay": true
+  }
+}

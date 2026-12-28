@@ -1,0 +1,13 @@
+{
+  "version": "ae05/nist-raw-reconciliation/1.0.0",
+  "official_background_url": "https://itl.nist.gov/div898/handbook/eda/section4/eda4291.htm",
+  "current_background_normalized_page_inspected": true,
+  "scope": "Material,reported maximum stress,source life unit,101published values and official linked text URL. All values already exposed in the old study. No new specimen identity or load-minimum/R information observed.",
+  "linked_data_web_open": "Tool could not access the linked raw text;this is not a directHTTPbody or source-file integrity claim.",
+  "linked_data_url": "https://itl.nist.gov/div898/handbook/datasets/BIRNSAUN.DAT",
+  "earlier_internal_filename_literal": "BIRBSAUN.DAT",
+  "new_direct_HTTP_bodies_acquired_at_registration": false,
+  "old_failed_requests_or_results_replaced": false,
+  "original_1958_article_acquired": false,
+  "rights": "Factual local source analysis with NIST/SEMATECH and original-study attribution;no blanket third-party republication license inferred."
+}

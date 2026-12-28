@@ -1,0 +1,13 @@
+{
+  "before_corrected_source_typing_and_reconciliation": true,
+  "files_sha256": {
+    "README.md": "953d65532e43d1a7a2cf1944ae109ddbe29e3dbe3878612115fc8eba506703b0",
+    "protocol.json": "4330bbd3dcedf307d6fd0a9349257873d34677e66d5d51e9a23981b222a7c533",
+    "run.py": "d8c2e3159b17b36646fb1f5584337958abac638439190d57559e1d0440ec3d24",
+    "source-binding.json": "85ce5241867eabde42120bdf73323d501d7dcb1c6f2d0313877a3cb652711cf0",
+    "tests/test_type.py": "7c0a7d186b5b53f409d165a63d6e61527a0590918a35c270f11672f214df8da3"
+  },
+  "recorded_at": "2026-11-19T05:54:20.052494+00:00",
+  "source_headers_and_prior_values_exposed": true,
+  "version": "ae05/nist-raw-reconciliation/1.0.1"
+}

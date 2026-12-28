@@ -1,0 +1,5 @@
+case_id,forced_tight_edge,opposite_row,opposite_slack_lower_bound_mm,all_closed_optima
+ExpDataT11B05DEM01.txt:continuous_ordered,G:z23:L,G:z23:U,479694951147/1814865410000,True
+ExpDataT12B02DEM02.txt:continuous_ordered,G:z26:U,G:z26:L,525222920144791/5072728691505000,True
+pooled:record_continuous_ordered,G:z23:L,G:z23:U,479694951147/1814865410000,True
+pooled:shared_continuous_ordered,G:z30:L,G:z30:U,203055798894500783/2367601191913655000,True

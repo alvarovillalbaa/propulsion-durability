@@ -1,0 +1,66 @@
+{
+  "files": {
+    "docs/references/model.md": {
+      "bytes": 5198,
+      "sha256": "997e2dfcdba787747ffc1b53985f9762d8b9ed6a7a390ebb7439fc158b55a91a"
+    },
+    "docs/references/sources/NASA-TP-20260001601.pdf": {
+      "bytes": 1746502,
+      "sha256": "9a74878a508f5431e855b6b024417ab4d04b2a43fc0135ca0384302bfd715545"
+    },
+    "docs/sources/AE-05-propulsion-durability.md": {
+      "bytes": 10980,
+      "sha256": "e03e93387229a3e118fa4547cc5772a13d779fc0204f27cba5802d898ec4f346"
+    },
+    "successors/coupon-criterion-audit-v1/freeze.json": {
+      "bytes": 3415,
+      "sha256": "6c5ded8c1a0dc44c47ab00448ec8af2c3f41972d70f0d069259a8655dd09c1f7"
+    },
+    "successors/coupon-criterion-audit-v1/protocol.json": {
+      "bytes": 2657,
+      "sha256": "70d4d6a539649c1b4c77b4dcb396fe2c634bdc1975eed2e550f5dc981a615e4a"
+    },
+    "successors/coupon-criterion-audit-v1/results/independent.json": {
+      "bytes": 298,
+      "sha256": "30872dd329f822b85dcb8579bba95d4342c5c40667c3c060ea7a4c80898906c6"
+    },
+    "successors/coupon-criterion-audit-v1/results/study.json": {
+      "bytes": 104197,
+      "sha256": "79fe43abe8db9e66483707e712dbcbc643bed7dbbc77f0ce636cc8147926a462"
+    },
+    "successors/coupon-criterion-audit-v1/source-audit.md": {
+      "bytes": 3541,
+      "sha256": "c03aec83397e0ac104eab32ba475ca2faa7488fa9daeb26d69376d20533104e0"
+    },
+    "successors/coupon-criterion-audit-v1/source-inspection.json": {
+      "bytes": 2385,
+      "sha256": "7585f6e5f5f22a7b337db6f47ff0ce18d1dc2644d6b8196534c7f7ed6bf9582c"
+    },
+    "successors/reported-coupon-fatigue-v1/data.json": {
+      "bytes": 4961,
+      "sha256": "4d303cf8df8d97e30a808612da3c301fc327e4e26716597d22e0efb94ccae3b4"
+    },
+    "successors/reported-coupon-fatigue-v1/freeze.json": {
+      "bytes": 1696,
+      "sha256": "7a7cf2e2d6c5f31d7e7b4b745459785ff95c8bad7886bb78f69f1b68825f7949"
+    },
+    "successors/reported-coupon-fatigue-v1/protocol.json": {
+      "bytes": 3576,
+      "sha256": "b46fa550c3caa489e8b7dcca8e1a4eaaf8f7e6860bb2aa105898d70ce18ded96"
+    },
+    "successors/reported-coupon-fatigue-v1/results/independent.json": {
+      "bytes": 1449,
+      "sha256": "ddd9f52b42017c2e44e5436d47623d7b1a0bbc7b8c6bcff8037146284663b3ef"
+    },
+    "successors/reported-coupon-fatigue-v1/results/study.json": {
+      "bytes": 40327,
+      "sha256": "7a25bad121a02d521dbeac42440db1f568d4c4cd323676b2489b41f38fdf54af"
+    },
+    "successors/reported-coupon-fatigue-v1/source-audit.md": {
+      "bytes": 4069,
+      "sha256": "cd036ea6b680fe0cfca05315b60c09229a9bb3b704e1e61c3f0e572c818d0034"
+    }
+  },
+  "schema_version": "stress-load-source-contract/1.0.0",
+  "scope": "Local canonical PDF,source rows and frozen prior fatigue/criterion outcomes;no new numeric data or mutable navigation"
+}

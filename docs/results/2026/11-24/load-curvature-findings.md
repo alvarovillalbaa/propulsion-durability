@@ -1,0 +1,22 @@
+# AE-05 curvature of the nominal-load rate law
+
+All 60 exact fits pay a positive error penalty when the ordered nominal-load rates must be convex, concave or affine. This includes both glass/epoxy records individually, their independent-rate pool and their shared-rate pool, at all five switch margins. At the best ordered fit for each individual record, every admissible rate curve must have both an increase and a decrease in adjacent secant slopes. The same is true of the common rate curve in the shared pool. [Study and certificates](../../../../successors/load-curvature-v1/results/study.json)
+
+| Scope | Switch margin | Ordered | Convex | Concave | Affine |
+| --- | ---: | ---: | ---: | ---: | ---: |
+| DEM01 | 0% | 1.665740 | 1.869027 | 5.260098 | 5.266851 |
+| DEM01 | 50% | 1.735975 | 1.934356 | 5.267669 | 5.274652 |
+| DEM02 | 0% | 0.766275 | 0.938362 | 3.702888 | 3.702888 |
+| DEM02 | 50% | 0.843854 | 0.999261 | 3.707018 | 3.707018 |
+| Shared pool | 0% | 1.949725 | 2.212916 | 5.260098 | 5.266851 |
+| Shared pool | 50% | 2.238666 | 2.440298 | 5.267669 | 5.274652 |
+
+The table shows the least uniform coordinate allowance in mm, rounded to six decimals. For every tested shape and timing combination the independent-rate pool equals the DEM01 optimum. The affine and concave minima coincide in DEM02 at all five registered margins. In both pooled scopes and both individual scopes, a post-study monotonicity comparison proves a positive penalty at **every** common margin from 0% to 50%. On each interval between registered margins, subtract the ordered optimum at the right endpoint from the shape-constrained optimum at the left endpoint. The smallest certified penalties over the four scopes are at least 0.0665 mm for convexity and 2.8611 mm for either concavity or affinity. This covers increasing power laws in the nominal load, even if the scale and exponent vary by specimen. Exact intermediate optima for the shape restrictions remain open. [Exact comparisons and continuum lower bounds](load-curvature-analysis.json)
+
+Under the same coordinate metric and timing constraints, the least error for the published fixed constant-amplitude law is about **14.854 mm in DEM01** and **9.783 mm in DEM02** even when switches may occur anywhere in their recorded gaps. At 50% the respective errors increase to approximately 15.125 and 9.945 mm. The comparator uses the rounded published A and p at the nominal loads and optimizes the record intercept and switches. It applies the published constant-amplitude law to these variable-amplitude records, using a different error metric from the paper. [Fixed-law results](load-curvature-analysis.json) · [Jensen et al., Section 3.6 and Eq. (11)](https://vbn.aau.dk/files/536328443/1_s2.0_S0142112323000968_main.pdf)
+
+The fixed-rate error is a maximum of affine functions of the timing margin, one for each directed pair of source blocks. In each specimen the same pair attains the maximum at margins 0 and 1/2. Convexity bounds the maximum by the chord between these two optima, while the active pair gives the identical line as a lower bound. Consequently the exact rational-rate curves are affine on the whole interval. The propagation bounds widen them by less than 2 × 10⁻¹⁶ mm for the literal published coefficients. This is numerical precision under fixed parameters. It excludes uncertainty in parameter estimation and source measurements. The continuum check was added after the first results. [Binding observations and exact lines](load-curvature-analysis.json)
+
+The study preserves all 16,777 observations, 46 observed blocks, six absent blocks and the fixture-wire stop in DEM02. The independent audit verifies 754,965 coordinate predictions, 1,980 transitions, 1,707 dual rows and all ten published-law comparisons. Two singular numerical proposals for the shared concave midpoint fit were rejected. The third proposal passed exact reconstruction, and all attempts are retained. Both complete study and audit replays match on Python 3.11 and 3.12. The earlier native synthetic replay retains its separate Python 3.12 boundary. [Basis attempts](../../../../successors/load-curvature-v1/results/bases/m4-concave-c3-selection.json) · [Audit](../../../../successors/load-curvature-v1/results/audit.json) · [Verification](load-curvature-verification.json)
+
+The results diagnose retrospective compatibility of load-only block rates in these two specimens. Physical history effects, the source of disagreement, measurement uncertainty, life prediction and transfer to propulsion hardware remain open.

@@ -1,0 +1,20 @@
+{
+  "study": "ae05/gfrp-front-affine-history/1.0.0",
+  "frontier_receipt_sha256": "fd3f7758ee8faac082e12b46ed5dadd5078c2854a58fbc2be76198b614730eff",
+  "calibrated_shape_receipt_sha256": "1491da060cd755018ee73422912029f53d159eb611d21eea66a936f4d869e7a6",
+  "specimens": ["DEM_03", "DEM_04"],
+  "native_photo_intake": {
+    "cycles": [150010, 150005],
+    "raw_and_annotated_png_status": "Published catalogue lists all four files; direct download failed to resolve the publisher host and browser access host was unavailable. No native-image configuration inferred for these two frames."
+  },
+  "shape_windows_mm": {"full": [50, 100], "interior": [55, 95]},
+  "reference_mm": 75,
+  "tilt_report_baseline_mm": 25,
+  "phases": {"40_Nm": [0, 4], "60_Nm": [4, 8]},
+  "pairs": {
+    "matched_checkpoints": "Pair the eight archival checkpoint ordinals between repeat specimens. Halfwidth fits allow one free axial offset per matched pair and a slope per pair, per phase or across both phases.",
+    "within_specimen": "Seven consecutive checkpoint changes per specimen. Mark the transition from the fourth to fifth checkpoint separately.",
+    "prior_optical_pair": [6, 15]
+  },
+  "lineage": "Reconnaissance on midpoint floating-point hulls motivated the static tilt question. Certify the continuous result over all exact archived knots after sealing."
+}

@@ -1,0 +1,7 @@
+{
+  "version": "ae05/delamination-donor-corners/1.0.1",
+  "design_freeze_sha256": "88379abab027746f51ed268de58a9278c66e953da12aa36c8110af5088394ccf",
+  "integer_solver_sha256": "9999ae3433ea9d306069a83027357393dd132002a09d9c65d613db1d935cd14a",
+  "known_result_sha256": "a6be0329986c5d097bbc1cf5480a379d12100bbf4e04ce4e5705e26bcb66bdbf",
+  "deviation": "The original rational capture was interrupted in the inner target candidate enumeration. The replacement lifts each target box and both forecast vectors to integers with a shared positive denominator, applies the same exact target recurrence, and scales the error and witness back. The donor scan and shortlist remain as registered. Replay inputs and outcomes had already been seen when freezing this execution successor."
+}

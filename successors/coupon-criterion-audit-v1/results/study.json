@@ -1,0 +1,1546 @@
+{
+  "cases": [
+    {
+      "curves": {
+        "pooled_log_cycles_inverted": {
+          "a": "3.66234078868334699539976893285237896837719528827571036195539",
+          "b": "-0.162763823786032420291608566240695971333395308776906804802950",
+          "central_crossing_cycles_at_target_stress": "230584.050392640844790951631743950758145356237345782480526885",
+          "coordinate_comparison": "below",
+          "crossing_margin_cycles": "-9415.949607359155209048368256049241854643762654217519473115",
+          "crossing_within_retained_group_cycle_range": true,
+          "reported_stress_at_target_cycles_ksi": "33.7792311086219234173111705611939477077663363056099624976391",
+          "stress_margin_ksi": "-0.2207688913780765826888294388060522922336636943900375023609",
+          "target_cycles_within_retained_group_range": true,
+          "target_stress_within_retained_group_range": true
+        },
+        "pooled_log_stress": {
+          "a": "3.66298172420548518124541613858913653425508942706683066881058",
+          "b": "-0.137206397048331809665790461148799337113692059073531362012604",
+          "central_crossing_cycles_at_target_stress": "270671.280423741514878592631824719625518070262669627314351029",
+          "coordinate_comparison": "at_or_above",
+          "crossing_margin_cycles": "30671.280423741514878592631824719625518070262669627314351029",
+          "crossing_within_retained_group_cycle_range": true,
+          "reported_stress_at_target_cycles_ksi": "34.5656983454382377115804608818965115914620825506558522455017",
+          "stress_margin_ksi": "0.5656983454382377115804608818965115914620825506558522455017",
+          "target_cycles_within_retained_group_range": true,
+          "target_stress_within_retained_group_range": true
+        },
+        "separate_slope_axial": {
+          "a": "3.70845574736742392605096810401947077623369667399787255575218",
+          "b": "-0.119498370983156232040842548105124411985314963924718392610534",
+          "central_crossing_cycles_at_target_stress": "458977.116711052666870551655694135933927888598720084122661532",
+          "coordinate_comparison": "at_or_above",
+          "crossing_margin_cycles": "218977.116711052666870551655694135933927888598720084122661532",
+          "crossing_within_retained_group_cycle_range": true,
+          "reported_stress_at_target_cycles_ksi": "36.7389925890496532013711301168347719415211653587882907392181",
+          "stress_margin_ksi": "2.7389925890496532013711301168347719415211653587882907392181",
+          "target_cycles_within_retained_group_range": true,
+          "target_stress_within_retained_group_range": true
+        },
+        "separate_slope_circumferential": {
+          "a": "3.61278682474166681607644902908372995307290727806779043983059",
+          "b": "-0.158195238047154757430753612678858907403461643223518006920005",
+          "central_crossing_cycles_at_target_stress": "172689.813271300228717351680407722927793248868080680784749633",
+          "coordinate_comparison": "below",
+          "crossing_margin_cycles": "-67310.186728699771282648319592277072206751131919319215250367",
+          "crossing_within_retained_group_cycle_range": true,
+          "reported_stress_at_target_cycles_ksi": "32.2749645846754348861312790499176409296925746763956177878389",
+          "stress_margin_ksi": "-1.7250354153245651138687209500823590703074253236043822121611",
+          "target_cycles_within_retained_group_range": true,
+          "target_stress_within_retained_group_range": true
+        },
+        "shared_slope_axial": {
+          "a": "3.70621267622630320595529170191798018992784508562287944952938",
+          "b": "-0.133351858578360942819554421253606435706789715890858196468441",
+          "central_crossing_cycles_at_target_stress": "385242.857861853652448052060950697563964925025513980346029336",
+          "coordinate_comparison": "at_or_above",
+          "crossing_margin_cycles": "145242.857861853652448052060950697563964925025513980346029336",
+          "crossing_within_retained_group_cycle_range": true,
+          "reported_stress_at_target_cycles_ksi": "36.2147789198921525348734619875653282333533734094238638852843",
+          "stress_margin_ksi": "2.2147789198921525348734619875653282333533734094238638852843",
+          "target_cycles_within_retained_group_range": true,
+          "target_stress_within_retained_group_range": true
+        },
+        "shared_slope_circumferential": {
+          "a": "3.60916053060300588526656102911579298042637873965941420412648",
+          "b": "-0.133351858578360942819554421253606435706789715890858196468441",
+          "central_crossing_cycles_at_target_stress": "186062.746117066322525417297577898583159817501416353333855315",
+          "coordinate_comparison": "below",
+          "crossing_margin_cycles": "-53937.253882933677474582702422101416840182498583646666144685",
+          "crossing_within_retained_group_cycle_range": true,
+          "reported_stress_at_target_cycles_ksi": "32.8652262971429034806729189907104938144817279112046349891592",
+          "stress_margin_ksi": "-1.1347737028570965193270810092895061855182720887953650108408",
+          "target_cycles_within_retained_group_range": true,
+          "target_stress_within_retained_group_range": true
+        }
+      },
+      "omitted_row_locator": null,
+      "retained_count": 18
+    },
+    {
+      "curves": {
+        "pooled_log_cycles_inverted": {
+          "a": "3.66654549957035785293392555228656140058397829528202257177398",
+          "b": "-0.159514580875369800399135749909047316004767865167989257812857",
+          "central_crossing_cycles_at_target_stress": "240806.212308982632439545656239027774389502433523472914440191",
+          "coordinate_comparison": "at_or_above",
+          "crossing_margin_cycles": "806.212308982632439545656239027774389502433523472914440191",
+          "crossing_within_retained_group_cycle_range": true,
+          "reported_stress_at_target_cycles_ksi": "34.0181930380686486212521329882291155433109513151003536836295",
+          "stress_margin_ksi": "0.0181930380686486212521329882291155433109513151003536836295",
+          "target_cycles_within_retained_group_range": true,
+          "target_stress_within_retained_group_range": true
+        },
+        "pooled_log_stress": {
+          "a": "3.66841271380195244747813526053953695991704468340080172732651",
+          "b": "-0.134799010808877011356278772302337227732059926879402672096272",
+          "central_crossing_cycles_at_target_stress": "286855.195199766121007177057954200904625514460921974409722659",
+          "coordinate_comparison": "at_or_above",
+          "crossing_margin_cycles": "46855.195199766121007177057954200904625514460921974409722659",
+          "crossing_within_retained_group_cycle_range": true,
+          "reported_stress_at_target_cycles_ksi": "34.8272593224083984654019836239120800669939111973042742227188",
+          "stress_margin_ksi": "0.8272593224083984654019836239120800669939111973042742227188",
+          "target_cycles_within_retained_group_range": true,
+          "target_stress_within_retained_group_range": true
+        },
+        "separate_slope_axial": {
+          "a": "3.72723147851250997326004300519406154823947989309822295363220",
+          "b": "-0.111536287358074597514000123849480468621861156280058299828836",
+          "central_crossing_cycles_at_target_stress": "605537.983406875503318328286100627448047419566632442371865482",
+          "coordinate_comparison": "at_or_above",
+          "crossing_margin_cycles": "365537.983406875503318328286100627448047419566632442371865482",
+          "crossing_within_retained_group_cycle_range": true,
+          "reported_stress_at_target_cycles_ksi": "37.6971670040794924326910588078353224803248486610595113644631",
+          "stress_margin_ksi": "3.6971670040794924326910588078353224803248486610595113644631",
+          "target_cycles_within_retained_group_range": true,
+          "target_stress_within_retained_group_range": true
+        },
+        "separate_slope_circumferential": {
+          "a": "3.61278682474166681607644902908372995307290727806779043983059",
+          "b": "-0.158195238047154757430753612678858907403461643223518006920005",
+          "central_crossing_cycles_at_target_stress": "172689.813271300228717351680407722927793248868080680784749633",
+          "coordinate_comparison": "below",
+          "crossing_margin_cycles": "-67310.186728699771282648319592277072206751131919319215250367",
+          "crossing_within_retained_group_cycle_range": true,
+          "reported_stress_at_target_cycles_ksi": "32.2749645846754348861312790499176409296925746763956177878389",
+          "stress_margin_ksi": "-1.7250354153245651138687209500823590703074253236043822121611",
+          "target_cycles_within_retained_group_range": true,
+          "target_stress_within_retained_group_range": true
+        },
+        "shared_slope_axial": {
+          "a": "3.72252854153004727486426013541928561636545446083507659329368",
+          "b": "-0.128797957593717217189012235189966836103462015518819342963768",
+          "central_crossing_cycles_at_target_stress": "458627.322698375132197666475929098348600074378508706224340201",
+          "coordinate_comparison": "at_or_above",
+          "crossing_margin_cycles": "218627.322698375132197666475929098348600074378508706224340201",
+          "crossing_within_retained_group_cycle_range": true,
+          "reported_stress_at_target_cycles_ksi": "36.9575499824140276351537831835836577652253377148586242470424",
+          "stress_margin_ksi": "2.9575499824140276351537831835836577652253377148586242470424",
+          "target_cycles_within_retained_group_range": true,
+          "target_stress_within_retained_group_range": true
+        },
+        "shared_slope_circumferential": {
+          "a": "3.60849581489999941526527506143862051474202365735359057794877",
+          "b": "-0.128797957593717217189012235189966836103462015518819342963768",
+          "central_crossing_cycles_at_target_stress": "189213.621895027944135274442505370073609105828877360724442184",
+          "coordinate_comparison": "below",
+          "crossing_margin_cycles": "-50786.378104972055864725557494629926390894171122639275557816",
+          "crossing_within_retained_group_cycle_range": true,
+          "reported_stress_at_target_cycles_ksi": "32.9745888369022127183961090073246331573501791930589579542313",
+          "stress_margin_ksi": "-1.0254111630977872816038909926753668426498208069410420457687",
+          "target_cycles_within_retained_group_range": true,
+          "target_stress_within_retained_group_range": true
+        }
+      },
+      "omitted_row_locator": "table2-p22-axial-01",
+      "retained_count": 17
+    },
+    {
+      "curves": {
+        "pooled_log_cycles_inverted": {
+          "a": "3.66704011792654009082686015798215285634647389488540939745865",
+          "b": "-0.167450973508067950933408163265837082363343297061924261071787",
+          "central_crossing_cycles_at_target_stress": "231665.438517243450368261852788511699156302635593972486631737",
+          "coordinate_comparison": "below",
+          "crossing_margin_cycles": "-8334.561482756549631738147211488300843697364406027513368263",
+          "crossing_within_retained_group_cycle_range": true,
+          "reported_stress_at_target_cycles_ksi": "33.7993653464605102724766449955441263054076663715535956042770",
+          "stress_margin_ksi": "-0.2006346535394897275233550044558736945923336284464043957230",
+          "target_cycles_within_retained_group_range": true,
+          "target_stress_within_retained_group_range": true
+        },
+        "pooled_log_stress": {
+          "a": "3.66435195233394228849221554442894340583239620868461805625662",
+          "b": "-0.138688095759150910213850042715184124561471894624539706580817",
+          "central_crossing_cycles_at_target_stress": "270466.139740938332221198185096850393271916131016133417143040",
+          "coordinate_comparison": "at_or_above",
+          "crossing_margin_cycles": "30466.139740938332221198185096850393271916131016133417143040",
+          "crossing_within_retained_group_cycle_range": true,
+          "reported_stress_at_target_cycles_ksi": "34.5682233661411095680203471570271340949461404043647795669210",
+          "stress_margin_ksi": "0.5682233661411095680203471570271340949461404043647795669210",
+          "target_cycles_within_retained_group_range": true,
+          "target_stress_within_retained_group_range": true
+        },
+        "separate_slope_axial": {
+          "a": "3.71198574491725543087375362447697588643311865397715346576841",
+          "b": "-0.123023810931531450855130502896567868033625140451046159486364",
+          "central_crossing_cycles_at_target_stress": "452155.536032807543993544632999229625668522195224013828243564",
+          "coordinate_comparison": "at_or_above",
+          "crossing_margin_cycles": "212155.536032807543993544632999229625668522195224013828243564",
+          "crossing_within_retained_group_cycle_range": true,
+          "reported_stress_at_target_cycles_ksi": "36.7552930734280923324243056470097816182493959901230361106129",
+          "stress_margin_ksi": "2.7552930734280923324243056470097816182493959901230361106129",
+          "target_cycles_within_retained_group_range": true,
+          "target_stress_within_retained_group_range": true
+        },
+        "separate_slope_circumferential": {
+          "a": "3.61278682474166681607644902908372995307290727806779043983059",
+          "b": "-0.158195238047154757430753612678858907403461643223518006920005",
+          "central_crossing_cycles_at_target_stress": "172689.813271300228717351680407722927793248868080680784749633",
+          "coordinate_comparison": "below",
+          "crossing_margin_cycles": "-67310.186728699771282648319592277072206751131919319215250367",
+          "crossing_within_retained_group_cycle_range": true,
+          "reported_stress_at_target_cycles_ksi": "32.2749645846754348861312790499176409296925746763956177878389",
+          "stress_margin_ksi": "-1.7250354153245651138687209500823590703074253236043822121611",
+          "target_cycles_within_retained_group_range": true,
+          "target_stress_within_retained_group_range": true
+        },
+        "shared_slope_axial": {
+          "a": "3.71265154893656821546392018949300459736412521423811946625327",
+          "b": "-0.137254359100697864984906518153543483244273689207766930712606",
+          "central_crossing_cycles_at_target_stress": "388556.554772979391821217019911417273523496492677621598212484",
+          "coordinate_comparison": "at_or_above",
+          "crossing_margin_cycles": "148556.554772979391821217019911417273523496492677621598212484",
+          "crossing_within_retained_group_cycle_range": true,
+          "reported_stress_at_target_cycles_ksi": "36.3243984274560194591856834732011066640513509653412714848436",
+          "stress_margin_ksi": "2.3243984274560194591856834732011066640513509653412714848436",
+          "target_cycles_within_retained_group_range": true,
+          "target_stress_within_retained_group_range": true
+        },
+        "shared_slope_circumferential": {
+          "a": "3.60973016384425020479522615258531762335001670906278606875949",
+          "b": "-0.137254359100697864984906518153543483244273689207766930712606",
+          "central_crossing_cycles_at_target_stress": "183567.043398603152197623513188177327036544691138453137133147",
+          "coordinate_comparison": "below",
+          "crossing_margin_cycles": "-56432.956601396847802376486811822672963455308861546862866853",
+          "crossing_within_retained_group_cycle_range": true,
+          "reported_stress_at_target_cycles_ksi": "32.7717958673371666739760302045008075250813403366125713598915",
+          "stress_margin_ksi": "-1.2282041326628333260239697954991924749186596633874286401085",
+          "target_cycles_within_retained_group_range": true,
+          "target_stress_within_retained_group_range": true
+        }
+      },
+      "omitted_row_locator": "table2-p22-axial-02",
+      "retained_count": 17
+    },
+    {
+      "curves": {
+        "pooled_log_cycles_inverted": {
+          "a": "3.66261277053501394921609308460270123442896591634904542439743",
+          "b": "-0.163024284394714162757240409140378844682269280141305804375221",
+          "central_crossing_cycles_at_target_stress": "230660.980929490200805788733036566205379114317205664326764767",
+          "coordinate_comparison": "below",
+          "crossing_margin_cycles": "-9339.019070509799194211266963433794620885682794335673235233",
+          "crossing_within_retained_group_cycle_range": true,
+          "reported_stress_at_target_cycles_ksi": "33.7807159658469810874592087361576216091568140401681823058804",
+          "stress_margin_ksi": "-0.2192840341530189125407912638423783908431859598318176941196",
+          "target_cycles_within_retained_group_range": true,
+          "target_stress_within_retained_group_range": true
+        },
+        "pooled_log_stress": {
+          "a": "3.66081227524813813430156905305463349441125505796990691961335",
+          "b": "-0.135430219692895830487469184318543950194623121477627620633332",
+          "central_crossing_cycles_at_target_stress": "269871.330417990932911042464099767112300228307310342738069971",
+          "coordinate_comparison": "at_or_above",
+          "crossing_margin_cycles": "29871.330417990932911042464099767112300228307310342738069971",
+          "crossing_within_retained_group_cycle_range": true,
+          "reported_stress_at_target_cycles_ksi": "34.5444655886061444277093015465192314928152468678204815097129",
+          "stress_margin_ksi": "0.5444655886061444277093015465192314928152468678204815097129",
+          "target_cycles_within_retained_group_range": true,
+          "target_stress_within_retained_group_range": true
+        },
+        "separate_slope_axial": {
+          "a": "3.70656757901519824986169556531665933664185506578850860579532",
+          "b": "-0.118149787597182949113922741067556099106137142313485083502865",
+          "central_crossing_cycles_at_target_stress": "459625.713160458806480822094023434233286589264237453562021921",
+          "coordinate_comparison": "at_or_above",
+          "crossing_margin_cycles": "219625.713160458806480822094023434233286589264237453562021921",
+          "crossing_within_retained_group_cycle_range": true,
+          "reported_stress_at_target_cycles_ksi": "36.7130079989339637106648121901646482292240659323605049565127",
+          "stress_margin_ksi": "2.7130079989339637106648121901646482292240659323605049565127",
+          "target_cycles_within_retained_group_range": true,
+          "target_stress_within_retained_group_range": true
+        },
+        "separate_slope_circumferential": {
+          "a": "3.61278682474166681607644902908372995307290727806779043983059",
+          "b": "-0.158195238047154757430753612678858907403461643223518006920005",
+          "central_crossing_cycles_at_target_stress": "172689.813271300228717351680407722927793248868080680784749633",
+          "coordinate_comparison": "below",
+          "crossing_margin_cycles": "-67310.186728699771282648319592277072206751131919319215250367",
+          "crossing_within_retained_group_cycle_range": true,
+          "reported_stress_at_target_cycles_ksi": "32.2749645846754348861312790499176409296925746763956177878389",
+          "stress_margin_ksi": "-1.7250354153245651138687209500823590703074253236043822121611",
+          "target_cycles_within_retained_group_range": true,
+          "target_stress_within_retained_group_range": true
+        },
+        "shared_slope_axial": {
+          "a": "3.70646805086812523894668956135135334571079808343483502804940",
+          "b": "-0.133464301467737841532876959344819578657964543817956391021981",
+          "central_crossing_cycles_at_target_stress": "385542.367776074654881340949695899132992431266801654253905391",
+          "coordinate_comparison": "at_or_above",
+          "crossing_margin_cycles": "145542.367776074654881340949695899132992431266801654253905391",
+          "crossing_within_retained_group_cycle_range": true,
+          "reported_stress_at_target_cycles_ksi": "36.2204627107418379102590495894796105486907064522577637343184",
+          "stress_margin_ksi": "2.2204627107418379102590495894796105486907064522577637343184",
+          "target_cycles_within_retained_group_range": true,
+          "target_stress_within_retained_group_range": true
+        },
+        "shared_slope_circumferential": {
+          "a": "3.60917694346628778015131369073645893828183268941274310755668",
+          "b": "-0.133464301467737841532876959344819578657964543817956391021981",
+          "central_crossing_cycles_at_target_stress": "185988.309765593950528258219685615336754454887013285207280047",
+          "coordinate_comparison": "below",
+          "crossing_margin_cycles": "-54011.690234406049471741780314384663245545112986714792719953",
+          "crossing_within_retained_group_cycle_range": true,
+          "reported_stress_at_target_cycles_ksi": "32.8625305595926110635705456710778514984652593606762919278465",
+          "stress_margin_ksi": "-1.1374694404073889364294543289221485015347406393237080721535",
+          "target_cycles_within_retained_group_range": true,
+          "target_stress_within_retained_group_range": true
+        }
+      },
+      "omitted_row_locator": "table2-p22-axial-03",
+      "retained_count": 17
+    },
+    {
+      "curves": {
+        "pooled_log_cycles_inverted": {
+          "a": "3.64829621707213907205319285146871703691754284842785342908739",
+          "b": "-0.177622931379955923531724975154517089870667481754732992262411",
+          "central_crossing_cycles_at_target_stress": "198672.232328721488688822814168488451834830673022626078740129",
+          "coordinate_comparison": "below",
+          "crossing_margin_cycles": "-41327.767671278511311177185831511548165169326977373921259871",
+          "crossing_within_retained_group_cycle_range": true,
+          "reported_stress_at_target_cycles_ksi": "32.8776433586352377781792761290266434229556186429982142323533",
+          "stress_margin_ksi": "-1.1223566413647622218207238709733565770443813570017857676467",
+          "target_cycles_within_retained_group_range": true,
+          "target_stress_within_retained_group_range": true
+        },
+        "pooled_log_stress": {
+          "a": "3.65350924976266393573182493840428628782268239661152850381198",
+          "b": "-0.151103666443643830418627888756147491027356620198068149688162",
+          "central_crossing_cycles_at_target_stress": "231976.721633485690640952181341493270669931960794954420491324",
+          "coordinate_comparison": "below",
+          "crossing_margin_cycles": "-8023.278366514309359047818658506729330068039205045579508676",
+          "crossing_within_retained_group_cycle_range": true,
+          "reported_stress_at_target_cycles_ksi": "33.8257624117410261816389612216332206150749342796713889888553",
+          "stress_margin_ksi": "-0.1742375882589738183610387783667793849250657203286110111447",
+          "target_cycles_within_retained_group_range": true,
+          "target_stress_within_retained_group_range": true
+        },
+        "separate_slope_axial": {
+          "a": "3.70381245955731484822534038783183530786272303263958075180371",
+          "b": "-0.124788512653356435957581678701355996923269396193752051686875",
+          "central_crossing_cycles_at_target_stress": "414549.165598749158232639169673873119109056259700110613468216",
+          "coordinate_comparison": "at_or_above",
+          "crossing_margin_cycles": "174549.165598749158232639169673873119109056259700110613468216",
+          "crossing_within_retained_group_cycle_range": true,
+          "reported_stress_at_target_cycles_ksi": "36.3998268567398119265613803435365771822264188490399028671490",
+          "stress_margin_ksi": "2.3998268567398119265613803435365771822264188490399028671490",
+          "target_cycles_within_retained_group_range": true,
+          "target_stress_within_retained_group_range": true
+        },
+        "separate_slope_circumferential": {
+          "a": "3.61278682474166681607644902908372995307290727806779043983059",
+          "b": "-0.158195238047154757430753612678858907403461643223518006920005",
+          "central_crossing_cycles_at_target_stress": "172689.813271300228717351680407722927793248868080680784749633",
+          "coordinate_comparison": "below",
+          "crossing_margin_cycles": "-67310.186728699771282648319592277072206751131919319215250367",
+          "crossing_within_retained_group_cycle_range": true,
+          "reported_stress_at_target_cycles_ksi": "32.2749645846754348861312790499176409296925746763956177878389",
+          "stress_margin_ksi": "-1.7250354153245651138687209500823590703074253236043822121611",
+          "target_cycles_within_retained_group_range": true,
+          "target_stress_within_retained_group_range": true
+        },
+        "shared_slope_axial": {
+          "a": "3.69520049619570171705976427922403149809871126374875523114113",
+          "b": "-0.141976116279710568949190319892963532641822210060198088859708",
+          "central_crossing_cycles_at_target_stress": "328449.826282477872033898026565268162316350749260079797212520",
+          "coordinate_comparison": "at_or_above",
+          "crossing_margin_cycles": "88449.826282477872033898026565268162316350749260079797212520",
+          "crossing_within_retained_group_cycle_range": true,
+          "reported_stress_at_target_cycles_ksi": "35.5487447051866447136899887892623119903072383488098977375766",
+          "stress_margin_ksi": "1.5487447051866447136899887892623119903072383488098977375766",
+          "target_cycles_within_retained_group_range": true,
+          "target_stress_within_retained_group_range": true
+        },
+        "shared_slope_circumferential": {
+          "a": "3.61041938088108457648101891739343402042190454908103910435037",
+          "b": "-0.141976116279710568949190319892963532641822210060198088859708",
+          "central_crossing_cycles_at_target_stress": "180771.453349241695142378058301535639515235851108793499998430",
+          "coordinate_comparison": "below",
+          "crossing_margin_cycles": "-59228.546650758304857621941698464360484764148891206500001570",
+          "crossing_within_retained_group_cycle_range": true,
+          "reported_stress_at_target_cycles_ksi": "32.6591065027168573096882473502116401263539818757182506585121",
+          "stress_margin_ksi": "-1.3408934972831426903117526497883598736460181242817493414879",
+          "target_cycles_within_retained_group_range": true,
+          "target_stress_within_retained_group_range": true
+        }
+      },
+      "omitted_row_locator": "table2-p22-axial-04",
+      "retained_count": 17
+    },
+    {
+      "curves": {
+        "pooled_log_cycles_inverted": {
+          "a": "3.65961753068667658423541564844996865787475521632417233275796",
+          "b": "-0.161361087384320946318428578970574023671839033842975559796607",
+          "central_crossing_cycles_at_target_stress": "228377.804990498585589045620735676773087366739656449681081988",
+          "coordinate_comparison": "below",
+          "crossing_margin_cycles": "-11622.195009501414410954379264323226912633260343550318918012",
+          "crossing_within_retained_group_cycle_range": true,
+          "reported_stress_at_target_cycles_ksi": "33.7287619355051646831683648597492193571836619069207721780249",
+          "stress_margin_ksi": "-0.2712380644948353168316351402507806428163380930792278219751",
+          "target_cycles_within_retained_group_range": true,
+          "target_stress_within_retained_group_range": true
+        },
+        "pooled_log_stress": {
+          "a": "3.65945373416423945157490681049042941650365397520365948899242",
+          "b": "-0.136209519328604038603937904091087794752409155077374087755433",
+          "central_crossing_cycles_at_target_stress": "265679.684666309736966033856930242554146063803883280921593075",
+          "coordinate_comparison": "at_or_above",
+          "crossing_margin_cycles": "25679.684666309736966033856930242554146063803883280921593075",
+          "crossing_within_retained_group_cycle_range": true,
+          "reported_stress_at_target_cycles_ksi": "34.4740393531223453673437220758367517220461619014127437423330",
+          "stress_margin_ksi": "0.4740393531223453673437220758367517220461619014127437423330",
+          "target_cycles_within_retained_group_range": true,
+          "target_stress_within_retained_group_range": true
+        },
+        "separate_slope_axial": {
+          "a": "3.70580936780653923902365279169941888627589692196510882107696",
+          "b": "-0.118998812291007645182270584579389150186839767807607956965266",
+          "central_crossing_cycles_at_target_stress": "451763.453115182722172553652044334604350453229468698476065000",
+          "coordinate_comparison": "at_or_above",
+          "crossing_margin_cycles": "211763.453115182722172553652044334604350453229468698476065000",
+          "crossing_within_retained_group_cycle_range": true,
+          "reported_stress_at_target_cycles_ksi": "36.6579245694191194245820512605669264353477937273645391506364",
+          "stress_margin_ksi": "2.6579245694191194245820512605669264353477937273645391506364",
+          "target_cycles_within_retained_group_range": true,
+          "target_stress_within_retained_group_range": true
+        },
+        "separate_slope_circumferential": {
+          "a": "3.61278682474166681607644902908372995307290727806779043983059",
+          "b": "-0.158195238047154757430753612678858907403461643223518006920005",
+          "central_crossing_cycles_at_target_stress": "172689.813271300228717351680407722927793248868080680784749633",
+          "coordinate_comparison": "below",
+          "crossing_margin_cycles": "-67310.186728699771282648319592277072206751131919319215250367",
+          "crossing_within_retained_group_cycle_range": true,
+          "reported_stress_at_target_cycles_ksi": "32.2749645846754348861312790499176409296925746763956177878389",
+          "stress_margin_ksi": "-1.7250354153245651138687209500823590703074253236043822121611",
+          "target_cycles_within_retained_group_range": true,
+          "target_stress_within_retained_group_range": true
+        },
+        "shared_slope_axial": {
+          "a": "3.70415265526538587733726740029208014965997051625043576562694",
+          "b": "-0.133104905411351380747064467700707171644625473674710897430124",
+          "central_crossing_cycles_at_target_stress": "380276.853762079649276134384362477473732211447288172372499774",
+          "coordinate_comparison": "at_or_above",
+          "crossing_margin_cycles": "140276.853762079649276134384362477473732211447288172372499774",
+          "crossing_within_retained_group_cycle_range": true,
+          "reported_stress_at_target_cycles_ksi": "36.1480668648100364062759099040764772359331944580379362285952",
+          "stress_margin_ksi": "2.1480668648100364062759099040764772359331944580379362285952",
+          "target_cycles_within_retained_group_range": true,
+          "target_stress_within_retained_group_range": true
+        },
+        "shared_slope_circumferential": {
+          "a": "3.60912448378324147227152794808835779709593717480472316311277",
+          "b": "-0.133104905411351380747064467700707171644625473674710897430124",
+          "central_crossing_cycles_at_target_stress": "186226.773737559959324037308949142083018834924897687965678732",
+          "coordinate_comparison": "below",
+          "crossing_margin_cycles": "-53773.226262440040675962691050857916981165075102312034321268",
+          "crossing_within_retained_group_cycle_range": true,
+          "reported_stress_at_target_cycles_ksi": "32.8711475982145891795610863918311672154254287606363697908304",
+          "stress_margin_ksi": "-1.1288524017854108204389136081688327845745712393636302091696",
+          "target_cycles_within_retained_group_range": true,
+          "target_stress_within_retained_group_range": true
+        }
+      },
+      "omitted_row_locator": "table2-p22-axial-05",
+      "retained_count": 17
+    },
+    {
+      "curves": {
+        "pooled_log_cycles_inverted": {
+          "a": "3.65438224314660998780719149100766114267667012411686006198654",
+          "b": "-0.157567227984751059291687341106057539915916352411176281422218",
+          "central_crossing_cycles_at_target_stress": "225351.112877951217554359238987496992150388113404372970007376",
+          "coordinate_comparison": "below",
+          "crossing_margin_cycles": "-14648.887122048782445640761012503007849611886595627029992624",
+          "crossing_within_retained_group_cycle_range": true,
+          "reported_stress_at_target_cycles_ksi": "33.6642707909118160074084555887288071190709740905674908942264",
+          "stress_margin_ksi": "-0.3357292090881839925915444112711928809290259094325091057736",
+          "target_cycles_within_retained_group_range": true,
+          "target_stress_within_retained_group_range": true
+        },
+        "pooled_log_stress": {
+          "a": "3.65466721769089246597786784087589054624246143011670309893558",
+          "b": "-0.136343787837198220066634581029890923494277687858538852373671",
+          "central_crossing_cycles_at_target_stress": "256267.779367164061202575917933416515471847709186230728708662",
+          "coordinate_comparison": "at_or_above",
+          "crossing_margin_cycles": "16267.779367164061202575917933416515471847709186230728708662",
+          "crossing_within_retained_group_cycle_range": true,
+          "reported_stress_at_target_cycles_ksi": "34.3053903164199126706656316014876002055125971992904072929368",
+          "stress_margin_ksi": "0.3053903164199126706656316014876002055125971992904072929368",
+          "target_cycles_within_retained_group_range": true,
+          "target_stress_within_retained_group_range": true
+        },
+        "separate_slope_axial": {
+          "a": "3.69739062975787867953694345022979410437967572685717130531039",
+          "b": "-0.119186862373957553166003325188695005998950875011862242460385",
+          "central_crossing_cycles_at_target_stress": "419953.780998016408917002526363205908220547943598591447121120",
+          "coordinate_comparison": "at_or_above",
+          "crossing_margin_cycles": "179953.780998016408917002526363205908220547943598591447121120",
+          "crossing_within_retained_group_cycle_range": true,
+          "reported_stress_at_target_cycles_ksi": "36.3446225558485214330616030840012489584878345785281238865409",
+          "stress_margin_ksi": "2.3446225558485214330616030840012489584878345785281238865409",
+          "target_cycles_within_retained_group_range": true,
+          "target_stress_within_retained_group_range": true
+        },
+        "separate_slope_circumferential": {
+          "a": "3.61278682474166681607644902908372995307290727806779043983059",
+          "b": "-0.158195238047154757430753612678858907403461643223518006920005",
+          "central_crossing_cycles_at_target_stress": "172689.813271300228717351680407722927793248868080680784749633",
+          "coordinate_comparison": "below",
+          "crossing_margin_cycles": "-67310.186728699771282648319592277072206751131919319215250367",
+          "crossing_within_retained_group_cycle_range": true,
+          "reported_stress_at_target_cycles_ksi": "32.2749645846754348861312790499176409296925746763956177878389",
+          "stress_margin_ksi": "-1.7250354153245651138687209500823590703074253236043822121611",
+          "target_cycles_within_retained_group_range": true,
+          "target_stress_within_retained_group_range": true
+        },
+        "shared_slope_axial": {
+          "a": "3.69522424496986907680529096811832826717681309515287628914728",
+          "b": "-0.133153579699299086755029098687905619422504747905336680919618",
+          "central_crossing_cycles_at_target_stress": "355440.476291098923154016275045460349046860295362156470811679",
+          "coordinate_comparison": "at_or_above",
+          "crossing_margin_cycles": "115440.476291098923154016275045460349046860295362156470811679",
+          "crossing_within_retained_group_cycle_range": true,
+          "reported_stress_at_target_cycles_ksi": "35.8252319662695176485277760236817423739674458471732422585831",
+          "stress_margin_ksi": "1.8252319662695176485277760236817423739674458471732422585831",
+          "target_cycles_within_retained_group_range": true,
+          "target_stress_within_retained_group_range": true
+        },
+        "shared_slope_circumferential": {
+          "a": "3.60913158858495775947968707356043332231054123023181157048776",
+          "b": "-0.133153579699299086755029098687905619422504747905336680919618",
+          "central_crossing_cycles_at_target_stress": "186194.384421254864681537067263579123560637774983857544503316",
+          "coordinate_comparison": "below",
+          "crossing_margin_cycles": "-53805.615578745135318462932736420876439362225016142455496684",
+          "crossing_within_retained_group_cycle_range": true,
+          "reported_stress_at_target_cycles_ksi": "32.8699804297118040834906376732639526633597180196374841497922",
+          "stress_margin_ksi": "-1.1300195702881959165093623267360473366402819803625158502078",
+          "target_cycles_within_retained_group_range": true,
+          "target_stress_within_retained_group_range": true
+        }
+      },
+      "omitted_row_locator": "table2-p22-axial-06",
+      "retained_count": 17
+    },
+    {
+      "curves": {
+        "pooled_log_cycles_inverted": {
+          "a": "3.65298878106545846384862021485621250357755215566700284010976",
+          "b": "-0.165888008497081148643908693203297103516761698027984503477133",
+          "central_crossing_cycles_at_target_stress": "214542.100244717970384891388383502760100292691312065037246784",
+          "coordinate_comparison": "below",
+          "crossing_margin_cycles": "-25457.899755282029615108611616497239899707308687934962753216",
+          "crossing_within_retained_group_cycle_range": true,
+          "reported_stress_at_target_cycles_ksi": "33.3733946678662516901232738010216729839113714099489739884968",
+          "stress_margin_ksi": "-0.6266053321337483098767261989783270160886285900510260115032",
+          "target_cycles_within_retained_group_range": true,
+          "target_stress_within_retained_group_range": true
+        },
+        "pooled_log_stress": {
+          "a": "3.65557885268203392762003735459643048161027564786373394958032",
+          "b": "-0.142835298830855139188507451308984865082124819720443755209044",
+          "central_crossing_cycles_at_target_stress": "247110.798601272923221293656201946092079685666634480017582244",
+          "coordinate_comparison": "at_or_above",
+          "crossing_margin_cycles": "7110.798601272923221293656201946092079685666634480017582244",
+          "crossing_within_retained_group_cycle_range": true,
+          "reported_stress_at_target_cycles_ksi": "34.1420927300183860966174165289875915228914960772343755497065",
+          "stress_margin_ksi": "0.1420927300183860966174165289875915228914960772343755497065",
+          "target_cycles_within_retained_group_range": true,
+          "target_stress_within_retained_group_range": true
+        },
+        "separate_slope_axial": {
+          "a": "3.70216523770429987417089985908976038524638623313766306202040",
+          "b": "-0.123663851697172784787785564268587569540364521930038940017293",
+          "central_crossing_cycles_at_target_stress": "414388.524845124775332217121185446386340598795059093317772191",
+          "coordinate_comparison": "at_or_above",
+          "crossing_margin_cycles": "174388.524845124775332217121185446386340598795059093317772191",
+          "crossing_within_retained_group_cycle_range": true,
+          "reported_stress_at_target_cycles_ksi": "36.3757157255789315217416169653133204201137097700287367593073",
+          "stress_margin_ksi": "2.3757157255789315217416169653133204201137097700287367593073",
+          "target_cycles_within_retained_group_range": true,
+          "target_stress_within_retained_group_range": true
+        },
+        "separate_slope_circumferential": {
+          "a": "3.61278682474166681607644902908372995307290727806779043983059",
+          "b": "-0.158195238047154757430753612678858907403461643223518006920005",
+          "central_crossing_cycles_at_target_stress": "172689.813271300228717351680407722927793248868080680784749633",
+          "coordinate_comparison": "below",
+          "crossing_margin_cycles": "-67310.186728699771282648319592277072206751131919319215250367",
+          "crossing_within_retained_group_cycle_range": true,
+          "reported_stress_at_target_cycles_ksi": "32.2749645846754348861312790499176409296925746763956177878389",
+          "stress_margin_ksi": "-1.7250354153245651138687209500823590703074253236043822121611",
+          "target_cycles_within_retained_group_range": true,
+          "target_stress_within_retained_group_range": true
+        },
+        "shared_slope_axial": {
+          "a": "3.69754122728900926926432089054980556668874328904242683188753",
+          "b": "-0.137185433934078756014066892720267339943080648460429884438271",
+          "central_crossing_cycles_at_target_stress": "348269.087635462398265663558440721179581101852582641342771792",
+          "coordinate_comparison": "at_or_above",
+          "crossing_margin_cycles": "108269.087635462398265663558440721179581101852582641342771792",
+          "crossing_within_retained_group_cycle_range": true,
+          "reported_stress_at_target_cycles_ksi": "35.7818101766987864455823184027501224066406090798482615409978",
+          "stress_margin_ksi": "1.7818101766987864455823184027501224066406090798482615409978",
+          "target_cycles_within_retained_group_range": true,
+          "target_stress_within_retained_group_range": true
+        },
+        "shared_slope_circumferential": {
+          "a": "3.60972010309836693797127746159799468348923554601399188580616",
+          "b": "-0.137185433934078756014066892720267339943080648460429884438271",
+          "central_crossing_cycles_at_target_stress": "183609.606519666457051595319068201428106272619323433582294767",
+          "coordinate_comparison": "below",
+          "crossing_margin_cycles": "-56390.393480333542948404680931798571893727380676566417705233",
+          "crossing_within_retained_group_cycle_range": true,
+          "reported_stress_at_target_cycles_ksi": "32.7734437101429969929251094233644746793530619930111877024672",
+          "stress_margin_ksi": "-1.2265562898570030070748905766355253206469380069888122975328",
+          "target_cycles_within_retained_group_range": true,
+          "target_stress_within_retained_group_range": true
+        }
+      },
+      "omitted_row_locator": "table2-p22-axial-07",
+      "retained_count": 17
+    },
+    {
+      "curves": {
+        "pooled_log_cycles_inverted": {
+          "a": "3.66499339598823045875103768375816139281152491504277178455191",
+          "b": "-0.165618041919760285059362174849612134937323302103032102508438",
+          "central_crossing_cycles_at_target_stress": "230957.568905838487178424798692005068234064051481776430100923",
+          "coordinate_comparison": "below",
+          "crossing_margin_cycles": "-9042.431094161512821575201307994931765935948518223569899077",
+          "crossing_within_retained_group_cycle_range": true,
+          "reported_stress_at_target_cycles_ksi": "33.7844277187580688778554669621234399613945957210587387628043",
+          "stress_margin_ksi": "-0.2155722812419311221445330378765600386054042789412612371957",
+          "target_cycles_within_retained_group_range": true,
+          "target_stress_within_retained_group_range": true
+        },
+        "pooled_log_stress": {
+          "a": "3.66240879296492961699014181265652431650490749151671759676144",
+          "b": "-0.136610235276904231103158355725186882489994208120082228601066",
+          "central_crossing_cycles_at_target_stress": "270712.273181824814956474369567345142034301802860866530271260",
+          "coordinate_comparison": "at_or_above",
+          "crossing_margin_cycles": "30712.273181824814956474369567345142034301802860866530271260",
+          "crossing_within_retained_group_cycle_range": true,
+          "reported_stress_at_target_cycles_ksi": "34.5639351855887349343595937636126187749180244480924852021946",
+          "stress_margin_ksi": "0.5639351855887349343595937636126187749180244480924852021946",
+          "target_cycles_within_retained_group_range": true,
+          "target_stress_within_retained_group_range": true
+        },
+        "separate_slope_axial": {
+          "a": "3.70866582575098958369602741094603412530109249836745067273886",
+          "b": "-0.119698622655389641323996714299293248391701503442290770046242",
+          "central_crossing_cycles_at_target_stress": "458612.716856169166524031412238367023676381570713496865249112",
+          "coordinate_comparison": "at_or_above",
+          "crossing_margin_cycles": "218612.716856169166524031412238367023676381570713496865249112",
+          "crossing_within_retained_group_cycle_range": true,
+          "reported_stress_at_target_cycles_ksi": "36.7402698167914019093976186388032263707454958937319430589870",
+          "stress_margin_ksi": "2.7402698167914019093976186388032263707454958937319430589870",
+          "target_cycles_within_retained_group_range": true,
+          "target_stress_within_retained_group_range": true
+        },
+        "separate_slope_circumferential": {
+          "a": "3.61278682474166681607644902908372995307290727806779043983059",
+          "b": "-0.158195238047154757430753612678858907403461643223518006920005",
+          "central_crossing_cycles_at_target_stress": "172689.813271300228717351680407722927793248868080680784749633",
+          "coordinate_comparison": "below",
+          "crossing_margin_cycles": "-67310.186728699771282648319592277072206751131919319215250367",
+          "crossing_within_retained_group_cycle_range": true,
+          "reported_stress_at_target_cycles_ksi": "32.2749645846754348861312790499176409296925746763956177878389",
+          "stress_margin_ksi": "-1.7250354153245651138687209500823590703074253236043822121611",
+          "target_cycles_within_retained_group_range": true,
+          "target_stress_within_retained_group_range": true
+        },
+        "shared_slope_axial": {
+          "a": "3.70926033409988423611563842275713893546071448669629552840652",
+          "b": "-0.135119275243210813231784157413005399965622388226325850973597",
+          "central_crossing_cycles_at_target_stress": "387140.486374611322588575894441990034112071032389391896999986",
+          "coordinate_comparison": "at_or_above",
+          "crossing_margin_cycles": "147140.486374611322588575894441990034112071032389391896999986",
+          "crossing_within_retained_group_cycle_range": true,
+          "reported_stress_at_target_cycles_ksi": "36.2691541758979123574737869260958917492364712155565044917656",
+          "stress_margin_ksi": "2.2691541758979123574737869260958917492364712155565044917656",
+          "target_cycles_within_retained_group_range": true,
+          "target_stress_within_retained_group_range": true
+        },
+        "shared_slope_circumferential": {
+          "a": "3.60941851372886713957402937264712831108125442540040302756334",
+          "b": "-0.135119275243210813231784157413005399965622388226325850973597",
+          "central_crossing_cycles_at_target_stress": "184910.412074355315664036864682162962711396271877497782902252",
+          "coordinate_comparison": "below",
+          "crossing_margin_cycles": "-55089.587925644684335963135317837037288603728122502217097748",
+          "crossing_within_retained_group_cycle_range": true,
+          "reported_stress_at_target_cycles_ksi": "32.8228793191348418266457787243037021161551958366014487343980",
+          "stress_margin_ksi": "-1.1771206808651581733542212756962978838448041633985512656020",
+          "target_cycles_within_retained_group_range": true,
+          "target_stress_within_retained_group_range": true
+        }
+      },
+      "omitted_row_locator": "table2-p22-axial-08",
+      "retained_count": 17
+    },
+    {
+      "curves": {
+        "pooled_log_cycles_inverted": {
+          "a": "3.66166988023132684003033430597404994196736989155260612126812",
+          "b": "-0.162630279263918404918577719598950679279256734401615505033414",
+          "central_crossing_cycles_at_target_stress": "229792.357812179715720741075836098071228860401363851592798229",
+          "coordinate_comparison": "below",
+          "crossing_margin_cycles": "-10207.642187820284279258924163901928771139598636148407201771",
+          "crossing_within_retained_group_cycle_range": true,
+          "reported_stress_at_target_cycles_ksi": "33.7605227864548952896565390266464911960102869872351786916469",
+          "stress_margin_ksi": "-0.2394772135451047103434609733535088039897130127648213083531",
+          "target_cycles_within_retained_group_range": true,
+          "target_stress_within_retained_group_range": true
+        },
+        "pooled_log_stress": {
+          "a": "3.66193596819377430058167928904363792846046724931459322720234",
+          "b": "-0.137069713372079705606170075664926942720472448759843310074415",
+          "central_crossing_cycles_at_target_stress": "268880.933310228527115705374169452281634996887105405297947086",
+          "coordinate_comparison": "at_or_above",
+          "crossing_margin_cycles": "28880.933310228527115705374169452281634996887105405297947086",
+          "crossing_within_retained_group_cycle_range": true,
+          "reported_stress_at_target_cycles_ksi": "34.5337020871110789376484965324946045618283716030570697262635",
+          "stress_margin_ksi": "0.5337020871110789376484965324946045618283716030570697262635",
+          "target_cycles_within_retained_group_range": true,
+          "target_stress_within_retained_group_range": true
+        },
+        "separate_slope_axial": {
+          "a": "3.71097092477086659527121251484005002516574129150838605226210",
+          "b": "-0.119628995062131670869272347836505787782559350914054992327513",
+          "central_crossing_cycles_at_target_stress": "467949.920752846854434425176547060330069295841005229909834537",
+          "coordinate_comparison": "at_or_above",
+          "crossing_margin_cycles": "227949.920752846854434425176547060330069295841005229909834537",
+          "crossing_within_retained_group_cycle_range": true,
+          "reported_stress_at_target_cycles_ksi": "36.8273022665369550835328729613226110357728272062769189050096",
+          "stress_margin_ksi": "2.8273022665369550835328729613226110357728272062769189050096",
+          "target_cycles_within_retained_group_range": true,
+          "target_stress_within_retained_group_range": true
+        },
+        "separate_slope_circumferential": {
+          "a": "3.61278682474166681607644902908372995307290727806779043983059",
+          "b": "-0.158195238047154757430753612678858907403461643223518006920005",
+          "central_crossing_cycles_at_target_stress": "172689.813271300228717351680407722927793248868080680784749633",
+          "coordinate_comparison": "below",
+          "crossing_margin_cycles": "-67310.186728699771282648319592277072206751131919319215250367",
+          "crossing_within_retained_group_cycle_range": true,
+          "reported_stress_at_target_cycles_ksi": "32.2749645846754348861312790499176409296925746763956177878389",
+          "stress_margin_ksi": "-1.7250354153245651138687209500823590703074253236043822121611",
+          "target_cycles_within_retained_group_range": true,
+          "target_stress_within_retained_group_range": true
+        },
+        "shared_slope_axial": {
+          "a": "3.70890719153866141600822077507493589382773006988453654706329",
+          "b": "-0.133441429019459004440814496398258282562043261204251196103489",
+          "central_crossing_cycles_at_target_stress": "392745.230618460344213937133628245934222536710764927927578619",
+          "coordinate_comparison": "at_or_above",
+          "crossing_margin_cycles": "152745.230618460344213937133628245934222536710764927927578619",
+          "crossing_within_retained_group_cycle_range": true,
+          "reported_stress_at_target_cycles_ksi": "36.3096444083998414059555428893909713020403415704575015689433",
+          "stress_margin_ksi": "2.3096444083998414059555428893909713020403415704575015689433",
+          "target_cycles_within_retained_group_range": true,
+          "target_stress_within_retained_group_range": true
+        },
+        "shared_slope_circumferential": {
+          "a": "3.60917360486152047957686984565439711147965178860923300279881",
+          "b": "-0.133441429019459004440814496398258282562043261204251196103489",
+          "central_crossing_cycles_at_target_stress": "186003.438579976324417357995074949266866392209531267778649403",
+          "coordinate_comparison": "below",
+          "crossing_margin_cycles": "-53996.561420023675582642004925050733133607790468732221350597",
+          "crossing_within_retained_group_cycle_range": true,
+          "reported_stress_at_target_cycles_ksi": "32.8630788922050355771327444466579556293694001973521352805859",
+          "stress_margin_ksi": "-1.1369211077949644228672555533420443706305998026478647194141",
+          "target_cycles_within_retained_group_range": true,
+          "target_stress_within_retained_group_range": true
+        }
+      },
+      "omitted_row_locator": "table2-p22-axial-09",
+      "retained_count": 17
+    },
+    {
+      "curves": {
+        "pooled_log_cycles_inverted": {
+          "a": "3.66001000129986683388844757307628027631735496214172413978682",
+          "b": "-0.162191624901466830882210223539154273142079756180561188604119",
+          "central_crossing_cycles_at_target_stress": "227965.031109241159839258562892730438611664099560321704778270",
+          "coordinate_comparison": "below",
+          "crossing_margin_cycles": "-12034.968890758840160741437107269561388335900439678295221730",
+          "crossing_within_retained_group_cycle_range": true,
+          "reported_stress_at_target_cycles_ksi": "33.7174768640415172505366260991383538826289428667356116231692",
+          "stress_margin_ksi": "-0.2825231359584827494633739008616461173710571332643883768308",
+          "target_cycles_within_retained_group_range": true,
+          "target_stress_within_retained_group_range": true
+        },
+        "pooled_log_stress": {
+          "a": "3.66042045627697252430145585430277706893358558734782836123502",
+          "b": "-0.137006257253823358943703647935860262478209613011956684937873",
+          "central_crossing_cycles_at_target_stress": "266044.913419390512953961973550907389023270870395304770826777",
+          "coordinate_comparison": "at_or_above",
+          "crossing_margin_cycles": "26044.913419390512953961973550907389023270870395304770826777",
+          "crossing_within_retained_group_cycle_range": true,
+          "reported_stress_at_target_cycles_ksi": "34.4833211160953923186162991974684787256621523667886057015004",
+          "stress_margin_ksi": "0.4833211160953923186162991974684787256621523667886057015004",
+          "target_cycles_within_retained_group_range": true,
+          "target_stress_within_retained_group_range": true
+        },
+        "separate_slope_axial": {
+          "a": "3.70832137743843542329753877529725052358751271963708660172779",
+          "b": "-0.119497605237832435995315575807817891105095530379050800013778",
+          "central_crossing_cycles_at_target_stress": "458465.783485226892283105921870149089169493083157784409561315",
+          "coordinate_comparison": "at_or_above",
+          "crossing_margin_cycles": "218465.783485226892283105921870149089169493083157784409561315",
+          "crossing_within_retained_group_cycle_range": true,
+          "reported_stress_at_target_cycles_ksi": "36.7340809308845527095618116570179247406885984283719206846744",
+          "stress_margin_ksi": "2.7340809308845527095618116570179247406885984283719206846744",
+          "target_cycles_within_retained_group_range": true,
+          "target_stress_within_retained_group_range": true
+        },
+        "separate_slope_circumferential": {
+          "a": "3.61278682474166681607644902908372995307290727806779043983059",
+          "b": "-0.158195238047154757430753612678858907403461643223518006920005",
+          "central_crossing_cycles_at_target_stress": "172689.813271300228717351680407722927793248868080680784749633",
+          "coordinate_comparison": "below",
+          "crossing_margin_cycles": "-67310.186728699771282648319592277072206751131919319215250367",
+          "crossing_within_retained_group_cycle_range": true,
+          "reported_stress_at_target_cycles_ksi": "32.2749645846754348861312790499176409296925746763956177878389",
+          "stress_margin_ksi": "-1.7250354153245651138687209500823590703074253236043822121611",
+          "target_cycles_within_retained_group_range": true,
+          "target_stress_within_retained_group_range": true
+        },
+        "shared_slope_axial": {
+          "a": "3.70609739898090623032627358406610713274544379465058285072134",
+          "b": "-0.133351436962164350303735726791952613568265663695515647809554",
+          "central_crossing_cycles_at_target_stress": "384911.615298194002087065497168485576844036164531900081727838",
+          "coordinate_comparison": "at_or_above",
+          "crossing_margin_cycles": "144911.615298194002087065497168485576844036164531900081727838",
+          "crossing_within_retained_group_cycle_range": true,
+          "reported_stress_at_target_cycles_ksi": "36.2106177863164395226889976031983541685826186948251916309249",
+          "stress_margin_ksi": "2.2106177863164395226889976031983541685826186948251916309249",
+          "target_cycles_within_retained_group_range": true,
+          "target_stress_within_retained_group_range": true
+        },
+        "shared_slope_circumferential": {
+          "a": "3.60916046906128430151676583042927706989447725468031151894714",
+          "b": "-0.133351436962164350303735726791952613568265663695515647809554",
+          "central_crossing_cycles_at_target_stress": "186063.025516162956333261333622987019860632403645076304524855",
+          "coordinate_comparison": "below",
+          "crossing_margin_cycles": "-53936.974483837043666738666377012980139367596354923695475145",
+          "crossing_within_retained_group_cycle_range": true,
+          "reported_stress_at_target_cycles_ksi": "32.8652364055046636731632974733691721503692567742754932031549",
+          "stress_margin_ksi": "-1.1347635944953363268367025266308278496307432257245067968451",
+          "target_cycles_within_retained_group_range": true,
+          "target_stress_within_retained_group_range": true
+        }
+      },
+      "omitted_row_locator": "table2-p22-axial-10",
+      "retained_count": 17
+    },
+    {
+      "curves": {
+        "pooled_log_cycles_inverted": {
+          "a": "3.66276961941852033771202191541191686030562538786450587838733",
+          "b": "-0.163036533182597203195922620482274144178183367224867561875709",
+          "central_crossing_cycles_at_target_stress": "230868.497527511979469068981357111160857069677361346222690190",
+          "coordinate_comparison": "below",
+          "crossing_margin_cycles": "-9131.502472488020530931018642888839142930322638653777309810",
+          "crossing_within_retained_group_cycle_range": true,
+          "reported_stress_at_target_cycles_ksi": "33.7856525489295738938665707187565743119260666536618193610227",
+          "stress_margin_ksi": "-0.2143474510704261061334292812434256880739333463381806389773",
+          "target_cycles_within_retained_group_range": true,
+          "target_stress_within_retained_group_range": true
+        },
+        "pooled_log_stress": {
+          "a": "3.66179181952026204759790523680859606191410523198611693448869",
+          "b": "-0.136542164005559781352312956858745665608860216313761681309207",
+          "central_crossing_cycles_at_target_stress": "269625.636093976396030353235656699781736740232906134843514176",
+          "coordinate_comparison": "at_or_above",
+          "crossing_margin_cycles": "29625.636093976396030353235656699781736740232906134843514176",
+          "crossing_within_retained_group_cycle_range": true,
+          "reported_stress_at_target_cycles_ksi": "34.5446753359390046438236569156088748422365437456558329840251",
+          "stress_margin_ksi": "0.5446753359390046438236569156088748422365437456558329840251",
+          "target_cycles_within_retained_group_range": true,
+          "target_stress_within_retained_group_range": true
+        },
+        "separate_slope_axial": {
+          "a": "3.70845574736742392605096810401947077623369667399787255575218",
+          "b": "-0.119498370983156232040842548105124411985314963924718392610534",
+          "central_crossing_cycles_at_target_stress": "458977.116711052666870551655694135933927888598720084122661532",
+          "coordinate_comparison": "at_or_above",
+          "crossing_margin_cycles": "218977.116711052666870551655694135933927888598720084122661532",
+          "crossing_within_retained_group_cycle_range": true,
+          "reported_stress_at_target_cycles_ksi": "36.7389925890496532013711301168347719415211653587882907392181",
+          "stress_margin_ksi": "2.7389925890496532013711301168347719415211653587882907392181",
+          "target_cycles_within_retained_group_range": true,
+          "target_stress_within_retained_group_range": true
+        },
+        "separate_slope_circumferential": {
+          "a": "3.60398824863609725012268974465842899220079507571354740373304",
+          "b": "-0.151862627703442666680022786291381892595550622797195965581711",
+          "central_crossing_cycles_at_target_stress": "166724.187444437965780056205585853426007006592779179375084385",
+          "coordinate_comparison": "below",
+          "crossing_margin_cycles": "-73275.812555562034219943794414146573992993407220820624915615",
+          "crossing_within_retained_group_cycle_range": true,
+          "reported_stress_at_target_cycles_ksi": "32.1700940799637775784976839105343766706447745470106193543089",
+          "stress_margin_ksi": "-1.8299059200362224215023160894656233293552254529893806456911",
+          "target_cycles_within_retained_group_range": true,
+          "target_stress_within_retained_group_range": true
+        },
+        "shared_slope_axial": {
+          "a": "3.70675821050518110370662056499844883600179457440928876230540",
+          "b": "-0.129982570718227413950833063849152979558594854867110365545175",
+          "central_crossing_cycles_at_target_stress": "400626.978114941332902726641732617918865878635960530352622520",
+          "coordinate_comparison": "at_or_above",
+          "crossing_margin_cycles": "160626.978114941332902726641732617918865878635960530352622520",
+          "crossing_within_retained_group_cycle_range": true,
+          "reported_stress_at_target_cycles_ksi": "36.3415797513050488798230793492660674242714393591491799396115",
+          "stress_margin_ksi": "2.3415797513050488798230793492660674242714393591491799396115",
+          "target_cycles_within_retained_group_range": true,
+          "target_stress_within_retained_group_range": true
+        },
+        "shared_slope_circumferential": {
+          "a": "3.59696619003957034093032205537811848198786306405590967166041",
+          "b": "-0.129982570718227413950833063849152979558594854867110365545175",
+          "central_crossing_cycles_at_target_stress": "172149.539697306363205437447831344615423019095434634104015048",
+          "coordinate_comparison": "below",
+          "crossing_margin_cycles": "-67850.460302693636794562552168655384576980904565365895984952",
+          "crossing_within_retained_group_cycle_range": true,
+          "reported_stress_at_target_cycles_ksi": "32.5627993634591545877784581570860740112533946097592843591599",
+          "stress_margin_ksi": "-1.4372006365408454122215418429139259887466053902407156408401",
+          "target_cycles_within_retained_group_range": true,
+          "target_stress_within_retained_group_range": true
+        }
+      },
+      "omitted_row_locator": "table2-p22-circumferential-01",
+      "retained_count": 17
+    },
+    {
+      "curves": {
+        "pooled_log_cycles_inverted": {
+          "a": "3.67310352246947965601791748891928113664995459903057625484811",
+          "b": "-0.150308230706719430292989626895161784612129260880607463458039",
+          "central_crossing_cycles_at_target_stress": "265456.426201095020419102265378862044985305927079298622389780",
+          "coordinate_comparison": "at_or_above",
+          "crossing_margin_cycles": "25456.426201095020419102265378862044985305927079298622389780",
+          "crossing_within_retained_group_cycle_range": true,
+          "reported_stress_at_target_cycles_ksi": "34.5191197271821062890978821349405726722637550641890653416146",
+          "stress_margin_ksi": "0.5191197271821062890978821349405726722637550641890653416146",
+          "target_cycles_within_retained_group_range": true,
+          "target_stress_within_retained_group_range": true
+        },
+        "pooled_log_stress": {
+          "a": "3.67454584980614254099152394353408209093074436479104390764865",
+          "b": "-0.131829079638687621250916087582489928381492457232689700783105",
+          "central_crossing_cycles_at_target_stress": "307735.851931229936570550904973210748756817497744647846517930",
+          "coordinate_comparison": "at_or_above",
+          "crossing_margin_cycles": "67735.851931229936570550904973210748756817497744647846517930",
+          "crossing_within_retained_group_cycle_range": true,
+          "reported_stress_at_target_cycles_ksi": "35.1327453632705933500985713754100005760140995278887336439139",
+          "stress_margin_ksi": "1.1327453632705933500985713754100005760140995278887336439139",
+          "target_cycles_within_retained_group_range": true,
+          "target_stress_within_retained_group_range": true
+        },
+        "separate_slope_axial": {
+          "a": "3.70845574736742392605096810401947077623369667399787255575218",
+          "b": "-0.119498370983156232040842548105124411985314963924718392610534",
+          "central_crossing_cycles_at_target_stress": "458977.116711052666870551655694135933927888598720084122661532",
+          "coordinate_comparison": "at_or_above",
+          "crossing_margin_cycles": "218977.116711052666870551655694135933927888598720084122661532",
+          "crossing_within_retained_group_cycle_range": true,
+          "reported_stress_at_target_cycles_ksi": "36.7389925890496532013711301168347719415211653587882907392181",
+          "stress_margin_ksi": "2.7389925890496532013711301168347719415211653587882907392181",
+          "target_cycles_within_retained_group_range": true,
+          "target_stress_within_retained_group_range": true
+        },
+        "separate_slope_circumferential": {
+          "a": "3.62969260447024648509128945694154077074309806066692884057562",
+          "b": "-0.149488419611998886899763205750823506212799513440871576949855",
+          "central_crossing_cycles_at_target_stress": "199618.533038324681182782556650315339053726506132685971663236",
+          "coordinate_comparison": "below",
+          "crossing_margin_cycles": "-40381.466961675318817217443349684660946273493867314028336764",
+          "crossing_within_retained_group_cycle_range": true,
+          "reported_stress_at_target_cycles_ksi": "33.0764042786297100319990375646756878542906111187094920883755",
+          "stress_margin_ksi": "-0.9235957213702899680009624353243121457093888812905079116245",
+          "target_cycles_within_retained_group_range": true,
+          "target_stress_within_retained_group_range": true
+        },
+        "shared_slope_axial": {
+          "a": "3.70677409489830689492333107896475764138265873931184245239327",
+          "b": "-0.129884466721839873392700107654696496383563129288596661481164",
+          "central_crossing_cycles_at_target_stress": "401096.215244536216274954000766771059633428178970249767980829",
+          "coordinate_comparison": "at_or_above",
+          "crossing_margin_cycles": "161096.215244536216274954000766771059633428178970249767980829",
+          "crossing_within_retained_group_cycle_range": true,
+          "reported_stress_at_target_cycles_ksi": "36.3452784720537699324733638462970519281333829780780543888236",
+          "stress_margin_ksi": "2.3452784720537699324733638462970519281333829780780543888236",
+          "target_cycles_within_retained_group_range": true,
+          "target_stress_within_retained_group_range": true
+        },
+        "shared_slope_circumferential": {
+          "a": "3.62887410861653047721933839160039354802448017148421381825905",
+          "b": "-0.129884466721839873392700107654696496383563129288596661481164",
+          "central_crossing_cycles_at_target_stress": "220178.295581512060107544766167479541452468737574721990446758",
+          "coordinate_comparison": "below",
+          "crossing_margin_cycles": "-19821.704418487939892455233832520458547531262425278009553242",
+          "crossing_within_retained_group_cycle_range": true,
+          "reported_stress_at_target_cycles_ksi": "33.6214520977570510146578347167978715968113254289207774963259",
+          "stress_margin_ksi": "-0.3785479022429489853421652832021284031886745710792225036741",
+          "target_cycles_within_retained_group_range": true,
+          "target_stress_within_retained_group_range": true
+        }
+      },
+      "omitted_row_locator": "table2-p22-circumferential-02",
+      "retained_count": 17
+    },
+    {
+      "curves": {
+        "pooled_log_cycles_inverted": {
+          "a": "3.66794114622936508423153043178942090861769292700116882273591",
+          "b": "-0.156282591779556646356866536080737267826363958195555027068619",
+          "central_crossing_cycles_at_target_stress": "247422.449947011334523417808229111647234511281059032737416576",
+          "coordinate_comparison": "at_or_above",
+          "crossing_margin_cycles": "7422.449947011334523417808229111647234511281059032737416576",
+          "crossing_within_retained_group_cycle_range": true,
+          "reported_stress_at_target_cycles_ksi": "34.1622291498258177286863021378821857593398807492168058523010",
+          "stress_margin_ksi": "0.1622291498258177286863021378821857593398807492168058523010",
+          "target_cycles_within_retained_group_range": true,
+          "target_stress_within_retained_group_range": true
+        },
+        "pooled_log_stress": {
+          "a": "3.67059946621031471095269498527762151241858683208564496740369",
+          "b": "-0.131691325753300625775169255323711879280965082214174243579207",
+          "central_crossing_cycles_at_target_stress": "299002.127758147698803089877320573634132232860317223560570254",
+          "coordinate_comparison": "at_or_above",
+          "crossing_margin_cycles": "59002.127758147698803089877320573634132232860317223560570254",
+          "crossing_within_retained_group_cycle_range": true,
+          "reported_stress_at_target_cycles_ksi": "34.9985918398400407295020884894545158271791450117115407082292",
+          "stress_margin_ksi": "0.9985918398400407295020884894545158271791450117115407082292",
+          "target_cycles_within_retained_group_range": true,
+          "target_stress_within_retained_group_range": true
+        },
+        "separate_slope_axial": {
+          "a": "3.70845574736742392605096810401947077623369667399787255575218",
+          "b": "-0.119498370983156232040842548105124411985314963924718392610534",
+          "central_crossing_cycles_at_target_stress": "458977.116711052666870551655694135933927888598720084122661532",
+          "coordinate_comparison": "at_or_above",
+          "crossing_margin_cycles": "218977.116711052666870551655694135933927888598720084122661532",
+          "crossing_within_retained_group_cycle_range": true,
+          "reported_stress_at_target_cycles_ksi": "36.7389925890496532013711301168347719415211653587882907392181",
+          "stress_margin_ksi": "2.7389925890496532013711301168347719415211653587882907392181",
+          "target_cycles_within_retained_group_range": true,
+          "target_stress_within_retained_group_range": true
+        },
+        "separate_slope_circumferential": {
+          "a": "3.61868195151405499140236857255629162008969815906302789952857",
+          "b": "-0.152746291373959549332580677128541342682904031576234294978939",
+          "central_crossing_cycles_at_target_stress": "183017.257914625604371340334832051958235490487855909954190804",
+          "coordinate_comparison": "below",
+          "crossing_margin_cycles": "-56982.742085374395628659665167948041764509512144090045809196",
+          "crossing_within_retained_group_cycle_range": true,
+          "reported_stress_at_target_cycles_ksi": "32.6210357496078042345830079429087671005190990017059860584818",
+          "stress_margin_ksi": "-1.3789642503921957654169920570912328994809009982940139415182",
+          "target_cycles_within_retained_group_range": true,
+          "target_stress_within_retained_group_range": true
+        },
+        "shared_slope_axial": {
+          "a": "3.70671680232096639793321130034988104547081668249322116149312",
+          "b": "-0.130238312837076021943815073341839002173683740691201337625594",
+          "central_crossing_cycles_at_target_stress": "399409.639173344886669937274472720340272152087129813284660181",
+          "coordinate_comparison": "at_or_above",
+          "crossing_margin_cycles": "159409.639173344886669937274472720340272152087129813284660181",
+          "crossing_within_retained_group_cycle_range": true,
+          "reported_stress_at_target_cycles_ksi": "36.3319395213098251950488374962632636146918936490078409837223",
+          "stress_margin_ksi": "2.3319395213098251950488374962632636146918936490078409837223",
+          "target_cycles_within_retained_group_range": true,
+          "target_stress_within_retained_group_range": true
+        },
+        "shared_slope_circumferential": {
+          "a": "3.61938472976339723391733640940547550945980095388583977202172",
+          "b": "-0.130238312837076021943815073341839002173683740691201337625594",
+          "central_crossing_cycles_at_target_stress": "204267.748947280610806986593538584388156093572044263426632142",
+          "coordinate_comparison": "below",
+          "crossing_margin_cycles": "-35732.251052719389193013406461415611843906427955736573367858",
+          "crossing_within_retained_group_cycle_range": true,
+          "reported_stress_at_target_cycles_ksi": "33.2935990726367564725832792319083499751302621771879543424851",
+          "stress_margin_ksi": "-0.7064009273632435274167207680916500248697378228120456575149",
+          "target_cycles_within_retained_group_range": true,
+          "target_stress_within_retained_group_range": true
+        }
+      },
+      "omitted_row_locator": "table2-p22-circumferential-03",
+      "retained_count": 17
+    },
+    {
+      "curves": {
+        "pooled_log_cycles_inverted": {
+          "a": "3.66377706571111804795788799876028364173889221869931818785753",
+          "b": "-0.163142926684838378000440193311739026449947194039530475687927",
+          "central_crossing_cycles_at_target_stress": "232171.859743111647787083527558788026549499390193255707841736",
+          "coordinate_comparison": "below",
+          "crossing_margin_cycles": "-7828.140256888352212916472441211973450500609806744292158264",
+          "crossing_within_retained_group_cycle_range": true,
+          "reported_stress_at_target_cycles_ksi": "33.8165569680941801807397824607678431579293235277918680120525",
+          "stress_margin_ksi": "-0.1834430319058198192602175392321568420706764722081319879475",
+          "target_cycles_within_retained_group_range": true,
+          "target_stress_within_retained_group_range": true
+        },
+        "pooled_log_stress": {
+          "a": "3.66355515207465435740530161856241855038862254760712270789000",
+          "b": "-0.137379284161651767746850485144444170566754223872556540877986",
+          "central_crossing_cycles_at_target_stress": "271463.053728699106726042706715261949866324321866624278471466",
+          "coordinate_comparison": "at_or_above",
+          "crossing_margin_cycles": "31463.053728699106726042706715261949866324321866624278471466",
+          "crossing_within_retained_group_cycle_range": true,
+          "reported_stress_at_target_cycles_ksi": "34.5802905899604883347155695035432007373423912710937533314977",
+          "stress_margin_ksi": "0.5802905899604883347155695035432007373423912710937533314977",
+          "target_cycles_within_retained_group_range": true,
+          "target_stress_within_retained_group_range": true
+        },
+        "separate_slope_axial": {
+          "a": "3.70845574736742392605096810401947077623369667399787255575218",
+          "b": "-0.119498370983156232040842548105124411985314963924718392610534",
+          "central_crossing_cycles_at_target_stress": "458977.116711052666870551655694135933927888598720084122661532",
+          "coordinate_comparison": "at_or_above",
+          "crossing_margin_cycles": "218977.116711052666870551655694135933927888598720084122661532",
+          "crossing_within_retained_group_cycle_range": true,
+          "reported_stress_at_target_cycles_ksi": "36.7389925890496532013711301168347719415211653587882907392181",
+          "stress_margin_ksi": "2.7389925890496532013711301168347719415211653587882907392181",
+          "target_cycles_within_retained_group_range": true,
+          "target_stress_within_retained_group_range": true
+        },
+        "separate_slope_circumferential": {
+          "a": "3.60827937043824677732567367425502130282467017430256695494418",
+          "b": "-0.156140291894957748746721829915204760908922777943951729636947",
+          "central_crossing_cycles_at_target_stress": "168986.557784728763439946311873174306869714692660738162952042",
+          "coordinate_comparison": "below",
+          "crossing_margin_cycles": "-71013.442215271236560053688126825693130285307339261837047958",
+          "crossing_within_retained_group_cycle_range": true,
+          "reported_stress_at_target_cycles_ksi": "32.1876689146154709097383180079811281860912271200085407770120",
+          "stress_margin_ksi": "-1.8123310853845290902616819920188718139087728799914592229880",
+          "target_cycles_within_retained_group_range": true,
+          "target_stress_within_retained_group_range": true
+        },
+        "shared_slope_axial": {
+          "a": "3.70640389585600215364146988253979572431710183642433949174536",
+          "b": "-0.132170862256206646918281399520927706191834318896125823106429",
+          "central_crossing_cycles_at_target_stress": "390478.094132682281839273535423623624268115389943745227490510",
+          "coordinate_comparison": "at_or_above",
+          "crossing_margin_cycles": "150478.094132682281839273535423623624268115389943745227490510",
+          "crossing_within_retained_group_cycle_range": true,
+          "reported_stress_at_target_cycles_ksi": "36.2591744647384047407951681685435644630015804570602171551756",
+          "stress_margin_ksi": "2.2591744647384047407951681685435644630015804570602171551756",
+          "target_cycles_within_retained_group_range": true,
+          "target_stress_within_retained_group_range": true
+        },
+        "shared_slope_circumferential": {
+          "a": "3.60223370932047963576228635224186315822122037329633720196134",
+          "b": "-0.132170862256206646918281399520927706191834318896125823106429",
+          "central_crossing_cycles_at_target_stress": "177544.978754241732240028765123437861851454899650269811299775",
+          "coordinate_comparison": "below",
+          "crossing_margin_cycles": "-62455.021245758267759971234876562138148545100349730188700225",
+          "crossing_within_retained_group_cycle_range": true,
+          "reported_stress_at_target_cycles_ksi": "32.6721244623851323647486170019562924697357375750718187883709",
+          "stress_margin_ksi": "-1.3278755376148676352513829980437075302642624249281812116291",
+          "target_cycles_within_retained_group_range": true,
+          "target_stress_within_retained_group_range": true
+        }
+      },
+      "omitted_row_locator": "table2-p22-circumferential-04",
+      "retained_count": 17
+    },
+    {
+      "curves": {
+        "pooled_log_cycles_inverted": {
+          "a": "3.66070115353047083623942487035887007910363930259787046291067",
+          "b": "-0.163502596004560713961348212937540366906000116473995323829126",
+          "central_crossing_cycles_at_target_stress": "227423.146313318482447207270929555246600246748487009611310757",
+          "coordinate_comparison": "below",
+          "crossing_margin_cycles": "-12576.853686681517552792729070444753399753251512990388689243",
+          "crossing_within_retained_group_cycle_range": true,
+          "reported_stress_at_target_cycles_ksi": "33.7020862595005287411209951467874339244090977303988565968174",
+          "stress_margin_ksi": "-0.2979137404994712588790048532125660755909022696011434031826",
+          "target_cycles_within_retained_group_range": true,
+          "target_stress_within_retained_group_range": true
+        },
+        "pooled_log_stress": {
+          "a": "3.66274502314911564650808182387273035936000174890142037505376",
+          "b": "-0.137316463019184350096512270160270295117111092705486911341927",
+          "central_crossing_cycles_at_target_stress": "269989.536107327095450512630717139428722845134497827420070859",
+          "coordinate_comparison": "at_or_above",
+          "crossing_margin_cycles": "29989.536107327095450512630717139428722845134497827420070859",
+          "crossing_within_retained_group_cycle_range": true,
+          "reported_stress_at_target_cycles_ksi": "34.5541877980178583512392812569217666506637651257473543598003",
+          "stress_margin_ksi": "0.5541877980178583512392812569217666506637651257473543598003",
+          "target_cycles_within_retained_group_range": true,
+          "target_stress_within_retained_group_range": true
+        },
+        "separate_slope_axial": {
+          "a": "3.70845574736742392605096810401947077623369667399787255575218",
+          "b": "-0.119498370983156232040842548105124411985314963924718392610534",
+          "central_crossing_cycles_at_target_stress": "458977.116711052666870551655694135933927888598720084122661532",
+          "coordinate_comparison": "at_or_above",
+          "crossing_margin_cycles": "218977.116711052666870551655694135933927888598720084122661532",
+          "crossing_within_retained_group_cycle_range": true,
+          "reported_stress_at_target_cycles_ksi": "36.7389925890496532013711301168347719415211653587882907392181",
+          "stress_margin_ksi": "2.7389925890496532013711301168347719415211653587882907392181",
+          "target_cycles_within_retained_group_range": true,
+          "target_stress_within_retained_group_range": true
+        },
+        "separate_slope_circumferential": {
+          "a": "3.60265499597984303086349342048407721327897590749565719825090",
+          "b": "-0.163413334749086720628760131596168562913451223704595700559078",
+          "central_crossing_cycles_at_target_stress": "159501.051425275876550115478675024770617722794395194627966195",
+          "coordinate_comparison": "below",
+          "crossing_margin_cycles": "-80498.948574724123449884521324975229382277205604805372033805",
+          "crossing_within_retained_group_cycle_range": true,
+          "reported_stress_at_target_cycles_ksi": "31.8039892534630647639598345131332585922494344714340212058077",
+          "stress_margin_ksi": "-2.1960107465369352360401654868667414077505655285659787941923",
+          "target_cycles_within_retained_group_range": true,
+          "target_stress_within_retained_group_range": true
+        },
+        "shared_slope_axial": {
+          "a": "3.70599327362614637167824560415353038939318916050652483104386",
+          "b": "-0.134706916446971263491105838842003369870499785579019897173126",
+          "central_crossing_cycles_at_target_stress": "379433.053122589064841020663239474222585008088913322409527702",
+          "coordinate_comparison": "at_or_above",
+          "crossing_margin_cycles": "139433.053122589064841020663239474222585008088913322409527702",
+          "crossing_within_retained_group_cycle_range": true,
+          "reported_stress_at_target_cycles_ksi": "36.1639070838224970548844290005770989124960452805112224062592",
+          "stress_margin_ksi": "2.1639070838224970548844290005770989124960452805112224062592",
+          "target_cycles_within_retained_group_range": true,
+          "target_stress_within_retained_group_range": true
+        },
+        "shared_slope_circumferential": {
+          "a": "3.60145645788464521892219274119355394859423815034561388277352",
+          "b": "-0.134706916446971263491105838842003369870499785579019897173126",
+          "central_crossing_cycles_at_target_stress": "174626.015650412506543312316063600890528730287564371502700334",
+          "coordinate_comparison": "below",
+          "crossing_margin_cycles": "-65373.984349587493456687683936399109471269712435628497299666",
+          "crossing_within_retained_group_cycle_range": true,
+          "reported_stress_at_target_cycles_ksi": "32.5743368064322402150112163521481123951514835417463450914290",
+          "stress_margin_ksi": "-1.4256631935677597849887836478518876048485164582536549085710",
+          "target_cycles_within_retained_group_range": true,
+          "target_stress_within_retained_group_range": true
+        }
+      },
+      "omitted_row_locator": "table2-p22-circumferential-05",
+      "retained_count": 17
+    },
+    {
+      "curves": {
+        "pooled_log_cycles_inverted": {
+          "a": "3.66604459447640484481879733441022781166508364039673148876426",
+          "b": "-0.165739973456948377330323657179150095918262964547691433446888",
+          "central_crossing_cycles_at_target_stress": "232283.975244046157147625387594405345567054108015929709152031",
+          "coordinate_comparison": "below",
+          "crossing_margin_cycles": "-7716.024755953842852374612405594654432945891984070290847969",
+          "crossing_within_retained_group_cycle_range": true,
+          "reported_stress_at_target_cycles_ksi": "33.8163505357841867965277018925047722250507213888089436346488",
+          "stress_margin_ksi": "-0.1836494642158132034722981074952277749492786111910563653512",
+          "target_cycles_within_retained_group_range": true,
+          "target_stress_within_retained_group_range": true
+        },
+        "pooled_log_stress": {
+          "a": "3.66408323837017433418515045791498076996882184003811717203734",
+          "b": "-0.138168297734998601513143461818628455188901981762733765606154",
+          "central_crossing_cycles_at_target_stress": "270952.966245680356369404910577558848499248781971667695192001",
+          "coordinate_comparison": "at_or_above",
+          "crossing_margin_cycles": "30952.966245680356369404910577558848499248781971667695192001",
+          "crossing_within_retained_group_cycle_range": true,
+          "reported_stress_at_target_cycles_ksi": "34.5746658570230244844804519357779937238740161267730830102442",
+          "stress_margin_ksi": "0.5746658570230244844804519357779937238740161267730830102442",
+          "target_cycles_within_retained_group_range": true,
+          "target_stress_within_retained_group_range": true
+        },
+        "separate_slope_axial": {
+          "a": "3.70845574736742392605096810401947077623369667399787255575218",
+          "b": "-0.119498370983156232040842548105124411985314963924718392610534",
+          "central_crossing_cycles_at_target_stress": "458977.116711052666870551655694135933927888598720084122661532",
+          "coordinate_comparison": "at_or_above",
+          "crossing_margin_cycles": "218977.116711052666870551655694135933927888598720084122661532",
+          "crossing_within_retained_group_cycle_range": true,
+          "reported_stress_at_target_cycles_ksi": "36.7389925890496532013711301168347719415211653587882907392181",
+          "stress_margin_ksi": "2.7389925890496532013711301168347719415211653587882907392181",
+          "target_cycles_within_retained_group_range": true,
+          "target_stress_within_retained_group_range": true
+        },
+        "separate_slope_circumferential": {
+          "a": "3.61332414831437007799462295723125833023813231715015647570546",
+          "b": "-0.158738589647559337969266696966201475857812248591902278572318",
+          "central_crossing_cycles_at_target_stress": "172951.622522613446810311697274273901610486800008228781392260",
+          "coordinate_comparison": "below",
+          "crossing_margin_cycles": "-67048.377477386553189688302725726098389513199991771218607740",
+          "crossing_within_retained_group_cycle_range": true,
+          "reported_stress_at_target_cycles_ksi": "32.2769539532256991623547718565413224466406020363110652239327",
+          "stress_margin_ksi": "-1.7230460467743008376452281434586775533593979636889347760673",
+          "target_cycles_within_retained_group_range": true,
+          "target_stress_within_retained_group_range": true
+        },
+        "shared_slope_axial": {
+          "a": "3.70668334654856274515816425221018356682512445173108565091565",
+          "b": "-0.130444939867082045178631016242655117439829454182367036960863",
+          "central_crossing_cycles_at_target_stress": "398432.263851353659868993109164473363546262361346793345696415",
+          "coordinate_comparison": "at_or_above",
+          "crossing_margin_cycles": "158432.263851353659868993109164473363546262361346793345696415",
+          "crossing_within_retained_group_cycle_range": true,
+          "reported_stress_at_target_cycles_ksi": "36.3241525582631608731619726645730843187008852842431655291283",
+          "stress_margin_ksi": "2.3241525582631608731619726645730843187008852842431655291283",
+          "target_cycles_within_retained_group_range": true,
+          "target_stress_within_retained_group_range": true
+        },
+        "shared_slope_circumferential": {
+          "a": "3.60189165066906468900109170263852236496566827656724854192063",
+          "b": "-0.130444939867082045178631016242655117439829454182367036960863",
+          "central_crossing_cycles_at_target_stress": "178430.123970968400651166442205016266173436790700334555671271",
+          "coordinate_comparison": "below",
+          "crossing_margin_cycles": "-61569.876029031599348833557794983733826563209299665444328729",
+          "crossing_within_retained_group_cycle_range": true,
+          "reported_stress_at_target_cycles_ksi": "32.7103382990082167633152495189102238806983140559717979013818",
+          "stress_margin_ksi": "-1.2896617009917832366847504810897761193016859440282020986182",
+          "target_cycles_within_retained_group_range": true,
+          "target_stress_within_retained_group_range": true
+        }
+      },
+      "omitted_row_locator": "table2-p22-circumferential-06",
+      "retained_count": 17
+    },
+    {
+      "curves": {
+        "pooled_log_cycles_inverted": {
+          "a": "3.66068990336206642263364156436578632810104234446733573491008",
+          "b": "-0.164674375156259190038041902038714701631341183742874081715884",
+          "central_crossing_cycles_at_target_stress": "226081.930422888540434338128692868151993032466383503599951122",
+          "coordinate_comparison": "below",
+          "crossing_margin_cycles": "-13918.069577111459565661871307131848006967533616496400048878",
+          "crossing_within_retained_group_cycle_range": true,
+          "reported_stress_at_target_cycles_ksi": "33.6671517360039806913330945436490242721973773779260558645048",
+          "stress_margin_ksi": "-0.3328482639960193086669054563509757278026226220739441354952",
+          "target_cycles_within_retained_group_range": true,
+          "target_stress_within_retained_group_range": true
+        },
+        "pooled_log_stress": {
+          "a": "3.66503362843199060317221592767414160623286971096507237160969",
+          "b": "-0.135049697127341802913990843209249755815559809723179302498469",
+          "central_crossing_cycles_at_target_stress": "279220.099699564079067017435621810985298051576474201387148066",
+          "coordinate_comparison": "at_or_above",
+          "crossing_margin_cycles": "39220.099699564079067017435621810985298051576474201387148066",
+          "crossing_within_retained_group_cycle_range": true,
+          "reported_stress_at_target_cycles_ksi": "34.7021567988569283977291275175380299134203966103165812974225",
+          "stress_margin_ksi": "0.7021567988569283977291275175380299134203966103165812974225",
+          "target_cycles_within_retained_group_range": true,
+          "target_stress_within_retained_group_range": true
+        },
+        "separate_slope_axial": {
+          "a": "3.70845574736742392605096810401947077623369667399787255575218",
+          "b": "-0.119498370983156232040842548105124411985314963924718392610534",
+          "central_crossing_cycles_at_target_stress": "458977.116711052666870551655694135933927888598720084122661532",
+          "coordinate_comparison": "at_or_above",
+          "crossing_margin_cycles": "218977.116711052666870551655694135933927888598720084122661532",
+          "crossing_within_retained_group_cycle_range": true,
+          "reported_stress_at_target_cycles_ksi": "36.7389925890496532013711301168347719415211653587882907392181",
+          "stress_margin_ksi": "2.7389925890496532013711301168347719415211653587882907392181",
+          "target_cycles_within_retained_group_range": true,
+          "target_stress_within_retained_group_range": true
+        },
+        "separate_slope_circumferential": {
+          "a": "3.60158532608898622462850466908162178863506695671541685836685",
+          "b": "-0.175229493350988307642440756009613832504435993060675670369532",
+          "central_crossing_cycles_at_target_stress": "153617.112430373824544794092545261250605899472918402884967228",
+          "coordinate_comparison": "below",
+          "crossing_margin_cycles": "-86382.887569626175455205907454738749394100527081597115032772",
+          "crossing_within_retained_group_cycle_range": true,
+          "reported_stress_at_target_cycles_ksi": "31.4430314411820551598268780223141884125621842901231262101383",
+          "stress_margin_ksi": "-2.5569685588179448401731219776858115874378157098768737898617",
+          "target_cycles_within_retained_group_range": true,
+          "target_stress_within_retained_group_range": true
+        },
+        "shared_slope_axial": {
+          "a": "3.70601994155268330003209490183669225706825142004185113134091",
+          "b": "-0.134542212001046030870500071481362195911773837871698748707792",
+          "central_crossing_cycles_at_target_stress": "380128.306673392373556288191226749118825876838719613989964874",
+          "coordinate_comparison": "at_or_above",
+          "crossing_margin_cycles": "140128.306673392373556288191226749118825876838719613989964874",
+          "crossing_within_retained_group_cycle_range": true,
+          "reported_stress_at_target_cycles_ksi": "36.1700866318589198240703613560457233471341186895081252463575",
+          "stress_margin_ksi": "2.1700866318589198240703613560457233471341186895081252463575",
+          "target_cycles_within_retained_group_range": true,
+          "target_stress_within_retained_group_range": true
+        },
+        "shared_slope_circumferential": {
+          "a": "3.60666246283824105339988094269693140580458924790739078009120",
+          "b": "-0.134542212001046030870500071481362195911773837871698748707792",
+          "central_crossing_cycles_at_target_stress": "181639.381324809835320758172177493988372895544812922672881653",
+          "coordinate_comparison": "below",
+          "crossing_margin_cycles": "-58360.618675190164679241827822506011627104455187077327118347",
+          "crossing_within_retained_group_cycle_range": true,
+          "reported_stress_at_target_cycles_ksi": "32.7490830225192831962879186625303087354430178084936592242378",
+          "stress_margin_ksi": "-1.2509169774807168037120813374696912645569821915063407757622",
+          "target_cycles_within_retained_group_range": true,
+          "target_stress_within_retained_group_range": true
+        }
+      },
+      "omitted_row_locator": "table2-p22-circumferential-07",
+      "retained_count": 17
+    },
+    {
+      "curves": {
+        "pooled_log_cycles_inverted": {
+          "a": "3.66826646286997902770851385878669283596681026326363277225226",
+          "b": "-0.162872220544513017615125626611884186086213339565352123442723",
+          "central_crossing_cycles_at_target_stress": "238994.795155951994833843287761303076872393103669994884757130",
+          "coordinate_comparison": "below",
+          "crossing_margin_cycles": "-1005.204844048005166156712238696923127606896330005115242870",
+          "crossing_within_retained_group_cycle_range": true,
+          "reported_stress_at_target_cycles_ksi": "33.9767655758648984148892102510797841629396536110279094326253",
+          "stress_margin_ksi": "-0.0232344241351015851107897489202158370603463889720905673747",
+          "target_cycles_within_retained_group_range": true,
+          "target_stress_within_retained_group_range": true
+        },
+        "pooled_log_stress": {
+          "a": "3.66795356542725158584763128038228457911659793939362058299625",
+          "b": "-0.138904702893185844790700032532016890024010160876073374193381",
+          "central_crossing_cycles_at_target_stress": "277140.338577527734786715216216756447365994332468473297868161",
+          "coordinate_comparison": "at_or_above",
+          "crossing_margin_cycles": "37140.338577527734786715216216756447365994332468473297868161",
+          "crossing_within_retained_group_cycle_range": true,
+          "reported_stress_at_target_cycles_ksi": "34.6863709078597996548621808306778032584404350322987834430589",
+          "stress_margin_ksi": "0.6863709078597996548621808306778032584404350322987834430589",
+          "target_cycles_within_retained_group_range": true,
+          "target_stress_within_retained_group_range": true
+        },
+        "separate_slope_axial": {
+          "a": "3.70845574736742392605096810401947077623369667399787255575218",
+          "b": "-0.119498370983156232040842548105124411985314963924718392610534",
+          "central_crossing_cycles_at_target_stress": "458977.116711052666870551655694135933927888598720084122661532",
+          "coordinate_comparison": "at_or_above",
+          "crossing_margin_cycles": "218977.116711052666870551655694135933927888598720084122661532",
+          "crossing_within_retained_group_cycle_range": true,
+          "reported_stress_at_target_cycles_ksi": "36.7389925890496532013711301168347719415211653587882907392181",
+          "stress_margin_ksi": "2.7389925890496532013711301168347719415211653587882907392181",
+          "target_cycles_within_retained_group_range": true,
+          "target_stress_within_retained_group_range": true
+        },
+        "separate_slope_circumferential": {
+          "a": "3.62069293378727949358836086833979024357787489779629778055056",
+          "b": "-0.162138889630541883417238260080767294384780357240683130780807",
+          "central_crossing_cycles_at_target_stress": "178925.623018174370082632102178022319284383968192803348618325",
+          "coordinate_comparison": "below",
+          "crossing_margin_cycles": "-61074.376981825629917367897821977680715616031807196651381675",
+          "crossing_within_retained_group_cycle_range": true,
+          "reported_stress_at_target_cycles_ksi": "32.4190237998329923469373977417259783228410280744099481453790",
+          "stress_margin_ksi": "-1.5809762001670076530626022582740216771589719255900518546210",
+          "target_cycles_within_retained_group_range": true,
+          "target_stress_within_retained_group_range": true
+        },
+        "shared_slope_axial": {
+          "a": "3.70608630365194227792099042285782395148692195249462026876613",
+          "b": "-0.134132351385382875895928177792731835527875658748225429297953",
+          "central_crossing_cycles_at_target_stress": "381871.404435476899842775136299672869213283435694263807153705",
+          "coordinate_comparison": "at_or_above",
+          "crossing_margin_cycles": "141871.404435476899842775136299672869213283435694263807153705",
+          "crossing_within_retained_group_cycle_range": true,
+          "reported_stress_at_target_cycles_ksi": "36.1854687807312381736461762168617695383434618805039178839089",
+          "stress_margin_ksi": "2.1854687807312381736461762168617695383434618805039178839089",
+          "target_cycles_within_retained_group_range": true,
+          "target_stress_within_retained_group_range": true
+        },
+        "shared_slope_circumferential": {
+          "a": "3.61332691697645534388296215050386649312652245823141226595385",
+          "b": "-0.134132351385382875895928177792731835527875658748225429297953",
+          "central_crossing_cycles_at_target_stress": "191240.677873394320993780860126161505500220547928101510102046",
+          "coordinate_comparison": "below",
+          "crossing_margin_cycles": "-48759.322126605679006219139873838494499779452071898489897954",
+          "crossing_within_retained_group_cycle_range": true,
+          "reported_stress_at_target_cycles_ksi": "32.9798984065636375970602610895166350820075883574823759887273",
+          "stress_margin_ksi": "-1.0201015934363624029397389104833649179924116425176240112727",
+          "target_cycles_within_retained_group_range": true,
+          "target_stress_within_retained_group_range": true
+        }
+      },
+      "omitted_row_locator": "table2-p22-circumferential-08",
+      "retained_count": 17
+    }
+  ],
+  "evaluations": 114,
+  "freeze_sha256": "6c5ded8c1a0dc44c47ab00448ec8af2c3f41972d70f0d069259a8655dd09c1f7",
+  "interpretation": "Reported-coordinate influence audit only; LOO is not uncertainty or a physical pass.",
+  "listed_coupons": 20,
+  "new_measurements": 0,
+  "parent_maximum_coefficient_difference": "1E-59",
+  "physical_Miner_damage": null,
+  "physical_validation": false,
+  "published_NASA_curve_reproduced": false,
+  "qualified_fatigue_curve": null,
+  "remaining_life": null,
+  "schema_version": "coupon-criterion-audit/1.0.0",
+  "source_rows": 18,
+  "status": "complete",
+  "study_id": "AE05-coupon-criterion-audit-v1",
+  "summary": {
+    "pooled_log_cycles_inverted": {
+      "full_table_comparison": "below",
+      "loo_at_or_above_count": 3,
+      "loo_count": 18,
+      "loo_max_stress_ksi": "34.5191197271821062890978821349405726722637550641890653416146",
+      "loo_min_stress_ksi": "32.8776433586352377781792761290266434229556186429982142323533"
+    },
+    "pooled_log_stress": {
+      "full_table_comparison": "at_or_above",
+      "loo_at_or_above_count": 17,
+      "loo_count": 18,
+      "loo_max_stress_ksi": "35.1327453632705933500985713754100005760140995278887336439139",
+      "loo_min_stress_ksi": "33.8257624117410261816389612216332206150749342796713889888553"
+    },
+    "separate_slope_axial": {
+      "full_table_comparison": "at_or_above",
+      "loo_at_or_above_count": 18,
+      "loo_count": 18,
+      "loo_max_stress_ksi": "37.6971670040794924326910588078353224803248486610595113644631",
+      "loo_min_stress_ksi": "36.3446225558485214330616030840012489584878345785281238865409"
+    },
+    "separate_slope_circumferential": {
+      "full_table_comparison": "below",
+      "loo_at_or_above_count": 0,
+      "loo_count": 18,
+      "loo_max_stress_ksi": "33.0764042786297100319990375646756878542906111187094920883755",
+      "loo_min_stress_ksi": "31.4430314411820551598268780223141884125621842901231262101383"
+    },
+    "shared_slope_axial": {
+      "full_table_comparison": "at_or_above",
+      "loo_at_or_above_count": 18,
+      "loo_count": 18,
+      "loo_max_stress_ksi": "36.9575499824140276351537831835836577652253377148586242470424",
+      "loo_min_stress_ksi": "35.5487447051866447136899887892623119903072383488098977375766"
+    },
+    "shared_slope_circumferential": {
+      "full_table_comparison": "below",
+      "loo_at_or_above_count": 0,
+      "loo_count": 18,
+      "loo_max_stress_ksi": "33.6214520977570510146578347167978715968113254289207774963259",
+      "loo_min_stress_ksi": "32.5627993634591545877784581570860740112533946097592843591599"
+    }
+  },
+  "unknown_unreported_coupons": 2
+}

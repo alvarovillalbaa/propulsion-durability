@@ -1,0 +1,33 @@
+{
+  "authored_controls_receipt": "docs/results/2026/11-18/coupon-criterion-authored-controls-first.json",
+  "authored_controls_receipt_sha256": "19279bdd9be93db38c509f57b481de10a8ffb99fb242244c56d19b003b3ea19e",
+  "owner_files": {
+    "docs/references/sources/NASA-TP-20260001601.pdf": "9a74878a508f5431e855b6b024417ab4d04b2a43fc0135ca0384302bfd715545",
+    "successors/coupon-criterion-audit-v1/README.md": "747e150d51be28a4198685071b8312e220efdc7ff213e226406b8b561e47b23e",
+    "successors/coupon-criterion-audit-v1/audit.py": "f30897cf57adc884f79df782948520ae067708e0609aa16060e4ff4f11b9ff80",
+    "successors/coupon-criterion-audit-v1/independent_check.py": "d510a3bece5b3bc5da3a5a9339784aaee1108fc8781c6c63498ce65298ed6671",
+    "successors/coupon-criterion-audit-v1/protocol.json": "70d4d6a539649c1b4c77b4dcb396fe2c634bdc1975eed2e550f5dc981a615e4a",
+    "successors/coupon-criterion-audit-v1/source-audit.md": "c03aec83397e0ac104eab32ba475ca2faa7488fa9daeb26d69376d20533104e0",
+    "successors/coupon-criterion-audit-v1/source-inspection.json": "7585f6e5f5f22a7b337db6f47ff0ce18d1dc2644d6b8196534c7f7ed6bf9582c",
+    "successors/coupon-criterion-audit-v1/tests/test_audit.py": "aea6d3dfba8476f0df45166121de589ad42287992ab340b2c21624e9759b6304",
+    "successors/reported-coupon-fatigue-v1/README.md": "3851eb21bc7bc322eaf4f5845f470bcf36deadaba411f165ae5e9574f4f904c9",
+    "successors/reported-coupon-fatigue-v1/data.json": "4d303cf8df8d97e30a808612da3c301fc327e4e26716597d22e0efb94ccae3b4",
+    "successors/reported-coupon-fatigue-v1/freeze.json": "7a7cf2e2d6c5f31d7e7b4b745459785ff95c8bad7886bb78f69f1b68825f7949",
+    "successors/reported-coupon-fatigue-v1/independent_check.py": "31306b91aaa8915eecfbc658def7f214e6264b44d246da004807c3ec3f63d293",
+    "successors/reported-coupon-fatigue-v1/protocol.json": "b46fa550c3caa489e8b7dcca8e1a4eaaf8f7e6860bb2aa105898d70ce18ded96",
+    "successors/reported-coupon-fatigue-v1/reported_fatigue.py": "eb38bace0ac4289aa831dd29598c0577703ba7030749254ba9e1b0a587f5bf28",
+    "successors/reported-coupon-fatigue-v1/results/contract-validation.json": "71490ee8ef2a5f7f2163e678608c4bf5a828bbc4a8a3447b63110f7b6ac36ea8",
+    "successors/reported-coupon-fatigue-v1/results/independent.json": "ddd9f52b42017c2e44e5436d47623d7b1a0bbc7b8c6bcff8037146284663b3ef",
+    "successors/reported-coupon-fatigue-v1/results/replay.json": "fc18116f2e53dd49d52dd6c9cf84548b436e24d71cf17d3e8388cc4d5f700802",
+    "successors/reported-coupon-fatigue-v1/results/study.artifact.json": "d95a2d0062e2367be1c680bef6349721ef956df6a8ee32a3af0100f06721afc1",
+    "successors/reported-coupon-fatigue-v1/results/study.json": "7a25bad121a02d521dbeac42440db1f568d4c4cd323676b2489b41f38fdf54af",
+    "successors/reported-coupon-fatigue-v1/source-audit.md": "cd036ea6b680fe0cfca05315b60c09229a9bb3b704e1e61c3f0e572c818d0034",
+    "successors/reported-coupon-fatigue-v1/study.py": "da3f9da25af75c063fd1c1d1eafa8a8d25f2d61135f9c771203595e82ec0b46b",
+    "successors/reported-coupon-fatigue-v1/tests/test_reported_fatigue.py": "28e29935398484bb5ad046d58059ea2c9afaf599550fa6c0872879b4f3d93ef8"
+  },
+  "protocol_deviations": [],
+  "recorded_at": "2026-11-18T10:09:17.006311+00:00",
+  "schema_version": "coupon-criterion-freeze/1.0.0",
+  "source_knowledge": "PDF and parent descriptive fits exposed before question selection; no independent confirmation.",
+  "status": "FROZEN_BEFORE_FIRST_CRITERION_CAPTURE"
+}

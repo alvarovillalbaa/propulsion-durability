@@ -1,0 +1,6 @@
+{
+  "failed_freeze_sha256": "aa3101bdb964014e91fcc52afc24d32066e819a817679c9aeb7509ea52fb1361",
+  "failed_first_attempt_sha256": "cdeb59ac4c1993fca70448a6f0886a65bab0f1ffeac3af47e304393d3a7866d1",
+  "failed_receipt_sha256": "4fab013aba417b9f1edccbc5754946f1f4032a0d3798269090222a272b43611b",
+  "change": "Encode exact Fractions as canonical rational strings for the row-card hashes and the first result. Serialize bytes before claiming the result path. The mathematical protocol is unchanged."
+}

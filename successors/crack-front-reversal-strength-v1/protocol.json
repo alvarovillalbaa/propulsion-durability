@@ -1,0 +1,14 @@
+{
+  "study": "ae05/crack-front-reversal-strength/1.0.0",
+  "curvature_receipt_sha256": "41fb74dca83fdebbbc383443c454c503d5275e308adcd21bf8186766f3773e81",
+  "bow_domain_mm": ["0", "8"],
+  "witness_bow_mm": ["0", "2", "4", "5", "8"],
+  "primary_bow_mm": "4",
+  "cycle_rate_scale": 100000,
+  "amount_unit": "mm2 per recorded increment",
+  "rate_unit": "mm2 per 100000 cycles",
+  "primary": "Compute the exact minimum over independent corrected contrasts of the largest ordered reversal amplitude. For each separated pair of adjacent changes, take the smaller of the earlier outer-direction value and the later center-direction value. Maximize over pairs and zero. Compute once for the raw increments and once with each increment divided by its own elapsed 100000-cycle units.",
+  "domain": "Use the same uncorrected contrast ranges, independent transverse shift arms, dates and one-image widening per mm of equivalent bow as the parent. Keep both 40 N m repeats and the 50 N m comparator.",
+  "witness": "Keep the earliest feasible valley pivot at each minimum, with the componentwise lowest feasible contrast history. Retain supporting affine pieces and the bow at which the envelope reaches zero.",
+  "scope": "Sparse projected fronts in the original experiments. No recovered crack kinetics between images, fatigue-law fit, physical camera calibration, or transfer to another material or structure."
+}

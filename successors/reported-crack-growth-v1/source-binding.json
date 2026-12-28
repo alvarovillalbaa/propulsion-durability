@@ -1,0 +1,12 @@
+{
+  "owner_files": {
+    "AGENTS.md": "95f7434c4c47103025b20e996f1793f3c29403fc81130c71643ea130a1c66603",
+    "docs/references/model.md": "997e2dfcdba787747ffc1b53985f9762d8b9ed6a7a390ebb7439fc158b55a91a",
+    "docs/results/2026/11-19/crack-sequence-findings.md": "8fdb14abec2c7de96be2dfcf1a7af87e80678ca2888a91428fbdfebe8e2f2f35",
+    "docs/results/2026/11-19/nist-raw-findings.md": "3103b1ff2ef20eb1ff52c0491dcd0555cc57c4867a03934d2605f163dbd18c9b",
+    "docs/sources/AE-05-propulsion-durability.md": "e03e93387229a3e118fa4547cc5772a13d779fc0204f27cba5802d898ec4f346",
+    "successors/crack-sequence-v1/protocol.json": "2d275e5ee3b394e8ea182cfbc2d93c54f4c38d623e39d361b75d9662f59edc69",
+    "successors/nist-fatigue-tail-v1/protocol.json": "a533f501578e8e61ffc63c340c0b5cbcc08c9a71c2e967dbdfb9c322d1d32a47"
+  },
+  "scope": "Boundary references only;no old lifetime,coupon,proxy forecast or blade-cycle row becomes a new crack observation."
+}

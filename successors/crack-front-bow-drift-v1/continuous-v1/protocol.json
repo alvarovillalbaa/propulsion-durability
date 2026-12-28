@@ -1,0 +1,8 @@
+{
+  "study": "ae05/crack-front-bow-drift-continuous/1.0.0",
+  "parent_freeze_sha256": "138041ff08dd42b4ab55b1c9fcf6c8ea0594fc34739c8d19b259a416e10a0779",
+  "parent_study_sha256": "cd61ad5ae577da52b3bb74dc02519e32a8693399cdb461438640b85aa4de23b3",
+  "question": "Does the analytic lower bound max(independent, zero minus per-mm projection times drift) equal the true minimum for each of the six specimen and transverse-shift roles on the entire nonnegative drift domain?",
+  "method": "At the exact crossover evaluate all pivots with the inherited inequalities. Certify a role if the crossover attains the independent rate and there is a single pivot optimal at both endpoints. Keep the full crossover certificate for an unresolved role.",
+  "scope": "Post-outcome algebraic refinement after the point and inverse study. No new fatigue or camera data."
+}

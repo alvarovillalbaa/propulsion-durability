@@ -1,0 +1,15 @@
+{
+  "version": "ae05/crack-front-area-retreat/1.0.0",
+  "dataset_doi": "10.17632/vbs8kbv9wt.2",
+  "drift_receipt_sha256": "8e57ad46dad59b471294f3bba06c7525ce4489ef949a86c16058faa0dbcaac9b",
+  "question": "How robust is certified projected delamination growth to relaxing the prohibition on local retreat?",
+  "cohort": "Reuse the seven adjacent 50 N m checkpoint pairs and the separate first-to-last pair. Use the original three sites, donor fit, 145 mm span, plus or minus 0.25 mm axial error, the 5 mm transverse radius and all 50 original injection roles per pair.",
+  "translation_arms": ["independent", "bounded_drift", "shared"],
+  "retreat_allowance_mm": ["0", "1/20", "1/10", "1/4", "1/2", "1", "2"],
+  "nominal_critical_step_mm": "1/100",
+  "nominal_search_max_steps": 200,
+  "constraint": "At each transverse coordinate the later front may lie up to the allowance behind the earlier front. Apply no additional constraint on total growth. Lift the later front by the allowance so that the registered two-image order solver applies exactly. Subtract the allowance times the fixed span from each resulting area-change endpoint.",
+  "proof": "The vertical translation preserves the shape tube, optical error and registration domain. It maps feasible pairs in both directions. Thus the inherited continuous placement extremization applies at each allowance, including excluded coincidence limits. Verify the zero-allowance groups against the archived exact records, nesting, and coverage. Independently reproduce all fitted bounds with the ancestor's excluded-interval and three-point integration methods, and verify translated witnesses.",
+  "primary": "At each allowance count strictly positive lower bounds over matched baseline-admitted injections within each translation arm. Separately compare all three arms on the same equal-shift injections. Report lower-end losses and coverage. For every nominal pair and arm report the largest registered 0.01 mm allowance with a positive lower bound, an adjacent nonpositive witness when available, and right censoring when the 2 mm ceiling still certifies growth.",
+  "limits": "Retrospective sensitivity of archived optical profiles. The uniform retreat tolerance is a model perturbation without identified material or metrology magnitude. No actual retreat, between-checkpoint kinetics, component-life extension or inspection threshold is established."
+}

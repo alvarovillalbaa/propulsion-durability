@@ -1,0 +1,13 @@
+{
+  "study": "ae05/gfrp-front-transverse-stability/1.0.0",
+  "stationary_bias_receipt_sha256": "dd443c034b2bf523e25bada2469b2f2f9fca44cbeb25ba848be889fec5a801a1",
+  "transverse_shift_halfwidths_mm": ["0", "0.25", "1", "2", "5"],
+  "transition_tolerance_mm": "0.004",
+  "maximum_shift_cells": 4095,
+  "centre_fit_every_splits": 32,
+  "preflight_shift_candidates_mm": {
+    "full": {"0.25": ["-0.25", "0.25"], "1": ["-0.509", "1"], "2": ["-1.833", "2"], "5": ["-4.952", "4.921"]},
+    "interior": {"0.25": ["-0.25", "0.169"], "1": ["-1", "0.977"], "2": ["-1.848", "1.926"], "5": ["-4.976", "5"]}
+  },
+  "shift_model": "At nominal ordinate y specimen s is evaluated at y plus its one stationary shift. The shift is unchanged across both phases and can differ between specimens. Retain the single shared static axial correction and instantaneous affine terms."
+}

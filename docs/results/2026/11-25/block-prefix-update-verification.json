@@ -1,0 +1,44 @@
+{
+  "counts": {
+    "absent_blocks": 6,
+    "admitted_roles": 128,
+    "cutoff_block_roles": 138,
+    "cutoff_coordinate_roles": 47832,
+    "excluded_roles": 10,
+    "observed_blocks": 46,
+    "score_roles": 286992,
+    "source_rows": 16777
+  },
+  "files_sha256": {
+    "propulsion-durability/docs/results/2026/11-25/block-prefix-update-development.json": "2408873e2821c092e1b14b8270a8f9b36372912d4341ec2feb2ad4fc7b3f1441",
+    "propulsion-durability/docs/results/2026/11-25/block-prefix-update-findings.md": "7f82dfbb1f1ab250ee0bba1c5010ed58b686fd6c6d93efff69ba9f13d6d07989",
+    "propulsion-durability/docs/results/2026/11-25/block-prefix-update-first.json": "cf44f2d03a3cbae724b26b16c49b636bcc9c577cd0e68903085705599e58cac9",
+    "propulsion-durability/docs/results/2026/11-25/block-prefix-update-native.json": "b710fd90b0977295e8aed5f9551907effddcc854c206826194e3d7a2a07b71cc",
+    "propulsion-durability/docs/results/2026/11-25/block-prefix-update-python311.json": "7fb1664a263de158c70184d558741274720fccf000c15a9dc3542d63b3a175d7",
+    "propulsion-durability/docs/results/2026/11-25/block-prefix-update-python312.json": "1b02b0a22cf8ebdf49e536006859acc2ac3e3b5113cfb0f93c285572e97acec8",
+    "propulsion-durability/docs/results/2026/11-25/block-prefix-update-source-export.json": "0f8c0e0644b1bcc3d56f029c47f084bb5795287e0bd0e1ee8610f84abf5c344d",
+    "propulsion-durability/docs/results/2026/11-25/block-prefix-update-study-export.json": "7d86d89b41d44652a562eb93eb79e045ec7f8d6d80af95c03c6240ddb446a2a2",
+    "propulsion-durability/docs/results/2026/11-25/block-prefix-update-workspace.json": "bcec215a77eaedf11e739d13970ed8fd42a3d9701491817c97988e422ab5a765",
+    "propulsion-durability/successors/block-prefix-update-v1/README.md": "389d63e4c749952e723eddfad9d911b47e9670b251b756df5849cdf31f360662",
+    "propulsion-durability/successors/block-prefix-update-v1/freeze.json": "85f69262bb97057d7e97aa5d42cf7f5e730ba93150a57319493f51503614c6cb",
+    "propulsion-durability/successors/block-prefix-update-v1/independent.py": "9e684301affb0d523593e00afa3baed2922445befdc6360d153b22c10f66cf69",
+    "propulsion-durability/successors/block-prefix-update-v1/model.py": "0d37730fef02e4928caa8ae7f6ae227341ad1dacbb9be79feb5bf59e23fe269a",
+    "propulsion-durability/successors/block-prefix-update-v1/protocol.json": "acf65499d168d78241be5744e63ef028ef636acfa42614ca529a5af1d024696d",
+    "propulsion-durability/successors/block-prefix-update-v1/results/audit.json": "448f51c2357293975cf369803fa751d7c9b80bc310dc6092d66946879b80a985",
+    "propulsion-durability/successors/block-prefix-update-v1/results/first-attempt.json": "a69cba8171f7fa1fb178ea55f0e913a9a6a7a915ccf10fa753f59edef0f7baa1",
+    "propulsion-durability/successors/block-prefix-update-v1/results/study.json": "c4de44ceef941480994e5608eca6e87f87a60cbb3a7ba3bc61413ccfe8877ccf",
+    "propulsion-durability/successors/block-prefix-update-v1/run.py": "186d4315ba1829be3a1167776dd749e6e34d5bfca1b2a1903b6ff6fc1e3ebe82",
+    "propulsion-durability/successors/block-prefix-update-v1/tests/test_update.py": "901728ec003ef6ca5fe591068dd84f456e3d97e1a2f314dcb1bf2ad71cefd600"
+  },
+  "freeze_sha256": "85f69262bb97057d7e97aa5d42cf7f5e730ba93150a57319493f51503614c6cb",
+  "fresh_installation": false,
+  "new_measurements": 0,
+  "operating_authority": "none",
+  "physical_validation": false,
+  "preexisting_owner_files_preserved_except_readme": 1991,
+  "scientific_sha256": {
+    "audit": "448f51c2357293975cf369803fa751d7c9b80bc310dc6092d66946879b80a985",
+    "study": "c4de44ceef941480994e5608eca6e87f87a60cbb3a7ba3bc61413ccfe8877ccf"
+  },
+  "status": "PASS"
+}

@@ -1,0 +1,13 @@
+{
+  "study": "ae05/gfrp-front-shape/1.0.0",
+  "projection_receipt_sha256": "c49c393c33e743b50e62688229bc5e8d4f23add065630e390264cc80e6be062a",
+  "normalized_transverse_grid_mm": {"first": -20, "last": 20, "step": 2},
+  "front_representation": "Polyline through all 51 inherited projected archived trace samples, with transverse and axial origin at the inherited 75 mm correspondence",
+  "perturbations": {
+    "nominal": "Raw correspondence centres, midpoint of the nominal-width pitch interval",
+    "shared_offset": "One translation of both raw image coordinates within the inherited two-pixel box per frame, with its independent conditional pitch interval",
+    "independent_offsets": "Independent raw coordinate boxes at all 51 locations within each frame, with its independent conditional pitch interval"
+  },
+  "ordinate_rounding_denominator_per_mm": 1000000,
+  "lineage": "Exploratory midpoint maps motivated a symmetric grid inside the common transverse support. Certify the order and affine shape bounds over all sealed map pairs and correspondence boxes."
+}

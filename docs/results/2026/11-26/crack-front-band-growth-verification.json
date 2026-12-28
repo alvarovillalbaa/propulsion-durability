@@ -1,0 +1,67 @@
+{
+  "study": "ae05/crack-front-band-growth/1.0.0",
+  "status": "PASS",
+  "freeze_sha256": "72129f7504009958f6c13a7a64001222ab86549e278325504ee87f4bb42187e8",
+  "source": {
+    "doi": "10.17632/vbs8kbv9wt.2",
+    "license": "CC BY 4.0",
+    "benchmark_freeze_sha256": "e19e410aa3163df333b3cfe05c2d859da1113412e87bb4d28617311884ee7b83",
+    "source_acquisition_sha256": "903ad5b452416f24cde7fe3603e959f68ea7af9dad8aa826b1885221cacb4bcf",
+    "profiles": 24,
+    "coordinate_rows": 43640
+  },
+  "primary": {
+    "count_fields": ["outer", "center", "unresolved"],
+    "DEM_02_adjacent_counts": {
+      "nominal": [5, 2, 0],
+      "shared": [5, 2, 0],
+      "bounded_drift": [5, 1, 1],
+      "independent": [4, 0, 3]
+    },
+    "DEM_03_and_DEM_04_adjacent_counts_each_under_independent_shifts": [3, 4, 0],
+    "both_repeat_sign_sequences_under_independent_shifts": ["outer", "outer", "outer", "center", "center", "center", "center"],
+    "adjacent_intervals_excluding_zero_under_independent_shifts": 18,
+    "first_to_last_independent_shift_bounds_mm2_display": {
+      "DEM_02": [334.93, 378.03],
+      "DEM_03": [-336.07, -288.70],
+      "DEM_04": [-151.66, -133.35]
+    }
+  },
+  "checks": {
+    "capture_python": "3.12.14",
+    "independent_exact_intervals": 96,
+    "independent_exact_endpoint_witnesses": 192,
+    "exact_affine_axial_cancellation": true,
+    "focused_unit_tests_per_python": 4,
+    "native_unit_tests": 17,
+    "native_pilot_replay_forecasts_and_policies": [840, 216],
+    "native_main_replay_forecasts_and_policies": [5040, 1296],
+    "native_analysis_and_export": "PASS",
+    "native_independent_decimal_intervals": 100467,
+    "native_gitless_archive_commands_passed": 9,
+    "native_gitless_archive_socket_probe_refused": true,
+    "native_fnd01_envelopes": 15,
+    "native_fnd01_linked_bundle": "PASS",
+    "native_fnd01_tamper_refusals": 3,
+    "native_fnd01_existing_validator_python": "3.11.8",
+    "study_gitless": {
+      "replay_python": "3.11.16",
+      "audit_python": "3.12.14",
+      "files": 46,
+      "logical_bytes": 1627683,
+      "sha256_manifest_sha256": "d8d30ceb9b9beb5ce454132b3e3e3aa66c0ef0ee93a2eebf75843ef574edf0e6",
+      "source_and_staged_hashes_match": true,
+      "byte_identical_replay": true,
+      "denial_probes": ["socket creation", "DNS", "original checkout read", "file write", "directory creation"],
+      "isolated_tamper_refusals": ["wrong freeze pin", "changed publisher profile", "changed first attempt marker", "false endpoint"]
+    },
+    "git_diff_check": "PASS"
+  },
+  "files_sha256": {
+    "successors/crack-front-band-growth-v1/freeze.json": "72129f7504009958f6c13a7a64001222ab86549e278325504ee87f4bb42187e8",
+    "successors/crack-front-band-growth-v1/results/first-attempt.json": "a4b7cea2428a34e73830984dba610ea7c9978328330ba99e1769263cae28ecf2",
+    "successors/crack-front-band-growth-v1/results/study.json": "4403110566b453fa5884107dbb5b96205202bfd2efbf732c9fdcf1754116dd91",
+    "docs/results/2026/11-26/crack-front-band-growth-findings.md": "5bb07fe4a3f1f6a85ec87273c14d66253329abfca9eaae7676e6043fd6df8ba7"
+  },
+  "scope": "Exact projected spatial growth contrast inside the observed span at recorded checkpoints, using three archival GFRP demonstrators and modeled translations. Actual free edges, calibrated metrology, mechanical cause, fracture energy and propulsion component life remain untested."
+}

@@ -1,0 +1,44 @@
+{
+  "version": "ae05/delamination-history-clock/1.0.0",
+  "question": "When changing from 100 to 200 high-load cycles per block, does carrying a decay horizon in accumulated high-load cycles or in nominal high-block equivalents better predict high-load crack increments?",
+  "registration": "Retrospective transfer comparison on the published 2021 curves. Fig. 14a and vector element format were inspected. Freeze coordinate reading, fit grid, folds and scores before extracting numeric ordinates or comparing predictions.",
+  "source": {
+    "doi": "10.1016/j.compositesb.2021.109296",
+    "file": "docs/references/sources/Jensen-2021-109296.pdf",
+    "sha256": "659a9c12c2da8cf179df0f5962b4a843c58c7bcf05d7ff9dbc1e28b0aa5bed68",
+    "license": "Jensen, Bak, Bender, Carreras and Lindgaard (2021), CC BY 4.0. Derived readings of Figure 14a."
+  },
+  "parent_owner_receipt_sha256": "12fb2200bf467b044a66b01f0067b56ac16fb49be7ec73cabfcbb44bc640d7f5",
+  "fit_solver": {"path": "successors/block-load-memory-v1/fit.py", "receipt": "docs/results/2026/11-25/block-load-memory-verification.json", "receipt_sha256": "56a2a1e68bc14b309bc5a688c59c3bd1db98d3252d99ad67411259c3ecfc7cc8"},
+  "figure": {
+    "pdf_page": 11,
+    "label": "14a",
+    "x_left_edges_pt": ["97.355469", "97.613281"],
+    "x_right_edges_pt": ["283.230469", "283.488281"],
+    "y_bottom_edges_pt": ["136.425781", "136.683594"],
+    "y_top_edges_pt": ["60.746094", "61.007812"],
+    "x_range_cycles": 1200,
+    "y_range_mm": 10,
+    "x_reading_half_width_pt": "0.13",
+    "y_reading_padding_mm": "0.02",
+    "maximum_ordinate_interval_width_mm": "0.60",
+    "series": {
+      "CM-100-a": {"fill": "rgb(0%, 0%, 100%)", "nominal_high_block_cycles": 100},
+      "CM-100-b": {"fill": "rgb(0%, 100%, 0%)", "nominal_high_block_cycles": 100},
+      "CM-200": {"fill": "rgb(100%, 0%, 0%)", "nominal_high_block_cycles": 200}
+    }
+  },
+  "grid_high_cycles": [0, 100, 200, 300, 400, 500, 600, 700],
+  "candidate_decay_donor_blocks": [1, 2, 3, 4, 6],
+  "folds": [
+    {"donors": ["CM-200"], "targets": ["CM-100-a", "CM-100-b"]},
+    {"donors": ["CM-100-a", "CM-100-b"], "targets": ["CM-200"]},
+    {"donors": ["CM-100-a"], "targets": ["CM-100-b"]},
+    {"donors": ["CM-100-b"], "targets": ["CM-100-a"]}
+  ],
+  "ordinate_reading": "Find the labelled frame rectangles. At each nonzero grid column intersect the strip with the convex hull of every matching filled path in the panel. Enclose the entire coloured paint and add 0.02 mm of reading padding. Use each interval midpoint as the point reading. Set the cumulative extension origin to exactly zero by definition.",
+  "model": "Fit the increments of a(N)=r*N+c*F(N,H), with nonnegative r and c. F is the exact antiderivative from zero of max(0,1-N/H). Use donor duration times each candidate block count for H. Same-regime donors share a fit, using equally weighted increments. Select smallest donor squared increment error, breaking ties to the shorter H. A constant rate is the same comparison with c=0. Use no target observations for fitting or selection.",
+  "transfer": "Use a single shared fit per fold. The exposure clock keeps H fixed in high-load cycles. The block clock uses H times target duration divided by donor duration, preserving H in nominal high-block equivalents. The same-duration controls must be identical for both arms. Record increment MAE, worst increment error and signed cumulative error at 700 cycles.",
+  "reading_sensitivity": "For the fixed donor fits, enclose the paired target absolute-error difference on each possible increment between consecutive ordinate intervals. Sum its extrema on the common grid. This is a conservative reading sensitivity that allows independent increment perturbations and keeps the calibration at the midpoint readings.",
+  "limits": "The compared states are empirical proxies. Variation in nominal block duration is coupled to the low-phase duration, and each schedule uses different specimens. The series in Fig. 14a are published graph readings, not the raw records. High-load cycles are concatenated and cumulative low-phase extension stays outside this study. No new experiment, inferred microscopic state, component life or operating decision."
+}

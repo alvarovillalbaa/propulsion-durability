@@ -1,0 +1,8 @@
+{
+  "study": "ae05/gfrp-autonomous-front-tilt-drift/1.0.0",
+  "parent_receipt_sha256": "d9499f03c6760ef36b8d0468b006f0b88da2ec383a8747ea006487bb4dfe83a5",
+  "translation_benchmarks_mm": ["0", "1/40", "1/20"],
+  "witness_increment_mm": "1/1000000",
+  "endpoint_policy": "End the positive-drift frontier at the pinned shared static-tilt infimum and check the same clock just above that endpoint.",
+  "question": "What minimum phase-to-phase change in centered relative edge tilt can reconcile both archived GFRP fronts as the permitted per-image axial translation increases?"
+}

@@ -1,0 +1,19 @@
+{
+  "before_first_complete_matrix": true,
+  "external_preregistration": false,
+  "files_sha256": {
+    "audit.py": "3d4d458239406bd42fb425e0e2fa66453d6d188418632ce74c003a4d036d071b",
+    "deviation.md": "ae0c9ab6c5ca35e628e0219ea4150207ab1a7b852cb39ade0d2e3630f738d087",
+    "linear.py": "287ef8afb7b9dd32259e06e1ad94a06ecdd5c504c7d2f76f24289d31ae0a94fb",
+    "protocol.json": "ceaddbd337763375536938dc0ccf8bc4015822fa7a547e046dc36ab8b4d4e577",
+    "record.py": "0ffc2cbe865cfcbc8c43d0ac406bc23048f5466116c0ebfff3d237220e2b905a",
+    "reference.md": "af0d92bc48c2b770222b5427383b107e3cb16d69c03df077810c1ed3e206565c",
+    "run.py": "66b164b8660b937ef8cfb7cb27ba3d72756fb7659e480afdc187e70cf658246d",
+    "source-binding.json": "1d4492f2204051644a170a3010edaf53d472250036a80742b4169407983cf026",
+    "study.py": "ce4425788579c130272f9409b58bb909682066aae607d5173807f90e065ee2dc",
+    "tests/unit/test_rate_sharing.py": "c3282c7bdeee6a66be8c9c35f96485c6582902fb70026130caab4bcbafb37122"
+  },
+  "recorded_at": "2026-11-24T19:05:18.432609+00:00",
+  "source_outcomes_already_exposed": true,
+  "version": "ae05/rate-sharing/1.0.1"
+}

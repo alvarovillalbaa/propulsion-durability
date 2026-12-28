@@ -1,0 +1,13 @@
+{
+  "archived_profiles": 8,
+  "checked_inverse_brackets": 7,
+  "complete_exclusion_covers": 4,
+  "cover_cells": 162,
+  "exact_zero_thresholds": 3,
+  "full_support_controls": 2,
+  "independent_coordinate_rows": 14592,
+  "status": "PASS",
+  "strict_positive_cycles": 1296,
+  "study_sha256": "d6c3393d4609809c5f7de864a6e7df00dc53d25407604f33f87a4b0d5896cdc6",
+  "within_tolerance": 7
+}

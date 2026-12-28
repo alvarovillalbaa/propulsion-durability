@@ -1,0 +1,46 @@
+{
+  "version": "ae05/block-prefix-update/1.0.0",
+  "question": "Do early measured delamination coordinates improve the rest-of-block forecast after controlling for the effect of resetting the coordinate anchor?",
+  "registration": "Reuse both exposed repetitions and the fixed 200-cycle rate cards fitted on the other specimen. Freeze before fitting any target prefixes or scoring future coordinates.",
+  "dataset": "10.17632/gj69dy4pcp.1",
+  "source_files_sha256": {
+    "successors/delamination-block-v1/block_records.py": "52395b7b2b6f0d8c0bd51a73e22f2adbbf799bb58e7ac3b55b3827851a335a65",
+    "successors/delamination-block-v1/block_model.py": "1d3883c7467d14b596a8894689e956399ee3f979d8bfd86c3f7190fd1a66a354",
+    "successors/delamination-block-v1/block_audit.py": "52521352a7240c6244e0fc5713bd49b590d23c86e32ec62bb2abe3822ba5b08f",
+    "successors/delamination-block-v1/block_totals.py": "5705f8ec33a5ab08b119860aa4f6603e8949c42cb944a3845170130b0d25fd09",
+    "successors/delamination-block-v1/source/ExpDataT11B05DEM01.txt": "595eec2656309361bd31dbb4adf0ad4250bcd11db3961e66cde63cb074572426",
+    "successors/delamination-block-v1/source/ExpDataT12B02DEM02.txt": "b24cac23521de8b69010e8e8a827f5f8f7d051aa119ccc0f71f03e1f327ef994",
+    "successors/load-rate-law-v1/results/study.json": "3b6b1ac2629990729ccb6c1460e18ea3f7bd3fbf1e5a1d53c2aa4f6138234a4d",
+    "successors/block-transient-transfer-v1/protocol.json": "ebf7179397a5ca1e2416bdfb75deb5629bc56de9fa343196827f6bf58a2e5142",
+    "successors/block-transient-transfer-v1/run.py": "dff3e4945c41a4bb7a9cdf661d67908771576f0f1fe8f58c91a1d2de9cd1cecf",
+    "successors/block-transient-transfer-v1/freeze.json": "d9748809b6f124109b185783170ba28b95a28c963d5fc3ee21d23d1f9e391249",
+    "successors/block-transient-transfer-v1/results/study.json": "04acc4864862a27e79473521b0a58daded7f29b6f0cd67f68c283840a2953b56",
+    "successors/block-transient-transfer-v1/results/audit.json": "6a8d3785cab0bf048f8e6c53d9387ffe51d4873083450e0e0c927d19412fae07",
+    "docs/results/2026/11-25/block-transient-transfer-verification.json": "7f83bc68012b6cb0b8da0f3057a37a344ad5fce9fd0f237b6efebbb142a871b1"
+  },
+  "records": [
+    "ExpDataT11B05DEM01.txt",
+    "ExpDataT12B02DEM02.txt"
+  ],
+  "source_rows": 16777,
+  "observed_blocks": 46,
+  "absent_blocks": 6,
+  "parent_breakpoint_cycles": 200,
+  "primary_cutoff_cycles": 100,
+  "sensitivity_cutoffs_cycles": [
+    50,
+    200
+  ],
+  "admission": "Cutoffs are elapsed cycles after the first recorded coordinate. Use the first row as origin. Include all subsequent coordinates at elapsed cycles <= cutoff in the update, and score only coordinates strictly after cutoff. Require both a nonempty update prefix and at least one score coordinate. Keep every observed block role and reason plus all inherited absent slots.",
+  "arms": [
+    "origin_forecast",
+    "persistence",
+    "reanchored",
+    "local_linear",
+    "gain_update",
+    "half_gain_update"
+  ],
+  "models": "Origin forecast uses the inherited two-phase response f(t) from the first reading. All remaining arms start at the latest prefix reading. Persistence holds it fixed. Reanchored adds f(t)-f(s) at last observed prefix cycle s, retaining the original block clock. Local linear adds r*(t-s), with nonnegative slope r fit to origin-relative prefix coordinate increments. Gain update fits a >= 0 to the same prefix increments against f(t) by least squares, then adds a*(f(t)-f(s)). If all transferred prefix growth is zero, use a=1 and explicitly record fallback. Half gain uses (1+a)/2. Weight observed prefix points equally within each block.",
+  "scoring": "All six arms share exactly the same post-cutoff observations in each admitted block role. Report equal-block and row-weighted MAE, maximum absolute error, signed final errors, and strict per-block improvements over the reanchored two-phase forecast. The primary comparison is gain update versus reanchoring at 100 elapsed cycles, separately in both transfer directions. Keep all 50- and 200-cycle results and flag every forecast beyond the corresponding original training span.",
+  "limits": "This is a one-time update following observed early crack coordinates with retrospective forecast queries. Actual loading, true switch times, physical mechanisms, failure thresholds, new specimen campaigns and qualified component life remain outside the study."
+}

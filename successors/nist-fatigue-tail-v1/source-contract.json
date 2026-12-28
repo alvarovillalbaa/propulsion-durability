@@ -1,0 +1,42 @@
+{
+  "files": {
+    "docs/references/model.md": {
+      "bytes": 5198,
+      "sha256": "997e2dfcdba787747ffc1b53985f9762d8b9ed6a7a390ebb7439fc158b55a91a"
+    },
+    "docs/sources/AE-05-propulsion-durability.md": {
+      "bytes": 10980,
+      "sha256": "e03e93387229a3e118fa4547cc5772a13d779fc0204f27cba5802d898ec4f346"
+    },
+    "experiments/main-freeze.json": {
+      "bytes": 1446,
+      "sha256": "72fee610e4fa99b4e5e042a4194eb30c92d6a59acf1c0f1b40a299f5d126c79e"
+    },
+    "experiments/main-protocol.json": {
+      "bytes": 4242,
+      "sha256": "5416d1f6343e5c4e457ded70fb57760571fe04d32a8b6f768111a54889ff8631"
+    },
+    "experiments/pilot-freeze.json": {
+      "bytes": 1444,
+      "sha256": "b654be9464281009b54d4a69839b570cacb266d60e95d80a3b5b9dfeab5e7aba"
+    },
+    "experiments/pilot-protocol.json": {
+      "bytes": 1016,
+      "sha256": "3f005b52e43a6be3c2e22b3376b59742be9c226bc4018b798321d0e7e8420bf2"
+    },
+    "successors/causal-observation-v2/README.md": {
+      "bytes": 4119,
+      "sha256": "50ca0e6f11f8e9c3240da4be531dace9b34f3e23c6cfbbdd04b77ab55460baf0"
+    },
+    "successors/reported-coupon-fatigue-v1/data.json": {
+      "bytes": 4961,
+      "sha256": "4d303cf8df8d97e30a808612da3c301fc327e4e26716597d22e0efb94ccae3b4"
+    },
+    "successors/reported-coupon-fatigue-v1/source-audit.md": {
+      "bytes": 4069,
+      "sha256": "cd036ea6b680fe0cfca05315b60c09229a9bb3b704e1e61c3f0e572c818d0034"
+    }
+  },
+  "schema_version": "ae05-nist-source-contract/1.0.0",
+  "scope": "Owner intent,identity/censoring and prior coupon limits;new local factual transcription is separately in the new freeze,not a raw remote checksum."
+}

@@ -1,0 +1,63 @@
+{
+  "bytes": 1746502,
+  "canonical_pdf": "docs/references/sources/NASA-TP-20260001601.pdf",
+  "download_command": [
+    "curl",
+    "-L",
+    "--fail",
+    "--max-time",
+    "30",
+    "--max-filesize",
+    "2097152",
+    "--proto",
+    "=https",
+    "--proto-redir",
+    "=https",
+    "--output",
+    "docs/references/sources/NASA-TP-20260001601.pdf",
+    "https://ntrs.nasa.gov/api/citations/20260001601/downloads/NASA-TP-20260001601.pdf"
+  ],
+  "extracted_text_sha256": "d2a1fa1ed9470a33b90c4f192457c2a2e955fae3ce54709661a943bfdf58964b",
+  "pages": 29,
+  "recorded_at": "2026-11-18T10:09:16.993111+00:00",
+  "render_command_template": "pdftoppm -f PAGE -l PAGE -scale-to 1800 -singlefile -png PDF OUTPUT",
+  "renders": {
+    "11": {
+      "bytes": 480036,
+      "pdf_index": 10,
+      "printed_page": 4,
+      "sha256": "5df8a5f4bacd415a53c25daa930576810bb15b424fadf614dfef2f85931314f3"
+    },
+    "12": {
+      "bytes": 170691,
+      "pdf_index": 11,
+      "printed_page": 5,
+      "sha256": "c979d731d4dcc9333d4b7ddf3ef776ac8cce3cc60897f6ebd36fbae9f20e40bc"
+    },
+    "16": {
+      "bytes": 325212,
+      "pdf_index": 15,
+      "printed_page": 9,
+      "sha256": "a6f8b0bddd91ae429f429c6c69efb8e7054d0206a599399fc3a817dd7170da6a"
+    },
+    "28": {
+      "bytes": 186893,
+      "pdf_index": 27,
+      "printed_page": 21,
+      "sha256": "c7fc9bb257da240bcf83766a70c7ffbcddcea708c6fa157566c438d65af0fd86"
+    },
+    "29": {
+      "bytes": 129650,
+      "pdf_index": 28,
+      "printed_page": 22,
+      "sha256": "71f564dadcd30c282571f74cde81453ab4b00dd19b72500797b0e6de85af5b46"
+    }
+  },
+  "retention": "Canonical PDF retained in owner repo. Task-owned extracted text and regenerable renders are temporary, hashes retained here.",
+  "schema_version": "ae05-source-inspection/1.0.0",
+  "sha256": "9a74878a508f5431e855b6b024417ab4d04b2a43fc0135ca0384302bfd715545",
+  "transcription": "18 ordered orientation/stress/cycle/star tuples manually compared; all match the frozen parent data.",
+  "transport_log": "Original tool output was truncated; HTTP code/exit not asserted. Completed local bytes match canonical source hash recorded by prior audit.",
+  "url": "https://ntrs.nasa.gov/api/citations/20260001601/downloads/NASA-TP-20260001601.pdf",
+  "visual_inspection": "Current assessor viewed all five complete renders. Additional source review only; not laboratory replication."
+}

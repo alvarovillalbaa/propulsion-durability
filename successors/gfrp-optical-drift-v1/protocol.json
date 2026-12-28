@@ -1,0 +1,10 @@
+{
+  "study": "ae05/gfrp-optical-drift/1.0.0",
+  "kernel_receipt_sha256": "0d18305b2ff868ed90b005cae9f0171aad325d7b57e5912a3982c79ad945fff1",
+  "drift_cycle_unit": 1000,
+  "stationary_cap_ceiling_per_mm2": "1/20",
+  "fixed_cap_factors_of_predecessor_exclusion": ["0", "1/2", "1"],
+  "bisections": 12,
+  "maximum_shift_graph_nodes": 4096,
+  "scope": "Arbitrary frame-specific quadratic optical change plus a stationary laterally translated correction and a temporally drifting third derivative in registered transverse coordinates. Keep the archived five DEM_02 frames, coupon width, shifts and reading allowance."
+}

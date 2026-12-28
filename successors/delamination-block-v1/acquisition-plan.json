@@ -1,0 +1,21 @@
+{
+  "version": "ae05/delamination-block-intake/1.0.0",
+  "purpose": "Inspect authoritative public source metadata and exact data bytes before registering the numerical comparison. No physical model fit or native predictor admission is implied.",
+  "dataset": "10.17632/gj69dy4pcp.1",
+  "landing_url": "https://data.mendeley.com/datasets/gj69dy4pcp/1",
+  "initial_requests": [
+    {"id":"landing","url":"https://data.mendeley.com/datasets/gj69dy4pcp/1","maximum_bytes":1048576},
+    {"id":"metadata","url":"https://data.mendeley.com/public-api/datasets/gj69dy4pcp/versions/1","maximum_bytes":1048576}
+  ],
+  "request_policy": "One GET per declared URL,no retries or authentication. TLS verified. Record status,final URL,headers,transport failure and every retained body hash. Do not follow redirects outside declared public source hosts. A new file URL requires a separate pre-acquisition request record after official metadata is inspected.",
+  "maximum_total_source_bytes": 3145728,
+  "maximum_raw_data_files": 8,
+  "metadata_expectation": "Official landing page describes two glass/epoxy DCB repetitions under pure-bending mode-I multi-level block loading with real-time ERR control. Expected text coordinates:Ncycles,Gmax/Gc,block ID,average crack length mm,centred moving-window growth rate mm/cycle and VA/CA rate ratio. Schema,size,unit/specimen identities and complete denominator are not yet admitted.",
+  "rights_expectation": "Landing page states CC BY4.0. Bind exact metadata and attribution before deriving artifacts;do not assume unspecified code or unrelated sources share that license.",
+  "exposure": "Landing description already read. Raw numerical outcomes have not been acquired by this workstream. Full source inspection before scientific freeze will be declared exposed,not a protected holdout.",
+  "failure_policy": "Preserve refusals/missing metadata without inventing source bodies,units or physical meanings. No installation,large archive,provider inference,hardware,publication or operating action.",
+  "discovery": [
+    {"url":"https://zenodo.org/records/3891441","role":"Alternative multi-lab mixed-mode source;landing inspected,data119.8kB/report1.6MBlisted,no bodies acquired,no outcome comparison."},
+    {"url":"https://www.nature.com/articles/s41597-026-07722-1","role":"Large DIC alternative;article open failed through inaccessible authorization redirect. No access bypass or data acquired."}
+  ]
+}

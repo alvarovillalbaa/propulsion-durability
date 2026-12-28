@@ -1,0 +1,71 @@
+{
+  "study": "ae05/crack-front-curvature/1.0.0",
+  "status": "PASS",
+  "freeze_sha256": "4bb6918e2bbb0a50cc2bc8733f480404731ef15b1241f3b741cd874d046a6e5e",
+  "source": {
+    "dataset": "https://data.mendeley.com/datasets/vbs8kbv9wt/2",
+    "licence": "CC BY 4.0",
+    "parent_owner_receipt_sha256": "1b4d4bcb949afe95296fe0fb2fd4782dab26b6ef2d3ed7d8ba1902441f7a7c1a",
+    "parent_band_result_sha256": "4403110566b453fa5884107dbb5b96205202bfd2efbf732c9fdcf1754116dd91",
+    "benchmark_freeze_sha256": "e19e410aa3163df333b3cfe05c2d859da1113412e87bb4d28617311884ee7b83",
+    "publisher_acquisition_sha256": "903ad5b452416f24cde7fe3603e959f68ea7af9dad8aa826b1885221cacb4bcf",
+    "frozen_owner_inputs": 48,
+    "profiles": 24,
+    "coordinate_rows": 43640
+  },
+  "primary": {
+    "interior_camera_span_mm": [5, 140],
+    "contrast_error_mm2_per_mm_bow_per_image": 33.75,
+    "minimum_bow_allowing_no_outer_then_center_mm_outward_display": {
+      "DEM_02": {"nominal": [0.112991, 0.112992], "independent_5mm": [0, 0]},
+      "DEM_03": {"nominal": [6.324228, 6.324229], "independent_5mm": [5.670254, 5.670255]},
+      "DEM_04": {"nominal": [5.865199, 5.865200], "independent_5mm": [5.440576, 5.440577]}
+    },
+    "four_mm_bow_independent_shift": {
+      "unresolved_adjacent_pairs_on_40Nm_repeats": 14,
+      "both_40Nm_repeats_force_outer_then_center": true,
+      "first_to_fourth_and_fourth_to_final_contrast_intervals_mm2": {
+        "DEM_03": [[112.74, 724.10], [-1023.89, -437.72]],
+        "DEM_04": [[97.23, 680.51], [-819.77, -242.98]]
+      }
+    }
+  },
+  "checks": {
+    "capture_python": "3.12.14",
+    "focused_tests_per_runtime": 5,
+    "independent_pair_budget_checks": 1008,
+    "independent_history_branch_checks": 60,
+    "winning_history_image_witnesses": 144,
+    "zero_bow_exact_parent_interval_checks": 48,
+    "native_unit_tests": 17,
+    "native_pilot_forecast_and_policy_replays": [840, 216],
+    "native_main_forecast_and_policy_replays": [5040, 1296],
+    "native_corrected_policy_replays": 1296,
+    "native_analysis_and_export": "PASS",
+    "native_independent_decimal_intervals": 100467,
+    "native_fnd01_envelopes": 15,
+    "native_fnd01_linked_bundle": "PASS",
+    "native_fnd01_tamper_refusals": 3,
+    "native_gitless_archive_commands_passed": 9,
+    "native_gitless_archive_socket_probe_refused": true,
+    "study_gitless": {
+      "replay_python": "3.11.16",
+      "independent_audit_python": "3.12.14",
+      "files": 57,
+      "logical_bytes": 1943421,
+      "sha256_manifest_sha256": "00ee7dabaa5005d3cf8bb1a2b284c6b689361de1bdcdb48e6c3d352a4ee02342",
+      "source_and_staged_digests_agree": true,
+      "byte_identical_replay": true,
+      "denial_probes": ["socket creation", "DNS", "original checkout read", "file write", "directory creation"],
+      "tamper_refusals": ["wrong freeze pin", "wrong study pin", "changed publisher front", "changed first attempt", "false history threshold with recomputed study pin"]
+    },
+    "git_diff_check": "PASS"
+  },
+  "files_sha256": {
+    "successors/crack-front-curvature-v1/freeze.json": "4bb6918e2bbb0a50cc2bc8733f480404731ef15b1241f3b741cd874d046a6e5e",
+    "successors/crack-front-curvature-v1/results/first-attempt.json": "6a9d39e07683b839a0a6aa85f7ede87463cd1ff54f3358a5cc4f75fc8c36183a",
+    "successors/crack-front-curvature-v1/results/study.json": "2ff6250919f95a3c3cfa4011208f5b0672add23973bd5ed9ec9d8d95479b1f02",
+    "docs/results/2026/11-27/crack-front-curvature-findings.md": "cda38ebd3a4f2c331b7302c0dc2144df5d35536af4ccb6bae6b31944f209faed"
+  },
+  "scope": "Sharp ordered-change thresholds for the observed projected delamination profiles under independent translations and bounded axial curvature. Between-checkpoint mechanics, camera calibration, free edges, fatigue life and transfer to propulsion components remain untested."
+}

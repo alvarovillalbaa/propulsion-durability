@@ -1,0 +1,15 @@
+{
+  "version": "ae05/crack-front-order/1.0.0",
+  "question": "What is the smallest symmetric axial allowance consistent with a nondecreasing latent front at every registered transverse position? Can translations that preserve each image's full shape attain the same allowance?",
+  "parent": "benchmark-crack-front-v1",
+  "parent_freeze_sha256": "e19e410aa3163df333b3cfe05c2d859da1113412e87bb4d28617311884ee7b83",
+  "parent_result_sha256": "8fe423eca49ebf43fb95fcc463b88c257fe89bd2913d76d3956ff7b2c1883b3b",
+  "dataset_doi": "10.17632/vbs8kbv9wt.2",
+  "transverse_span_mm": [0, 145],
+  "width_ticks_per_mm": 1000000000,
+  "allowance_mm": ["0", "1/10", "1/4", "1/2", "1"],
+  "primary": "Report exact minimal spatially varying axial correction and exact minimal one-translation-per-image correction in each demonstrator. Preserve the attaining pair, attaining contiguous chain and feasible assignments. Compare with center, maximum and width-mean scalar summaries. The checkpoint ordering is within each specimen in publisher cycle order.",
+  "secondary": "For each consecutive checkpoint pair, compute the width where the earlier observed extension exceeds the later one by more than twice each registered allowance, including zero. Use outward rounding on the exact affine crossing length of each segment.",
+  "verification": "Hash-bind the parent freeze and accepted result. Admit publisher bytes with the parent reader and repeat coordinate decoding through the independent Decimal parser. Independently interpolate on pairwise knot unions, enumerate all contiguous adjacent chains, and verify local and translation feasibility throughout every pair. Use authored fixtures for the width rule and for the case where coherent translations require a larger radius than local corrections.",
+  "boundary": "Retrospective feasibility on 24 processed optical fronts, with coordinate correspondence, piecewise affine shape and nondecreasing latent extension as premises. No validated instrument allowance, recovered true front or between-checkpoint forecast."
+}

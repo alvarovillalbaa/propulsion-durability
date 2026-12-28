@@ -1,0 +1,231 @@
+{
+  "byte_identical_replay": true,
+  "crossing_certificate": {
+    "clock_independent_pair_certificates": [
+      {
+        "cycles": [
+          150010,
+          150005
+        ],
+        "maximum_at_y_mm": "500187400282107/10000000000000",
+        "maximum_difference_mm": "429007014360303862302789/409391104422500000000000",
+        "minimum_at_y_mm": "111968467059573/1250000000000",
+        "minimum_difference_mm": "-13263895401771087994139/50997899702500000000000",
+        "pair_knots": 1226,
+        "phase": "lower_load",
+        "strict_lower_bound_mm": "13263895401771087994139/101995799405000000000000"
+      },
+      {
+        "cycles": [
+          490366,
+          490578
+        ],
+        "maximum_at_y_mm": "146692301437399/2000000000000",
+        "maximum_difference_mm": "29290144881741/10000000000000",
+        "minimum_at_y_mm": "39423556011301/400000000000",
+        "minimum_difference_mm": "-8406855118259/10000000000000",
+        "pair_knots": 1226,
+        "phase": "higher_load",
+        "strict_lower_bound_mm": "8406855118259/20000000000000"
+      }
+    ],
+    "status": "PASS"
+  },
+  "denial_probes_per_process": 6,
+  "files_sha256": {
+    "docs/results/2026/11-25/crack-front-forecast-verification.json": "d00fa35051cdda3a9290d4182c5f4443eae18a4a7ab26e8e154f94018e18e5e6",
+    "docs/results/2026/12-03/gfrp-autonomous-front-findings.md": "0bba7594048d38e0cca5a75fc600e7cc6c371e8071ae3ecf7496a952f04bd8e1",
+    "successors/benchmark-crack-front-v1/README.md": "7f5beed851f5ee05be89081576c35f489f2179fdf695de0cfdd3294cccfb861d",
+    "successors/benchmark-crack-front-v1/checks.py": "24d982558cf8ccaec6e1f2992cec9c996efc4b705c3c2a3e87ad0a68418f2a8b",
+    "successors/benchmark-crack-front-v1/freeze.json": "e19e410aa3163df333b3cfe05c2d859da1113412e87bb4d28617311884ee7b83",
+    "successors/benchmark-crack-front-v1/fronts.py": "044d1ebd7daaf0a1f8d2fcb7aab8898d4b943171138c6012c4a39166c18bb7e5",
+    "successors/benchmark-crack-front-v1/protocol.json": "337a0f05dc92ac723132dce07888e9936e99aa498898b589617e09084ff82930",
+    "successors/benchmark-crack-front-v1/results/study.json": "8fe423eca49ebf43fb95fcc463b88c257fe89bd2913d76d3956ff7b2c1883b3b",
+    "successors/benchmark-crack-front-v1/run.py": "b7eace8ed41e687bf6f9c4140ab14d1f1feea29fd59db9ad5c0914dddce70e84",
+    "successors/benchmark-crack-front-v1/source/DEM_02/CrackExtension_Cycle000163.txt": "b7b2e0cf20067cbf7e73ff3f809a9b36558651e20ce0ee4d8249216f5a362538",
+    "successors/benchmark-crack-front-v1/source/DEM_02/CrackExtension_Cycle000452.txt": "1493c2e0a09ce864b90f828f65062a5973ff96ed705252506286c4432d76c2f5",
+    "successors/benchmark-crack-front-v1/source/DEM_02/CrackExtension_Cycle000682.txt": "a7335d24c4e9df9ee4b72f2c6afa9824afe798453300deb344d8ae8cfb4e3d74",
+    "successors/benchmark-crack-front-v1/source/DEM_02/CrackExtension_Cycle000932.txt": "764b4ee2e9bc16916c8095b256a241b09e1fb0fe71abad57370a927073bd9c82",
+    "successors/benchmark-crack-front-v1/source/DEM_02/CrackExtension_Cycle005902.txt": "ff4e3ff2172ef3bef205aea9fb9634232c1077fa14cfd40d98182cd682c9e39d",
+    "successors/benchmark-crack-front-v1/source/DEM_02/CrackExtension_Cycle045002.txt": "1ddb0b9689e1833f5204e10fc74451f2eb99d0aeca44a9709d3f169b20b50f99",
+    "successors/benchmark-crack-front-v1/source/DEM_02/CrackExtension_Cycle061002.txt": "85389277009b7c123968bc5b0f607cb16027f5fa65160ecb276bf8a851a7c64e",
+    "successors/benchmark-crack-front-v1/source/DEM_02/CrackExtension_Cycle310002.txt": "bc0e74b9de5af2a0b622fcfc0a07ff1979a7a3270da96faadb48c52c7cf6adae",
+    "successors/benchmark-crack-front-v1/source/DEM_03/CrackExtension_Cycle0010010.txt": "5ab527e79531ed61468f10f0d71cdc972238f1a3dc66bbc8577ae6008daaa886",
+    "successors/benchmark-crack-front-v1/source/DEM_03/CrackExtension_Cycle0051010.txt": "7aeedde703e72f25cd9591b590544d9a7fa8d31588a2f12fb022b3307134cc8c",
+    "successors/benchmark-crack-front-v1/source/DEM_03/CrackExtension_Cycle0150010.txt": "e6b3530daa877259f7da58a25bcc57c628cda1e5be6c4592a44efc7e0eb4079f",
+    "successors/benchmark-crack-front-v1/source/DEM_03/CrackExtension_Cycle0475010.txt": "253638fc5cc9dda68940f7110ecea70a6eeaa8508cf2c4ff9e75485fd593bae3",
+    "successors/benchmark-crack-front-v1/source/DEM_03/CrackExtension_Cycle0490366.txt": "6b4afde3ff67922861f43a872d705ff16b646ecf3421fa6955aacc4f25550013",
+    "successors/benchmark-crack-front-v1/source/DEM_03/CrackExtension_Cycle0550366.txt": "031f470bd9961ed8630bcf29d33990eb018428c538ec40d5f83254ba098dfceb",
+    "successors/benchmark-crack-front-v1/source/DEM_03/CrackExtension_Cycle0600366.txt": "c13c9aceabb319ac699506bab93cf3b5b29d40496688d47c4c72c131a1c82321",
+    "successors/benchmark-crack-front-v1/source/DEM_03/CrackExtension_Cycle0670366.txt": "a7494383ecb605109e75eacf5f3205011aa6811e7223701e828d5ff7388efa5a",
+    "successors/benchmark-crack-front-v1/source/DEM_04/CrackExtension_Cycle0010005.txt": "9f00abee9f2800b8f4e189eda76da92ae5dff7ee7d7cade7aa0ee3c6736ff83f",
+    "successors/benchmark-crack-front-v1/source/DEM_04/CrackExtension_Cycle0050005.txt": "160f613fd1111f287c4180542f0ad906a933570048ac38e67ec58b26114ac2a4",
+    "successors/benchmark-crack-front-v1/source/DEM_04/CrackExtension_Cycle0150005.txt": "693d5b7009b2d89e1724cc758d4220f74d51ab1f44d1e179f56f7931870c370a",
+    "successors/benchmark-crack-front-v1/source/DEM_04/CrackExtension_Cycle0475005.txt": "3663612b5d737dfe7b34bb7a9e86d5a68576294e2d7dd628d8c20b19256206e9",
+    "successors/benchmark-crack-front-v1/source/DEM_04/CrackExtension_Cycle0490578.txt": "ba63a0d4b5bcf7cd1f1586a28559b69cc42622095501d1faee9010d8492ea168",
+    "successors/benchmark-crack-front-v1/source/DEM_04/CrackExtension_Cycle0550578.txt": "9a7bb0cf0f595ed949a9079286387eef755bcaf46068bcbcd8f86910fc292fb5",
+    "successors/benchmark-crack-front-v1/source/DEM_04/CrackExtension_Cycle0600578.txt": "34ee4b8e8645638a02b8ad781eeb11d1310337aac36f8d85e743e35810ecd359",
+    "successors/benchmark-crack-front-v1/source/DEM_04/CrackExtension_Cycle0670578.txt": "9d52a96f8b9aa37e955772206df9a9b9ca27daa7723cab499433d87266930536",
+    "successors/benchmark-crack-front-v1/source/acquisition.json": "903ad5b452416f24cde7fe3603e959f68ea7af9dad8aa826b1885221cacb4bcf",
+    "successors/benchmark-crack-front-v1/source/dem02.json": "42aa6109f46ec90da1dcf19e102f63de832616bb9d96817ab37061e85f76a15e",
+    "successors/benchmark-crack-front-v1/source/dem03.json": "a9d271be5637d057b7104ddb35ece4b90e69b9b53985e8e65297e80ea4f54fb4",
+    "successors/benchmark-crack-front-v1/source/dem04.json": "e383a0793c3b5ce3918b9b6638530771b1dc27cd033a4500b7ccba3af99c8511",
+    "successors/benchmark-crack-front-v1/source/folders.json": "be6dfe09e210dd396c8a1ee2202b5464e3a901e6d05807dd47fb5894c294c0aa",
+    "successors/benchmark-crack-front-v1/source/snapshot.json": "be92b535f5eb16eb7f6baf2364bef463951f77a03b72c633175d1fa8d1e50751",
+    "successors/benchmark-crack-front-v1/tests/test_fronts.py": "daf1006a32bc6da55a517a478b63386d3e6da6c52046b81e8181d1281be95595",
+    "successors/crack-front-forecast-v1/freeze.json": "82cfc736981f5091c87aab54de8584bfebc9eeeb104610dc5a4ef5a2b3def18d",
+    "successors/crack-front-forecast-v1/protocol.json": "7cde66ca00464877e91371050050d19e19a23aabca564edd8a1ae06f91dd02a9",
+    "successors/crack-front-forecast-v1/results/study.json": "4eb1117d1d2a318bd723b15d2e65665d860a597a312a31df14d512778ea82587",
+    "successors/gfrp-autonomous-front-v1/README.md": "0cacd934dc8e26e59bd696eb82ea40bd66b21c93ed2c548a10d1f527f9ffe887",
+    "successors/gfrp-autonomous-front-v1/audit_autonomous.py": "366da4313c1c3a4c1a91431142d809d6fe99d4c8231881d481fa42a550db2580",
+    "successors/gfrp-autonomous-front-v1/freeze.json": "4bec91962bb05e021186ab19c490a5f4962506a9d1cb551b081cc89f652e84a6",
+    "successors/gfrp-autonomous-front-v1/protocol.json": "f4a5c36899748b634aa228a64058f75e969ac37394bc0d928b11b5bf24ac024b",
+    "successors/gfrp-autonomous-front-v1/results/first-attempt.json": "6679f55529ea7c44707ced500cb50a3b2f774dbc65a9c9b8f4961fbe9e467985",
+    "successors/gfrp-autonomous-front-v1/results/study.json": "4ff79af22e959931d5714880910fbb403bf194666cb4ebe9985a5d9ed0e58609",
+    "successors/gfrp-autonomous-front-v1/run_autonomous.py": "11def89d92ca92dfcaecd4154bfb7b212c622cf5216d261f48c0bf6f2fe2318e",
+    "tools/verify_autonomous_front_export.py": "b8606408586cf5718d839672408098a0d8c2e5b8ecfb3ab767d7e4fdb5a514d9",
+    "tools/verify_common_scale_export.py": "9e925a5fc9c3b3efbac63c40dbf4f03d326d5863175a914b11940370e2d25b7f"
+  },
+  "freeze_sha256": "4bec91962bb05e021186ab19c490a5f4962506a9d1cb551b081cc89f652e84a6",
+  "gitless": true,
+  "independent_audit": {
+    "audited_cases": 18,
+    "clock_arrangement_orders": 1122,
+    "controls": 5,
+    "literal_witnesses": 24,
+    "source_rows_reopened": 29048,
+    "status": "PASS",
+    "study_sha256": "4ff79af22e959931d5714880910fbb403bf194666cb4ebe9985a5d9ed0e58609"
+  },
+  "logical_source_bytes": 1760516,
+  "native_ae05": {
+    "archived_blob_bytes_copied": 2637,
+    "commands": [
+      {
+        "command": [
+          "module",
+          "unittest",
+          "discover",
+          "-s",
+          "tests/unit"
+        ],
+        "exit_code": 0,
+        "stderr_tail": ".................\n----------------------------------------------------------------------\nRan 17 tests in 0.413s\n\nOK\n",
+        "stdout_tail": ""
+      },
+      {
+        "command": [
+          "module",
+          "propulsion_durability",
+          "predict",
+          "examples/model.json",
+          "examples/observation.json"
+        ],
+        "exit_code": 0,
+        "stderr_tail": "",
+        "stdout_tail": "{\n  \"schema\": \"ae05-health-v1\",\n  \"unit_id\": \"unit-1048\",\n  \"cutoff_s\": 1800,\n  \"arm\": \"hybrid\",\n  \"status\": \"predicted\",\n  \"reason\": null,\n  \"health_definition\": \"1 minus inferred synthetic proxy; not physical health\",\n  \"validity\": \"toy proxy_wear, load 0.3..1.2, temperature 270..400 K; constant future-duty assumption\",\n  \"uncertainty\": \"validation-unit maximum absolute residual radius; no catastrophic-risk probability\",\n  \"rul_s\": 11343.276032955326,\n  \"health_proxy\": 0.8432824404403415,\n  \"interval_s\": [\n    4172.171447130075,\n    18514.380618780575\n  ]\n}\n"
+      },
+      {
+        "command": [
+          "module",
+          "propulsion_durability",
+          "envelope",
+          "examples/model.json",
+          "examples/observation.json"
+        ],
+        "exit_code": 0,
+        "stderr_tail": "",
+        "stdout_tail": "{\n  \"schema\": \"ae05-envelope-v1\",\n  \"model_version\": \"0.1.0\",\n  \"source\": \"urn:ae05:toy-v1\",\n  \"duration_s\": 3600,\n  \"evidence\": \"synthetic_fixture\",\n  \"temperature_K\": 332.4117742950933,\n  \"degradation_state\": 0.8432824404403415,\n  \"requested_load\": 0.7493968294646847,\n  \"margin_assumptions\": \"toy heat 390 K, proxy wear 1; confidence is not physical margin\",\n  \"units\": {\n    \"max_power_W\": \"W\",\n    \"duration_s\": \"s\",\n    \"temperature_K\": \"K\"\n  },\n  \"region\": \"valid\",\n  \"max_power_W\": 16865.64880880683,\n  \"reason\": \"conditional toy cap; unknown catastrophic modes unbounded\"\n}\n"
+      },
+      {
+        "command": [
+          "script",
+          "scripts/cross_replay.py"
+        ],
+        "exit_code": 0,
+        "stderr_tail": "",
+        "stdout_tail": "{\n  \"pilot\": {\n    \"floats\": 106592,\n    \"maximum_normalized_difference\": 0.0\n  },\n  \"main\": {\n    \"floats\": 638037,\n    \"maximum_normalized_difference\": 0.0\n  },\n  \"policy_v2\": {\n    \"floats\": 711504,\n    \"maximum_normalized_difference\": 0.0\n  }\n}\n"
+      },
+      {
+        "command": [
+          "script",
+          "scripts/analyze.py",
+          "pilot",
+          "--check"
+        ],
+        "exit_code": 0,
+        "stderr_tail": "",
+        "stdout_tail": "analysis pilot reproduced\n"
+      },
+      {
+        "command": [
+          "script",
+          "scripts/analyze.py",
+          "main",
+          "--check"
+        ],
+        "exit_code": 0,
+        "stderr_tail": "",
+        "stdout_tail": "analysis main reproduced\n"
+      },
+      {
+        "command": [
+          "script",
+          "scripts/analyze_v2.py",
+          "--check"
+        ],
+        "exit_code": 0,
+        "stderr_tail": "",
+        "stdout_tail": "analysis-v2 reproduced\n"
+      },
+      {
+        "command": [
+          "script",
+          "scripts/export.py",
+          "--check"
+        ],
+        "exit_code": 0,
+        "stderr_tail": "",
+        "stdout_tail": "FND-01 handoffs reproduced\n"
+      },
+      {
+        "command": [
+          "script",
+          "scripts/verify.py"
+        ],
+        "exit_code": 0,
+        "stderr_tail": "",
+        "stdout_tail": "{\n  \"pilot\": {\n    \"units\": 36,\n    \"forecast_slots\": 840,\n    \"decimal_intervals\": 6393,\n    \"maximum_normalized_residual\": 4.291565952542002e-11,\n    \"status_counts\": {\n      \"predicted\": 240,\n      \"abstain\": 600\n    }\n  },\n  \"main\": {\n    \"units\": 96,\n    \"forecast_slots\": 5040,\n    \"decimal_intervals\": 16314,\n    \"maximum_normalized_residual\": 8.188474784456127e-11,\n    \"status_counts\": {\n      \"predicted\": 1440,\n      \"abstain\": 3600\n    }\n  },\n  \"policy_v2\": {\n    \"policy_slots\": 1296,\n    \"decimal_intervals\": 77760,\n    \"maximum_normalized_residual\": 5.855304233155527e-14,\n    \"maximum_absolute_residual_J\": 8.860665199196124e-10,\n    \"normalizer\": \"maximum gross heat flow per interval, minimum 1 J\",\n    \"cutoff_state_continuity\": \"PASS\"\n  },\n  \"pilot_main_disjoint\": true,\n  \"source_snapshots\": \"digest PASS\",\n  \"provider_calls\": 0,\n  \"spend_EUR\": 0,\n  \"physical_validation\": false\n}\n"
+      }
+    ],
+    "files": 84,
+    "first_hardlink_attempt": "cross_replay import could not find study without scripts on sys.path; corrected launcher",
+    "first_native_archive_attempt": "git archive returned ENOSPC; temporary archive removed",
+    "gitless": true,
+    "mode": "read-only hardlinked tracked blobs verified against HEAD",
+    "network_denial_probes_per_process": 2,
+    "original_directory_denial_probes_per_process": 1,
+    "source_revision": "0d177538b7027904483652828a24673a4a2aed21",
+    "status": "PASS",
+    "temporary_resources_removed": true
+  },
+  "native_fnd01": {
+    "envelopes": 15,
+    "existing_environment": true,
+    "linked_bundle": "PASS",
+    "tamper_rejections": 3
+  },
+  "payload_bytes_copied": 0,
+  "runtimes": {
+    "audit": "Python 3.12.14",
+    "replay": "Python 3.11.16"
+  },
+  "source_files": 51,
+  "status": "PASS",
+  "study_sha256": "4ff79af22e959931d5714880910fbb403bf194666cb4ebe9985a5d9ed0e58609",
+  "temporary_export_removed": true,
+  "wrong_pin_controls": {
+    "audit": "study",
+    "replay": "freeze"
+  }
+}

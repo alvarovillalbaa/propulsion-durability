@@ -1,0 +1,80 @@
+{
+  "version": "ae05/load-transfer/1.0.0",
+  "question": "How much crack-coordinate fitting error persists when rates fitted in one glass/epoxy specimen are transferred to the other, even if ties in the training optimum are resolved favorably?",
+  "registration": "Exploratory reanalysis of two previously exposed specimens. Whole-specimen transfer roles frozen before the complete calculation.",
+  "margins": [
+    "0",
+    "1/100",
+    "1/10",
+    "1/4",
+    "1/2"
+  ],
+  "shapes": [
+    "ordered",
+    "convex",
+    "concave",
+    "affine"
+  ],
+  "expected_cases": 40,
+  "cohort": {
+    "source_rows": 16777,
+    "observed_blocks": 46,
+    "planned_slots": 52,
+    "absent_slots": 6
+  },
+  "basis_attempts": [
+    [
+      "float",
+      "1e-10",
+      false
+    ],
+    [
+      "float",
+      "1e-11",
+      false
+    ],
+    [
+      "float",
+      "1e-9",
+      false
+    ],
+    [
+      "float",
+      "1e-10",
+      true
+    ],
+    [
+      "float",
+      "1e-11",
+      true
+    ],
+    [
+      "decimal",
+      "1e-35",
+      false
+    ],
+    [
+      "decimal",
+      "1e-35",
+      true
+    ]
+  ],
+  "max_pivots": 6000,
+  "max_constraints": 2100,
+  "max_variables": 65,
+  "limits": "Transfer rates between distinct exposed records. Fit only the held-out nuisance alignment in the frozen-rate comparison. The best-tie optimum is retrospective. No independent specimens beyond these two, physical law, clock or fatigue-life validation.",
+  "source_files_sha256": {
+    "successors/continuous-growth-v1/model.py": "e5d917aea858c1610bbc94544e80a198c1408a400f045d97738e14c0fd471a7f",
+    "successors/continuous-growth-v1/simplex.py": "be2bd8b8f4a28b078ef3341135692d5e887b698cc0a6b8089d8d3a2de5a576e8",
+    "successors/load-curvature-v1/benchmark.py": "c1205e37c5a32797f232cfe918ee195718c3bbd0a9e19002935050b6181bb898",
+    "successors/load-curvature-v1/freeze.json": "71bfa350c7ac78d83921d09c73d32c7af2ad1b886e1173412dab15d67d5598a2",
+    "successors/load-curvature-v1/protocol.json": "8fd91c16423a303bc1f90d2d9ad29bc200963d3c9ba3ddfa71dc7f6c94a20da8",
+    "successors/load-curvature-v1/record.py": "36e9c55c6cc461d8efdf3358ec5d47c6ace1b3ddd3959c16c249d2e4d6c61731",
+    "successors/load-curvature-v1/results/audit.json": "8acd1e63ae45d392c37940ef69951fc56a7fd856cd28df6641aaec0b76922c94",
+    "successors/load-curvature-v1/results/study.json": "9634dd766dbbd9679a6e79a3b4c7e75d222f60a4d3cf07ee4284f77b24d2cd99",
+    "successors/load-curvature-v1/source-binding.json": "a9d4c0797359da070fe6d20a8425a513be633c56cabff280c709b50a97dc4a06",
+    "successors/load-curvature-v1/study.py": "9b70db646f1ee1611449a23c47cef38f3deb3a0834c720f920b598d7f95f3997",
+    "successors/rate-sharing-v1/linear.py": "d57caa9d626a4f9d050e647ea73c9f9ffbfb26f169e13a686dc0aab3100f429b",
+    "successors/switch-margin-v1/study.py": "0771ed4633da6e99db190efe2ff3cd5992c7d8854ad69adfebd57bf37711c103"
+  }
+}

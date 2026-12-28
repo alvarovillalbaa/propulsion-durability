@@ -1,0 +1,12 @@
+{
+  "study": "ae05/gfrp-joint-smooth-registration/1.0.0",
+  "pair_receipt_sha256": "2e9924ceecaae72ddc2fb985ef37652f03b56e883013af22cbc6dd5ff71277b7",
+  "primary": "At nominal axial scale certify one correction and one realizable reading function per image on the full inherited five-frame DEM_02 sequence. Bound the least common per-image third-derivative cap. Each admissible reading trajectory uses a single image value at a given transverse position across all growth intervals.",
+  "lower": "Apply the inherited four-point curvature-change exclusion over continuous independent transverse shifts to all ten pairs. Use the coupon and reading allowance for each time separation. The maximum of the verified pair floors is a lower bound for the joint problem.",
+  "shift_candidates": ["pair_witness_then_second_shift", "all_zero"],
+  "tripled_box_half_widths_mm": ["7/4", "3/2", "5/4", "1", "3/4", "1/2", "1/4", "1/16", "1/256"],
+  "screen_step_mm": "1/2",
+  "upper": "For each shift vector try the registered box widths in order through the first certified joint witness. Triple-box smoothing of the individual curves defines relative corrections. Screen on a fixed half-millimeter grid using exact difference constraints for constant offsets. For surviving candidates enclose each continuous pair residual with rational quartic Bernstein bounds and solve the same offset graph. A dense graph failure with conservative bounds is unresolved. Keep all visited candidates.",
+  "shared_gauge": "Subtract the thrice-integrated pointwise midpoint of the extreme smoothed third derivatives as a common function. This makes the common per-image cap half the greatest continuous pair difference in third derivative, without changing any growth difference. The offset graph and the pointwise reading envelope supply a feasible trajectory for each certified candidate.",
+  "scope": "Reused pre-edge DEM_02 frames and inherited coupon rate width, independent shifts and reading error. The construction permits different smooth functions per frame. It tests geometric compatibility and does not calibrate a camera or determine material growth in service."
+}

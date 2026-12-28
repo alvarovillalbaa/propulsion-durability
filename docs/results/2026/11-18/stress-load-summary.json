@@ -1,0 +1,62 @@
+{
+  "actual_machine_force_observations": null,
+  "force_boxes": 216,
+  "force_error_budget_checks": 288,
+  "groups": [
+    {
+      "cases": 18,
+      "closest_pair": {
+        "critical_error": "1/10",
+        "left": "mean_gauge",
+        "right": "amplitude_gauge"
+      },
+      "critical_error_lower": "1/10",
+      "critical_error_upper": "1/10",
+      "family": "gauge_known",
+      "scenario_id": "nominal_tokens_exact"
+    },
+    {
+      "cases": 18,
+      "closest_pair": {
+        "critical_error": "6249/70586",
+        "left": "mean_gauge",
+        "right": "amplitude_gauge"
+      },
+      "critical_error_lower": "5609/63482",
+      "critical_error_upper": "10189/114320",
+      "family": "gauge_known",
+      "scenario_id": "authored_metrology_and_rounding"
+    },
+    {
+      "cases": 18,
+      "closest_pair": {
+        "critical_error": "1/21",
+        "left": "mean_gauge",
+        "right": "maximum_grip"
+      },
+      "critical_error_lower": "1/21",
+      "critical_error_upper": "1/21",
+      "family": "area_normalization_unresolved",
+      "scenario_id": "nominal_tokens_exact"
+    },
+    {
+      "cases": 18,
+      "closest_pair": {
+        "critical_error": "9629/266977",
+        "left": "mean_gauge",
+        "right": "maximum_grip"
+      },
+      "critical_error_lower": "14363/400183",
+      "critical_error_upper": "79271/2161891",
+      "family": "area_normalization_unresolved",
+      "scenario_id": "authored_metrology_and_rounding"
+    }
+  ],
+  "guaranteed_separation_checks": 180,
+  "identifiability_cases": 72,
+  "new_measurements": 0,
+  "not_guaranteed_checks": 108,
+  "physical_stress_semantics_identified": false,
+  "qualified_fatigue_or_blade_life": null,
+  "schema_version": "stress-load-summary/1.0.0"
+}

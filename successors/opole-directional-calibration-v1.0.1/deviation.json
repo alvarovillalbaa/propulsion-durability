@@ -1,0 +1,7 @@
+{
+  "study": "ae05/opole-directional-calibration/1.0.1",
+  "predecessor_freeze_sha256": "9d0ceb6c44a1679501b7c5adb466948e77838be2ffd6ed36ff0a82da564ba561",
+  "reason": "The original attempt treated rational cycle strings from the parent JSON as numeric objects.",
+  "change": "Explicit exact decoding of cycle values and nonempty life anchors before calculation and audit.",
+  "scientific_scope": "Inherit the registered inputs, roles, endpoints, calibrations and comparisons. The first attempt produced no scientific result."
+}

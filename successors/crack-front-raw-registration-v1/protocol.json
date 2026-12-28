@@ -1,0 +1,15 @@
+{
+  "study": "crack-front-raw-registration-v1",
+  "acquisition_sha256": "dbd0e515c6cec99ecc2d85469bf1cfae7b7bc8a917046af3a04aaa2b0a1cd4f4",
+  "modeled_threshold_receipt_sha256": "52e5f1ac6e7c1d5cf2b51cb931cfad70d3b9487a9a503fc335ebfc2e74e6f4cb",
+  "specimen": "DEM_02",
+  "cycles": [163, 452, 682, 932, 5902, 45002, 61002, 310002],
+  "critical_pair": [682, 932],
+  "image_width_height": [2448, 2048],
+  "crop_xyxy": [185, 430, 456, 852],
+  "checker_columns_rows": [6, 9],
+  "gray_thresholds": [36, 40, 44],
+  "square_component_area_px2": [900, 1600],
+  "approximate_pitch_bounds_px": [31, 43],
+  "heldout_rows": [2, 5, 8]
+}

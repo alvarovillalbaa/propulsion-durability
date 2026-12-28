@@ -1,0 +1,8 @@
+{
+  "study": "gfrp-front-projection-v1.0.1",
+  "initial_receipt_sha256": "be2c99756b8225b2390f2aa99df65dbc5871f82d1e3b85369dc7b776a97c635c",
+  "coordinate_rule": "Both maps in a pair evaluate one shared raw position within the initial two-pixel box",
+  "anchor_rule": "Subtract the difference between the same two maps at the initial 75 mm reference; vary reference and sample within their own boxes",
+  "enclosure_rule": "Exact rational quadratic term bounds and a positive product denominator",
+  "successor_scope": "Tighten the initial sensitivity interval with the same mapped rows, checker fits and nominal-width conversion"
+}

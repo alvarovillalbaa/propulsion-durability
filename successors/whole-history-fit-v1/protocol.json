@@ -1,0 +1,32 @@
+{
+  "version": "ae05/whole-history-fit/1.0.0",
+  "question": "What minimum uniform adjustment of the five reported reach-cycle coordinates permits one constant surface-power timing family for each complete,already exposed NASA Table I history?",
+  "registration": "Local freeze before first full43row matrix. All source outcomes were already exposed in earlier stages. Retrospective descriptive family adequacy,not a forecast or untouched confirmation.",
+  "cohort": "Retain43source rows. Fit only38complete,strictly increasing five-event histories at0.1,0.2,0.5,1,2.5mm. Retain5incomplete histories with distinct source tokens and statuses. Do not impute any time or use Nf,R,stress,mechanism,B or penetration in fitting. Nf status is copied only to retain censoring semantics.",
+  "family": "N(x)=A+T*F_x(s),A>=0,T>0,x=c/0.1mm, F_x=integral(1,x,t^(s-1)dt)/integral(1,25,t^(s-1)dt). s ranges over all real numbers. Parameter u=5^s/(1+5^s) ranges over(0,1);F_5=1-u. Parameter closure[0,1]and T=0 are used only for necessary lower relaxations. Every upper witness has finite u and strictly positive T. A,T are cycle coordinates,not source fittedB.",
+  "objective": "Infimum of maximum absolute cycle-coordinate residual over all five events. Source integer centers are treated as exact serialized coordinates;no publisher rounding interval or measurement error distribution is supplied. Positive lower error excludes exact reported-coordinate compatibility conditional on this family,not a physical law.",
+  "lower_proof": "At budget e,clip count boxes below at0. First try the necessary adjacent-increment identity Delta0*Delta3=Delta1*Delta2. Otherwise tighten u from F5=1-u and endpoints,then cover the remaining closed interval by monotone shape boxes. For each leaf eliminate shared A and T to inequalities T*(Fj_lower-Fi_upper)<=Uj-Li,including virtual A>=0. A zero-coefficient contradiction or crossed span bounds excludes the leaf. A gapless full cover excludes every finite parameter. Unknown/resource exhaustion is never exclusion.",
+  "upper_proof": "Opposite shape-box endpoints give sufficient linear constraints at a point u. Choose rational A,T in those constraints and re-evaluate every prediction/error interval. Closed witnesses are perturbed to finite u with positive span and at most tolerance/16 extra error;each actual finite witness is rechecked. No exact finite attainment is inferred from a closure limit.",
+  "arithmetic": "Primary uses frozen parent Decimal100 directed basic intervals,padded correctly rounded ln/exp,and exact rational integer powers. Separate checker uses rational interval basics and Decimal160 explicit integrals. No noninteger Decimal power. Near u=1/2,use monotonic enclosures from guards2^-64(primary)and2^-100(checker)to avoid cancellation. Shared Decimal library and written theory mean this is not a formal proof or independent human review.",
+  "error_gap_cycles": "1",
+  "oracle_node_cap": 20000,
+  "oracle_depth_cap": 60,
+  "fit_iteration_cap": 48,
+  "phase_wall_seconds": 1200,
+  "failure_policy": "Exclusive first results and bounded gzip proofs. Preserve failures and unresolved gaps;no source-row removal,tolerance tuning,exponent clipping or scientific correction after first matrix. Corrections require a successor/deviation.",
+  "limits": {
+    "whole_history_descriptive_fit": true,
+    "prospective_forecast": false,
+    "untouched_holdout": false,
+    "independent_source_review": false,
+    "source_physical_chronology_authenticated": false,
+    "physical_uncertainty_bounds": false,
+    "material_growth_law_identified": false,
+    "Paris_exponent_identified": false,
+    "native_predictor_admitted": false,
+    "component_life_or_inspection_limit": false,
+    "hardware_validation": false,
+    "operating_authority": "none"
+  },
+  "resource_scope": "Existing offline stdlib runtimes only;no install,environment,copy,provider,new source,hardware,publication or recovered-data merge. Source export/fresh installation remain storage-gated."
+}

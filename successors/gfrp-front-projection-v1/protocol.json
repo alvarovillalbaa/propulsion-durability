@@ -1,0 +1,26 @@
+{
+  "study": "ae05/gfrp-front-projection/1.0.0",
+  "grid_receipt_sha256": "dbca2c80def8c47c9ecb87afbf9f70607be31c427a502484ed05cee65ad2057e",
+  "fiducial_receipt_sha256": "e374f9bb2f4abe7286973de4b0e25f6a3b2c117ec8f6b1ae516b6f081c378612",
+  "width_receipt_sha256": "24db92f4a860ea656ecfd100ec32ae65dfb151b6c78b3a678176479af59814ab",
+  "frames": {
+    "03": {"cycle": "0600366", "annotated_width_height": [1019, 1800], "annotated_folder": "966a0272-63d6-4060-b48c-0c5b4e570c31"},
+    "04": {"cycle": "0670578", "annotated_width_height": [901, 1831], "annotated_folder": "c922b46f-fc67-48c2-8d60-6abcfec1158e"}
+  },
+  "maximum_publisher_bytes": 7000000,
+  "raw_width_height": [2448, 2048],
+  "raw_matching_crop": [550, 690, 2240, 1730],
+  "red_channel_strict_minimum": 200,
+  "red_minus_other_channels_strict_minimum": 100,
+  "lattice_error_pixels": "1/5000",
+  "texture_columns": [100, 360, 560, 780],
+  "texture_rows": [150, 425, 700, 975, 1250, 1525],
+  "withheld_texture_rows": [425, 1250],
+  "template_offsets": [-12, -8, -4, 0, 4, 8, 12],
+  "texture_search_radius": 10,
+  "minimum_squared_correlation": "49/64",
+  "maximum_heldout_mapping_error_px": 2,
+  "raw_sensitivity_radius_px": 2,
+  "transverse_sample_mm": [50, 100],
+  "anchor_mm": 75
+}

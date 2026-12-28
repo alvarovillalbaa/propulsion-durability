@@ -1,0 +1,18 @@
+{
+  "version": "ae05/crack-front-corrupt/1.0.0",
+  "question": "How wide is the exact peak interval when at most one crack-front reading is corrupt and its position is unknown?",
+  "parent_receipt_sha256": "cc84b57f97f26100fe59f00807985b8301afd690ff9b2adf6e1323cce8d97330",
+  "dataset_doi": "10.17632/vbs8kbv9wt.2",
+  "corrupt_readings": 1,
+  "tested_layouts": [
+    {"name": "known_loss_7", "parent_missing": "1", "installed": 7},
+    {"name": "unknown_fault_7", "parent_missing": "2", "installed": 7},
+    {"name": "unknown_fault_11", "parent_missing": "2", "installed": 11}
+  ],
+  "injected_axial_offsets_mm": ["-10", "-1", "1", "10"],
+  "honest_error_patterns": ["zero", "alternating"],
+  "cohort": "Reopen the same donor directional fits, spacing, bounded honest axial error and 16 archived reserved-profile roles from the three GFRP folds. For each fixed inherited layout, add the declared offset to one reading at a time. Use both zero honest error and alternating positive and negative honest error at the registered bound. Keep fault-free controls for each error pattern. Apply the same report to all-trusted, known-fault-position and unknown-fault-position arms. No model or layout refit from these profiles.",
+  "proof": "The exact feasible peak set is the union of directed-tube peak intervals obtained by omitting each possible faulty position. At n installed positions any two explanations share at least n minus 2 trusted probes. Thus the worst unknown-location hull width is bounded by the worst known-two-erasure width. Construct attaining readings by taking two fronts with minimum and maximum compatible peak on a shared set of flat readings, and assigning each of the two other reports from a different front. Exhibit continuous piecewise-linear admissible fronts attaining both ends. Reuse the predecessor's exact known-two-erasure optimum for the minimum installed count.",
+  "primary": "At 50 N m determine the smallest installed count that protects the intact three-reading worst-case width under one unidentified corrupt reading. Independently verify the indistinguishable-front witnesses and require every injected 50 N m role to include the archived peak on the qualifying layout. Keep actual hull widths, viable omitted positions, disjoint unions, abstentions, and nominal known- and unknown-fault results in all folds.",
+  "limits": "The guarantee is conditional on the frozen continuous directional shape tube, fixed transverse placement, bounded honest axial error and at most one arbitrarily corrupt reading. Injected offsets are modeled, not a metrology or prevalence result. Retained archive mismatches, independent specimens, placement uncertainty and service applicability remain open."
+}

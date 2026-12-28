@@ -1,0 +1,11 @@
+{
+  "study": "ae05/gfrp-transverse-robustness/1.0.0",
+  "parent_receipt_sha256": "1534f11f7bbcaf7bf4e8e16f0bd7307b558a8d59617b821dcb09e297030fa493",
+  "window_solver_sha256": "dbfa62a65332dd46476ee3001f91fe3102d69b85f48c00bac362d8ac59a30a78",
+  "transverse_radii_mm": ["0", "1/2", "1", "2", "5", "10"],
+  "shift_models": ["common_within_specimen", "independent_by_frame"],
+  "scope": "Both inherited 40 N m demonstrators, every archived nominal pre-edge interval, the fixed 50 to 100 mm strip, and the same 27 supported coupon centers.",
+  "primary": "Compare the smallest common axial allowance with one coupon energy coordinate across both specimens under a common within-specimen transverse translation and under independent per-frame translations, at 5 mm. Energy and axial offsets are fixed before an unknown translation. Verify the exact nominal result at zero and retain all five leave-one-coupon-out series without changing energy support.",
+  "secondary": "Compute separate energy coordinates by specimen under the same axial allowance and strict reinforcement clearance. Distinguish an attained radius, an edge infimum and an insufficient coupon bandwidth.",
+  "limits": "The translation radii are diagnostic. Results characterize the archived laminate plates under bounded processed-coordinate shifts. Actual camera calibration, fracture driving force, fatigue life and transfer to service components require separate evidence."
+}

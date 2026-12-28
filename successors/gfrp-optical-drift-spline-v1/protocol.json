@@ -1,0 +1,16 @@
+{
+  "study": "ae05/gfrp-optical-drift-spline/1.0.0",
+  "parent_receipt_sha256": "8c9ab7cc921a0a7490ca849264979150f9151a604d81e7b0ec55eb34cf57a4af",
+  "spline_source_sha256": {
+    "run_stationary_warp.py": "412238913aa1f61179ef0965e847f5a012aa74eef47be0f3e1655d4c5c316227",
+    "audit_stationary_warp.py": "02028c448f1a9ee0a57200ce529555253eea3ee92f33068fb0d026ee0948d636"
+  },
+  "spline_step_mm": "2",
+  "sampling_step_mm": "1/2",
+  "shift_quantum_mm": "1/1000",
+  "coefficient_quantum": "1/1000000000",
+  "sample_padding_mm": "1/20000",
+  "residual_subdivision_depth": 3,
+  "maximum_rounds": 8,
+  "solver": {"scipy": "1.18.1", "numpy": "2.5.3", "method": "highs-ipm", "seconds_per_proposal": 15}
+}

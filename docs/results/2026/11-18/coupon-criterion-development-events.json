@@ -1,0 +1,28 @@
+{
+  "events": [
+    {
+      "artifact_created_before_validator_import": true,
+      "command_runtime": "python3 (3.14.7)",
+      "correction": "Reused existing Python 3.12.14 runtime read-only; no installation or scientific-source edit.",
+      "reason": "ModuleNotFoundError: No module named jsonschema",
+      "scientific_result_changed": false,
+      "stage": "FND artifact validation adapter, after successful frozen scientific capture",
+      "status": "FAIL"
+    },
+    {
+      "stage": "Portfolio closure preflight",
+      "status": "FAIL",
+      "reason": "The adapter expected both navigation paths in the prior root receipt. That receipt bound only the root README; the owner README is protected by this turn's 128-file owner baseline.",
+      "scientific_result_changed": false,
+      "correction": "Require exactly the intersection of declared navigation edits and each actual baseline map, then separately verify the owner baseline. No drift exception was added for scientific files."
+    },
+    {
+      "stage": "Portfolio closure file inventory adapter",
+      "status": "FAIL",
+      "reason": "The adapter compared an all-files recursive walk against a baseline defined by git ls-files, so existing ignored bytecode appeared new.",
+      "scientific_result_changed": false,
+      "correction": "Use git ls-files --cached --others --exclude-standard -z at both boundaries. Preserve ignored existing files; do not remove them or treat them as new evidence."
+    }
+  ],
+  "schema_version": "coupon-criterion-development-events/1.0.0"
+}

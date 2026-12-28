@@ -1,0 +1,50 @@
+{
+  "doi": "10.17632/vbs8kbv9wt.2",
+  "images": {
+    "CrackfrontImage000163.png": {
+      "bytes": 1292468,
+      "publisher_file_id": "6847c5c2-4f2a-4203-bd96-c9f7f34e1b02",
+      "sha256": "4b896b5564dd444a5c60bdbe40c7d8739211aa2443e8596f97991144a8086da4"
+    },
+    "CrackfrontImage000452.png": {
+      "bytes": 1287082,
+      "publisher_file_id": "f7086559-022d-47f7-a2b2-bf3734e69389",
+      "sha256": "c4a2be86481bb5464fe9758bbfc059412f25c0dd8bf08242b80e38748132cc19"
+    },
+    "CrackfrontImage000682.png": {
+      "bytes": 1292650,
+      "publisher_file_id": "74d76c5e-0043-4463-a7ec-23a9dacacbe2",
+      "sha256": "c6d127d6fd3ff8670b29442d9e3ecba437e39131b665f069cfdc18315877573e"
+    },
+    "CrackfrontImage000932.png": {
+      "bytes": 1294301,
+      "publisher_file_id": "4df61ff8-55bc-4fa4-a85d-e58922521314",
+      "sha256": "99b087e3ab0641a849834093a4b35e0447bf799ac782f86b834f05f2aaca5b71"
+    },
+    "CrackfrontImage005902.png": {
+      "bytes": 1301508,
+      "publisher_file_id": "c1f03451-9b66-4a8b-aa2d-8712482b4d9c",
+      "sha256": "68a2f58a7ea84517ccd3b2d2deb4ccfa8d0e078fda859fb2cdb1fab1f94a343c"
+    },
+    "CrackfrontImage045002.png": {
+      "bytes": 1300943,
+      "publisher_file_id": "aa4cc7cd-2746-4760-9d7f-a89b91d319ae",
+      "sha256": "e686dabe322b172e40bb40922da2340a456f2d335d00078cf0b0b3add3ebc91a"
+    },
+    "CrackfrontImage061002.png": {
+      "bytes": 1310746,
+      "publisher_file_id": "533c2cfa-41ba-4dfe-b702-64918b83c387",
+      "sha256": "c1a87cd36b1312d2a0a6a84280ecdb4f39d2d188dd7b594f6a48a8bc4d2f067e"
+    },
+    "CrackfrontImage310002.png": {
+      "bytes": 1310775,
+      "publisher_file_id": "95464ac0-516d-42b6-a644-76d8930b406c",
+      "sha256": "442e0fe48ae284337e0a4aa60603803201c1e70390a18b4d90fb3a49fcaada7c"
+    }
+  },
+  "listing_sha256": "9955dda014d473a15a71e121cdf0c559c541d055c69a6de6336cfe6cf9bd5b79",
+  "plan_sha256": "da29ab1bd37540c735234bfcc67f57ff560b2172c4d681a3661aec2e85b78442",
+  "publisher_verification": "All processed contour PNG bodies match the publisher list exactly.",
+  "status": "PASS",
+  "total_image_bytes": 10390473
+}

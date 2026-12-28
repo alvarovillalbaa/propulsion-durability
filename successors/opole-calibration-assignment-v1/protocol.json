@@ -1,0 +1,10 @@
+{
+  "study": "ae05/opole-calibration-assignment/1.0.0",
+  "programme_receipt_sha256": "784401147706c6d890af2f2127767c45e80facfb93892a675353c3ccc48b4b17",
+  "directional_receipt_sha256": "e1be085d0c9ceab70267723da8002a6eb06af0cd0fd7d082766b7d0349dd2f44",
+  "calibration_programmes_per_assignment": 2,
+  "training_exclusions_per_fit": 3,
+  "expected_programmes": {"7075-T651": 12, "S355": 11},
+  "expected_training_fits": 385,
+  "expected_role_assignments": 1155
+}

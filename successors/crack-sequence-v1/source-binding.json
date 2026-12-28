@@ -1,0 +1,22 @@
+{
+  "new_measurements": 0,
+  "owner_files": {
+    "AGENTS.md": "95f7434c4c47103025b20e996f1793f3c29403fc81130c71643ea130a1c66603",
+    "docs/references/model.md": "997e2dfcdba787747ffc1b53985f9762d8b9ed6a7a390ebb7439fc158b55a91a",
+    "docs/sources/AE-05-propulsion-durability.md": "e03e93387229a3e118fa4547cc5772a13d779fc0204f27cba5802d898ec4f346",
+    "experiments/main-protocol.json": "5416d1f6343e5c4e457ded70fb57760571fe04d32a8b6f768111a54889ff8631",
+    "successors/closed-blade-cycles-v1/README.md": "6ffba358c8b9930329afc8bad5ca0aaf3f4ace9c1a200a84c3893591ef6834c1",
+    "successors/closed-blade-cycles-v1/closed_blade_cycles.py": "872c15bcd01bcbe7bbc3b9c007a8063fbadee6bd649a6af0a5c6e6b9cbf06eef",
+    "successors/closed-blade-cycles-v1/freeze.json": "0635bf1015e7079cdc32b47f5a102424f82699a420845ab54febd39b10f5dcd8",
+    "successors/closed-blade-cycles-v1/protocol.json": "186c229186afce5ba631bd23b091af9f09de9d072a588e8dbab7d71eef20a5ce",
+    "successors/closed-blade-cycles-v1/results/diagnostic.json": "40c63a5732281d1308837cd66d8419037b994402f9d9679d1e57bc7a76cae50f",
+    "successors/nist-fatigue-tail-v1/freeze.json": "05ce8b858ac511b5fa4909a119ccd140270aa8302638c469fc383819bfdc0693",
+    "successors/nist-fatigue-tail-v1/results/study.json": "6b6c95672c5ab6f771467f79a569a9576bb6acbad07511993d5db9d4e947289e",
+    "successors/nist-fatigue-tail-v1/source-audit.json": "f16e7f2f7b59a8fdddfdbd81d5d475eb7653b6ba3381f74fc56a5c6f9a2f8efe",
+    "successors/nist-fatigue-tail-v1/source-card.json": "d48581a8d424f532d2594f847ff5286c947b4877a4c7b6af70c9571785f3fb29",
+    "successors/nist-fatigue-tail-v1/source-contract.json": "991a60d47baaf7e46795e1654bbe473b4b636e149dd30bdad1c356ca422e6a33"
+  },
+  "prior_campaign_rows_reused_as_crack_observations": false,
+  "scope": "Source context and explicit missing fatigue/chronology evidence. No prior numeric stress,life or material coefficient enters the new dimensionless law.",
+  "version": "ae05/crack-sequence/1.0.0"
+}
