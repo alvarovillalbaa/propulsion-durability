@@ -771,7 +771,7 @@ require additional coordinate allowance in both specimens and both pooled
 scopes. The conclusion covers every common timing margin from 0% to 50%.
 The separate comparator evaluates the published constant-amplitude power law.
 [Findings](docs/results/2026/11-24/load-curvature-findings.md) ·
-[Verification](docs/results/2026/11-24/load-curvature-verification.json)
+[Verification](SOURCES.md#load-curvature-verification)
 
 The [rate-sharing frontier](successors/rate-sharing-v1.0.2/README.md)
 gives the exact uniform coordinate allowance for every nonnegative
@@ -1027,3 +1027,5 @@ Existing FND-01 installation is optional for validation:
 It checks 15 envelopes, a linked bundle and three tamper rejections. No other
 portfolio package is imported by the workbench.
 No redistribution license has been assigned to this private release.
+
+[References](REFERENCES.md) · [Sources](SOURCES.md) · [Evidence limits](GAPS.md)
