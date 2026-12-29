@@ -4,6 +4,8 @@
 > **Project family:** [Engineering Research](https://github.com/alvarovillalbaa#engineering-research) · **Area:** Aerospace
 <!-- project-family:end -->
 
+For commands that read frozen paths, use the [archived replay procedure](docs/runbooks/frozen-replay.md). The [source register](SOURCES.md) locates the same inputs in the current layout.
+
 Last updated: 2026-12-04
 
 With ±5 mm transverse shift and ±5% scale error per specimen,
@@ -987,7 +989,7 @@ preserve all 114 evaluations and the two missing coupon outcomes. This remains
 descriptive reuse of the same campaign, with no qualified material threshold.
 
 Python 3.11+ for the API; reference replay pins Python 3.12.14. Standard library
-only. No install, service, database or credentials:
+only. The API and unit tests run in this checkout. For study replay and verification, start in the [frozen revision](docs/runbooks/frozen-replay.md). The source export command also needs Git history at that revision.
 
 ```sh
 PYTHONPATH=src python3.12 -m propulsion_durability predict examples/model.json examples/observation.json
@@ -1005,7 +1007,7 @@ python3.12 scripts/source_export.py --python python3.12
 git diff --check
 ```
 
-Source spec: [AE-05](docs/sources/AE-05-propulsion-durability.md).
+Source spec: [AE-05](docs/provenance/AE-05-propulsion-durability.md).
 Inputs: [data card](data_cards/toy-v1.json), [protocols](experiments/),
 [unit splits](splits/). Methods and limitations: [model](docs/references/model.md).
 Authoritative conclusions: [thesis](reports/thesis.md),

@@ -9,6 +9,7 @@ or electric motor life predictions. Preserve frozen inputs, code and results;
 corrections require a new study version. Unit identity and causal observation
 cutoffs are mandatory; censored test stops are never failure labels.
 
+Run the historical verification and export checks in the [frozen revision](docs/runbooks/frozen-replay.md).
 Required checks: unit tests under tests/unit (T2 authored fixtures), pilot/main
 replay, analysis --check, scripts/verify.py, FND-01 validation, gitless export,
 and git diff --check. These numerical checks are explicitly required by the
