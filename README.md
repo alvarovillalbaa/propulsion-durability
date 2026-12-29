@@ -4,7 +4,7 @@
 > **Project family:** [Engineering Research](https://github.com/alvarovillalbaa#engineering-research) · **Area:** Aerospace
 <!-- project-family:end -->
 
-For commands that read frozen paths, use the [archived replay procedure](docs/runbooks/frozen-replay.md). The [source register](SOURCES.md) locates the same inputs in the current layout.
+Use the [source register](SOURCES.md) for new work. The [replay guide](docs/runbooks/frozen-replay.md) identifies immutable inputs and explains how to recover the original publication.
 
 Last updated: 2026-12-04
 
@@ -1007,7 +1007,7 @@ python3.12 scripts/source_export.py --python python3.12
 git diff --check
 ```
 
-Source spec: [AE-05](docs/provenance/AE-05-propulsion-durability.md).
+Source spec: [AE-05](docs/sources/AE-05-propulsion-durability.md).
 Inputs: [data card](data_cards/toy-v1.json), [protocols](experiments/),
 [unit splits](splits/). Methods and limitations: [model](docs/references/model.md).
 Authoritative conclusions: [thesis](reports/thesis.md),

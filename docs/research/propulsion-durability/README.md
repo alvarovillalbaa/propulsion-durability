@@ -7,7 +7,7 @@
 
 ## Hypotheses
 
-Working interpretation of the [study scope](../../../docs/provenance/AE-05-propulsion-durability.md). Censoring may alter apparent differences between histories.
+Working interpretation of the [study scope](../../../docs/sources/AE-05-propulsion-durability.md). Censoring may alter apparent differences between histories.
 
 ## Reasoning
 
