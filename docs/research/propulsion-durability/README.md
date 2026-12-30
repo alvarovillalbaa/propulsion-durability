@@ -7,7 +7,7 @@
 
 ## Hypotheses
 
-Working interpretation of the [study scope](../../../docs/sources/AE-05-propulsion-durability.md). Censoring may alter apparent differences between histories.
+Working interpretation of the [study scope](../../../docs/provenance/AE-05-propulsion-durability.md). Censoring may alter apparent differences between histories.
 
 ## Reasoning
 
@@ -20,3 +20,7 @@ Separate synthetic fixtures from reported observations and compare only matched 
 ## Evidence and status
 
 See the [study record](../../../README.md) and [supporting references](../../../REFERENCES.md) for existing results. The synthetic indices cannot establish component lifetime. The next review should check the first question against the recorded assumptions before extending the comparison.
+
+## Reproducibility
+
+[Source layout v2](../../../successors/source-layout-v2/README.md) tests whether the publication can be recovered from this checkout. See the [replay procedure](../../runbooks/frozen-replay.md) before running historical commands.

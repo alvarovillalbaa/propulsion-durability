@@ -14,3 +14,6 @@ replay, analysis --check, scripts/verify.py, FND-01 validation, gitless export,
 and git diff --check. These numerical checks are explicitly required by the
 research spec. Do not install dependencies while Storage Guard fails. No
 hardware, operational maintenance decisions, provider calls or physical limits.
+
+For frozen commands, follow the [replay guide](docs/runbooks/frozen-replay.md).
+Preserve the [source-layout-v2 freeze](successors/source-layout-v2/freeze.json) and prior evidence.

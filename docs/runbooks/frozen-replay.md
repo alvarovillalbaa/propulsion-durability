@@ -1,54 +1,29 @@
 # Replay frozen studies
 
-Use the [current source register](../../SOURCES.md) for new work. A frozen verifier may also check old documentation paths, instructions or report hashes. The [pre-migration revision](https://github.com/alvarovillalbaa/propulsion-durability/tree/50136499fece3cafe69a03ee9a246b0f94915d47) preserves those names and bytes together. The original source references in JSON are relative to that revision.
-
 ## Current checkout
 
-Keep the 8 files below byte-identical at their registered paths. For example, [this study record](../../successors/block-timing-v1/source-binding.json) pins [docs/sources/AE-05-propulsion-durability.md](../../docs/sources/AE-05-propulsion-durability.md). Only [SOURCES.md](../../SOURCES.md) tracks new sources. Treat the paths below as study inputs. A change to a bound file requires a separately versioned study.
-
-- [AGENTS.md](../../AGENTS.md)
-- [docs/sources/01-research-method.md](../../docs/sources/01-research-method.md)
-- [docs/sources/02-interface-contracts.md](../../docs/sources/02-interface-contracts.md)
-- [docs/sources/03-execution-plan.md](../../docs/sources/03-execution-plan.md)
-- [docs/sources/AE-05-propulsion-durability.md](../../docs/sources/AE-05-propulsion-durability.md)
-- [docs/sources/registry.json](../../docs/sources/registry.json)
-- [docs/sources/zip-digests.json](../../docs/sources/zip-digests.json)
-- [successors/reported-coupon-fatigue-v1/source-audit.md](../../successors/reported-coupon-fatigue-v1/source-audit.md)
-
-The archive is useful for comparisons with the original publication. It cannot supply any owner files that were omitted from publication.
-
-## Export the historical layout
-
-From a clone containing the revision below, run this in a shell with pipeline error checking. Use a fresh directory with room for the export. For a shallow clone, fetch the revision first or use the [matching source archive](https://github.com/alvarovillalbaa/propulsion-durability/archive/50136499fece3cafe69a03ee9a246b0f94915d47.tar.gz).
+From the repository root, use Python 3.11 or later with the standard library. The [v2 study](../../successors/source-layout-v2/README.md) checks the full published inventory. The stage command verifies it again while writing a new directory. No Git history, credentials or network access are needed for this step.
 
 ~~~sh
-set -eo pipefail
-revision=50136499fece3cafe69a03ee9a246b0f94915d47
-test "$(git rev-parse "$revision^{tree}")" = "0703946bc8824114a9ac00efbf9557b032b290d5"
-stage=$(mktemp -d)
-git archive --format=tar --prefix=propulsion-durability/ "$revision" | tar -xf - -C "$stage"
-cd "$stage/propulsion-durability"
+python3 -B successors/source-layout-v2/study.py replay
+python3 -B successors/source-layout-v2/test_controls.py
+work=$(mktemp -d)
+python3 -B successors/source-layout-v2/study.py stage "$work/propulsion-durability" && cd "$work/propulsion-durability"
 ~~~
 
-Use the [commands at that revision](https://github.com/alvarovillalbaa/propulsion-durability/blob/50136499fece3cafe69a03ee9a246b0f94915d47/README.md) inside the export. For commands requiring Git history, use a separate clone at the same revision. Supply only authorized sibling inputs at the revisions specified by the study. A published derivative cannot replace a required original. Stop on any missing input or digest mismatch. Keep new output separate from the archived receipts.
+Use the [original commands](https://github.com/alvarovillalbaa/propulsion-durability/blob/50136499fece3cafe69a03ee9a246b0f94915d47/README.md) inside the export. Stop on any error. Keep outputs separate from archived results. A frozen command that reads Git history needs a separate clone at [the original revision](https://github.com/alvarovillalbaa/propulsion-durability/tree/50136499fece3cafe69a03ee9a246b0f94915d47) with tree `0703946bc8824114a9ac00efbf9557b032b290d5`. Supply any authorized sibling repositories or original owner records at their specified revisions. A public projection cannot replace an original.
 
-## Original verification
+## Bound inputs
 
-The original verifier reads the published source paths directly. Run it from inside the isolated export above. Use Python 3.12 with the standard library.
+The [complete mapping](../../successors/source-layout-v2/bindings.json) also covers earlier publication moves and exact snapshots of edited files. Each row below opens the original and the corresponding input in this revision. Update the [live source register](../../SOURCES.md) separately.
 
-~~~sh
-PYTHONPATH=src:. python3.12 -B scripts/verify.py
-~~~
-
-## Input locations
-
-Each row identifies the original path, the current file and its SHA-256. The full Git archive was checked against all 3,051 tracked entries in the revision. The check covers the published tree only.
-
-| Original | Current | SHA-256 |
-| --- | --- | --- |
-| [docs/sources/01-research-method.md](https://github.com/alvarovillalbaa/propulsion-durability/blob/50136499fece3cafe69a03ee9a246b0f94915d47/docs/sources/01-research-method.md) | [docs/sources/01-research-method.md](../../docs/sources/01-research-method.md) | 4b81599ed7548e9200e8efd3319737c00a8a6ad8f9478b28cfb0787c1cd59d8e |
-| [docs/sources/02-interface-contracts.md](https://github.com/alvarovillalbaa/propulsion-durability/blob/50136499fece3cafe69a03ee9a246b0f94915d47/docs/sources/02-interface-contracts.md) | [docs/sources/02-interface-contracts.md](../../docs/sources/02-interface-contracts.md) | 0f63455ea2dc622dcb3ea37f90b3dc419acb79120f09c9a920577dc908d68499 |
-| [docs/sources/03-execution-plan.md](https://github.com/alvarovillalbaa/propulsion-durability/blob/50136499fece3cafe69a03ee9a246b0f94915d47/docs/sources/03-execution-plan.md) | [docs/sources/03-execution-plan.md](../../docs/sources/03-execution-plan.md) | 53847ec5dfab0ce285f18b45ec6d4ddf0dfa150ff4a448a9abf910d7a1d08945 |
-| [docs/sources/AE-05-propulsion-durability.md](https://github.com/alvarovillalbaa/propulsion-durability/blob/50136499fece3cafe69a03ee9a246b0f94915d47/docs/sources/AE-05-propulsion-durability.md) | [docs/sources/AE-05-propulsion-durability.md](../../docs/sources/AE-05-propulsion-durability.md) | e03e93387229a3e118fa4547cc5772a13d779fc0204f27cba5802d898ec4f346 |
-| [docs/sources/registry.json](https://github.com/alvarovillalbaa/propulsion-durability/blob/50136499fece3cafe69a03ee9a246b0f94915d47/docs/sources/registry.json) | [docs/sources/registry.json](../../docs/sources/registry.json) | 3b2b491ccecb3c7d7ad8458997603c9ed8acbd41f2ca4d24b16bd81c843d095f |
-| [docs/sources/zip-digests.json](https://github.com/alvarovillalbaa/propulsion-durability/blob/50136499fece3cafe69a03ee9a246b0f94915d47/docs/sources/zip-digests.json) | [docs/sources/zip-digests.json](../../docs/sources/zip-digests.json) | 094be3455c771a2bfcfd090d8bea3c9a0b00c607bad430813ff5b9c9cf4fc40e |
+| Published name | Current input |
+| --- | --- |
+| [AGENTS.md](https://github.com/alvarovillalbaa/propulsion-durability/blob/50136499fece3cafe69a03ee9a246b0f94915d47/AGENTS.md) | [successors/source-layout-v2/originals/AGENTS.md.snapshot](../../successors/source-layout-v2/originals/AGENTS.md.snapshot) |
+| [docs/sources/01-research-method.md](https://github.com/alvarovillalbaa/propulsion-durability/blob/50136499fece3cafe69a03ee9a246b0f94915d47/docs/sources/01-research-method.md) | [docs/provenance/01-research-method.md](../../docs/provenance/01-research-method.md) |
+| [docs/sources/02-interface-contracts.md](https://github.com/alvarovillalbaa/propulsion-durability/blob/50136499fece3cafe69a03ee9a246b0f94915d47/docs/sources/02-interface-contracts.md) | [docs/provenance/02-interface-contracts.md](../../docs/provenance/02-interface-contracts.md) |
+| [docs/sources/03-execution-plan.md](https://github.com/alvarovillalbaa/propulsion-durability/blob/50136499fece3cafe69a03ee9a246b0f94915d47/docs/sources/03-execution-plan.md) | [docs/provenance/03-execution-plan.md](../../docs/provenance/03-execution-plan.md) |
+| [docs/sources/AE-05-propulsion-durability.md](https://github.com/alvarovillalbaa/propulsion-durability/blob/50136499fece3cafe69a03ee9a246b0f94915d47/docs/sources/AE-05-propulsion-durability.md) | [docs/provenance/AE-05-propulsion-durability.md](../../docs/provenance/AE-05-propulsion-durability.md) |
+| [docs/sources/registry.json](https://github.com/alvarovillalbaa/propulsion-durability/blob/50136499fece3cafe69a03ee9a246b0f94915d47/docs/sources/registry.json) | [docs/provenance/registry.json](../../docs/provenance/registry.json) |
+| [docs/sources/zip-digests.json](https://github.com/alvarovillalbaa/propulsion-durability/blob/50136499fece3cafe69a03ee9a246b0f94915d47/docs/sources/zip-digests.json) | [docs/provenance/zip-digests.json](../../docs/provenance/zip-digests.json) |
+| [successors/reported-coupon-fatigue-v1/source-audit.md](https://github.com/alvarovillalbaa/propulsion-durability/blob/50136499fece3cafe69a03ee9a246b0f94915d47/successors/reported-coupon-fatigue-v1/source-audit.md) | [successors/source-layout-v2/originals/successors/reported-coupon-fatigue-v1/source-audit.md.snapshot](../../successors/source-layout-v2/originals/successors/reported-coupon-fatigue-v1/source-audit.md.snapshot) |
