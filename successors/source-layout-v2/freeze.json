@@ -1,0 +1,15 @@
+{
+  "acceptance": "All inventory entries must match SHA-256, all registered digest references must survive, and only the listed symbolic links may be staged. Reject any discrepancy.",
+  "git_tree": "0703946bc8824114a9ac00efbf9557b032b290d5",
+  "hypothesis": "Every published entry and registered input digest can be recovered from the current revision.",
+  "question": "Can the published AE-05 files be reproduced exactly after the source layout change?",
+  "revision": "50136499fece3cafe69a03ee9a246b0f94915d47",
+  "sha256": {
+    "bindings.json": "bdd1551b3d128c338b44c46b6c2c2887eb60894b595be4f844e3b2e420d59647",
+    "inputs.sha256": "cf2c4993cae27de54215c4153665bd1c546cf3dc712ac7a7aafc2280542191b0",
+    "study.py": "262d47bcca5366adb48cf5b89cc8ec20837d16c80cbcece66c9b28deeaeb940d",
+    "test_controls.py": "4f29dd9fc4d99519ee3c64f50f1ab39ad45af88cfb8effbda71c7821d8d00821"
+  },
+  "study": "AE-05/source-layout-v2",
+  "version": "2.0.0"
+}

@@ -4,6 +4,8 @@
 > **Project family:** [Engineering Research](https://github.com/alvarovillalbaa#engineering-research) · **Area:** Aerospace
 <!-- project-family:end -->
 
+Use the [source register](SOURCES.md) for new work. Run `python3 -B successors/source-layout-v2/study.py replay` to check the [version 2 study](successors/source-layout-v2/README.md). Before running historical commands below, [stage the published layout](docs/runbooks/frozen-replay.md). Commands that need Git use the pinned revision in the guide.
+
 Last updated: 2026-12-04
 
 With ±5 mm transverse shift and ±5% scale error per specimen,
@@ -771,7 +773,7 @@ require additional coordinate allowance in both specimens and both pooled
 scopes. The conclusion covers every common timing margin from 0% to 50%.
 The separate comparator evaluates the published constant-amplitude power law.
 [Findings](docs/results/2026/11-24/load-curvature-findings.md) ·
-[Verification](docs/results/2026/11-24/load-curvature-verification.json)
+[Verification](SOURCES.md#load-curvature-verification)
 
 The [rate-sharing frontier](successors/rate-sharing-v1.0.2/README.md)
 gives the exact uniform coordinate allowance for every nonnegative
@@ -987,7 +989,7 @@ preserve all 114 evaluations and the two missing coupon outcomes. This remains
 descriptive reuse of the same campaign, with no qualified material threshold.
 
 Python 3.11+ for the API; reference replay pins Python 3.12.14. Standard library
-only. No install, service, database or credentials:
+only. The API and unit tests run in this checkout. For study replay and verification, start in the [frozen revision](docs/runbooks/frozen-replay.md). The source export command also needs Git history at that revision.
 
 ```sh
 PYTHONPATH=src python3.12 -m propulsion_durability predict examples/model.json examples/observation.json
@@ -1005,7 +1007,7 @@ python3.12 scripts/source_export.py --python python3.12
 git diff --check
 ```
 
-Source spec: [AE-05](docs/sources/AE-05-propulsion-durability.md).
+Source spec: [AE-05](docs/provenance/AE-05-propulsion-durability.md).
 Inputs: [data card](data_cards/toy-v1.json), [protocols](experiments/),
 [unit splits](splits/). Methods and limitations: [model](docs/references/model.md).
 Authoritative conclusions: [thesis](reports/thesis.md),
@@ -1027,3 +1029,5 @@ Existing FND-01 installation is optional for validation:
 It checks 15 envelopes, a linked bundle and three tamper rejections. No other
 portfolio package is imported by the workbench.
 No redistribution license has been assigned to this private release.
+
+[References](REFERENCES.md) · [Sources](SOURCES.md) · [Evidence limits](GAPS.md)
